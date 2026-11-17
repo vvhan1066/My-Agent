@@ -190,7 +190,7 @@ docs/                     重建计划与设计记录；references/ 为外部参
 ## 七、当前状态
 
 - 版本：v1.0（2026-11-17，Step 4 收尾定稿）
-- 阶段：Step 1–4 已完成，Step 4 于 2026-11-17 收尾（6 个必做脚本、54 个 unittest 用例全绿、复盘见 `06-runtime/governance/retrospect-2026-11-17.md`）；Step 5（客户端适配与 Hook）已取消，Step 6（复盘与 v1.0 定稿）已并入 Step 4 收尾完成
+- 阶段：Step 1–4 已完成，Step 4 于 2026-11-17 收尾（6 个必做脚本、54 个 unittest 用例全绿、复盘见 `06-runtime/governance/retrospect-2026-11-17.md`）；Step 5（客户端适配与 Hook）已取消，Step 6（复盘与 v1.0 定稿）已并入 Step 4 收尾完成；**2026-11-17 20:25 起暂停施工，不再开新任务**（暂停点见 `docs/step4-plan.md` §九）
 - 来源与知识规模：以 `06-runtime/state/current-health.json` 为准（由 `scripts/write_health.py` 生成）
 - 口径：计入「已登记来源」须同时满足 `_catalog.md` 登记行、`manifest.json` 存在、`full.md` 的 SHA-256 与 manifest 一致三条；同组多章节不构成独立佐证；知识数字是文件级计数，不代表已验证知识
 - 未完成（均为按需 / 挂账，各有触发条件，见 `docs/step4-plan.md` §3.2 与 §七）：其余 7 个按需执行器（含 `agent_guard.py`）、`no_delta` 的机器验证、`associated_with` 谓词门禁、语义判读三件套；pytest 未安装（测试用标准库 `unittest`）

@@ -3,7 +3,7 @@
 面向个人长期使用的知识蒸馏系统。它把网页、PDF、书籍、笔记和对话记录转化为可查询、可引用、可追溯的个人知识库。
 
 > 当前版本：v1.0（2026-11-17，Step 4 收尾定稿；Step 5 已取消、Step 6 并入）
-> 当前阶段：Step 1–4 已完成；v1.0 指规则、Skill、脚本与测试齐备，不代表知识已验证或发布就绪
+> 当前阶段：Step 1–4 已完成；v1.0 指规则、Skill、脚本与测试齐备，不代表知识已验证或发布就绪；**2026-11-17 20:25 起暂停施工，不再开新任务**（暂停点见 [docs/step4-plan.md](docs/step4-plan.md) §九）
 > 来源与知识规模：以 `06-runtime/state/current-health.json` 为准（由 `scripts/write_health.py` 生成）
 > 重建计划：[docs/rebuild-plan.md](docs/rebuild-plan.md)
 

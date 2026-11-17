@@ -198,3 +198,52 @@ PYTHONUTF8=1 PYTHONIOENCODING=utf-8 \
 - 测试合计 54 个，`python -m unittest discover -s tests` 全绿。
 
 **特别注意**：M1 的验收只证明「机械检查更严了」，不证明任何一张卡的知识更可信。
+
+---
+
+## 九、暂停点（2026-11-17 20:25）
+
+> 用户指令：暂停施工，不再开新任务；工作区回到已知状态。本节按该指令记录停点，**不删除任何已有记录**。
+> 与指令表述的差异：指令预设「Step 4 进行中、M4 与推送未做」，实际在本暂停之前 M1–M4 + 收尾已全部完成并推送（见下）。因此本节如实写「已完成＋暂停」，不把已完成改写成进行中——否则会与 §八、`docs/rebuild-plan.md`、复盘记录互相矛盾。若确需把状态改为「进行中（暂停）」，请明确指示，我再改。
+
+### 9.1 当前进度
+
+Step 4 全部里程碑（M1 → M2 → 检查点 → M3 → M4 → 收尾）已完成；收尾含复盘一页与 v1.0 标记。暂停后未开任何新任务；无半成品，无历史重写中途状态。
+
+### 9.2 已完成提交（`main`，均已推送到私有远程 `vvhan1066/My-Agent`）
+
+| 哈希 | 说明 |
+|---|---|
+| `4fc0c02` | Step 1–4 基线（契约 v1.1、18 Skill、14 卡、15 证据、门禁脚本与测试），重写历史后的起点 |
+| `c60816c` | M3：evidence 写回器、health 两段式、仓库审计与 21 个用例 |
+| `49c973b` | 排除第三方版权材料：原件与老师参照包仅本地留存（历史剔除，工作区保留） |
+| `35d6b5f` | Step 4 收尾：M4 输出索引、复盘一页与 v1.0 标记；含 `audit_repo` 原件两档检查（缺件 warning / 坏件 blocking）与 54 测试 |
+
+远程验收（2026-11-17）：本地 HEAD == `origin/main` == `35d6b5f`；远程文件 168 == 本地追踪 168；排除路径命中 0；仓库 PRIVATE。
+
+### 9.3 未提交改动
+
+无。暂停时 `git status` 干净，`git stash list` 为空。本轮随后只追加了本节与四份状态文档的暂停标注，作为一个**本地提交**（不推送）。
+
+### 9.4 下一步待办（按顺序）
+
+指令列出的四步均已在暂停前完成，不重复做：
+
+1. `audit_repo` warning 检查 —— **已完成**（缺件 warning / 坏件 blocking，2 个用例，见 `35d6b5f`）。
+2. M4 派生生成器 + K9 索引 —— **已完成**（`scripts/build_output_index.py`，幂等演示通过）。
+3. 收尾（全量回归、复盘一页、v1.0 标记）—— **已完成**（54 测试、复盘 `06-runtime/governance/retrospect-2026-11-17.md`、rebuild-plan v1.0）。
+4. GitHub 私有库清理与推送 —— **已完成**（历史已剔除两类第三方材料，远程验收通过）。
+5. Step 4 关账 —— **已完成**（§八 与 rebuild-plan 步骤总览均已标完成）。
+
+真正剩余的（均为按需 / 挂账，各有触发条件，不是当前待办）：
+
+- 按需脚本 7 个：`agent_guard.py`（含客户端 Hook，触发＝接客户端）、`validate_processing.py`、`skill_registry.py`、`build_runtime_index.py`、`build_knowledge_graph_data.py`、`evidence_batch_runner.py`、`run_sync_closure.py`。
+- 挂账：`no_delta` 机器验证、mention 池聚合脚本与复核触发线定稿、`associated_with` 的 `predicate_note` 门禁、语义判读三件套、外部核验自动检查、deferred 概念簇裁决。
+- 待授权：pytest（当前 54 个用例全用 `unittest`，不需要它也能跑）。
+
+### 9.5 恢复用语
+
+恢复时可直接说：
+
+- 「恢复 Step 4，从暂停点继续」——按 9.4 处理（当前无待办，我会先确认是否要开按需项）。
+- 若要动具体一项，例如：「恢复 Step 4，做 `skill_registry.py`」，并给出触发理由。
