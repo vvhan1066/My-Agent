@@ -3,11 +3,15 @@
 
 用一个自建的最小仓库先证明「干净时全绿」，再逐项打坏一处，
 证明失败被准确定位（悬挂引用、未登记谓词、目录类型不符、快照过期）。
+
+原件两类判定单测：缺件＝warning（退出码仍 0）、坏件＝blocking（FAIL）。
+两者都在临时仓库里做，不触碰真实的 `02-sources/`。
 """
 
 from __future__ import annotations
 
 import contextlib
+import hashlib
 import importlib.util
 import io
 import json
@@ -71,10 +75,15 @@ def build_repo(root: pathlib.Path) -> None:
     (root / "02-sources" / "d").mkdir(parents=True)
     (root / "02-sources" / "d" / "full.md").write_text(
         "L1\nL2\nL3\n", encoding="utf-8")
+    original = root / "02-sources" / "d" / "original.bin"
+    original.write_bytes(b"fixture-original")
     (root / "02-sources" / "d" / "manifest.json").write_text(
         json.dumps({"canonical_body": "full.md",
                     "body_sha256": HEALTH.sha256_file(root / "02-sources" / "d" / "full.md"),
-                    "independence_group": "g1"}), encoding="utf-8")
+                    "independence_group": "g1",
+                    "original_file": "original.bin",
+                    "original_sha256": hashlib.sha256(
+                        original.read_bytes()).hexdigest()}), encoding="utf-8")
     (root / "02-sources" / "_catalog.md").write_text(
         "| doc-id |\n|---|\n| `d` |\n", encoding="utf-8")
 
@@ -121,7 +130,7 @@ class AuditRepoTest(unittest.TestCase):
     def tearDown(self):
         self._tmp.cleanup()
 
-    def audit(self) -> tuple[int, list[tuple[str, bool, str]], str]:
+    def audit(self) -> tuple[int, list[tuple[str, str, str]], str]:
         results = AUDIT.check(self.root)
         buffer = io.StringIO()
         with contextlib.redirect_stdout(buffer):
@@ -129,13 +138,35 @@ class AuditRepoTest(unittest.TestCase):
         return code, results, buffer.getvalue()
 
     def failures(self, results) -> list[str]:
-        return [name for name, ok, _ in results if not ok]
+        return [name for level, name, _ in results if level == "fail"]
+
+    def warnings(self, results) -> list[str]:
+        return [name for level, name, _ in results if level == "warn"]
 
     def test_clean_repo_passes(self):
         code, results, out = self.audit()
         self.assertEqual(self.failures(results), [], out)
+        self.assertEqual(self.warnings(results), [], out)
         self.assertEqual(code, 0, out)
-        self.assertGreaterEqual(len(results), 11)
+        self.assertGreaterEqual(len(results), 13)
+
+    def test_missing_original_is_warning_not_blocking(self):
+        (self.root / "02-sources" / "d" / "original.bin").unlink()
+        code, results, out = self.audit()
+        self.assertEqual(code, 0, out)
+        self.assertEqual(self.failures(results), [], out)
+        self.assertIn("原件存在（缺件＝warning，不阻断）", self.warnings(results))
+        self.assertIn("EXCLUDED-THIRD-PARTY.md", out)
+        self.assertIn("warning", out)
+
+    def test_corrupted_original_is_blocking(self):
+        (self.root / "02-sources" / "d" / "original.bin").write_bytes(
+            b"fixture-originaM")
+        code, results, out = self.audit()
+        self.assertEqual(code, 1, out)
+        self.assertIn("原件 SHA-256 与 manifest 一致（已提供原件的来源）",
+                      self.failures(results))
+        self.assertIn("SHA-256 不符", out)
 
     def test_dangling_relation_is_reported(self):
         path = self.root / "04-knowledge" / "quality" / "relations.yml"

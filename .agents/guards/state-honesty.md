@@ -47,4 +47,4 @@ Agent 不能把“没有人工阻止”解释为 confirmed。
 
 ## 五、客户端门禁
 
-Markdown guard 只解释边界。真正的硬阻断由 `scripts/agent_guard.py`（Step 4 创建）执行；只有客户端识别并信任 Hook 后，才称得上“已启用”。
+Markdown guard 只解释边界。真正的硬阻断应由 `scripts/agent_guard.py` 执行——该脚本**尚未创建**（Step 5 已取消，转按需）；且只有客户端识别并信任 Hook 后，才称得上“已启用”。在那之前，本 guard 只有解释效力，没有阻断效力。

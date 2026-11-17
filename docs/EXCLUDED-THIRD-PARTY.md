@@ -24,9 +24,10 @@ ccc38e65f4cff93f6939938d974ed7f6729e93fae50ca7f52e8c7806f2de4b27
 
 克隆本仓库后：
 
-1. **机械校验不会因此变红**——这点必须说清，免得误判。`write_health.py` 与 `audit_repo.py` 校验的是 `full.md` 的 SHA-256 与 `manifest.json` 的 `body_sha256` 是否一致；`full.md` 在仓库内，所以该来源仍计为「已登记」。`audit_repo` 的 `source_refs` 检查同样只指向 `full.md`。
-2. **但能力确有缺口**：没有原件就无法重新 OCR 复现 `full.md`，无法核对 `original_sha256`；`citation.md` 中关于原件的外传记录也无法就地对原件复核。
-3. 因此「克隆后 `audit_repo` 报设计史论来源缺原件」**当前不会发生**——脚本还没有这条检查。若需要「原件缺失即被判出来」，应在 `audit_repo` 增加一条 `original_sha256` 存在性检查（建议作为 `warning` 而非 `blocking`，否则干净克隆会恒红）。本轮未做，登记在案。
+1. **机械校验不会因此判失败**——这点必须说清，免得误判。`write_health.py` 与 `audit_repo.py` 校验的是 `full.md` 的 SHA-256 与 `manifest.json` 的 `body_sha256` 是否一致；`full.md` 在仓库内，所以该来源仍计为「已登记」。`audit_repo` 的 `source_refs` 检查同样只指向 `full.md`。
+2. **`audit_repo` 会报一条 warning 级缺件提示，不阻断**：该来源的 `manifest.json` 声明了 `original_sha256` 与 `original_file`，但原件不随仓库提供。消息会点名这是第三方材料的有意排除并指回本文件；退出码仍为 0，缺件计入 warning 汇总，不进入 `blocking` 判定。
+3. **缺件与坏件分开判**：文件**在**但 SHA-256 与 manifest 不符，是 `blocking`——原件被替换或损坏意味着证据链已断，不能只给 warning。本机（原件在位且哈希相符）不产生任何 warning 噪声。
+4. **能力缺口仍在**：没有原件就无法重新 OCR 复现 `full.md`，`citation.md` 中关于原件的外传记录也无法就地对原件复核。
 
 ## 三、恢复方法
 

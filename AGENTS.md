@@ -1,4 +1,4 @@
-# My-Agent — 个人知识蒸馏系统总纲 v0.2.0
+# My-Agent — 个人知识蒸馏系统总纲 v1.0
 
 本文件是系统唯一权威入口，只保留定位、对象模型、原则、规则分发和执行优先级。
 流程细节、字段清单、模板与异常分支下沉到最近的 Skill、reference 或 `01-domain/`。
@@ -21,7 +21,7 @@ My-Agent 是一个面向个人长期使用的知识蒸馏系统。
 - 系统不是自动爬虫，也不是通用聊天机器人。
 - 系统不追求“自动长出知识”，而追求“每条知识都能回到来源和证据”。
 
-### v0.2 完整能力
+### v1.0 完整能力
 
 保留 COPYS 的 18 个 leaf Skill，按通用个人知识库重写语义：
 
@@ -158,7 +158,7 @@ domain -> dimension -> theme -> topic -> KU
 3. `01-domain/workflow-overrides.md`
 4. `01-domain/naming-conventions.md`
 5. `.agents/guards/`
-6. `scripts/agent_guard.py` 的确定性阻断（Step 4 启用）
+6. `scripts/agent_guard.py` 的确定性阻断（**按需，未创建**；Step 5 已取消，接客户端时再做）
 7. 对应 Skill 的 `SKILL.md`
 8. 对应 Skill 的 `references/*.md`
 9. `README.md` 与其他导航文档
@@ -189,11 +189,11 @@ docs/                     重建计划与设计记录；references/ 为外部参
 
 ## 七、当前状态
 
-- 版本：v0.2.0（2026-11-17）
-- 阶段：Step 4 — 脚本与测试（**进行中，施工阶段 M1**）；Step 1、Step 2、Step 3 均已完成，Step 3 于 2026-11-17 关账；Step 5（客户端适配与 Hook）已于 2026-11-17 取消，Step 6（复盘与 v1.0 定稿）并入 Step 4 收尾
+- 版本：v1.0（2026-11-17，Step 4 收尾定稿）
+- 阶段：Step 1–4 已完成，Step 4 于 2026-11-17 收尾（6 个必做脚本、54 个 unittest 用例全绿、复盘见 `06-runtime/governance/retrospect-2026-11-17.md`）；Step 5（客户端适配与 Hook）已取消，Step 6（复盘与 v1.0 定稿）已并入 Step 4 收尾完成
 - 来源与知识规模：以 `06-runtime/state/current-health.json` 为准（由 `scripts/write_health.py` 生成）
 - 口径：计入「已登记来源」须同时满足 `_catalog.md` 登记行、`manifest.json` 存在、`full.md` 的 SHA-256 与 manifest 一致三条；同组多章节不构成独立佐证；知识数字是文件级计数，不代表已验证知识
-- 未完成：其余精选执行器、测试、完整卡点回归；K9（输出索引生成器）与 K11 根因检查（日志完整性）留 Step 4；客户端 Hook 已随 Step 5 取消，转按需
+- 未完成（均为按需 / 挂账，各有触发条件，见 `docs/step4-plan.md` §3.2 与 §七）：其余 7 个按需执行器（含 `agent_guard.py`）、`no_delta` 的机器验证、`associated_with` 谓词门禁、语义判读三件套；pytest 未安装（测试用标准库 `unittest`）
 - Skill 正文：18/18 已建并结构校验（第一批 4 个、第二批 12 个、第三批 `system-upgrade` / `retrospect` 2 个，均 2026-11-17；第三批待用户复核）
 
 当前状态以本文件和 `docs/rebuild-plan.md` 为准；不声称健康分、验收或发布就绪。

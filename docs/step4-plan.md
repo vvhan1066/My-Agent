@@ -1,10 +1,11 @@
 # Step 4 施工方案 — 脚本与测试
 
 - 日期：2026-11-17
-- 状态：**已批准，施工中（M1）**；进度见 §八。
+- 状态：**已批准，已完成（2026-11-17）**；进度与结论见 §八，复盘见 `06-runtime/governance/retrospect-2026-11-17.md`。
 - 变更记录：
   - 2026-11-17 批准版：必做 7 个、按需 6 个，`agent_guard.py` 列入必做。
   - 2026-11-17 **计划变更**（用户宣布，非施工事故）：**Step 5（客户端适配与 Hook）取消**，**Step 6（复盘与 v1.0 定稿）并入 Step 4 收尾**。不接线就没有落地场景，`agent_guard.py` 由必做降为**按需/后置**（触发条件＝将来真要接客户端）。同步调整：§3.1 必做 7→6、§3.2 新增 `agent_guard` 条目、§四 放行链去掉该分支、§五 去掉 `test_agent_guard`、§八 M4 去掉该脚本。
+  - 2026-11-17 **收尾追加检查**（用户裁决）：`audit_repo.py` 增加原件两档判定——**缺件＝warning**（第三方材料有意排除，计入 warning 汇总，不阻断，退出码仍 0）、**坏件＝blocking**（原件在但 SHA-256 与 manifest 不符，证据链已断，判失败）。配套 2 个用例（缺件仍退出 0、坏件必须 FAIL，均在临时副本上做）。`docs/EXCLUDED-THIRD-PARTY.md` 的后果表述由「不会发生」改为「报 warning 级缺件提示，不阻断」。
 - 前置：Step 3 已关账（2026-11-17）。契约最终未动，故 `validate_knowledge_unit.py` **门禁化只做一次**，不做两遍。
 - 母计划：`docs/rebuild-plan.md` §七。本文件是其施工级展开；冲突时以母计划为准。
 
@@ -69,7 +70,7 @@
 | 2 | `scripts/check_evidence_log.py`（新） | 仓库级：`applied` 的 evidence 与 `verification-log.md` 日志行一一对应；卡片/关系里引用的 evidence id 均可解析 | `04-knowledge/quality/`、`04-knowledge/units/` | 报告 + 退出码 | **是**（证据/状态写回后） | P0 |
 | 3 | `scripts/verify_apply_evidence.py` | 按已批准的 change-set 做预检、dry-run、原子写回（含失败回滚） | apply-plan + evidence JSONL | 写回结果与日志行 | 是（apply 路径，非默认执行） | P1 |
 | 4 | `scripts/write_health.py` | 生成 `06-runtime/state/current-health.json`（来源数、独立组数、KU/claim/relation/evidence 计数） | 磁盘事实 | `06-runtime/state/current-health.json` | 否（派生，`--fix`） | P1 |
-| 5 | `scripts/audit_repo.py` | 只读审计：路径存在、frontmatter 可解析、Skill 引用、文档状态与快照口径 | 全仓库 | 报告 + 退出码 | 否（回归用） | P1 |
+| 5 | `scripts/audit_repo.py` | 只读审计：路径存在、frontmatter 可解析、Skill 引用、文档状态与快照口径、原件缺件/坏件两档 | 全仓库 | 报告 + 退出码（0 可含 warning） | 否（回归用） | P1 |
 | 6 | `scripts/build_output_index.py`（新，K9） | 从 `05-outputs/` 元数据生成 `05-outputs/index/index.md` | 输出目录与草稿头部元数据 | `05-outputs/index/index.md` | 否（派生，`--fix`） | **P3（最低）** |
 
 > K9 说明：生成器落地前，`05-outputs/index/` 若出现手工登记的索引文件，**文件头必须标注「手工登记，可能滞后」**。当前该目录只有 `.gitkeep`，无需标注。
@@ -175,6 +176,7 @@ PYTHONUTF8=1 PYTHONIOENCODING=utf-8 \
 | 5 | 关系层与结构层校验脚本（谓词合法性、层级挂载一致性） | 本轮不做 | 关系数超过 20 条，或首次出现 topic 挂载 |
 | 6 | 客户端 Hook 接入（`.claude/settings.json`、`.codex/hooks.json`）与 `agent_guard.py` 本体 | 本轮不做（Step 5 已取消） | 将来真要接客户端时，与 `agent_guard.py` 一并做 |
 | 7 | 自动类型裁决、自动关系选择、自动层级挂载、通用语义 writer | **永久不做** | 无（系统原则禁止，不是挂账） |
+| 8 | `no_delta` 的机器验证（母计划 §七 验收项） | **挂账** | 候选层出现自动化写回脚本时补测；派生层已可达（`write_health` 的 `generated_at` 不参与差异） |
 
 ## 八、实施顺序与验收
 
@@ -186,11 +188,13 @@ PYTHONUTF8=1 PYTHONIOENCODING=utf-8 \
 | M4 | 派生生成器、K9 输出索引 | 冒烟测试过；`--fix` 幂等 |
 | 收尾 | 全量回归 + 复盘与 v1.0 标记 | `unittest discover` 全绿；`audit_repo` 无 `blocking`；复盘一页写入 `06-runtime/`；`docs/rebuild-plan.md` 版本标 v1.0；文档状态与脚本能力一致 |
 
-施工进度（2026-11-17）：**M1 完成、M2 完成（检查点已确认）；M3 完成；M4 未开始**。
+施工进度（2026-11-17）：**M1 完成、M2 完成（检查点已确认）；M3 完成；M4 完成；收尾完成**。
 
-- M1：两个盲点已修（`要点每条带标记` 加非空前提；新增「标记记法可识别」检查，异体记法显式报错）；单卡门禁改为必须显式传路径（缺参退出码 2）。14 张卡全过（每张 23→24 项），示例卡 27/27，回归用例 10 个。
+- M1：两个盲点已修（`要点每条带标记` 加非空前提；新增「标记记法可识别」检查，异体记法显式报错）；单卡门禁改为必须显式传路径（缺参退出码 2）。14 张卡全过（13 张 24/24，`persons/feng-baifan.md` 因类型专有必填键 27/27），示例卡 27/27，回归用例 10 个。
 - M2：`scripts/check_evidence_log.py` 落地（10 项机械对应检查，只读）。当前仓库 15 条证据 ↔ 15 行日志全过；删掉一行日志的临时副本能判失败并点名缺失 id。回归用例 11 个。
-- M3：`verify_apply_evidence.py`（预检 13 项，证据 + 日志同事务写回，失败回滚）、`write_health.py` 改为两段式（默认只报告差异，`--fix` 才写）、`audit_repo.py`（11 项只读审计）落地。
-- 测试合计 42 个，`python -m unittest discover -s tests` 全绿。
+- M3：`verify_apply_evidence.py`（预检 13 项，证据 + 日志同事务写回，失败回滚）、`write_health.py` 改为两段式（默认只报告差异，`--fix` 才写）、`audit_repo.py`（落地时 11 项只读审计，收尾追加原件两档后共 13 项）。
+- M4：`build_output_index.py` 落地（K9，两段式；生成内容不含时间戳，二次运行逐字节幂等），`tests/test_derived_generators.py` 冒烟用例 10 个；真实仓库 `--fix` 生成 1 条输出条目，再次运行报「一致，未写盘」。
+- 收尾：全量回归（54 测试、14 卡、15↔15 日志、audit 13/13 + 0 warning、health 一致、索引幂等）全绿；复盘一页写入 `06-runtime/governance/retrospect-2026-11-17.md`；`docs/rebuild-plan.md` 版本标 v1.0；按用户裁决追加 `audit_repo` 原件两档检查与 2 个用例。
+- 测试合计 54 个，`python -m unittest discover -s tests` 全绿。
 
 **特别注意**：M1 的验收只证明「机械检查更严了」，不证明任何一张卡的知识更可信。

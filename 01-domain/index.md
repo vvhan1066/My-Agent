@@ -39,7 +39,7 @@
 当前来源与知识规模以 `06-runtime/state/current-health.json` 为准（由 `scripts/write_health.py` 生成）；本文件不手写数字。
 
 - **当前知识规模**：以 `current-health.json` 为准
-- **阶段**：Step 4 — 脚本与测试（进行中，施工阶段 M1）；Step 3 已于 2026-11-17 关账；Step 5 已取消、Step 6 并入 Step 4 收尾
+- **阶段**：Step 1–4 已完成（2026-11-17 收尾，版本 v1.0）；Step 5 已取消、Step 6 已并入 Step 4 收尾
 
 ## 五、初始化记录
 

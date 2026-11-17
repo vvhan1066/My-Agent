@@ -1,7 +1,8 @@
 # My-Agent 重建计划（完整版）
 
 > 目标：以 COPYS 的完整工作流为蓝本，构建一套属于用户自己的、面向**通用个人知识库**的完整版知识蒸馏系统。
-> 当前阶段：Step 2 已封版（字段层 v1.1），进入 Step 3 调试工作流。
+> 版本：v1.0（2026-11-17，Step 4 收尾定稿；Step 5 取消、Step 6 并入）
+> 当前阶段：Step 1–4 已完成，系统进入 v1.0。**v1.0 指规则、Skill、脚本与测试齐备，不指发布就绪**：知识规模与语义正确性仍以 `06-runtime/state/current-health.json` 和实际审阅为准。
 
 ---
 
@@ -42,9 +43,9 @@
 Step 1  权威规则层与目录骨架                 ✅ 已完成
 Step 2  字段契约与样例                       ✅ 已封版（字段层 v1.1，26/26 PASS，2026-11-17）
 Step 3  调试工作流                           ✅ 已关账（2026-11-17）
-Step 4  脚本与测试                           ⏳ 进行中（施工阶段 M1）
+Step 4  脚本与测试                           ✅ 已完成（2026-11-17，6 个必做脚本 + 54 测试全绿）
 Step 5  客户端适配与 Hook                    ❌ 已取消（2026-11-17）：不接线 agent_guard 就没有意义
-Step 6  复盘与 v1.0 定稿                     ⤵ 已并入 Step 4 收尾（复盘一页进 06-runtime，版本标 v1.0）
+Step 6  复盘与 v1.0 定稿                     ⤵ 已并入 Step 4 收尾（2026-11-17 完成：复盘见 06-runtime/governance/retrospect-2026-11-17.md）
 ```
 
 每一步完成后先验证再进入下一步；不把“文件已创建”当成“流程已跑通”。
@@ -179,7 +180,7 @@ docs/rebuild-plan.md
 
 ### 状态
 
-**进行中（施工阶段 M1，2026-11-17）**。施工方案见 `docs/step4-plan.md`（已批准；脚本清单、门禁顺序、测试范围、明确不做，含 2026-11-17 计划变更记录）。施工顺序 M1 → M2 →（检查点）→ M3 → M4 → 收尾。
+**已完成（2026-11-17）**。施工方案见 `docs/step4-plan.md`（已批准；脚本清单、门禁顺序、测试范围、明确不做，含 2026-11-17 计划变更记录）。施工顺序 M1 → M2 →（检查点）→ M3 → M4 → 收尾，全部走完：6 个必做脚本落地，`python -m unittest discover -s tests` 54 个用例全绿，`audit_repo` 13/13 无 `blocking`、本机 0 warning，复盘见 `06-runtime/governance/retrospect-2026-11-17.md`。另 7 个脚本按需待建，各有触发条件（见方案 §3.2）。
 
 ### 目标
 
@@ -213,10 +214,11 @@ docs/rebuild-plan.md
 ```text
 tests/test_validate_knowledge_unit.py
 tests/test_check_evidence_log.py
-tests/test_validate_processing.py
 tests/test_verify_apply_evidence.py
 tests/test_audit_repo.py
 tests/test_write_health.py
+tests/test_derived_generators.py       （派生生成器冒烟，当前覆盖 build_output_index）
+tests/test_validate_processing.py      （随按需脚本 validate_processing 落地）
 ```
 
 测试用标准库 `unittest` 编写（本机未装 pytest，不为此引入安装动作）；`python -m unittest discover -s tests -v` 运行。
@@ -234,7 +236,7 @@ tests/test_write_health.py
 - `python -m unittest discover -s tests -v` 全绿。
 - 每个写回脚本都有 dry-run 和失败回滚测试。
 - 空仓库也能生成健康快照，不引用不存在的文件。
-- `no_delta` 有真实可达路径。
+- `no_delta` 有真实可达路径。**落实情况（2026-11-17）**：派生层已可达——`write_health.py` 的 `generated_at` 不参与差异判定，重算不写盘（`test_generated_at_alone_is_not_a_difference`）；候选层的 `no_delta` 状态目前没有自动化写回脚本，属 Skill 流程态，**未做机器验证**，不声称已覆盖。该项在 `docs/step4-plan.md` §七 挂账，触发条件＝候选层出现自动化写回时补测。
 
 ---
 

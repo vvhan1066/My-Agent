@@ -2,8 +2,8 @@
 
 面向个人长期使用的知识蒸馏系统。它把网页、PDF、书籍、笔记和对话记录转化为可查询、可引用、可追溯的个人知识库。
 
-> 当前版本：v0.2.0（2026-11-17）
-> 当前阶段：Step 4 — 脚本与测试（进行中，施工阶段 M1）；Step 3 已于 2026-11-17 关账；Step 5 已取消、Step 6 并入 Step 4 收尾
+> 当前版本：v1.0（2026-11-17，Step 4 收尾定稿；Step 5 已取消、Step 6 并入）
+> 当前阶段：Step 1–4 已完成；v1.0 指规则、Skill、脚本与测试齐备，不代表知识已验证或发布就绪
 > 来源与知识规模：以 `06-runtime/state/current-health.json` 为准（由 `scripts/write_health.py` 生成）
 > 重建计划：[docs/rebuild-plan.md](docs/rebuild-plan.md)
 
@@ -33,22 +33,37 @@
 
 ## 快速开始
 
-当前只有规则层和空目录，执行器和 Skill 在后续步骤补齐。
+规则层、18 个 Skill、6 个必做执行器与测试套件已就位（v1.0）。其余执行器按需增加。
 
 ```powershell
 # 查看系统总纲
 Get-Content AGENTS.md
 
-# 查看当前重建进度
+# 查看当前重建进度与复盘
 Get-Content docs/rebuild-plan.md
+Get-Content 06-runtime/governance/retrospect-2026-11-17.md
 ```
 
-Step 4 完成后，预期命令：
+常用命令（本机解释器示例，测试用标准库 `unittest`，不需要 pytest）：
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install PyYAML pytest
-.\.venv\Scripts\python.exe -m pytest tests
+# 全量回归
+python -m unittest discover -s tests -v
+
+# 单卡契约门禁（必须显式给出卡片路径）
+python scripts/validate_knowledge_unit.py 04-knowledge/units/terms/oldowan.md
+
+# 证据日志门禁（K11）
+python scripts/check_evidence_log.py
+
+# 健康快照：默认只报告差异，--fix 才写
+python scripts/write_health.py
+
+# 仓库结构审计（只读）
+python scripts/audit_repo.py
+
+# 输出索引：默认只报告差异，--fix 才写
+python scripts/build_output_index.py
 ```
 
 ---
@@ -79,7 +94,7 @@ docs/                     重建计划与设计记录
 
 ---
 
-## v0.2 范围
+## v1.0 范围
 
 保留 COPYS 的 18 个 leaf Skill（完整流程）：
 
