@@ -186,10 +186,11 @@ PYTHONUTF8=1 PYTHONIOENCODING=utf-8 \
 | M4 | 派生生成器、K9 输出索引 | 冒烟测试过；`--fix` 幂等 |
 | 收尾 | 全量回归 + 复盘与 v1.0 标记 | `unittest discover` 全绿；`audit_repo` 无 `blocking`；复盘一页写入 `06-runtime/`；`docs/rebuild-plan.md` 版本标 v1.0；文档状态与脚本能力一致 |
 
-施工进度（2026-11-17）：**M1 完成、M2 完成，检查点待用户确认；M3 未开始**。
+施工进度（2026-11-17）：**M1 完成、M2 完成（检查点已确认）；M3 完成；M4 未开始**。
 
 - M1：两个盲点已修（`要点每条带标记` 加非空前提；新增「标记记法可识别」检查，异体记法显式报错）；单卡门禁改为必须显式传路径（缺参退出码 2）。14 张卡全过（每张 23→24 项），示例卡 27/27，回归用例 10 个。
 - M2：`scripts/check_evidence_log.py` 落地（10 项机械对应检查，只读）。当前仓库 15 条证据 ↔ 15 行日志全过；删掉一行日志的临时副本能判失败并点名缺失 id。回归用例 11 个。
-- 测试合计 21 个，`python -m unittest discover -s tests` 全绿。
+- M3：`verify_apply_evidence.py`（预检 13 项，证据 + 日志同事务写回，失败回滚）、`write_health.py` 改为两段式（默认只报告差异，`--fix` 才写）、`audit_repo.py`（11 项只读审计）落地。
+- 测试合计 42 个，`python -m unittest discover -s tests` 全绿。
 
 **特别注意**：M1 的验收只证明「机械检查更严了」，不证明任何一张卡的知识更可信。

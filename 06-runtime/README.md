@@ -4,7 +4,7 @@
 
 ```text
 06-runtime/
-  state/          可重建状态快照（当前尚未生成）
+  state/          派生状态快照（current-health.json；由 scripts/write_health.py 生成，默认只报告、--fix 才写）
   governance/     治理 backlog、升级记录、迁移映射
   automation/     work package
   eval/           查询评测集

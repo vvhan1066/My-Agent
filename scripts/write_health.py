@@ -16,8 +16,11 @@
 本版只统计来源；知识规模是文件级计数（KU 文件数、claim / relation id 数、
 evidence 行数），不代表已验证知识，也不参与任何真伪判定。
 
+派生回写两段式：默认只**报告**与现有快照的差异，不写盘（退出码 0＝无差异，
+1＝有差异）；加 `--fix` 才写回。`generated_at` 不参与差异比较，否则每次运行都会「有差异」。
+
 用法：
-    python scripts/write_health.py [--root .] [--out PATH] [--dry-run]
+    python scripts/write_health.py [--root .] [--out PATH] [--fix]
 
 本脚本不选择 KU 类型、不裁决 claim 真伪、不提升验证状态。
 """
@@ -30,7 +33,6 @@ import hashlib
 import json
 import pathlib
 import re
-import sys
 
 SCHEMA = "current-health/v1"
 GENERATOR = "scripts/write_health.py"
@@ -174,29 +176,51 @@ def build(root: pathlib.Path) -> dict:
     }
 
 
+def _canonical(payload: dict) -> dict:
+    """去掉每次都会变的 `generated_at`，只比内容。"""
+    data = dict(payload)
+    data.pop("generated_at", None)
+    return data
+
+
+def diff_payload(old: dict, new: dict) -> list[str]:
+    """按顶层键比较，返回差异描述（机械比较，不解释差异含义）。"""
+    diffs: list[str] = []
+    for key in sorted(set(old) | set(new)):
+        if old.get(key) != new.get(key):
+            diffs.append(key)
+    return diffs
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=pathlib.Path, default=pathlib.Path("."))
     parser.add_argument("--out", type=pathlib.Path, default=None)
-    parser.add_argument("--dry-run", action="store_true", help="只打印，不写文件")
+    parser.add_argument("--fix", action="store_true",
+                        help="写回快照；不带此参数只报告差异，不写盘")
     args = parser.parse_args(argv)
 
     root = args.root.resolve()
     out = args.out or (root / DEFAULT_OUT)
     payload = build(root)
-    text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
 
-    if args.dry_run:
-        sys.stdout.write(text)
-        return 0
+    existing: dict | None = None
+    if out.exists():
+        try:
+            existing = json.loads(out.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            print(f"[FAIL] 现有快照无法解析: {exc}")
+            return 1
 
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(text, encoding="utf-8", newline="\n")
+    if existing is None:
+        diffs = ["（文件不存在）"]
+    else:
+        diffs = diff_payload(_canonical(existing), _canonical(payload))
 
     sources = payload["sources"]
     groups = payload["independent_groups"]
     knowledge = payload["knowledge"]
-    print(f"写出 {out}")
+    print(f"快照: {out}")
     print(f"已登记来源: {sources['count']}（目录总数 {sources['total_dirs']}，"
           f"未登记/未校验 {sources['unregistered_count']}）")
     print(f"独立组: {groups['count']} {[g['id'] for g in groups['groups']]}")
@@ -204,6 +228,22 @@ def main(argv: list[str] | None = None) -> int:
           f"{knowledge['claims']} claim / {knowledge['relations']} relation / "
           f"{knowledge['evidence']} evidence")
     print(NOTE_INDEPENDENCE)
+
+    if not diffs:
+        print("[OK] 快照与磁盘事实一致，未写盘")
+        return 0
+
+    print(f"[DIFF] 与现有快照不一致的顶层字段: {diffs}")
+    if not args.fix:
+        print("      未写盘。确认后加 --fix 写回。")
+        return 1
+
+    out.parent.mkdir(parents=True, exist_ok=True)
+    text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+    tmp = out.with_name(out.name + ".tmp")
+    tmp.write_text(text, encoding="utf-8", newline="\n")
+    tmp.replace(out)
+    print(f"[FIXED] 已写回 {out}")
     return 0
 
 
