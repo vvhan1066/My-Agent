@@ -1,0 +1,39 @@
+{
+  "work_package_id": "20261117-step3-workflow-debug",
+  "goal": "用一个真实来源走完整链路，产出跑通记录与卡点清单（Step 3 调试）",
+  "status": "in_progress",
+  "started": "2026-11-17",
+  "doc_ids": ["prehistory-ch01", "design-history-lec01"],
+  "artifacts": [
+    "03-processing/prehistory-ch01/source-map.jsonl",
+    "03-processing/prehistory-ch01/semantic-units.jsonl",
+    "03-processing/prehistory-ch01/candidate-ledger.jsonl",
+    "03-processing/prehistory-ch01/defects.md",
+    "03-processing/prehistory-ch01/figures.md",
+    "03-processing/prehistory-ch01/manifest.json",
+    "03-processing/prehistory-ch01/summary.md",
+    "03-processing/design-history-lec01/source-map.jsonl",
+    "03-processing/design-history-lec01/semantic-units.jsonl",
+    "03-processing/design-history-lec01/mentions.jsonl",
+    "03-processing/design-history-lec01/candidate-ledger.jsonl",
+    "03-processing/design-history-lec01/defects.md",
+    "03-processing/design-history-lec01/manifest.json",
+    "03-processing/design-history-lec01/summary.md",
+    "02-sources/design-history-lec01/manifest.json",
+    "02-sources/design-history-lec01/citation.md",
+    "04-knowledge/units",
+    "04-knowledge/quality/evidence/prehistory-ch01.jsonl",
+    "04-knowledge/quality/evidence/design-history-lec01.jsonl",
+    "04-knowledge/quality/claim-registry.yml",
+    "04-knowledge/quality/relations.yml",
+    "04-knowledge/quality/verification-log.md",
+    "05-outputs/drafts/2026-11-17-prehistory-stone-tools-brief.md",
+    "06-runtime/state/current-health.json",
+    "06-runtime/automation/20261117-step3-workflow-debug/summary.md"
+  ],
+  "not_in_scope": [
+    "结构节点与层级写回",
+    "外部交叉验证",
+    "18 个 SKILL.md 正文"
+  ]
+}

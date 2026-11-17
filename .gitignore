@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+
+# 本地临时文件
+*.tmp
+~$*
+
+# 说明：06-runtime/state/ 是带时间戳的历史快照，值钱，**不忽略**。
+# 说明：02-sources/ 只追加、不改写，全部纳入版本控制。

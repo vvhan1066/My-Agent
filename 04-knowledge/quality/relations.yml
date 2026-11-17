@@ -1,0 +1,71 @@
+# total: 8
+# predicate 取值受控词表：01-domain/rules/predicates.yml（唯一事实源）
+# predicate_note：复查记录，说明该条为何用当前谓词而非更具体谓词；不参与机器判定
+relations:
+  - id: rel-20261117-001
+    subject: ku-work-oldowan-chopper
+    predicate: instantiates
+    object: ku-term-oldowan
+    evidence_refs:
+      - ev-20261117-003
+    confidence: source_backed_only
+    created: 2026-11-17
+  - id: rel-20261117-002
+    subject: ku-term-oldowan
+    predicate: named_after
+    object: ku-place-olduvai-gorge
+    evidence_refs:
+      - ev-20261117-001
+    confidence: source_backed_only
+    created: 2026-11-17
+  - id: rel-20261117-003
+    subject: ku-procedure-levallois-technique
+    predicate: associated_with
+    object: ku-term-acheulean
+    evidence_refs:
+      - ev-20261117-004
+    confidence: source_backed_only
+    created: 2026-11-17
+  - id: rel-20261117-004
+    subject: ku-term-acheulean
+    predicate: successor_of
+    object: ku-term-oldowan
+    evidence_refs:
+      - ev-20261117-002
+    confidence: source_backed_only
+    created: 2026-11-17
+  - id: rel-20261117-005
+    subject: ku-work-jomon-pottery
+    predicate: instantiates
+    object: ku-term-jomon-culture
+    evidence_refs:
+      - ev-20261117-005
+    confidence: source_backed_only
+    created: 2026-11-17
+  - id: rel-20261117-006
+    subject: ku-term-token
+    predicate: associated_with
+    object: ku-term-llm
+    evidence_refs:
+      - ev-20261117-006
+    predicate_note: "证据只有并列标题「核心：LLM + Token」，无动词；component_of / measured_by 都会补出原文没有的断言，associated_with 即本来源上限"
+    confidence: source_backed_only
+    created: 2026-11-17
+  - id: rel-20261117-007
+    subject: ku-tool-claude-code
+    predicate: depends_on
+    object: ku-model-deepseek-r1
+    evidence_refs:
+      - ev-20261117-008
+    predicate_note: "原文有「接入……主力调用」动词；depends_on 候选于 2026-11-17 批准，本条由 associated_with 升级为 depends_on"
+    confidence: source_backed_only
+    created: 2026-11-17
+  - id: rel-20261117-008
+    subject: ku-standard-model-context-protocol
+    predicate: associated_with
+    object: ku-term-llm
+    evidence_refs:
+      - ev-20261117-007
+    predicate_note: "原文只说 MCP 是接入标准，未说 LLM 实现或依赖它；implements / specifies 超出原文，止于 associated_with"
+    confidence: source_backed_only
+    created: 2026-11-17

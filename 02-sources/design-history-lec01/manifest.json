@@ -1,0 +1,214 @@
+{
+  "doc_id": "design-history-lec01",
+  "title": "设计史论·第一讲 AI 时代的设计史论科研基础设施",
+  "document_type": "lecture_slides_ocr",
+  "language": "zh",
+  "acquired": "2026-11-17",
+  "acquisition": "user-provided PDF (WeChat file); MinerU cloud API (model_version vlm) OCR; markdown stored verbatim, image links already relative in OCR output; no body edits",
+  "source_file": "D:/微信来的/xwechat_files/wxid_26vkrqn78ztt22_58b8/msg/file/2026-10/设计史论-第一讲(1).pdf",
+  "original_file": "original.pdf",
+  "original_sha256": "ccc38e65f4cff93f6939938d974ed7f6729e93fae50ca7f52e8c7806f2de4b27",
+  "original_bytes": 8289546,
+  "canonical_body": "full.md",
+  "body_sha256": "8a05ee8ad88eb1bda184a2df1667cbce3c786ed1a6cde42afed77fe83ed3b8de",
+  "line_count": 680,
+  "char_count": 12806,
+  "slide_count": 25,
+  "heading_count": 81,
+  "figure_count": 19,
+  "images_localized": true,
+  "independence_group": "g2-设计史-课程课件",
+  "ocr_tool": "MinerU API v4 (model_version=vlm)",
+  "assets": [
+    {
+      "path": "images/01e9ac3021928ad18fa1c6c7e7677c64d385acd2f6059111a25af401722df313.jpg",
+      "plate": null,
+      "source_line": 132,
+      "width": 67,
+      "height": 64,
+      "bytes": 1537,
+      "sha256": "a74f9adc79aaf749b54e1333fee2081b6eff7fd2d4e743d20e5880db683e031a",
+      "source_url": null
+    },
+    {
+      "path": "images/037b79862e6af9605681aad992eed5b57e17dd76443340fcd96b5b7789349764.jpg",
+      "plate": null,
+      "source_line": 354,
+      "width": 96,
+      "height": 104,
+      "bytes": 1817,
+      "sha256": "14c45dd81069fe34280924d7c2f276a0d1917645373f08408108482180b3db21",
+      "source_url": null
+    },
+    {
+      "path": "images/11fb4d04da9eeef2a2487e6d64f5ae89a005dab27a77b5a4ab85844b83fc34dc.jpg",
+      "plate": null,
+      "source_line": 416,
+      "width": 987,
+      "height": 1464,
+      "bytes": 259509,
+      "sha256": "98bdf471de1fcf82273690145bec7cba5d7c7cd66db90174633ac3c0bf1c8dc8",
+      "source_url": null
+    },
+    {
+      "path": "images/1335c0295ff5623aed8844ea03587caae5b3916b6eb61688df2186df5d79ee57.jpg",
+      "plate": null,
+      "source_line": 186,
+      "width": 1004,
+      "height": 1376,
+      "bytes": 172691,
+      "sha256": "7c8df2e374211ef2769923c47a5f1c609573abdee6456013c6f142fe323a90e3",
+      "source_url": null
+    },
+    {
+      "path": "images/281d52978156bfb2244ac406430e52ec4ebcb3e00f4930126bf6c16002adcb14.jpg",
+      "plate": null,
+      "source_line": 120,
+      "width": 993,
+      "height": 1464,
+      "bytes": 283523,
+      "sha256": "727bfd895b91c2f45949d56c662889660d2e6b07c89102bac5aadb2252584748",
+      "source_url": null
+    },
+    {
+      "path": "images/2df5a8eb75437545b1c1754a442d157a36dcb260bfca58fba18dcee7112c20bb.jpg",
+      "plate": null,
+      "source_line": 180,
+      "width": 506,
+      "height": 501,
+      "bytes": 18841,
+      "sha256": "dfe9b7cc7ac415ca4a0ccea48029303f0d8bed9d4a3ef459c513ef24962b1e94",
+      "source_url": null
+    },
+    {
+      "path": "images/3834b76d91b6fc2a745ed2e58c51af36ee4192ff8dfe36ed240b53fdbe3ffb7f.jpg",
+      "plate": null,
+      "source_line": 509,
+      "width": 181,
+      "height": 173,
+      "bytes": 6124,
+      "sha256": "2cf141f7ae279d32e7bef5d3c2f083ab3af3f9ca4867002f5f769638a36994ec",
+      "source_url": null
+    },
+    {
+      "path": "images/419b5244e883ff9bb0de072fc2e9b70a7dd49defc683db952d86f63661494619.jpg",
+      "plate": null,
+      "source_line": 505,
+      "width": 179,
+      "height": 179,
+      "bytes": 5632,
+      "sha256": "343f81ae3d9c09a781c20387b48d74fc71905be2ca77f73e6d62f30d8e636c97",
+      "source_url": null
+    },
+    {
+      "path": "images/4ade9eb4f8a67ca7880cbedf9f16fe705f9d418133b8aa98d50a98ddde6b3519.jpg",
+      "plate": null,
+      "source_line": 278,
+      "width": 45,
+      "height": 46,
+      "bytes": 1288,
+      "sha256": "7edc4ea18702f2ccefc9b53ac4a5e5ad3d78c73dc0bfb0d339f569210b89bc52",
+      "source_url": null
+    },
+    {
+      "path": "images/59fde1b773e93f957fa3ee6c3ca843f1a4f06914a53bf1ebb5e495508a767b4a.jpg",
+      "plate": null,
+      "source_line": 50,
+      "width": 1004,
+      "height": 1498,
+      "bytes": 220459,
+      "sha256": "d23dc82a263c6675feea4374b97c1de62139ce465b29baf69b779ae8f6c8a286",
+      "source_url": null
+    },
+    {
+      "path": "images/6c8f75d32c90fbf50f1984bca4ccfe654d046d7ef933c9dcc3def94a9c263154.jpg",
+      "plate": null,
+      "source_line": 517,
+      "width": 176,
+      "height": 170,
+      "bytes": 3889,
+      "sha256": "31ff43e63fb73f725e70ed6b2e98e30f5abb4a54ac7004cd2973854ca6557878",
+      "source_url": null
+    },
+    {
+      "path": "images/75acbae5d9b9ceb75f001ca746dfde0eaf3a0293ca16c1a9df2fe262000f98c9.jpg",
+      "plate": null,
+      "source_line": 364,
+      "width": 101,
+      "height": 106,
+      "bytes": 2231,
+      "sha256": "26448d0c2122aa18ecdd781eb95f8ef8e46a9b90b8ecea59e4b0945ea95e075a",
+      "source_url": null
+    },
+    {
+      "path": "images/80846847698028541c0ab7f9e4d18c60670bb160970543ac867f9713287145b9.jpg",
+      "plate": null,
+      "source_line": 20,
+      "width": 965,
+      "height": 1423,
+      "bytes": 163636,
+      "sha256": "d13c198e7259d212580775211bd0e34fb3941d92b3977fcd97868670553bb2ab",
+      "source_url": null
+    },
+    {
+      "path": "images/87c453acf3fe2ccca0f02d52561d99d5241cc5952d60e655a887a921b0758ea3.jpg",
+      "plate": null,
+      "source_line": 350,
+      "width": 95,
+      "height": 104,
+      "bytes": 1943,
+      "sha256": "95adc15fed5fc986a3791c95a13b452bbd8a6554b67245407292d30d6ddcc451",
+      "source_url": null
+    },
+    {
+      "path": "images/8a5c0183eff851ec4d6e06a36bd26c4de115a8c14086cf275854856d9bf60b6d.jpg",
+      "plate": null,
+      "source_line": 680,
+      "width": 1001,
+      "height": 1495,
+      "bytes": 158252,
+      "sha256": "a39fe93d13bec4c8661a62950b25ec1f04cd18394779f033f6ac435bb0a78172",
+      "source_url": null
+    },
+    {
+      "path": "images/97de202fb5c017c75cd40f70cd1d09633d6e4876e7ffedd36e56361d8266d0c5.jpg",
+      "plate": null,
+      "source_line": 348,
+      "width": 90,
+      "height": 95,
+      "bytes": 2110,
+      "sha256": "436505d2fa50bf02f7927b67084b1c4b0b8ec2e686bacee6a84ab5d9f02bee18",
+      "source_url": null
+    },
+    {
+      "path": "images/c29be914fea856356415b5633e31967f65c2299621fa342d5c08f5356381cd37.jpg",
+      "plate": null,
+      "source_line": 280,
+      "width": 46,
+      "height": 48,
+      "bytes": 1059,
+      "sha256": "673fc883b2867e165ce405003690d2902c07277580293501a9493a5213f705ca",
+      "source_url": null
+    },
+    {
+      "path": "images/f4358a3532458a331aa14533d0f334c764af0e45099848c979ffebf2da0c571d.jpg",
+      "plate": null,
+      "source_line": 266,
+      "width": 1000,
+      "height": 1498,
+      "bytes": 157509,
+      "sha256": "8066ebafb568d51d736d4decfaac87efcfbcef6259a92280f26d0c186f380c18",
+      "source_url": null
+    },
+    {
+      "path": "images/fdfbd6cb057aedb4f2a8380dbbe371be00891240be70c1eb931e2385f39c7482.jpg",
+      "plate": null,
+      "source_line": 662,
+      "width": 59,
+      "height": 57,
+      "bytes": 1458,
+      "sha256": "d84a5bef4e0feaf2e1ea90539c075d6aa55476920fd32a1ee17fd9bf89460879",
+      "source_url": null
+    }
+  ]
+}

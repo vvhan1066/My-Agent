@@ -1,0 +1,109 @@
+# Predicate Vocabulary — 关系谓词受控词表 v1
+#
+# 本文件是 relations.yml 中 `predicate` 取值的唯一事实源。
+# 只收录本库已在 04-knowledge/quality/relations.yml 中实际使用的谓词。
+# 不预凑大词表；新谓词先写入 candidates，经确认后才进入 predicates。
+#
+# 词形策略：COPYS 已有且语义等价的谓词直接沿用其词形（instantiates / successor_of），
+# 不另立别名，便于 Skill 与脚本 1:1 平移。
+# 无 COPYS 对应词形的本地扩充标注 `origin: local` 与 `copys_equivalent: null`，
+# 并登记在 local_extensions，平移时按本地扩展单独处理。
+#
+# 底稿来源：COPYS
+#   knowledge-distillation-workflow/.agents/skills/01-intake/ingest/references/relation-types.yml
+# 取其通用性强的条目做映射参考，不整表照搬。
+# COPYS 的 legacy_generic_types（related_to / involves_person 等）属弱关联信号，本库不采用。
+
+version: 1
+authority: controlled-relation-vocabulary
+source_basis: COPYS/.agents/skills/01-intake/ingest/references/relation-types.yml
+
+policy:
+  - 新增谓词必须先进入 candidates，不得直接在 relations.yml 使用未登记谓词
+  - 优先采用 COPYS 已有且语义等价的条目，并直接沿用其词形
+  - 本地扩充（无 COPYS 词形）须标 `copys_equivalent: null` 与 `local_extension_reason`，并登记在 local_extensions
+  - subject_types / object_types 变更与新增谓词同待遇：先登记 candidates，批准后生效，不得先写关系再改约束
+  - 反向谓词成对登记在 inverse，便于 lint 校验双向一致；未登记的反向词不得写进 inverse
+  - 谓词只表达关系类型，不表达置信度；置信度记在 relation 的 confidence 字段
+
+predicates:
+  - id: instantiates
+    label_zh: 是……的实例
+    definition: 主体是客体所描述类别或传统的一个具体实例
+    origin: copys
+    copys_equivalent: instantiates
+    renamed_from: [instance_of]
+    subject_types: [work, procedure, place]
+    object_types: [term]
+    inverse: null
+    first_used: 2026-11-17
+    status: approved
+
+  - id: named_after
+    label_zh: 因……得名
+    definition: 主体的名称取自客体，且来源明确陈述这层命名关系
+    origin: local
+    copys_equivalent: null
+    local_extension_reason: COPYS 词表无命名词源谓词；name_authority_for 指名称规范控制，语义不同
+    subject_types: [term, place]
+    object_types: [place, person]
+    inverse: null
+    first_used: 2026-11-17
+    status: approved
+
+  - id: associated_with
+    label_zh: 与……相关
+    definition: 两者在同一来源叙述中被明确关联，但关联性质（来源、因果、演变）来源未定性
+    origin: local
+    copys_equivalent: null
+    local_extension_reason: COPYS 的 related_to 属 legacy_generic_types，被显式降级为弱关联；本谓词要求来源明确关联，比 related_to 强一档，故单立
+    subject_types: [procedure, work, term, tool, standard]
+    object_types: [term, procedure, model]
+    inverse: null
+    note: 2026-11-17 复查补入 term / tool / standard / model——该谓词只要求来源明确关联，不限定类型对；补入前 rel-006/007/008 违反原类型约束
+    first_used: 2026-11-17
+    status: approved
+
+  - id: successor_of
+    label_zh: 接续于
+    definition: 主体在时间或叙述顺序上接替客体
+    origin: copys
+    copys_equivalent: successor_of
+    renamed_from: [succeeds]
+    subject_types: [term, procedure]
+    object_types: [term]
+    inverse: null
+    note: COPYS 以 predecessor_of / successor_of 成对；本库只登记已在用的方向，predecessor_of 未批准，需要时先进 candidates
+    first_used: 2026-11-17
+    status: approved
+
+  - id: depends_on
+    label_zh: 依赖
+    definition: 主体要发挥功能，必须依赖客体（模型、服务、数据源等）
+    origin: local
+    copys_equivalent: null
+    local_extension_reason: COPYS 词表无「调用 / 依赖」方向谓词；associated_with 无法表达原文的明确动词
+    subject_types: [tool, procedure, work]
+    object_types: [model, tool, dataset]
+    inverse: null
+    note: 原为 rel-20261117-007 的复查候选，2026-11-17 批准；此前该关系以 associated_with 暂存
+    first_used: 2026-11-17
+    status: approved
+
+# 本地扩充登记（无 COPYS 词形，Skill / 脚本平移时按本地扩展处理，不可假定 COPYS 侧同名）
+local_extensions:
+  - id: named_after
+    copys_equivalent: null
+    registered: 2026-11-17
+    review_trigger: COPYS 发布命名词源类谓词，或 Skill 平移需要等价词
+  - id: associated_with
+    copys_equivalent: null
+    registered: 2026-11-17
+    review_trigger: COPYS 将 related_to 从 legacy_generic_types 升格为正式谓词，或 Skill 平移需要等价词
+  - id: depends_on
+    copys_equivalent: null
+    registered: 2026-11-17
+    review_trigger: COPYS 发布依赖 / 调用类谓词，或 Skill 平移需要等价词
+
+# 候选谓词：只登记，不进入 relations.yml；批准后才可实际使用。
+candidates: []

@@ -1,0 +1,45 @@
+# total: 3
+claims:
+  - id: clm-20261117-001
+    statement: 奥杜韦文化得名于坦桑尼亚的奥杜韦峡谷，利基在 20 世纪 30 年代于此发现第一批该类工具。
+    statement_type: factual
+    subject_refs:
+      - ku-term-oldowan
+      - ku-place-olduvai-gorge
+    scope: single_source
+    evidence_refs:
+      - ev-20261117-001
+    verification_status: source_backed_only
+    verification_flags:
+      - needs_evidence
+    source_count: 1
+    created: 2026-11-17
+    updated: 2026-11-17
+  - id: clm-20261117-002
+    statement: 阿舍利工具在 170 万年前、奥杜韦工具逐渐衰落的时期开始传播到非洲及亚欧大部分地区。
+    statement_type: factual
+    subject_refs:
+      - ku-term-acheulean
+    scope: single_source
+    evidence_refs:
+      - ev-20261117-002
+    verification_status: source_backed_only
+    verification_flags:
+      - needs_evidence
+    source_count: 1
+    created: 2026-11-17
+    updated: 2026-11-17
+  - id: clm-20261117-003
+    statement: Mode 3（莫斯特类型）由阿舍利石器演变而来，其特点是用勒瓦卢瓦技术的复杂工序制作。
+    statement_type: factual
+    subject_refs:
+      - ku-procedure-levallois-technique
+    scope: single_source
+    evidence_refs:
+      - ev-20261117-004
+    verification_status: source_backed_only
+    verification_flags:
+      - needs_evidence
+    source_count: 1
+    created: 2026-11-17
+    updated: 2026-11-17

@@ -1,0 +1,22 @@
+# Scripts — 受控机械执行器
+
+本目录只承载确定性索引、校验、证据分流和经授权写回。Agent 与 Skill 契约负责语义阅读和裁决。
+
+Step 4 精选核心执行器（方案见 `docs/step4-plan.md`），其余按需增加：
+
+| 脚本 | 状态 | 职责 | 风险 |
+|---|---|---|---|
+| `validate_knowledge_unit.py` | 已建（P0 门禁） | 单卡 KU 契约校验 | 只读 |
+| `check_evidence_log.py` | 已建（P0 门禁） | `applied` evidence ⇄ 日志行一一对应（K11 根因） | 只读 |
+| `write_health.py` | 已建 | 生成 health 快照 | 派生写回 |
+| `audit_repo.py` | 待建（M3） | 只读结构、字段、链接、状态审计 | 只读 |
+| `verify_apply_evidence.py` | 待建（M3） | evidence 预检、dry-run、原子写回 | 需确认 |
+| `build_output_index.py` | 待建（M4，P3） | 生成输出索引（K9） | 派生写回（`--fix`） |
+| `agent_guard.py`、`validate_processing.py`、`skill_registry.py`、`build_runtime_index.py`、`build_knowledge_graph_data.py`、`evidence_batch_runner.py`、`run_sync_closure.py` | 按需 | 见 `docs/step4-plan.md` §3.2（各有触发条件） | 只读 / 派生写回 / 需确认 |
+
+权限边界：
+
+- `audit_*` / `validate_*`：只读，不修改知识或来源。
+- `build_*` / `index_*` / `write_*`：只写明确声明的派生投影；统一两段式——默认只报告差异，加 `--fix` 才写。
+- `verify_apply_evidence.py`：必须显式 `--apply`，失败回滚。
+- 任何脚本都不得选择 KU 类型、裁决 claim 真伪、自动提升验证状态、创建分支或推送。

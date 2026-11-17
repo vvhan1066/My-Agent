@@ -1,0 +1,195 @@
+# Step 4 施工方案 — 脚本与测试
+
+- 日期：2026-11-17
+- 状态：**已批准，施工中（M1）**；进度见 §八。
+- 变更记录：
+  - 2026-11-17 批准版：必做 7 个、按需 6 个，`agent_guard.py` 列入必做。
+  - 2026-11-17 **计划变更**（用户宣布，非施工事故）：**Step 5（客户端适配与 Hook）取消**，**Step 6（复盘与 v1.0 定稿）并入 Step 4 收尾**。不接线就没有落地场景，`agent_guard.py` 由必做降为**按需/后置**（触发条件＝将来真要接客户端）。同步调整：§3.1 必做 7→6、§3.2 新增 `agent_guard` 条目、§四 放行链去掉该分支、§五 去掉 `test_agent_guard`、§八 M4 去掉该脚本。
+- 前置：Step 3 已关账（2026-11-17）。契约最终未动，故 `validate_knowledge_unit.py` **门禁化只做一次**，不做两遍。
+- 母计划：`docs/rebuild-plan.md` §七。本文件是其施工级展开；冲突时以母计划为准。
+
+---
+
+## 一、范围
+
+把 Step 3 验证过、真正重复且确定性的机械工作固化为脚本，配测试与门禁。**不追求脚本数量**：本轮必做 6 个，按需/后置 7 个，共 13 个；不照搬 COPYS 的 41 个。
+
+---
+
+## 二、三条设计标准
+
+### 2.1 脚本分层铁律：Agent 做语义，脚本做机械
+
+每个脚本的职责描述必须能还原成**格式、计数、对应关系**三类断言之一。凡描述里出现「判断内容对错 / 判类型 / 判关系方向 / 判证据是否成立」，说明职责划错，本轮**没有**这类脚本；有四个脚本最容易越界，见 §3.3 的四条禁令。
+
+自查结果：
+
+| 脚本 | 机械性归类 | 是否越界 |
+|---|---|---|
+| `validate_knowledge_unit.py` | 格式 + 计数 | 否 |
+| `check_evidence_log.py` | 对应关系 | 否 |
+| `verify_apply_evidence.py` | 格式 + 对应关系 | 否（禁判「证据是否支持断言」，见禁令 1） |
+| `audit_repo.py` | 对应关系（路径/引用） | 否（禁评知识质量，见禁令 2） |
+| `write_health.py` | 计数 | 否 |
+| `build_knowledge_graph_data.py` | 对应关系（照抄 `relations.yml`） | 否（禁推断关系，见禁令 3） |
+| `agent_guard.py`（本轮后置） | 格式（路径与命令模式） | 否（禁判断意图，见禁令 4） |
+| 派生/编排类（§3.2） | 计数 + 调度 | 否 |
+
+**没有职责划错、需要单独说明的脚本。** 若将来出现「自动类型裁决」「自动关系选择」「自动层级挂载」「通用语义 writer」，一律不写——它们不是脚本职责划分问题，是系统原则禁止。
+
+### 2.2 派生回写两段式
+
+凡会回写**派生数据**（状态快照、索引、图谱）的脚本，一律实现 `--fix` 模式：
+
+- 默认（不带 `--fix`）：只报告差异，**不写任何文件**，退出码仅表示「有无差异」；
+- 带 `--fix`：才写回，且写前打印将被改动的文件清单。
+
+需要此模式的脚本：`write_health.py`、`skill_registry.py`、`build_runtime_index.py`、`build_knowledge_graph_data.py`、`build_output_index.py`、`run_sync_closure.py`。
+
+**不需要**此模式的两类：
+
+- 只读脚本（`validate_knowledge_unit.py`、`check_evidence_log.py`、`audit_repo.py`、`validate_processing.py`、`agent_guard.py`）——它们根本不写；
+- `verify_apply_evidence.py`——它写的是**知识本体**而不是派生数据，走的是更严格的「dry-run + 显式 apply + 已批准 change-set」，`--fix` 那种一键写回对它不安全，故不适用。
+
+### 2.3 门禁顺序对齐放行链，且不得替代语义审
+
+放行链：`来源 → 准入与建卡 → 证据 → 状态 → 关系与结构 → 回归`。每个门禁在链上的位置见 §4。
+
+**硬声明**：脚本全绿只代表**机械通过**（格式合法、计数达标、引用可解析、对应关系成立）。语义是否正确——类型判得对不对、关系谓词是否恰当、证据是否真的支持该断言——**仍由 Agent 或人审**。任何脚本的退出码都不得被当作语义审的替代品，也不得据此写「已验证」。
+
+---
+
+## 三、脚本清单
+
+### 3.1 本轮必做（6 个）
+
+| # | 脚本 | 职责（一句话，机械） | 输入 | 输出 | 门禁 | 优先级 |
+|---|---|---|---|---|---|---|
+| 1 | `scripts/validate_knowledge_unit.py` | 校验单张 KU：13 必填键与取值、正文五节与顺序、要点条数与标记计数、类型专有必填键存在性 | 一张卡的路径 | stdout 结论 + 退出码 | **是**（建卡、改卡） | P0 |
+| 2 | `scripts/check_evidence_log.py`（新） | 仓库级：`applied` 的 evidence 与 `verification-log.md` 日志行一一对应；卡片/关系里引用的 evidence id 均可解析 | `04-knowledge/quality/`、`04-knowledge/units/` | 报告 + 退出码 | **是**（证据/状态写回后） | P0 |
+| 3 | `scripts/verify_apply_evidence.py` | 按已批准的 change-set 做预检、dry-run、原子写回（含失败回滚） | apply-plan + evidence JSONL | 写回结果与日志行 | 是（apply 路径，非默认执行） | P1 |
+| 4 | `scripts/write_health.py` | 生成 `06-runtime/state/current-health.json`（来源数、独立组数、KU/claim/relation/evidence 计数） | 磁盘事实 | `06-runtime/state/current-health.json` | 否（派生，`--fix`） | P1 |
+| 5 | `scripts/audit_repo.py` | 只读审计：路径存在、frontmatter 可解析、Skill 引用、文档状态与快照口径 | 全仓库 | 报告 + 退出码 | 否（回归用） | P1 |
+| 6 | `scripts/build_output_index.py`（新，K9） | 从 `05-outputs/` 元数据生成 `05-outputs/index/index.md` | 输出目录与草稿头部元数据 | `05-outputs/index/index.md` | 否（派生，`--fix`） | **P3（最低）** |
+
+> K9 说明：生成器落地前，`05-outputs/index/` 若出现手工登记的索引文件，**文件头必须标注「手工登记，可能滞后」**。当前该目录只有 `.gitkeep`，无需标注。
+
+### 3.2 按需 / 后置（7 个）
+
+| # | 脚本 | 职责 | 何时做 |
+|---|---|---|---|
+| 7 | `scripts/agent_guard.py` | 客户端 PreToolUse 硬门禁：拦截对 `02-sources/` 的改写、`git reset`/`rm -rf`/`sed -i` 等破坏性命令（明确不是沙箱） | **将来真要接客户端时**（Step 5 已取消，不再是独立步骤） |
+| 8 | `scripts/validate_processing.py` | compact-v4 指纹、scope、行跨度并集校验（孤儿行/重叠行） | 下一次摄入前 |
+| 9 | `scripts/skill_registry.py` | 从 18 个 `SKILL.md` frontmatter 派生注册表快照 | 需要机器可读 Skill 清单时 |
+| 10 | `scripts/build_runtime_index.py` | 生成 `06-runtime/automation/` 批次索引 | 第二批 work package 出现时 |
+| 11 | `scripts/build_knowledge_graph_data.py` | 照抄 `relations.yml` 生成图谱数据 | 展示层需要时 |
+| 12 | `scripts/evidence_batch_runner.py` | 批次机械编排（collect → dry-run → apply） | 单批 evidence 超 20 条时 |
+| 13 | `scripts/run_sync_closure.py` | 生成投影 closure / `--check-generated` | 发布投影前 |
+
+### 3.3 四条禁令（写在脚本头注释里）
+
+1. `verify_apply_evidence.py` **不得**判断「证据是否支持断言」——只做 9 字段合法性、`quote` 是否为 `location` 覆盖行的逐字子串、状态迁移是否合法、change-set 是否已批准。
+2. `audit_repo.py` **不得**评价知识质量、置信度或类型判定对错——只报告结构事实。
+3. `build_knowledge_graph_data.py` **不得**推断关系——图上只出现 `relations.yml` 里已有的边。
+4. `agent_guard.py`（后置）**不得**判断意图——只按路径与命令模式阻断，并明确它不是沙箱。
+
+---
+
+## 四、门禁顺序与理由
+
+```text
+来源
+  └─ validate_processing    （摄入产物结构，按需；`agent_guard` 已转按需，见 §3.2）
+准入与建卡
+  └─ validate_knowledge_unit  [P0 门禁 1]
+证据
+  └─ verify_apply_evidence    （apply 路径，需批准）
+状态
+  └─ check_evidence_log       [P0 门禁 2]
+关系与结构
+  └─ （本轮无门禁；见 §7 挂账）
+回归
+  └─ audit_repo + 派生生成 + tests
+```
+
+顺序理由：
+
+1. **单卡校验在前**——最便宜、失败最局部；坏卡不写进仓库，后面所有门禁都不必为它兜底。
+2. **日志完整性居中**——它横跨 evidence、日志、卡片三方，必须在卡片与证据都落地之后才能比对；又必须在派生之前，因为派生消费的是「已一致」的状态。
+3. **派生生成最后**——投影只能作为输出，不能反过来当输入。先跑派生，会把不一致固化进快照，等于给错误盖章。
+4. **回归是横向的**——`audit_repo` 与 tests 不对单次写回做门禁，而是每批次收尾跑一次。
+
+两个 P0 门禁与其余脚本的关系：**P0 决定「能不能写」，其余决定「写得整齐不整齐」**。后者失败只报 `warning`，不阻断写回。
+
+---
+
+## 五、测试范围
+
+| 脚本 | 测试文件 | 必测用例 | 是否必配 |
+|---|---|---|---|
+| `validate_knowledge_unit.py` | `tests/test_validate_knowledge_unit.py` | 合法卡；**空「要点」不得空真通过**（盲点 1 回归）；**非 `[S#, L#]` 记法要明确报「记法不识别」而不是静默计 0**（盲点 2 回归）；缺键；五节顺序错 | 必配 |
+| `check_evidence_log.py` | `tests/test_check_evidence_log.py` | 全对应；缺行（K11 场景）；多行（有日志无证据）；卡片引用悬空 id | 必配 |
+| `verify_apply_evidence.py` | `tests/test_verify_apply_evidence.py` | dry-run 不写盘；原子写回；中途失败回滚；未批准 change-set 拒绝 | 必配 |
+| `audit_repo.py` | `tests/test_audit_repo.py` | 悬挂引用识别；状态口径不一致识别 | 必配 |
+| `write_health.py` | `tests/test_write_health.py` | 空仓库也能生成；`--fix` 前后 diff；无 `--fix` 不写盘 | 必配 |
+| 派生类（skill_registry / runtime_index / graph_data / output_index） | `tests/test_derived_generators.py`（合并） | 冒烟：默认只报告、`--fix` 才写、二次运行幂等 | 冒烟 |
+| `validate_processing.py` | `tests/test_validate_processing.py` | 孤儿行、重叠行、指纹不符 | 必配（随脚本 8） |
+| `evidence_batch_runner.py`、`run_sync_closure.py` | 不配单元测试 | 靠集成回归 | 不配 |
+
+测试夹具：`tests/fixtures/` 下放**合成的最小卡**（不是真实来源），按用例命名（`valid-card.md`、`empty-key-points.md`、`foreign-marker.md` 等）。夹具不得引用 `02-sources/` 真实文件。
+
+## 六、跑法与工具链
+
+本机解释器（绝对路径，写进测试说明与 CI 脚本）：
+
+```text
+C:\Users\Meaooy\.workbuddy\binaries\python\versions\3.13.12\python.exe
+```
+
+约定环境变量：`PYTHONUTF8=1`、`PYTHONIOENCODING=utf-8`；读外部文件的脚本用 `-I` 隔离模式运行。
+
+**pytest 当前未安装**（`pyproject.toml` 已把它列为 `dev` 可选依赖）。为避免为跑测试引入安装动作，用例统一用**标准库 `unittest`** 编写——pytest 装了也能直接跑，不装也能跑：
+
+```bash
+# 全量
+PYTHONUTF8=1 PYTHONIOENCODING=utf-8 \
+  "C:/Users/Meaooy/.workbuddy/binaries/python/versions/3.13.12/python.exe" \
+  -m unittest discover -s tests -v
+
+# 单文件
+PYTHONUTF8=1 PYTHONIOENCODING=utf-8 \
+  "C:/Users/Meaooy/.workbuddy/binaries/python/versions/3.13.12/python.exe" \
+  -m unittest tests.test_check_evidence_log -v
+```
+
+若后续要装 pytest，属于新增依赖，需单独授权。
+
+## 七、明确不做（含挂账与触发条件）
+
+| # | 不做的事 | 性质 | 触发条件 |
+|---|---|---|---|
+| 1 | `associated_with` 门禁化检查（无 `predicate_note` 的 `associated_with` 关系判失败） | **挂账** | 下次修改 `01-domain/rules/predicates.yml` 时一并做；若此期间出现第二条无 `predicate_note` 的 `associated_with`，提前触发 |
+| 2 | 语义判读三件套（逐证据审阅账、逐陈述审阅账、组合支撑账） | **挂账** | 判读记录出现「覆盖失效」（某条审阅结论与实际证据脱钩），或卡量超过 100 张时重新评估 |
+| 3 | 外部核验记录的自动检查（URL 合法性、结论枚举、状态与 `effect` 一致性） | **挂账** | 外部核验记录超过 20 行，或首次出现 `effect: upgrade_to_externally_verified` |
+| 4 | deferred 概念簇裁决（LLM/Token 之外的概念是否建卡） | **挂账** | `term` 卡达 3 张，或再出现 2 个独立 `doc-id` 提及同一概念（沿用 2026-11-17 裁决） |
+| 5 | 关系层与结构层校验脚本（谓词合法性、层级挂载一致性） | 本轮不做 | 关系数超过 20 条，或首次出现 topic 挂载 |
+| 6 | 客户端 Hook 接入（`.claude/settings.json`、`.codex/hooks.json`）与 `agent_guard.py` 本体 | 本轮不做（Step 5 已取消） | 将来真要接客户端时，与 `agent_guard.py` 一并做 |
+| 7 | 自动类型裁决、自动关系选择、自动层级挂载、通用语义 writer | **永久不做** | 无（系统原则禁止，不是挂账） |
+
+## 八、实施顺序与验收
+
+| 里程碑 | 内容 | 出口条件 |
+|---|---|---|
+| M1 | 修 `validate_knowledge_unit.py` 的两个盲点 + 门禁化 | 14 张卡仍全过；两个盲点的回归用例能复现原缺陷、修复后转绿 |
+| M2 | `check_evidence_log.py` + 日志完整性用例（含 K11 场景） | 当前仓库 15 条证据 ↔ 15 行日志全对应；缺行用例能判失败 |
+| M3 | `verify_apply_evidence.py`、`write_health.py`、`audit_repo.py` | dry-run/回滚/`--fix` 三组测试通过；健康快照可重建且与当前一致 |
+| M4 | 派生生成器、K9 输出索引 | 冒烟测试过；`--fix` 幂等 |
+| 收尾 | 全量回归 + 复盘与 v1.0 标记 | `unittest discover` 全绿；`audit_repo` 无 `blocking`；复盘一页写入 `06-runtime/`；`docs/rebuild-plan.md` 版本标 v1.0；文档状态与脚本能力一致 |
+
+施工进度（2026-11-17）：**M1 完成、M2 完成，检查点待用户确认；M3 未开始**。
+
+- M1：两个盲点已修（`要点每条带标记` 加非空前提；新增「标记记法可识别」检查，异体记法显式报错）；单卡门禁改为必须显式传路径（缺参退出码 2）。14 张卡全过（每张 23→24 项），示例卡 27/27，回归用例 10 个。
+- M2：`scripts/check_evidence_log.py` 落地（10 项机械对应检查，只读）。当前仓库 15 条证据 ↔ 15 行日志全过；删掉一行日志的临时副本能判失败并点名缺失 id。回归用例 11 个。
+- 测试合计 21 个，`python -m unittest discover -s tests` 全绿。
+
+**特别注意**：M1 的验收只证明「机械检查更严了」，不证明任何一张卡的知识更可信。

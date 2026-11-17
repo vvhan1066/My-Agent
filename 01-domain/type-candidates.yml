@@ -1,0 +1,34 @@
+# Type Candidates — 类型候选队列 v0.1
+#
+# 新类型先进入本文件，不直接修改 taxonomy-registry.md。
+# 候选只有在满足 taxonomy-registry.md 第九节的晋升条件并经用户确认后，
+# 才能晋升为正式类型。
+#
+# 候选字段：
+#   candidate_id: tc-YYYYMMDD-###
+#   proposed_type: 建议的类型名（英文小写）
+#   role: 该类型在知识库中的语义角色
+#   sample_objects: 真实对象示例；候选须由 other 池达到涌现阈值
+#                   （25 个同类项，或 23 个独立来源）且判断结果为 new_type 后产生
+#   existing_type_fit: 为什么现有 16+2 类 + sub_type 不足以表达
+#   required_fields: 建议的专有必填字段
+#   status: candidate | accepted | rejected | merged
+#   resolution: 裁决结果与迁移说明
+#
+# 本文件只承接「新增类型」结果；涌现判断为「新增子类」或「并入现有类型」时不走这里。
+#
+# 按需类型（standard / agent）首次启用时，必须同时：
+#   1) 在对应 KU 卡的 field_notes 写明首次启用；
+#   2) 在本文件 enabled_on_demand 追加一条启用记录，保证「16 核心 + 2 按需」的账能对上。
+#
+# total: 0
+candidates: []
+
+enabled_on_demand:
+  - type: standard
+    ku_id: ku-standard-model-context-protocol
+    first_used: 2026-11-17
+    source: "02-sources/design-history-lec01/full.md#L240-L246"
+    reason: 首个超出 16 核心类型的对象：MCP 是接口协议，不是软件工具（tool）、不是算法模型（model）
+    scope_note: 版本、发布时间与状态无据，卡内均记 null
+    accounted: "16 核心 + 1 按需（standard）已启用；agent 仍未启用"

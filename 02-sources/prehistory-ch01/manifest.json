@@ -1,0 +1,81 @@
+{
+  "doc_id": "prehistory-ch01",
+  "title": "第1章 史前时代",
+  "document_type": "book_chapter_ocr",
+  "language": "zh",
+  "acquired": "2026-11-17",
+  "acquisition": "user-provided MinerU OCR markdown; body copied verbatim except 6 image links rewritten to local paths; images downloaded from MinerU CDN",
+  "source_file": "D:/MinerU_markdown_5第1章史前时代_2122601769166020608.md",
+  "canonical_body": "full.md",
+  "body_sha256": "304c24d09b08ebe55a04fb280478bf81b158a2ae5812c4d2b165ce85360ee344",
+  "line_count": 145,
+  "section_count": 6,
+  "figure_count": 6,
+  "images_localized": true,
+  "independence_group": "g1-设计史-综述教材",
+  "void_sources": [
+    "D:/5第1章史前时代.md"
+  ],
+  "assets": [
+    {
+      "path": "images/fig-00-uncaptioned.jpg",
+      "plate": null,
+      "source_line": 1,
+      "width": 1048,
+      "height": 1579,
+      "bytes": 38846,
+      "sha256": "66a5b2d732806a4573e81e9b3904d1806fdc188c4515aeec90e838548ca13bae",
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-17/53470acd-e91e-4920-82b1-98ad581c0b8b/eb95230e8e1f6e976c56709d18be52d378fa24a99eb7ab61555fba2197c7634b.jpg"
+    },
+    {
+      "path": "images/fig-1-01.jpg",
+      "plate": "图1.01",
+      "source_line": 52,
+      "width": 923,
+      "height": 748,
+      "bytes": 62909,
+      "sha256": "92e3dcb9abe7f4e1646c880dcd7374f37d3b8f585fd8b251564b6bdf9120b201",
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-17/53470acd-e91e-4920-82b1-98ad581c0b8b/c27ed73127f7fc6e92dac37dff0cbdfe39cd030d6a2012291aa6eaa5c956574d.jpg"
+    },
+    {
+      "path": "images/fig-1-02.jpg",
+      "plate": "图1.02",
+      "source_line": 60,
+      "width": 920,
+      "height": 512,
+      "bytes": 68920,
+      "sha256": "f63cad0f4f7ddf1889b5d3215559fb7c0a08227faf321bddd71d003d3da327df",
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-17/53470acd-e91e-4920-82b1-98ad581c0b8b/b56b17399b9d1cc8265926975bc72b1b0a6121424357c8170859813fb7ebd598.jpg"
+    },
+    {
+      "path": "images/fig-1-03.jpg",
+      "plate": "图1.03",
+      "source_line": 67,
+      "width": 634,
+      "height": 343,
+      "bytes": 30035,
+      "sha256": "1f5ce8c8318d714d2ba5dd54bd52d0d704afeab19457268dadbaa35e4dde8419",
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-17/53470acd-e91e-4920-82b1-98ad581c0b8b/5e918fd0b320121cc10929d2749f87c2cab91b328eba954e94f6fe8e0f6d8bfc.jpg"
+    },
+    {
+      "path": "images/fig-1-04.jpg",
+      "plate": "图 1.04",
+      "source_line": 85,
+      "width": 615,
+      "height": 404,
+      "bytes": 44350,
+      "sha256": "0acb36b887761fd37ef07de376d4c2292107857f94340504cc2b49ce3e7dcafe",
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-17/53470acd-e91e-4920-82b1-98ad581c0b8b/37bc99d435ca44ebff064542ff9a0729bebfc9c852c01d8978abca5ba07dcefa.jpg"
+    },
+    {
+      "path": "images/fig-1-05.jpg",
+      "plate": "图1.05",
+      "source_line": 102,
+      "width": 635,
+      "height": 587,
+      "bytes": 129524,
+      "sha256": "a51cfe6bacba515892dd115185e089290bde58640274b25ae8c27f7f5fba1808",
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-17/53470acd-e91e-4920-82b1-98ad581c0b8b/74decb87948dde8d37d90f5f65ea924deae0c8f9c7f412fde1431b003f27d3b1.jpg"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "doc_id": "prehistory-ch01",
+  "source": {
+    "path": "02-sources/prehistory-ch01/full.md",
+    "sha256": "304c24d09b08ebe55a04fb280478bf81b158a2ae5812c4d2b165ce85360ee344",
+    "line_count": 145
+  },
+  "scope": {
+    "blocks_total": 63,
+    "blocks_read": 63,
+    "sections": 6,
+    "figures": 6,
+    "read_status": "full",
+    "coverage_note": "63 个非空块逐块登记为 b01-b63；无未读块"
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "records": 63,
+      "sha256": "7f052de04c29291f6d39f36f075764b183abea3cf0edec6ef0c9069e4a029c6b"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "records": 21,
+      "sha256": "6ee76bbea687a198fd338332542566644b2bcd6ec5f5c2a385790783fcd57e7f"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "records": 20,
+      "sha256": "dbbc302faa528d5fa7e1306e70a2374376468398ae0f01e659e134cf6d225551"
+    }
+  ],
+  "counts": {
+    "semantic_units": 21,
+    "candidates": 20,
+    "ku_applied": 7,
+    "claim_applied": 3,
+    "relation_applied": 5,
+    "evidence_applied": 5,
+    "deferred": 2,
+    "structure_nodes_created": 0
+  },
+  "exclusions": [
+    "b06 句尾截断 D1，整段不进 evidence",
+    "b13 段首残句 D4，整段不进 evidence",
+    "b52 与 b55 为同一句被标题切断 D5，整段不进 evidence",
+    "b24 孤立版权行 D6，不并入任何图版",
+    "b27/b32/b40/b46 版权行 D3，只作作品卡来源信息"
+  ],
+  "declared_status": "processed_pending_user_review",
+  "not_claimed": [
+    "未做外部交叉验证，所有知识停留在 source_backed_only",
+    "未建结构节点，7 个 KU 的 topic_memberships 为空",
+    "未运行 lint / audit-confidence / reconcile"
+  ],
+  "created": "2026-11-17",
+  "mapping_granularity": "line-block"
+}
