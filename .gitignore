@@ -24,3 +24,8 @@ desktop.ini
 # 第三方版权材料：仅本地留存，不进版本控制（原因与后果见 docs/EXCLUDED-THIRD-PARTY.md）
 /02-sources/design-history-lec01/original.pdf
 /docs/references/知识元分析/
+
+# 客户端适配层：本机目录链接，唯一事实源是 .agents/skills/
+# 不进版本控制（否则 git 会把链接目标内容重复存一份）
+# 重建：python scripts/link_claude_skills.py
+/.claude/skills/
