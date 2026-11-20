@@ -27,5 +27,6 @@ desktop.ini
 
 # 客户端适配层：本机目录链接，唯一事实源是 .agents/skills/
 # 不进版本控制（否则 git 会把链接目标内容重复存一份）
-# 重建：python scripts/link_claude_skills.py
+# 重建：python scripts/link_client_skills.py
 /.claude/skills/
+/.codex/skills/

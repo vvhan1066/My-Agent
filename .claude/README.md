@@ -15,10 +15,12 @@
 `skills/` 已加入 `.gitignore`：目录链接不能进版本控制，否则 git 会把链接目标的内容重复存一份。换机器或克隆后需重建：
 
 ```bash
-python scripts/link_claude_skills.py          # 建立/刷新
-python scripts/link_claude_skills.py --check  # 只检查
-python scripts/link_claude_skills.py --remove # 移除链接
+python scripts/link_client_skills.py --client claude          # 只建本客户端
+python scripts/link_client_skills.py --client claude --check  # 只检查
+python scripts/link_client_skills.py --client claude --remove # 移除链接
 ```
+
+不带 `--client` 时同时处理 Claude Code 与 Codex 两个适配层。
 
 Windows 用目录 junction（`mklink /J`），不需要管理员权限；其他平台用 symlink。
 
