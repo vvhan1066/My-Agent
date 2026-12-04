@@ -1,0 +1,178 @@
+{
+  "scope": "archived_asset_observation_coverage_not_full_attribute_verification",
+  "sources": [
+    {
+      "doc_id": "design-history-vol2-bibliography",
+      "source_file_name": "参考文献.md",
+      "assets_archived": 0,
+      "assets_observed": 0,
+      "assets_without_observation": 0,
+      "status": "no_image_assets"
+    },
+    {
+      "doc_id": "design-history-vol2-introduction",
+      "source_file_name": "导论.md",
+      "assets_archived": 0,
+      "assets_observed": 0,
+      "assets_without_observation": 0,
+      "status": "no_image_assets"
+    },
+    {
+      "doc_id": "design-history-vol2-contents",
+      "source_file_name": "目录.md",
+      "assets_archived": 0,
+      "assets_observed": 0,
+      "assets_without_observation": 0,
+      "status": "no_image_assets"
+    },
+    {
+      "doc_id": "design-history-ch20-soviet-union",
+      "source_file_name": "第20章苏联.md",
+      "assets_archived": 19,
+      "assets_observed": 19,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch21-weimar-germany",
+      "source_file_name": "第21章魏玛德国.md",
+      "assets_archived": 29,
+      "assets_observed": 29,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch22-france",
+      "source_file_name": "第22章法国.md",
+      "assets_archived": 20,
+      "assets_observed": 20,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch23-britain",
+      "source_file_name": "第23章英国.md",
+      "assets_archived": 20,
+      "assets_observed": 20,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch24-western-southern-europe",
+      "source_file_name": "第24章西欧与南欧.md",
+      "assets_archived": 33,
+      "assets_observed": 33,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch25-central-eastern-europe",
+      "source_file_name": "第25章中欧和东欧.md",
+      "assets_archived": 27,
+      "assets_observed": 27,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch26-scandinavia",
+      "source_file_name": "第26章 斯堪的纳维亚.md",
+      "assets_archived": 20,
+      "assets_observed": 20,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch27-italy-germany-ussr-portugal",
+      "source_file_name": "第27章意大利、德国、苏联和葡萄牙.md",
+      "assets_archived": 42,
+      "assets_observed": 42,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch28-united-states",
+      "source_file_name": "第28章美国.md",
+      "assets_archived": 31,
+      "assets_observed": 31,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch29-cuba-mexico-brazil",
+      "source_file_name": "第29章 拉丁美洲：古巴、墨西哥和巴西.md",
+      "assets_archived": 18,
+      "assets_observed": 18,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch30-chile-argentina",
+      "source_file_name": "第30章 拉丁美洲：智利、阿根廷.md",
+      "assets_archived": 7,
+      "assets_observed": 7,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch31-canada-australia-new-zealand",
+      "source_file_name": "第31章英联邦国家：加拿大、澳大利亚和新西兰.md",
+      "assets_archived": 14,
+      "assets_observed": 14,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch32-near-middle-east",
+      "source_file_name": "第32章 近东及中东地区.md",
+      "assets_archived": 49,
+      "assets_observed": 49,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch33-africa",
+      "source_file_name": "第33章非洲.md",
+      "assets_archived": 12,
+      "assets_observed": 12,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch34-india-burma-regions",
+      "source_file_name": "第34章 亚洲：印度、缅甸及其他地区.md",
+      "assets_archived": 10,
+      "assets_observed": 10,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch35-china-siam",
+      "source_file_name": "第35章亚洲：中国和暹罗.md",
+      "assets_archived": 13,
+      "assets_observed": 13,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch36-japan",
+      "source_file_name": "第36章亚洲：日本.md",
+      "assets_archived": 14,
+      "assets_observed": 14,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    },
+    {
+      "doc_id": "design-history-ch37-second-world-war",
+      "source_file_name": "第37章二战时期.md",
+      "assets_archived": 34,
+      "assets_observed": 34,
+      "assets_without_observation": 0,
+      "status": "observed_with_limits"
+    }
+  ],
+  "assets_total": 412,
+  "assets_observed": 412,
+  "assets_without_observation": 0,
+  "existing_observations_without_asset_role_field": 21,
+  "note": "保留早期21条未填写asset_role字段的观察原样；不回填为图版或标题页，不影响逐资产路径与哈希覆盖。"
+}

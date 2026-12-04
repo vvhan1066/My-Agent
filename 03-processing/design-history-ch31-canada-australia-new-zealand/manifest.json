@@ -1,0 +1,104 @@
+{
+  "doc_id": "design-history-ch31-canada-australia-new-zealand",
+  "source": {
+    "path": "02-sources/design-history-ch31-canada-australia-new-zealand/full.md",
+    "sha256": "43333d92cc878cacad9eb810e0bec6824b3b99b6d95542f327f9ebc0dc5c9158",
+    "line_count": 896
+  },
+  "scope": {
+    "blocks_total": 57,
+    "blocks_read": 57,
+    "read_status": "full_text",
+    "images_archived": 14,
+    "images_semantically_reviewed": 14,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 896,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 57,
+    "mentions": 0,
+    "candidates": 7,
+    "ku_applied": 1,
+    "evidence_collected": 0,
+    "candidates_rejected_after_review": 5,
+    "candidates_deferred_after_review": 0,
+    "candidates_no_delta_after_review": 0,
+    "evidence_total": 70,
+    "evidence_applied": 70
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "ca52340e5f5981c117a1535a858d9f69c85e447c608be8b0a86737384d5ae9d7"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "c519727a36f3e20ca3fd6163e304c7dcfc2d6a285176dc4f9f752ecbb40a821d"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "04d4074b6f839dda25523b5c99295ba13299854f5d006cec47e9c494256a2c09"
+    },
+    {
+      "file": "candidate-review-pacific-visual-20261126.json",
+      "sha256": "7d3b88af80b6c591ab204ebba97f3d37711770e5e21fa9e6a92d5e65ec7189e6"
+    },
+    {
+      "file": "candidate-review-remaining-20261126.json",
+      "sha256": "880980d19036accc582d3aa838c6d8a336d9e87ae1b1e55defa4fabae4d8de4a"
+    },
+    {
+      "file": "candidate-review-soviet-weimar-visual-20261126.json",
+      "sha256": "59d9d46ab589591e02768cd5b7849def36b9befebea1260e1f408e668f223c68"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "0a8adca19611ae0431905d9ec9fdc2dbeb5681108e054ef9e78c11266f05f91c"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "59eb26b2d727a533b4c19439ecfbe0826af7062a15c3c7ba0bf7a181527c5fbb"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "95771ab210048f3b00ff4bd9afa08af2751609c9401187637517def1cfcd0972"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "5941e33a49d86fb87b21a5974d1e821ea67e4391293f237cc1323b06b7c131fb"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "2d3277fc5e44eccb964c3a6f88009ddb43615a0f58d485f8768265a0075203b6"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "0bcb072155d70ce2ed4b96cef9ece47cb2c525fe13ec45f86701d32e7dac101c"
+    },
+    {
+      "file": "evidence-review-20261127.json",
+      "sha256": "7bda510cc95dae9a7bd39d8e6eb6b571ebb737fd93424dea38b5ef0aae5a1b00"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-soviet-weimar-visual-20261126.json",
+    "result": "candidate_snapshot_and_image_review_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  },
+  "evidence_review": {
+    "file": "evidence-review-20261127.json",
+    "scope": "source_attributed_points_only",
+    "whole_card_status_changed": false
+  }
+}

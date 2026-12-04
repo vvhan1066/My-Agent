@@ -1,0 +1,205 @@
+{
+  "doc_id": "design-history-ch17-modern-design-europe-america",
+  "title": "第17章 欧美现代设计",
+  "source_file": "E:\\设计史论\\md 设计史1\\第17章 欧美现代设计.md",
+  "original_file": "original.md",
+  "original_sha256": "2b877382d88ecc8b298c86a56c4fd602b9502e8e49b9501db45c86871fe402f3",
+  "line_count": 827,
+  "assets": [
+    {
+      "path": "images/第17章 欧美现代设计/0b551abbeba3b272af90ccc9abdfe472ace6cf60a96b2e3ea19fbced5e5011d6.jpg",
+      "bytes": 55663,
+      "sha256": "795abaa3bf346b1d9ab6a5c2c344dc5334b942bac3e6ab564361ed893c9488d2",
+      "source_line": 27,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/506c29bf698b8d5e1857494bb44be67cd0f18c58bb0592caa7ffedc4776ffa23.jpg",
+      "bytes": 66116,
+      "sha256": "1c00fa11d63bdde410d74143f3d2dce3fb919b81d6abb6c72d299e0db586a134",
+      "source_line": 44,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/09269ab3d4a68d09a052dbba08b339a485bc611d168445d5ce2fc318cf88c642.jpg",
+      "bytes": 74734,
+      "sha256": "b59f28e58ea4519f9769a80d4afb2950233551b1d4e126d4b264eb6afdd15c09",
+      "source_line": 53,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/5e1e94c452b15b84f8248e51760642873a848c51640082ca12bdff505fd46a4f.jpg",
+      "bytes": 64872,
+      "sha256": "3e36e89e210fd1855dc6611fbbfe603148f970e61318cf128dc6321a220abc98",
+      "source_line": 63,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/c354516b96c7f68503715e529eb0024de773645f7d6e4af95284c0ffaaf8a3a9.jpg",
+      "bytes": 92929,
+      "sha256": "b5ccfe86e6cad9b5391e9588215634574105f301d7521acb26ae22fcdc1e86ed",
+      "source_line": 73,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/7d0fd37d474c3ec1ce1e484ce95bf4356c598980bcd3abf9aad9b1f186980527.jpg",
+      "bytes": 97347,
+      "sha256": "d07c388d343b9a0143eb1b1b568624e2e9cf43b3262d791b25bf83ac2019f5b9",
+      "source_line": 93,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/72c52cd87da73d0a865b4ccf06cfee8bf619cbc196d0b7963c431b701b3bb241.jpg",
+      "bytes": 68814,
+      "sha256": "760fde0be73f84dea4cf8657f9a25da1315b1442e045edcf436752a3f13db43e",
+      "source_line": 110,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/c7d852f185ac3797dda543e8f588e05d7c4837b979dbc71452ebcc6e0482ec4a.jpg",
+      "bytes": 36381,
+      "sha256": "0c5b08bc74ee575f051bc7c1aee67e7475d7e314efc8edea8a44baffe3420ec7",
+      "source_line": 160,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/88bf933aee2c7a1c812b76572b78290803b7b6d68f6c81c77f244c737aabe091.jpg",
+      "bytes": 63857,
+      "sha256": "e20826a235998ac78858d3f3c3e73651843b3d3987209be30fda235bde73f7c3",
+      "source_line": 168,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/c5b79e102be5e7b7906d86ee1b484c4938d9dd6386b164edc2c9e41b1a1ac3f7.jpg",
+      "bytes": 40848,
+      "sha256": "d5b78a40912234e7e9da50b2683e535f0182faeb208f00d6c5eaac65273fccc9",
+      "source_line": 171,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/8c75babd784d8cb76aceaa7c5fec4d5b68e957ec2bb12990bd710fdce6180a38.jpg",
+      "bytes": 78030,
+      "sha256": "f41bac171d745ddca468bd3ea36c5226e1838b92aa62bffd7aa3614f1f0e3fae",
+      "source_line": 179,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/b45cff639c34ee809414e8bc4288eece9f055aef49ff878893647b07bcad23eb.jpg",
+      "bytes": 157565,
+      "sha256": "11ffa6ac199089ae0b11cbdfe1f5ecf44a352c084ee9592cb62292dccca5f3d6",
+      "source_line": 190,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/9794dca8eaee92a7795292a4459801d5d01b13b42631d8bf0ba56f8cc817cb8d.jpg",
+      "bytes": 29547,
+      "sha256": "6bd299056f91cbe7de9b42fbaa0fea544e23b11c194f556042b6e242d0982531",
+      "source_line": 212,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/3eb42217a021e628e48c751a91665d824d517f0ace524a76a9783b7264039148.jpg",
+      "bytes": 57102,
+      "sha256": "0873efffb542b17dbe64ad3a945979bf83b4f85dcf4e953bef7d6a7539ad4091",
+      "source_line": 216,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/c9914ca18cf78bdbac04cec37f32deb14f2e2ca54451380bc78d9e068d27e1c6.jpg",
+      "bytes": 25135,
+      "sha256": "4597d433a36b592f8c97b65c47e0a4a5db888d88139bf5d264bd174e6e3be88e",
+      "source_line": 222,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/302975e8056e5f5e62d627a1b43df18540c7076087f45dd9425bd712a0596352.jpg",
+      "bytes": 75953,
+      "sha256": "2bdbff5512e623be88076488725ac3839c5a36cfd1033aff18fff3f1dd76d7e6",
+      "source_line": 244,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/d05c7e07c24f7ab6202d4fb67adfaff76f7a1eeba25ee7f720db7220b704916a.jpg",
+      "bytes": 87731,
+      "sha256": "ba64e73e6dc8d05622bcbbd04ad239c15c1d80696d88b81f81e4592b5c41fa4a",
+      "source_line": 299,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/1f5f89b6addde85cf093dbdbba6a575818b15c299c91322ee763d0192b58dffa.jpg",
+      "bytes": 55412,
+      "sha256": "6a2e0012b41f3812e991cc0f86f3a9ce2247418cf7dca7ff8e189970dbb14499",
+      "source_line": 331,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/633e10136054363354206721f9f38ebd2a4b31e1c0f544db074da6cae0f4b9da.jpg",
+      "bytes": 62640,
+      "sha256": "a3eb1dda9b5739096da83cc4471a45f430585f3af95eaba2bb1f1c8668317fc9",
+      "source_line": 356,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/363c0edce0dfca98ed24d8ab79ab87b7a01904292c6b7bdaf7cbb44cf8d0e11e.jpg",
+      "bytes": 221157,
+      "sha256": "3c48b492df1507c9a682c1f31a10a7c28bac87cec1b92779527707085e352813",
+      "source_line": 399,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/99a06c6e7655dca5a5f08db7d67c159d1843627b6ba313605c1b06d0eabb0004.jpg",
+      "bytes": 48834,
+      "sha256": "3442ead7a88cc2c682b14d71310c2118b780aeb44bae546b0ce1a44f366f3d99",
+      "source_line": 418,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/8a7ed5829a0b2607bc035655f5385a04b06d42932a917a1b8e2bc1af89a3a1d4.jpg",
+      "bytes": 47668,
+      "sha256": "b052fbbe5fbfad28542320bb71adac2c1f3f5744da4704bb41427a9dde9f921c",
+      "source_line": 447,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/db64e70cac57d59a3789d9e3393bc512e1c36a33269ba9d3b65e9f6771b9abb2.jpg",
+      "bytes": 41259,
+      "sha256": "03366eded0fd44e2941bf1f827c3c28d264cb47626155e10cbfba00112a58005",
+      "source_line": 473,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/e2d40091f8152a6298b81033e328c51eee8ff186a2cf93a47dbb363367560c54.jpg",
+      "bytes": 32729,
+      "sha256": "5148cf551b67bed3e0f2e0f7ce65c73548caf100f0c3ce2e1d80ec256f82f604",
+      "source_line": 476,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/f825cd3f33c173acc67826a8ae88da232a989051b96eb2d180abfcb79e6cb6a9.jpg",
+      "bytes": 70957,
+      "sha256": "71e0a99cfbe6972104b0b6b7195153ca2156c4b6180857af7576ce6273984a41",
+      "source_line": 489,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/804c15eb3b936c16001af19e32c20f143497d69dbeaac7dcc84ae7262fae18a0.jpg",
+      "bytes": 255672,
+      "sha256": "30f747d3610c4bbafa72ef0f0c46838df815dc48e2ae6d4e1c08bd5e5c751e06",
+      "source_line": 499,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第17章 欧美现代设计/7b7149143b65d040f89497943ee957d55d1934f3e810f880708c9d5fa468158f.jpg",
+      "bytes": 76535,
+      "sha256": "c2f3433f5089416e0fbf41d2a96fe3ebff12c0c9fc0c49e3fd6e419ef0a9abe8",
+      "source_line": 507,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "2b877382d88ecc8b298c86a56c4fd602b9502e8e49b9501db45c86871fe402f3"
+}

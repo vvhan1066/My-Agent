@@ -1,0 +1,279 @@
+{
+  "changeset_id": "cs-20261125-history-source-review-10-19",
+  "approved": true,
+  "approved_by": "agent",
+  "approved_at": "2026-11-25",
+  "authorization": "用户要求开始复核；Agent按verify技能批准上述来源级精确变更，不晋级外部验证状态。",
+  "plan": [
+    {
+      "path": "04-knowledge/units/publications/design-history-ch10-crafts-arts-movements.md",
+      "before": "a2c2db9509e5bd9aaeb85561ade7648c7c6a84add496e9c364fd14df2abf34a1",
+      "after": "daced3f10f7f6cfb31d717ad915265217321fd091f5e59448a0d9180f577684a"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch10-crafts-arts-movements.jsonl",
+      "before": "8818422f67f68a5a321c24208da9075f3a62663e8635409d6493c6d688f5db3b",
+      "after": "79967fa284231d23810e41e8e66eba7c777a54bee36928a2ff31c1f1dacaea76"
+    },
+    {
+      "path": "03-processing/design-history-ch10-crafts-arts-movements/candidate-ledger.jsonl",
+      "before": "8ec910f37a0292c24fa9af446b3a5555547372827fb4902df09d2329c5522615",
+      "after": "58a5bc0816e28ebc576662b4d1237ef42ea6bcf495a7a2b2fcecc9be5417b44c"
+    },
+    {
+      "path": "03-processing/design-history-ch10-crafts-arts-movements/review-20261125.json",
+      "before": null,
+      "after": "eaf6bc606c3689172e5818ada869920eba9f64a0168b909e33cc2a81b28d9952"
+    },
+    {
+      "path": "03-processing/design-history-ch10-crafts-arts-movements/manifest.json",
+      "before": "8c5e9b2f653799261589eafe0a93c0da55dd6d439fbf11df87e25135951b8ea4",
+      "after": "57b444f64f6c26aa41c7c9f0d2d58e5ff63a8489d6d99a312077ec399002ed84"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch11-exhibitions-europe.md",
+      "before": "0fdff24150cb0dbf56d50ff8a196d184860aff62f474202e6d9abae491f3fa99",
+      "after": "0fdff24150cb0dbf56d50ff8a196d184860aff62f474202e6d9abae491f3fa99"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch11-exhibitions-europe.jsonl",
+      "before": "54ee6654695bd49d49c50d534ef5fceb8c1e1d745bcc45e3c0e374600f2724d7",
+      "after": "ebb9348e3b35b46d83b2d55d6989aac448350eca976e16ee2832cf1fbf212563"
+    },
+    {
+      "path": "03-processing/design-history-ch11-exhibitions-europe/candidate-ledger.jsonl",
+      "before": "8be95cfcbd5d5cfdd2d1447a3271b85515ae250d41038ce91c53a067df4067ed",
+      "after": "e86d9fd1825f16006aa2736e96cd8b92d9171319058872dae35c6d9d70f60056"
+    },
+    {
+      "path": "03-processing/design-history-ch11-exhibitions-europe/review-20261125.json",
+      "before": null,
+      "after": "280b35dae15fec1ae7e56129b031f2b0f31a67ae03ba9bf8baff363bf1591a90"
+    },
+    {
+      "path": "03-processing/design-history-ch11-exhibitions-europe/manifest.json",
+      "before": "90c0247df9498c1ec28079d3bbb2952403fe212c63480d628b84cb1a20f8e6a7",
+      "after": "c671252ad706aa893c4a3d6fbe1a94af1fa6346de847f33ab6a495e6652345a4"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch12-art-nouveau-ornament.md",
+      "before": "ab7b8584bd4300c9e78eae728b98ad943db5816e3109541bfcd5f96076f46764",
+      "after": "df4eb1ba05bbffb86eed9bf4ea05571b32652877cf7e8c4c6feb22ee4663d543"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch12-art-nouveau-ornament.jsonl",
+      "before": "1c5c565d660b8e0616572fba90a2db6f57b8c72f7c45d441b49abb5288753e76",
+      "after": "f9e85bd1440d1fc37877f83ef2ef90ff1ee0fccbfdcb6f0f90107af45f528d80"
+    },
+    {
+      "path": "03-processing/design-history-ch12-art-nouveau-ornament/candidate-ledger.jsonl",
+      "before": "663082d82d8cdee7a61b4d72bf98d5e51f9f699194c075ec89bfdbc244b8dfb7",
+      "after": "0daa691d732825dd744c090bd5b17736b9dad0716afe28faad9bced8b281ab93"
+    },
+    {
+      "path": "03-processing/design-history-ch12-art-nouveau-ornament/review-20261125.json",
+      "before": null,
+      "after": "35be7039d355618a15b99fa234edc8f7984de40980590786ad44e3b291ea4f5a"
+    },
+    {
+      "path": "03-processing/design-history-ch12-art-nouveau-ornament/manifest.json",
+      "before": "52174a1145b501b72d879fdfa548a39108c28a4bf021a5b7160ab61b93669c18",
+      "after": "b4f1bb48131c2907aa6364af7e050522099f2e529850889bed5e8ffa3db63eaa"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch13-united-states.md",
+      "before": "118c94e50095c728ec3ce71e8cd4e6e6818b129a4f4b998ebfe87f6602fd74a6",
+      "after": "118c94e50095c728ec3ce71e8cd4e6e6818b129a4f4b998ebfe87f6602fd74a6"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch13-united-states.jsonl",
+      "before": "126a166e022a9e2520af83643eb231bdaad2d42b8f48e5df52e8f528b7c1b615",
+      "after": "8cf7dae4885e139cc407515f3ebb972025c0f130ec437eb160e4cb48f16382b5"
+    },
+    {
+      "path": "03-processing/design-history-ch13-united-states/candidate-ledger.jsonl",
+      "before": "9e9fb835fbe04dbe238065917c36bab262ec44a40a9fed3d1a8ca15b5df4b939",
+      "after": "08b1986b19883271f92394efeb4a266abbb7cd1875b900d6a88364f271fca526"
+    },
+    {
+      "path": "03-processing/design-history-ch13-united-states/review-20261125.json",
+      "before": null,
+      "after": "bb212e701531d743855a1494cf287073610aca58d7981bc32ef41bed8f5c28dc"
+    },
+    {
+      "path": "03-processing/design-history-ch13-united-states/manifest.json",
+      "before": "65e5dd97eb9da633ceceeabaa7579f161fdc30466ab665246fafca9ac1bb4f12",
+      "after": "77cc7f79c515d0caaf3ea2147469459c2f7653e20a983e9fbe30b7da4d5b40be"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch14-canada-australia-new-zealand.md",
+      "before": "bf20adce2e464c7a07cedc277de200c885240e3b5bc3f700bbfb7687a6703de3",
+      "after": "bf20adce2e464c7a07cedc277de200c885240e3b5bc3f700bbfb7687a6703de3"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch14-canada-australia-new-zealand.jsonl",
+      "before": "0abf3beba69a77e3ca64d4f3b9a9050092070b3cf5b6a51c1b95aa9a98b524f1",
+      "after": "703903295b63e675cfe715faaf57ef81968a21f4e4645a29591f19fe7998c297"
+    },
+    {
+      "path": "03-processing/design-history-ch14-canada-australia-new-zealand/candidate-ledger.jsonl",
+      "before": "9d2b0b04db17a9d32176c07f69305d4a795a8a43c24eb83fc9c589b23d69b7a9",
+      "after": "697268a7e039b7426181cd1407c346ee109fe0d57e77333dc9cf9479bc0bfedf"
+    },
+    {
+      "path": "03-processing/design-history-ch14-canada-australia-new-zealand/review-20261125.json",
+      "before": null,
+      "after": "3d9f079448f4a7290817e9113a017af0bdd5a6943fcc2a9a9801fa2837715f07"
+    },
+    {
+      "path": "03-processing/design-history-ch14-canada-australia-new-zealand/manifest.json",
+      "before": "055cca72bdf8700dcbc18b1f766bb6e7bfef8a3856f002a0c3bd829abf1ad924",
+      "after": "0d884e1e71eb2bf04af8f4737a6e2f511d5dad6e3eac7584dd9d1f265c602940"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch15-early-industrialization.md",
+      "before": "aafb5aa85fab0836743f18af110df9af06a050d69392ff9b0e0af63a8f9a8bcc",
+      "after": "9dc0f478a72a08f85151e908d421a6b1ceada72f5a10faf80ae3a375cea000b8"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch15-early-industrialization.jsonl",
+      "before": "1d0f22bc519522cf609788ca650d53b41e58b96d4f208952e6c28f45a595cdc5",
+      "after": "6ea3f6f0342ae0fc3da6acdf1a65923925e3891cdb8b5529dc92ec4a763cda40"
+    },
+    {
+      "path": "03-processing/design-history-ch15-early-industrialization/candidate-ledger.jsonl",
+      "before": "f3c847e9f08d6094573632e0f8b38302f0df272c83c11c41c3d6363792ef4f75",
+      "after": "0c665080077b939c86120daa2048890430f099db038ce7eee561e5f8ae990b4d"
+    },
+    {
+      "path": "03-processing/design-history-ch15-early-industrialization/review-20261125.json",
+      "before": null,
+      "after": "e05281028cb6fea67410e0a8ba2ccbdbf804a916b45d0ba10d18e90d4fba4902"
+    },
+    {
+      "path": "03-processing/design-history-ch15-early-industrialization/manifest.json",
+      "before": "f4c48b22cc7fb5a2f43ae4ea6827c236693e44c7e471618965fde12ef6042614",
+      "after": "fc5890ead0b9d5169088154099322ed64e995decd5d84c727493cdfd47b66d0f"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch16-asia-africa-preindustrial.md",
+      "before": "b018171be87725111b2959b8adf0645dd30424eddc667cc05253152aa0aaa72b",
+      "after": "b018171be87725111b2959b8adf0645dd30424eddc667cc05253152aa0aaa72b"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch16-asia-africa-preindustrial.jsonl",
+      "before": "16e7d68adad2af1cd192687283c7a952fc11db2fe4e4883d6069c6d153e081be",
+      "after": "178bdd955be6ae1174201ae48869e5bd0bc694590508944f5aacdc7a56d7070b"
+    },
+    {
+      "path": "03-processing/design-history-ch16-asia-africa-preindustrial/candidate-ledger.jsonl",
+      "before": "4ce1cdcdd3315e53e66cadeca1b9d3417614c219293ef2f72d32c40a797c018b",
+      "after": "f922c543c8403ac8462e6989ef619ff4bc206ab66669dcfe4d065281297743d8"
+    },
+    {
+      "path": "03-processing/design-history-ch16-asia-africa-preindustrial/review-20261125.json",
+      "before": null,
+      "after": "6a3a4d5c2daf97984a50d08f77d8dbae329b1e762546dea74efeed5829ad67c8"
+    },
+    {
+      "path": "03-processing/design-history-ch16-asia-africa-preindustrial/manifest.json",
+      "before": "fb696e39678d1c02de48bbc7d31ce5231d21bc3ea72f5593e8342619de71cd13",
+      "after": "fa550c086b6b7b169d2ea2508a53a492505f5f9fe6ca08fb24cc5b609eee6357"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch17-modern-design-europe-america.md",
+      "before": "7ffd1b51ce9fb3c922d1d486dd4fe66ed86df6b7b447fddc5696293cdc2e0c54",
+      "after": "c7d1d12ef92635603dba7193f1c3b786654e724b7693588e097e5d78190e5db6"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch17-modern-design-europe-america.jsonl",
+      "before": "6d7df2470da6fac54adf6a8204b081a9db20aec3db153a3e83d16febf661b48f",
+      "after": "133312dc80c216eb37948b707eb5c9ed19b25cf4f14207ac7759fff8d8b152d8"
+    },
+    {
+      "path": "03-processing/design-history-ch17-modern-design-europe-america/candidate-ledger.jsonl",
+      "before": "2604779e5884d1d4dc74d5ded717915c6957f5bdf583f73477c7d794acc7cd97",
+      "after": "d6a95d0a4a78d6275f4abb5900473d724e88c35558a72fa619e5effc8e884a99"
+    },
+    {
+      "path": "03-processing/design-history-ch17-modern-design-europe-america/review-20261125.json",
+      "before": null,
+      "after": "b6636a2c13fac081d0ff3d52560f961e2057b2d19fc06b4aa2967c5370dc72ff"
+    },
+    {
+      "path": "03-processing/design-history-ch17-modern-design-europe-america/manifest.json",
+      "before": "4129baa0958775351944a18639650c271a1f4bb81a8bb32fb1dfbec41a074441",
+      "after": "8e17828e1fa9a1af7e44eb6e11ef14c1a1988f2772fb07e9e1b6d90661ef0722"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch18-avant-garde-art-literature.md",
+      "before": "75c4b1587db4695ad885e956aba903a169b2b0a610097301c0064781ba3a7365",
+      "after": "75c4b1587db4695ad885e956aba903a169b2b0a610097301c0064781ba3a7365"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch18-avant-garde-art-literature.jsonl",
+      "before": "92fa03118b1e501472cf6bef843a6532f6d53ba889f64bf37b9d5b390eb05610",
+      "after": "097abac33778ab05b75f3ac559c003c41bc1df2b6593cbb7ae548aba9108cd86"
+    },
+    {
+      "path": "03-processing/design-history-ch18-avant-garde-art-literature/candidate-ledger.jsonl",
+      "before": "eb4abb95e01449a58733af496f29dd6d9f6d03315b8aad0a6bc16de1e1f2c607",
+      "after": "8464b2b8f4cf0274bd0ffbb62ad6c58945e706a412420d7355ad6686c536762a"
+    },
+    {
+      "path": "03-processing/design-history-ch18-avant-garde-art-literature/review-20261125.json",
+      "before": null,
+      "after": "dc3d6545f18011c79d7a49b42d8198dd39f32557af838867edd63c3a1265e463"
+    },
+    {
+      "path": "03-processing/design-history-ch18-avant-garde-art-literature/manifest.json",
+      "before": "e84d523acae833aa71f47b5a2f8a5113838be72411537abe3c0405bd81dc68bc",
+      "after": "02daa6ef7b49afc2d126255e9f8dbede5e1cfce5fded606daa12064227ff3fd4"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch19-first-world-war.md",
+      "before": "7f5b5b99cf18e43234a221bc0039aa5b4941bd15e17a8413e556dc7020502e5c",
+      "after": "7f5b5b99cf18e43234a221bc0039aa5b4941bd15e17a8413e556dc7020502e5c"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch19-first-world-war.jsonl",
+      "before": "6b980e54d71bd5ca4a1a828033886cc9b4026cc14460a4d5925097a742670a63",
+      "after": "6fa619fd08b3c39c3f3212b93414f04b4f5702d9201433bb6785848a7eafc094"
+    },
+    {
+      "path": "03-processing/design-history-ch19-first-world-war/candidate-ledger.jsonl",
+      "before": "dea6284941abf6960808ad09256e4336b29214045e7b8090bef09fcf482cec11",
+      "after": "4a36c1f47ad2e2647d14b5d4bb8333cc314b84c7308df3f457569400dc553f73"
+    },
+    {
+      "path": "03-processing/design-history-ch19-first-world-war/review-20261125.json",
+      "before": null,
+      "after": "cc5e62db42d1ca66228c61c98adfd84818aa969ab30fed786dbc28b696d6d9b3"
+    },
+    {
+      "path": "03-processing/design-history-ch19-first-world-war/manifest.json",
+      "before": "1a44ec574d59dbeaaec92faf85966c4b6d9814c4f70d50db9105af4a3a593278",
+      "after": "91889127d43d81fd53091f20beca146adaffb00f504f31762e841ba1e93edd01"
+    },
+    {
+      "path": "04-knowledge/quality/verification-log.md",
+      "before": "d6e3a625a041c78095657d8eb19fb9f935b96098459972888d004a99b013c71c",
+      "after": "a12ef1890140a792615bb7534d24a91a680ea5a30599a64fb15507061cf4c927"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history-folder/review-ch10-19/identifier-migration.json",
+      "before": null,
+      "after": "a69ad67249f1a3e6ff66314eef5e433524a34424b11f032b54847da94fc4e986"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history-folder/review-ch10-19/review-summary.json",
+      "before": null,
+      "after": "0c016ae403f8bce1d801b62065f7fdd206ef7daa644e30611b4d11b5ac6ba10e"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history-folder/review-ch10-19/report.md",
+      "before": null,
+      "after": "c2cb1b0992f077f70b2b5673e3976e387959c197b51dc593f09346a76c21d04e"
+    }
+  ]
+}

@@ -5,30 +5,33 @@ type: standard
 sub_type: interface_protocol
 summary: 课件描述的「Anthropic 倡导的全球统一数据与工具接入标准」，目标是让模型跨软件即插即用地接入数据库、搜索器与渲染引擎。
 aliases:
-  - MCP
-  - Model Context Protocol
-  - 模型上下文协议
-topic_memberships: []
+- MCP
+- Model Context Protocol
+- 模型上下文协议
+topic_memberships:
+- topic: structure/topics/ai-assisted-design-research.md
+  role: primary
 source_refs:
-  - "02-sources/design-history-lec01/full.md#L240-L246"
+- 02-sources/design-history-lec01/full.md#L240-L246
 source_count: 1
 semantic_unit_refs:
-  - su-05
+- su-05
 verification_status: source_backed_only
 verification_flags:
-  - needs_evidence
+- needs_evidence
 created: 2026-11-17
-updated: 2026-11-17
+updated: '2026-12-04'
 missing_fields:
-  - version
-  - effective_date
-  - status
+- version
+- effective_date
+- status
 field_notes:
   version: 课件未给协议版本号
   effective_date: 课件未给发布或生效日期
   status: 课件未说明该协议的当前状态（草案、正式或已更新）
-  type_enablement: 本卡为按需类型 `standard` 的首次启用（2026-11-17），已同步登记于 `01-domain/type-candidates.yml` 的 enabled_on_demand
-  topic_status: "暂无已批准的 topic：cand-035（AI 辅助设计研究的基础设施与工具链）仍是 deferred 结构候选；未批准前不挂接，空值属合法状态"
+  type_enablement: 本卡为按需类型 `standard` 的首次启用（2026-11-17），已同步登记于 `01-domain/type-candidates.yml`
+    的 enabled_on_demand
+  topic_status: 暂无已批准的 topic：cand-035（AI 辅助设计研究的基础设施与工具链）仍是 deferred 结构候选；未批准前不挂接，空值属合法状态
 issuer: Anthropic（课件表述）
 version: null
 effective_date: null

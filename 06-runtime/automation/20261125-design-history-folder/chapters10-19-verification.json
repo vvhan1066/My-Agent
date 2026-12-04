@@ -1,0 +1,185 @@
+{
+  "verification": "passed",
+  "registered_documents_checked": 17,
+  "image_hashes_checked": 323,
+  "newly_processed": [
+    {
+      "chapter": 10,
+      "doc_id": "design-history-ch10-crafts-arts-movements",
+      "lines": 434,
+      "semantic_units": 29,
+      "evidence": 11,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 11,
+      "doc_id": "design-history-ch11-exhibitions-europe",
+      "lines": 444,
+      "semantic_units": 33,
+      "evidence": 12,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 12,
+      "doc_id": "design-history-ch12-art-nouveau-ornament",
+      "lines": 730,
+      "semantic_units": 42,
+      "evidence": 13,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 13,
+      "doc_id": "design-history-ch13-united-states",
+      "lines": 1059,
+      "semantic_units": 42,
+      "evidence": 16,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 14,
+      "doc_id": "design-history-ch14-canada-australia-new-zealand",
+      "lines": 503,
+      "semantic_units": 26,
+      "evidence": 12,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 15,
+      "doc_id": "design-history-ch15-early-industrialization",
+      "lines": 610,
+      "semantic_units": 27,
+      "evidence": 11,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 16,
+      "doc_id": "design-history-ch16-asia-africa-preindustrial",
+      "lines": 326,
+      "semantic_units": 25,
+      "evidence": 13,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 17,
+      "doc_id": "design-history-ch17-modern-design-europe-america",
+      "lines": 827,
+      "semantic_units": 49,
+      "evidence": 23,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 18,
+      "doc_id": "design-history-ch18-avant-garde-art-literature",
+      "lines": 631,
+      "semantic_units": 28,
+      "evidence": 18,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 19,
+      "doc_id": "design-history-ch19-first-world-war",
+      "lines": 125,
+      "semantic_units": 12,
+      "evidence": 11,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    }
+  ],
+  "remaining_unread_chapters": [],
+  "status_by_chapter": [
+    {
+      "chapter": 3,
+      "doc_id": "classical-byzantine-ch03",
+      "status": "version_text_compared_images_archived_not_reviewed"
+    },
+    {
+      "chapter": 4,
+      "doc_id": "design-history-ch04-medieval-europe-islam",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 5,
+      "doc_id": "design-history-ch05-asia-africa-americas",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 6,
+      "doc_id": "design-history-ch06-renaissance-ottoman",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 7,
+      "doc_id": "design-history-ch07-cultural-encounters",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 8,
+      "doc_id": "design-history-ch08-industrial-revolution",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 9,
+      "doc_id": "design-history-ch09-exhibitions-britain",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 10,
+      "doc_id": "design-history-ch10-crafts-arts-movements",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 11,
+      "doc_id": "design-history-ch11-exhibitions-europe",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 12,
+      "doc_id": "design-history-ch12-art-nouveau-ornament",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 13,
+      "doc_id": "design-history-ch13-united-states",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 14,
+      "doc_id": "design-history-ch14-canada-australia-new-zealand",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 15,
+      "doc_id": "design-history-ch15-early-industrialization",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 16,
+      "doc_id": "design-history-ch16-asia-africa-preindustrial",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 17,
+      "doc_id": "design-history-ch17-modern-design-europe-america",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 18,
+      "doc_id": "design-history-ch18-avant-garde-art-literature",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 19,
+      "doc_id": "design-history-ch19-first-world-war",
+      "status": "processed_pending_user_review"
+    }
+  ]
+}

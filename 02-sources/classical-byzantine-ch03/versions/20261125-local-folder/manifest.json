@@ -1,0 +1,67 @@
+{
+  "doc_id": "classical-byzantine-ch03",
+  "title": "第3章 古典时期和早期拜占庭",
+  "source_file": "E:\\设计史论\\md 设计史1\\第3章 古典时期和早期拜占庭.md",
+  "original_file": "original.md",
+  "original_sha256": "c33e9eb39122462e6eb718bc2c7650c30abcac88f1fbed7c98eba873c233c954",
+  "line_count": 182,
+  "assets": [
+    {
+      "path": "images/第3章 古典时期和早期拜占庭/32cd2762c787c9fae552db6b87c6eaf738a9f52debe3b09b680f32c30ee28900.jpg",
+      "bytes": 82769,
+      "sha256": "eb276a94d8e2457bc1244cc7a645492cdecaae51f05357abbf69fb95d13170f0",
+      "source_line": 30,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第3章 古典时期和早期拜占庭/32879f69903f2069e9e77ccd80f452efe362fb022d1a308c778af33333b325e1.jpg",
+      "bytes": 168918,
+      "sha256": "77ededf546bf730aea031428b975f1d1eef5752afac73b8df83a591cf8b03d7f",
+      "source_line": 42,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第3章 古典时期和早期拜占庭/fa4afa7a724a94f63ade057ce9f7b6b0008b1fb942925b7711728ff9f2a85d36.jpg",
+      "bytes": 71302,
+      "sha256": "abcd2f6c9e32961191c5c9599e1b1ca7c2133888a1576288b9259d30ffcd4be3",
+      "source_line": 52,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第3章 古典时期和早期拜占庭/7d284365ba8a088afee9bda9848c0d21f996a71f69fc3c49991b0e17862044d9.jpg",
+      "bytes": 209325,
+      "sha256": "face224096d5dad2bcbf89b5ff1e50f708b6e684798cccc078f28273d528209a",
+      "source_line": 68,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第3章 古典时期和早期拜占庭/39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg",
+      "bytes": 95918,
+      "sha256": "57d3cd653677a395839a6b0fa08c11bbe640292e78c4199d518be7da93f60413",
+      "source_line": 86,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第3章 古典时期和早期拜占庭/4e18de8022d193c38f0351cbd61a2aec91031c25f25c3be0dc1257097d9f7519.jpg",
+      "bytes": 225808,
+      "sha256": "40b689ef15ad924cbd4892d4739b0d763fb1576e3bb9803ca005c56a35a944ec",
+      "source_line": 106,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第3章 古典时期和早期拜占庭/b780373894fab52c70cc6ceb4ec241e16ee15e85760ce9fdab3e5fa19fb9d56b.jpg",
+      "bytes": 164981,
+      "sha256": "172cea1751c5fc9894cb3c6b9803dac399670c5106d3cfdf51a2fc4ea3763c74",
+      "source_line": 110,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "version_text_compared_images_archived_not_reviewed",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_source": "02-sources/classical-byzantine-ch03/full.md",
+  "canonical_body_sha256": "90953df09cf2ca6047f58025ad9178c6a5d77a336b414ddc742dc6a999938c07",
+  "same_text_ignoring_whitespace_and_markdown_images": true,
+  "new_knowledge_cards": 0
+}

@@ -5,34 +5,36 @@ type: procedure
 sub_type: research_method
 summary: 先检索本地文献库或向量索引中的一手文献切片，再让模型基于原文作答的方法流程，用于抑制虚构引文。
 aliases:
-  - RAG
-  - 检索增强生成
-  - Retrieval-Augmented Generation
-topic_memberships: []
+- RAG
+- 检索增强生成
+- Retrieval-Augmented Generation
+topic_memberships:
+- topic: structure/topics/ai-assisted-design-research.md
+  role: primary
 source_refs:
-  - "02-sources/design-history-lec01/full.md#L232-L238"
+- 02-sources/design-history-lec01/full.md#L232-L238
 source_count: 1
 semantic_unit_refs:
-  - su-05
+- su-05
 verification_status: source_backed_only
 verification_flags:
-  - needs_evidence
+- needs_evidence
 created: 2026-11-17
-updated: 2026-11-17
+updated: '2026-12-04'
 missing_fields: []
 field_notes:
-  topic_status: "暂无已批准的 topic：cand-035（AI 辅助设计研究的基础设施与工具链）仍是 deferred 结构候选；未批准前不挂接，空值属合法状态"
-purpose: "在模型回答之前先取回一手文献原文，让回答有原文可依，从流程上降低虚构文献与引文的概率。[S1, L234-L238]"
+  topic_status: 暂无已批准的 topic：cand-035（AI 辅助设计研究的基础设施与工具链）仍是 deferred 结构候选；未批准前不挂接，空值属合法状态
+purpose: 在模型回答之前先取回一手文献原文，让回答有原文可依，从流程上降低虚构文献与引文的概率。[S1, L234-L238]
 steps:
-  - "在外部经过严谨清洗的本地文献库或向量索引中，检索出与问题直接相关的一手文献切片（Chunks）。"
-  - "把检索到的切片交由模型「开卷作答」，即先翻出原文再归纳，而不是凭模糊记忆作答。"
-  - "要求模型严格基于所给原文回答、文末标注引文页码、严禁外推。"
+- 在外部经过严谨清洗的本地文献库或向量索引中，检索出与问题直接相关的一手文献切片（Chunks）。
+- 把检索到的切片交由模型「开卷作答」，即先翻出原文再归纳，而不是凭模糊记忆作答。
+- 要求模型严格基于所给原文回答、文末标注引文页码、严禁外推。
 inputs:
-  - 经过清洗的本地文献库或向量索引
-  - 具体研究问题
+- 经过清洗的本地文献库或向量索引
+- 具体研究问题
 outputs:
-  - 基于一手文献切片的回答
-  - 带页码的引文
+- 基于一手文献切片的回答
+- 带页码的引文
 ---
 
 ## 概述

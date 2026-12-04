@@ -1,0 +1,104 @@
+{
+  "reviewed_chapters": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "cards_reviewed": 10,
+  "evidence_reviewed": 140,
+  "points_narrowed": 6,
+  "identifier_migrations": 140,
+  "verification_status": "source_backed_only",
+  "external_verification_complete": false,
+  "images_visually_reviewed": 0,
+  "earlier_chapters_04_09": "not_reviewed_in_this_pass",
+  "results": [
+    {
+      "chapter": 10,
+      "doc_id": "design-history-ch10-crafts-arts-movements",
+      "evidence_reviewed": 11,
+      "points_narrowed": 1,
+      "card_sha256": "daced3f10f7f6cfb31d717ad915265217321fd091f5e59448a0d9180f577684a",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 11,
+      "doc_id": "design-history-ch11-exhibitions-europe",
+      "evidence_reviewed": 12,
+      "points_narrowed": 0,
+      "card_sha256": "0fdff24150cb0dbf56d50ff8a196d184860aff62f474202e6d9abae491f3fa99",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 12,
+      "doc_id": "design-history-ch12-art-nouveau-ornament",
+      "evidence_reviewed": 13,
+      "points_narrowed": 2,
+      "card_sha256": "df4eb1ba05bbffb86eed9bf4ea05571b32652877cf7e8c4c6feb22ee4663d543",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 13,
+      "doc_id": "design-history-ch13-united-states",
+      "evidence_reviewed": 16,
+      "points_narrowed": 0,
+      "card_sha256": "118c94e50095c728ec3ce71e8cd4e6e6818b129a4f4b998ebfe87f6602fd74a6",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 14,
+      "doc_id": "design-history-ch14-canada-australia-new-zealand",
+      "evidence_reviewed": 12,
+      "points_narrowed": 0,
+      "card_sha256": "bf20adce2e464c7a07cedc277de200c885240e3b5bc3f700bbfb7687a6703de3",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 15,
+      "doc_id": "design-history-ch15-early-industrialization",
+      "evidence_reviewed": 11,
+      "points_narrowed": 1,
+      "card_sha256": "9dc0f478a72a08f85151e908d421a6b1ceada72f5a10faf80ae3a375cea000b8",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 16,
+      "doc_id": "design-history-ch16-asia-africa-preindustrial",
+      "evidence_reviewed": 13,
+      "points_narrowed": 0,
+      "card_sha256": "b018171be87725111b2959b8adf0645dd30424eddc667cc05253152aa0aaa72b",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 17,
+      "doc_id": "design-history-ch17-modern-design-europe-america",
+      "evidence_reviewed": 23,
+      "points_narrowed": 2,
+      "card_sha256": "c7d1d12ef92635603dba7193f1c3b786654e724b7693588e097e5d78190e5db6",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 18,
+      "doc_id": "design-history-ch18-avant-garde-art-literature",
+      "evidence_reviewed": 18,
+      "points_narrowed": 0,
+      "card_sha256": "75c4b1587db4695ad885e956aba903a169b2b0a610097301c0064781ba3a7365",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 19,
+      "doc_id": "design-history-ch19-first-world-war",
+      "evidence_reviewed": 11,
+      "points_narrowed": 0,
+      "card_sha256": "7f5b5b99cf18e43234a221bc0039aa5b4941bd15e17a8413e556dc7020502e5c",
+      "result": "reviewed_at_source_level"
+    }
+  ]
+}

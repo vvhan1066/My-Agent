@@ -1,0 +1,58 @@
+{
+  "doc_id": "undated-zhang-accessible-live-streaming",
+  "source": {
+    "path": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+    "sha256": "fc86f455d432661479aa74acf7c54ce419f2fcee284429b8d71e9d02f149c900",
+    "line_count": 1695
+  },
+  "scope": {
+    "blocks_read": 41,
+    "images_read": 0
+  },
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 41,
+    "mentions": 3,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 7
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "69624621c39c38099ba52ce34983d57ff5aad5067fdbfd4bfc5154f61dc6bdfc"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "327ee5b227174bb5f8eb244903f424f809daa649fe73142d174413a6b8590f50"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "8ff9b3a06f3d87395c487d46e9de7597976f73530cc85a3d9ecf816ed32b94de"
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "1fb4da0774b833ceaf700efc3a16e25fa93f581daae76732eafed1c4ebbf4df6"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "4c0c672f07834292718f3d06720a43af52692a28cce64803ec5edd4cce7bfbe0"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "b17d23020c381565bab78cd171d080c0a640dbdd67ab8fcde95ef79eb870a2f5"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "fe20f276d56f818a8347b7f0491de52a4c78e3eaa4abde791dae5ec33f0e6a3e"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "3534922037f35df8364b84ddf0c99c879fe6e41fe5515d2ca09808c6cf715695"
+    }
+  ]
+}

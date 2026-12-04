@@ -1,0 +1,195 @@
+{
+  "review_id": "rev-20261125-design-history-ch13-united-states",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-037",
+      "old_evidence_id": "ev-4770e1baced63212",
+      "location": {
+        "start": 58,
+        "end": 58
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "本章用两位英国观察者的分歧区分设计作为赋予形式与设计作为生产系统组织两种视角。"
+    },
+    {
+      "evidence_id": "ev-20261125-038",
+      "old_evidence_id": "ev-eb035395c76fbed2",
+      "location": {
+        "start": 90,
+        "end": 90
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "马车制造通过向专门承包商购买部件再组装修整，形成与个人工坊不同的组织。"
+    },
+    {
+      "evidence_id": "ev-20261125-039",
+      "old_evidence_id": "ev-54861343b863d1d7",
+      "location": {
+        "start": 113,
+        "end": 113
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "妇女馆案例包括信号装置和为低视力穿线设计的针，显示女性发明并不限于表面装饰。"
+    },
+    {
+      "evidence_id": "ev-20261125-040",
+      "old_evidence_id": "ev-f585a239ad0bc321",
+      "location": {
+        "start": 125,
+        "end": 125
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "早期女子设计学校承接素描、图案和版画订单，让学生实习并保留部分收入。"
+    },
+    {
+      "evidence_id": "ev-20261125-041",
+      "old_evidence_id": "ev-39e4e18bcc663d76",
+      "location": {
+        "start": 187,
+        "end": 187
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "课桌上的折叠座位原理被安德鲁公司延伸用于礼堂、剧院等公共座椅。"
+    },
+    {
+      "evidence_id": "ev-20261125-042",
+      "old_evidence_id": "ev-99429778ba7b0d19",
+      "location": {
+        "start": 213,
+        "end": 213
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "惠勒将设计用于不同价格的纺织面料，并培养女性雇员的设计技能与经济独立。"
+    },
+    {
+      "evidence_id": "ev-20261125-043",
+      "old_evidence_id": "ev-c5815493997803f1",
+      "location": {
+        "start": 233,
+        "end": 233
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "斯蒂克利通过杂志发布家具图纸和木料清单，将商业产品设计转为读者可尝试的自制资源。"
+    },
+    {
+      "evidence_id": "ev-20261125-044",
+      "old_evidence_id": "ev-74631a4f43ededbd",
+      "location": {
+        "start": 348,
+        "end": 348
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "复杂高价产品需要展示说明、信贷和维修，促使制造商将这些业务纳入自身组织。"
+    },
+    {
+      "evidence_id": "ev-20261125-045",
+      "old_evidence_id": "ev-e5a1c552fe762ec8",
+      "location": {
+        "start": 352,
+        "end": 352
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "企业为不同产品安排用户培训、融资、维修和差别定价，体现超出单件造型的产品服务系统。"
+    },
+    {
+      "evidence_id": "ev-20261125-046",
+      "old_evidence_id": "ev-d4775e7e93fdb089",
+      "location": {
+        "start": 368,
+        "end": 368
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "柯达早期把相机送回工厂冲洗和重装胶卷，将摄影产品与处理服务结合。"
+    },
+    {
+      "evidence_id": "ev-20261125-047",
+      "old_evidence_id": "ev-a5d2ceda3b5ac8bf",
+      "location": {
+        "start": 370,
+        "end": 370
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "地方冲洗网络让消费者不必把相机寄回工厂，是本章所述的服务便利性改进。"
+    },
+    {
+      "evidence_id": "ev-20261125-048",
+      "old_evidence_id": "ev-344a8982846a00c0",
+      "location": {
+        "start": 401,
+        "end": 401
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者转引科万指出厨灶功能增加可能提高家庭用餐要求，因此技术省工不自动等同家务减少。"
+    },
+    {
+      "evidence_id": "ev-20261125-049",
+      "old_evidence_id": "ev-3b55242dfedb475c",
+      "location": {
+        "start": 411,
+        "end": 411
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "辛格销售方式包括展示站、以旧换新和分期付款，降低使用与购买门槛。"
+    },
+    {
+      "evidence_id": "ev-20261125-050",
+      "old_evidence_id": "ev-0d53faef7620741b",
+      "location": {
+        "start": 546,
+        "end": 546
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "世纪词典的信息设计涉及条目样式、语音拼写、参考、出处、义项和图示的系统安排。"
+    },
+    {
+      "evidence_id": "ev-20261125-051",
+      "old_evidence_id": "ev-558e557e9b6147ab",
+      "location": {
+        "start": 828,
+        "end": 828
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "贝莎高迪负责排版和装订，与字体设计师共同完成印刷所工作，署名不只归于高迪个人。"
+    },
+    {
+      "evidence_id": "ev-20261125-052",
+      "old_evidence_id": "ev-26d2c0aa9c5c86f4",
+      "location": {
+        "start": 855,
+        "end": 855
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "包装商品把外包装变成广告空间，名称、书写标志与产品识别形成关联。"
+    }
+  ]
+}

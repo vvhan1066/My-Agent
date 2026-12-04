@@ -19,10 +19,11 @@ desktop.ini
 ~$*
 
 # 说明：06-runtime/state/ 是带时间戳的历史快照，值钱，**不忽略**。
-# 说明：02-sources/ 只追加、不改写，全部纳入版本控制。
+# 说明：02-sources/ 只追加、不改写，第三方原件按下方规则保留在本地。
 
 # 第三方版权材料：仅本地留存，不进版本控制（原因与后果见 docs/EXCLUDED-THIRD-PARTY.md）
-/02-sources/design-history-lec01/original.pdf
+/02-sources/**/original*.pdf
+/02-sources/**/original*.md
 /docs/references/知识元分析/
 
 # 客户端适配层：本机目录链接，唯一事实源是 .agents/skills/

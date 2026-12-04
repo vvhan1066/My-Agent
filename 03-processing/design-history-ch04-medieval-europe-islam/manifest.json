@@ -1,0 +1,80 @@
+{
+  "doc_id": "design-history-ch04-medieval-europe-islam",
+  "source": {
+    "path": "02-sources/design-history-ch04-medieval-europe-islam/full.md",
+    "sha256": "dedc4e1ae3021c9b889defef29663faf480d7cbfb55123fe4fe91056b7b736bb",
+    "line_count": 247
+  },
+  "scope": {
+    "blocks_total": 15,
+    "blocks_read": 15,
+    "read_status": "full_text",
+    "images_archived": 9,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 247,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 15,
+    "mentions": 3,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 6,
+    "evidence_applied": 6
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "eae0eb9acdcac84b05ba12467782e0e07d72229342402df103c21732b5b2d7e8"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "1f76a588edcaa8faef24a5e3207836954c5ee4fa7e8f037ac28de7196ebf7142"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "65b1b5076d0c4c5ca13fc8c9802e2ec9511b6f389ddda71e532e762a8121a5b2"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "11332dbdca6ad8b816fdd58e72067b2696d61751c6c8e4c964f3284bff75b4c1"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "b9e900a4e876a048035bd37f8eaddb36dcce4433f631738998efde81d24392fe"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "5b86107925c9d550e14c47bae2d2ffb909141809e94bfac3349ac3f1e72acaeb"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "3ccd159f747b51042cdd533f3edb75780a163426e22cf85dd9c7acc51f29f1d3"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "c6ae3d6a09fa8939998221ea47821bec11877fafe2474b557c4e0cf1e90e0e57"
+    },
+    {
+      "file": "review-20261125.json",
+      "sha256": "a0377cbee27b576fa741d16298d38b776fbc71ff3e31e474b4b652f459e513c0"
+    }
+  ],
+  "review": {
+    "file": "review-20261125.json",
+    "result": "reviewed_at_source_level",
+    "reviewer": "agent",
+    "verification_status": "source_backed_only",
+    "external_pending": true,
+    "human_review_pending": true
+  },
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "remaining_review_counts": {
+    "deferred": 2
+  }
+}

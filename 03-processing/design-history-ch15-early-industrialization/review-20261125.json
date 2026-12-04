@@ -1,0 +1,140 @@
+{
+  "review_id": "rev-20261125-design-history-ch15-early-industrialization",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-065",
+      "old_evidence_id": "ev-e5e7d55704cb1c2f",
+      "location": {
+        "start": 40,
+        "end": 40
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "甘布里多的书页将字体、首字母、装饰和留白相结合，控制边框使用以组织页面。"
+    },
+    {
+      "evidence_id": "ev-20261125-066",
+      "old_evidence_id": "ev-91f5b890055d9a2f",
+      "location": {
+        "start": 260,
+        "end": 260
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "古巴雪茄包装以木盒配合多色石印标签，每种颜色需要独立印版。"
+    },
+    {
+      "evidence_id": "ev-20261125-067",
+      "old_evidence_id": "ev-5c9776986cad9798",
+      "location": {
+        "start": 262,
+        "end": 262
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "雪茄环衍生自盒上商标，作为附加包装元素标识品牌。"
+    },
+    {
+      "evidence_id": "ev-20261125-068",
+      "old_evidence_id": "ev-12505dc51c4701da",
+      "location": {
+        "start": 294,
+        "end": 294
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "纳富介次郎的技术学校结合绘画、艺术工艺与普通工艺，教育不局限于纯艺术。"
+    },
+    {
+      "evidence_id": "ev-20261125-069",
+      "old_evidence_id": "ev-d1a66c4a4fd5094c",
+      "location": {
+        "start": 304,
+        "end": 304
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "浮世绘由艺术家设计、雕版者和印刷者分工完成，不能只归给画面署名者。"
+    },
+    {
+      "evidence_id": "ev-20261125-070",
+      "old_evidence_id": "ev-3701ed4bb9bacf50",
+      "location": {
+        "start": 330,
+        "end": 330
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "引札可使用预印模板留出店铺信息位置，并与日历和商业公告结合，支持本地化传播。"
+    },
+    {
+      "evidence_id": "ev-20261125-071",
+      "old_evidence_id": "ev-676c002f866152a3",
+      "location": {
+        "start": 360,
+        "end": 360
+      },
+      "decision": "accepted_with_narrowing",
+      "reason": "引文明确翻译编纂，不足以单独支持人员培养制度。",
+      "point": "本章把江南制造局的制造活动与面向学子的西方科技及工程文本翻译、编纂并列叙述。"
+    },
+    {
+      "evidence_id": "ev-20261125-072",
+      "old_evidence_id": "ev-b649ae30fa8dcbd7",
+      "location": {
+        "start": 393,
+        "end": 393
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "在中国市场经营的外国商家采用本地艺术家创作图像，体现面向目标市场的视觉调整。"
+    },
+    {
+      "evidence_id": "ev-20261125-073",
+      "old_evidence_id": "ev-019ebba5a9dc27f6",
+      "location": {
+        "start": 397,
+        "end": 397
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "商业月份牌借用了传统灶君年画形式，并被报刊及企业用作赠送读者和客户的媒介。"
+    },
+    {
+      "evidence_id": "ev-20261125-074",
+      "old_evidence_id": "ev-2307e1935fc870b4",
+      "location": {
+        "start": 436,
+        "end": 436
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "地毯生产把纺纱、染色和整理集中处理，再将编织分包给女性劳动者；劳动关系不能被工艺风格标签遮蔽。"
+    },
+    {
+      "evidence_id": "ev-20261125-075",
+      "old_evidence_id": "ev-d1dd69a077fc225c",
+      "location": {
+        "start": 489,
+        "end": 489
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "女性杂志通过不同书法和图像设计承载本地产品及服务广告。"
+    }
+  ]
+}

@@ -83,7 +83,7 @@
 | 8 | `scripts/validate_processing.py` | compact-v4 指纹、scope、行跨度并集校验（孤儿行/重叠行） | 下一次摄入前 |
 | 9 | `scripts/skill_registry.py` | 从 18 个 `SKILL.md` frontmatter 派生注册表快照 | 需要机器可读 Skill 清单时 |
 | 10 | `scripts/build_runtime_index.py` | 生成 `06-runtime/automation/` 批次索引 | 第二批 work package 出现时 |
-| 11 | `scripts/build_knowledge_graph_data.py` | 照抄 `relations.yml` 生成图谱数据 | 展示层需要时 |
+| 11 | `scripts/build_knowledge_graph_data.py` | 照抄 `relations.yml` 生成图谱数据 | **已建**（2026-11-20，触发＝展示层需要；同时产出只读页面 `05-outputs/graph/graph.html`） |
 | 12 | `scripts/evidence_batch_runner.py` | 批次机械编排（collect → dry-run → apply） | 单批 evidence 超 20 条时 |
 | 13 | `scripts/run_sync_closure.py` | 生成投影 closure / `--check-generated` | 发布投影前 |
 
@@ -237,7 +237,7 @@ Step 4 全部里程碑（M1 → M2 → 检查点 → M3 → M4 → 收尾）已�
 
 真正剩余的（均为按需 / 挂账，各有触发条件，不是当前待办）：
 
-- 按需脚本 7 个：`agent_guard.py`（含客户端 Hook，触发＝接客户端）、`validate_processing.py`、`skill_registry.py`、`build_runtime_index.py`、`build_knowledge_graph_data.py`、`evidence_batch_runner.py`、`run_sync_closure.py`。
+- 按需脚本 6 个：`agent_guard.py`（含客户端 Hook，触发＝接客户端）、`validate_processing.py`、`skill_registry.py`、`build_runtime_index.py`、`evidence_batch_runner.py`、`run_sync_closure.py`。（`build_knowledge_graph_data.py` 已于 2026-11-20 落地，见 §3.2 第 11 项）
 - 挂账：`no_delta` 机器验证、mention 池聚合脚本与复核触发线定稿、`associated_with` 的 `predicate_note` 门禁、语义判读三件套、外部核验自动检查、deferred 概念簇裁决。
 - 待授权：pytest（当前 54 个用例全用 `unittest`，不需要它也能跑）。
 

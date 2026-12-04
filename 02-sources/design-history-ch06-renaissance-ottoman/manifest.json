@@ -1,0 +1,275 @@
+{
+  "doc_id": "design-history-ch06-renaissance-ottoman",
+  "title": "第6章 欧洲文艺复兴与奥斯曼帝国",
+  "source_file": "E:\\设计史论\\md 设计史1\\第6章 欧洲文艺复兴与奥斯曼帝国.md",
+  "original_file": "original.md",
+  "original_sha256": "02351bddf0b647a57a642c96581c27f0b9b0b763b20cd39e88ad687a550f485d",
+  "line_count": 723,
+  "assets": [
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/ab836204eb89684a59f2044a04ad4648eb66ce5ed989947d2208321211e9adc7.jpg",
+      "bytes": 48495,
+      "sha256": "e91609d894e3dcb8e621374750506fbd57748937aa67c30215e6eff428a49e46",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/66e21d5c27b325ba7b5f9861f6dcfc43a136c3585cb7f3a75402b2c82207b9b5.jpg",
+      "bytes": 28020,
+      "sha256": "669ce635f931ddd0891683d1496c014c93d3e6f28c6b5d4aeaaea66780e28423",
+      "source_line": 60,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/87ba7c41cab1175030abbaa0da660d505dea693c47b0b18141d2c758fe5ce27c.jpg",
+      "bytes": 523245,
+      "sha256": "518ba38da89d0ab553271f1d333e532d34504b56f66210d47099107509412696",
+      "source_line": 84,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/fbb4ce77e090fb3ab462f15221faa5529358eeac7a69bc29bc7467238109e4cb.jpg",
+      "bytes": 125915,
+      "sha256": "4ce3485cd50ca19099856462f5519648fe3127b80e56bc480430746c8d910607",
+      "source_line": 104,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/13d69f1c4b96827f5a7b66e95b68592871748bece53b46595cf771bd339cf815.jpg",
+      "bytes": 152836,
+      "sha256": "268eb02bba24f83cb91348cdb04605b64cd42996386b55e4907ef890b2891b1e",
+      "source_line": 132,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/5233663c7a4f9b9116f86b3b81b80ec05d59c32bf2ac58d06c7948298d319e20.jpg",
+      "bytes": 19674,
+      "sha256": "e471b921afbf473bbf7a216375962b953f582e92e7a5c730aaaf4ac6ef63a22d",
+      "source_line": 214,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/665310809d5221b60cf49a575dd235e9bcfac76f4850acbb7fb8c3392c0791a8.jpg",
+      "bytes": 10756,
+      "sha256": "7ef8b37d6282b1db09e1ee754bada79c6f0d4e7572a78238a88ec4a1759c2976",
+      "source_line": 232,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/aedbe13cf16bdd9895efca4b17a77e4c79686b65d5c7ca40cd40dee2f515c1fc.jpg",
+      "bytes": 11890,
+      "sha256": "d5fddc28a1b7a4e728ec43bfe3f35a986cf72fab1a627742359c597a2834180f",
+      "source_line": 246,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/e7354d2cfff3d026d58a7faecc2326aa1c2e497c9b6a94f5281c7b4fd4d62845.jpg",
+      "bytes": 9772,
+      "sha256": "2b2f8dfe4461dd2060f95ecc483cd0e0a80da55d477eecbfc6d8cbc414e5b855",
+      "source_line": 248,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/b7e6105a86bb887977eaa94e0bc45198500c530e0412e553bc3378efe5ed1769.jpg",
+      "bytes": 11777,
+      "sha256": "ee99a1ef63cf24e1a7b14e483002bf337fdf4de6c110a126c61f09a2bf8f2cf5",
+      "source_line": 258,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/3193ccb88b0a4fdf53b08b5d02c3b17a89bca46269b8c2f992449af071bb35f5.jpg",
+      "bytes": 13029,
+      "sha256": "7f4ae74863f57564ca4d1b39c3b2af69ad9ca45c8cfdae147a737f1dc9451c32",
+      "source_line": 262,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/f9f7c27d657ade76aad2e35f7079f67b25e41b6d60a3dfacf40b8010d31a64e0.jpg",
+      "bytes": 11607,
+      "sha256": "1888eed9baaa5232e6b2b8eccdc611cd6aa8e1a40df4f5aa1538e4163693c129",
+      "source_line": 269,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/e90d244744397d58e167eccbf2124c370debb1c742f3a387bbc3bd784afaf678.jpg",
+      "bytes": 11939,
+      "sha256": "117d2687d0dec694ab1f812bd6e7143415849776ef2c731f6edc895fe18f659c",
+      "source_line": 271,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/79e715ec9243d1b360c4c42f42e84ae62f09a1c51907a92f8029f5ec6065a5d3.jpg",
+      "bytes": 12246,
+      "sha256": "8180162769561296dac09dc0ee8f1a454690e4484db5fd03ad23beec399e160c",
+      "source_line": 275,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/88294fb26bfef19f5abfab8547691a71c0dfc60849d40cba6230763856088f2c.jpg",
+      "bytes": 11007,
+      "sha256": "c6f7bcff24b1126d983d3fae3b9af56bb7cdd32f649b909586c22acc4ecca5d5",
+      "source_line": 277,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/4d27174afb089503218c5b51e5b997ee21d4406ae886e635c5b5d857c42e5ca6.jpg",
+      "bytes": 12270,
+      "sha256": "428c74b270a6895523ec9dfc6e54000fcd9f4ee9f8b7d523a8b8e5a566655381",
+      "source_line": 289,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/975491eeda8e21332a4e50668b9ff526bb91d823a4846f0bbde3d89d7f7dac25.jpg",
+      "bytes": 10955,
+      "sha256": "7645107817d47794dec6f1494487a14f6547379d0751d077af6d3cdb90b1024a",
+      "source_line": 291,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/2c227e5a3553a7b862ca7f5aabf426827c63a7e790a87f15bee86c089e4172d0.jpg",
+      "bytes": 12617,
+      "sha256": "97ca6e4dd4e71455dbeb5b2593aba263375591b26f53819c48a3aa931d230189",
+      "source_line": 293,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/95f6b45737e7741eb14c55b2a2bda1193f2451e1868df8f154d8c85f96f52a9f.jpg",
+      "bytes": 216546,
+      "sha256": "b16eb86ad27882bc756eccfbfde0ab331abfbbd6bb438778a6434e7d9de2a27c",
+      "source_line": 303,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/eeaa6b7b49be9d72651ac38205e1a19d2fce33135cb9ce2dbe8c12d00298946c.jpg",
+      "bytes": 187417,
+      "sha256": "4b64fa5ebe59c992a6fe8b441c6e64e5e58752cbc43ed685f5e0c61894f3c45c",
+      "source_line": 392,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/8ca867963804529a889f367f7687817037b9b85b1ff1a87b40234546b716710a.jpg",
+      "bytes": 44747,
+      "sha256": "8e8d359099f5b4b6c0f2c1c4a301b5705f841a3ded4a8e0c87a34fd01a52fdfd",
+      "source_line": 396,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/7508b56c6cec55b39ea0d13b59ee8b1ed317aea2f5b4d52a4a91871e2dc011a6.jpg",
+      "bytes": 44109,
+      "sha256": "35589166c30a8034391ed8928fb1890f97cbf1d57c580fd330787ae08020c482",
+      "source_line": 398,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/c79ddb0e1469f95020d0734109b2273b053537f7bdd7e0e7088b0155a0d27c3f.jpg",
+      "bytes": 25312,
+      "sha256": "94b75a4d0d04f86c2885f7fb682b1d7e7c05c9ff1b15240256a0758ea2c1d0e0",
+      "source_line": 400,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/6772a7ee09e9fc84db3e2512d36fd5618d0dc9b0279e2358508dd59f60fd5f28.jpg",
+      "bytes": 79282,
+      "sha256": "b5988ad79f02ac740d6b42b47550bcd5bd3394c51e51fab28dab17a7bc711dd0",
+      "source_line": 412,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/c5a284460e3b8fc85432cc04326f6e849ce4990fbfcdb9880a23c0f89a1b9968.jpg",
+      "bytes": 21045,
+      "sha256": "dbeedd1e75eeaa566d002c175221ca590614b7cd7087454538525254b7d61844",
+      "source_line": 428,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/be9aef7e970ec19f77dd356ac016c2394a7dc0cc55311232bab3122b6f2d6024.jpg",
+      "bytes": 12639,
+      "sha256": "3c61efd67b80154be8a820bdd8915f6aa434df27ea1f9d77d388ecb48b025910",
+      "source_line": 432,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/3e1b223e3cbb9f2ed468d47ac84ec675e3cd5937460e48f275406af1a25f28a9.jpg",
+      "bytes": 10828,
+      "sha256": "f8d18251d276e64ffce69d2755e52cf797063d7398090a6a7393852a2d0b0ecb",
+      "source_line": 448,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/5a41b4ddb926b9d53a05f186f4d984fb73169b44fedca54a6949ce47040b046f.jpg",
+      "bytes": 7886,
+      "sha256": "b6556c8187061b5f82443ca138667e6a5d11208b38d241a18c1dbd70f3653a42",
+      "source_line": 460,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/18edb732934b9ac6e86e0b76a3a9315d0a7fd44aac61342087e08c9d72b47f78.jpg",
+      "bytes": 7521,
+      "sha256": "36844d37803145ecc4bdaf5af64d19a96c42da91ae12dc7d3ac397b1ec347e85",
+      "source_line": 486,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/beb825358865e52559350ea35b8f08b38854f65c6c9648773233de10224a5097.jpg",
+      "bytes": 153966,
+      "sha256": "6b0b1d96115981cf4ab9f27358c52f5c2c98f2d1498e8faa97d4c58add755ccc",
+      "source_line": 523,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/4c65fb77f447475b5e9bc628ce01f2dce5f10cc33a0b63db9808a87ed4ece3af.jpg",
+      "bytes": 10112,
+      "sha256": "6590cdcd45eb3f7d9bbed9a488e041ed522a73b5ac0d6b22396c4ed3b465c58d",
+      "source_line": 532,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/4a351d72eeb84f3e29fb19986d19bef16789dab27974f8c79b74ddba5dd29454.jpg",
+      "bytes": 72645,
+      "sha256": "2a557b79805a42a3d6b9163add3377dfaa18c191422f542779cb3155fa0f5438",
+      "source_line": 594,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/e132cb62a64b05ce43a701ba33c403f4926c55e65d0aab2664468f43f2807cc7.jpg",
+      "bytes": 11435,
+      "sha256": "a36c1325456c950aee420b92765a10de77c33c66b2bd32ccf8fbbf18b069dd30",
+      "source_line": 610,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/0c3c091800d563b52f49de302dc05b97fe7206e65edbda1b3bc00de2979fc50d.jpg",
+      "bytes": 246255,
+      "sha256": "cc763a924c9bb5723e1a380ae92a79f34382cb42100ae0ffe8838846662584c5",
+      "source_line": 620,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/f5170b3eadcfa414dde464a38bea5817808ae5950d4d13e4009198e2ea15495a.jpg",
+      "bytes": 86640,
+      "sha256": "a9ba6f5d5c441327711f49a8460c0c3239b631da1115cc5042571cf3ca080a98",
+      "source_line": 634,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/d651850197358c1a64d752aec79b652f59e0c24a909b1188a016c7c88f5ab1b6.jpg",
+      "bytes": 206897,
+      "sha256": "6231796c3c1ee2ebd7bb6918e55da44482cd2eea1322b1f92da91aedd095311c",
+      "source_line": 658,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第6章 欧洲文艺复兴与奥斯曼帝国/be17fe030f92c4106e2018f97dd3c4ae2e0e8eed4ec5de844f046bd92583c3f4.jpg",
+      "bytes": 273773,
+      "sha256": "d0f060a22b1241a1ef483bb79dacb39199ef1d183a77ea1bb1cd792313befa95",
+      "source_line": 663,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "02351bddf0b647a57a642c96581c27f0b9b0b763b20cd39e88ad687a550f485d"
+}

@@ -1,0 +1,151 @@
+{
+  "review_id": "rev-20261125-design-history-ch06-renaissance-ottoman",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-155",
+      "old_evidence_id": "ev-be86739f3ba68d93",
+      "location": {
+        "start": 29,
+        "end": 29
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "本章借伽利略的木梁尺度分析说明模型放大后的承重问题，强调设计可行性需要理论评估；不扩展为任意尺寸机械均可直接换算。"
+    },
+    {
+      "evidence_id": "ev-20261125-156",
+      "old_evidence_id": "ev-61e4e10250019c01",
+      "location": {
+        "start": 49,
+        "end": 49
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "设计图被描述为制作前的预想和与赞助人讨论修改的工具，部分预想受当时技术能力限制。"
+    },
+    {
+      "evidence_id": "ev-20261125-157",
+      "old_evidence_id": "ev-8deec40e4c1a4344",
+      "location": {
+        "start": 80,
+        "end": 80
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "威尼斯军械厂叙述突出标准件、劳动分配及船体顺水道移动完成建造工序。"
+    },
+    {
+      "evidence_id": "ev-20261125-158",
+      "old_evidence_id": "ev-afaea0f642974e8e",
+      "location": {
+        "start": 156,
+        "end": 156
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "英国家具实例以适应衣着的座椅、软垫和可拉出的桌板说明舒适与使用需求差异。"
+    },
+    {
+      "evidence_id": "ev-20261125-159",
+      "old_evidence_id": "ev-964354724f907f8a",
+      "location": {
+        "start": 176,
+        "end": 176
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "古腾堡的印刷问题被拆为耐用可批量制作的活字、均匀施压的机械和稳定稠厚油墨三项。"
+    },
+    {
+      "evidence_id": "ev-20261125-160",
+      "old_evidence_id": "ev-dc053e58ccb4bc50",
+      "location": {
+        "start": 204,
+        "end": 204
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "纽伦堡纪事制作样本以手绘文字和图像模拟印刷页面，用于安排最终版式和指导制作。"
+    },
+    {
+      "evidence_id": "ev-20261125-161",
+      "old_evidence_id": "ev-40ea0d466c7c386c",
+      "location": {
+        "start": 517,
+        "end": 517
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "皇家罗马字体采用网格规定字形，而字模师的工艺经验用于克服原始图纸的生硬。"
+    },
+    {
+      "evidence_id": "ev-20261125-162",
+      "old_evidence_id": "ev-6ad2d74304a9a85f",
+      "location": {
+        "start": 550,
+        "end": 550
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "希伯来文排印示例通过方形字体与行书字体区分经文与评论两类文本。"
+    },
+    {
+      "evidence_id": "ev-20261125-163",
+      "old_evidence_id": "ev-f370b3ecf6b31b02",
+      "location": {
+        "start": 560,
+        "end": 560
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者将印刷工厂的劳动分工与图书市场中的会计、分销、零售和存货管理相联系。"
+    },
+    {
+      "evidence_id": "ev-20261125-164",
+      "old_evidence_id": "ev-a7a45ef5d073785f",
+      "location": {
+        "start": 584,
+        "end": 584
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "奥斯曼宫廷才艺人协会被描述为与行会相互独立的皇家工匠团体，并有学徒到大师的进阶与薪酬。"
+    },
+    {
+      "evidence_id": "ev-20261125-165",
+      "old_evidence_id": "ev-b6ff07e814fc5030",
+      "location": {
+        "start": 588,
+        "end": 588
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "本章描述皇家画室的手稿装饰主题向陶瓷、挂毯和纺织品等媒介转移。"
+    },
+    {
+      "evidence_id": "ev-20261125-166",
+      "old_evidence_id": "ev-db8811146a3b47bd",
+      "location": {
+        "start": 648,
+        "end": 648
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "穆特菲卡请愿书被转述为强调印刷对政府文档保存、知识传递和语言学习的用途。"
+    }
+  ]
+}

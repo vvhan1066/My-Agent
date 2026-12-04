@@ -1,0 +1,74 @@
+{
+  "doc_id": "undated-liu-context-aware-vui-design",
+  "source": {
+    "path": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "sha256": "f0b1ce68ca356a6c5981489595553b50b3e480aa4b33743675cda04b7aefc81d",
+    "line_count": 118
+  },
+  "mapping_granularity": "line-block",
+  "scope": {
+    "blocks_total": 11,
+    "blocks_read": 11,
+    "read_status": "full_text",
+    "images_archived": 1,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 118,
+    "content_lines": 118,
+    "noise_lines": 0,
+    "noise_line_numbers": [],
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 11,
+    "candidates": 4,
+    "ku_applied": 3,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "evidence_collected": 14,
+    "evidence_applied": 0,
+    "deferred": 1,
+    "mentions": 3,
+    "structure_nodes_created": 0
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "99a8e7bdae63e5898de647f7abfb71b3ddfce3c1673301b61c7ed10bcf4dc92d"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "78f5a1d5dd6ac1a139f596aa497301078d75a018085ea744b9ff3a7d9d65204a"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "c7b3792d3fbde788e7ee0a0085b1e005bdca62b530c1716ab333d83bf8cf75d3"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "fbab30bee52c7a44ad2cb571c19222a6b8a5e5aa7eb29e453737cbf2b8dc7841"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "06ded94f6a2126d06a367cb95160a7e3f334d2e97580f88513abad03384bac14"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "42116123b367e36b52863627ffb7e8749650088488b7ee4bfb6f3a16cb142888"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "03eb8d26095bc3a8032a19fc6e92884ddc6a0e30a59b75412a9306106271787c"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-11-21",
+  "not_claimed": [
+    "外部交叉验证",
+    "图像语义阅读",
+    "目标用户效果验证",
+    "所有概念穷尽抽取"
+  ]
+}

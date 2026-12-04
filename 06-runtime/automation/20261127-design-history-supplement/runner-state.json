@@ -1,0 +1,17 @@
+{
+  "status": "processed_pending_user_review",
+  "phase": "evidence_visual_topics_reviewed",
+  "documents": 4,
+  "lines": 271,
+  "new_cards": 3,
+  "semantic_units": 18,
+  "evidence_collected": 0,
+  "images_archived": 20,
+  "images_visually_reviewed": 20,
+  "remaining": [
+    "版权页及版本出版日期ISBN仍未知",
+    "历史年代、人名译法与优先权未独立外核；目录部分章号和页码缺失"
+  ],
+  "latest_review_ref": "06-runtime/automation/20261127-design-history-supplement/review-20261127/report.md",
+  "evidence_applied": 29
+}

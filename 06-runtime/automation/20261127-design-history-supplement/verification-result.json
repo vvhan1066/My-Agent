@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "documents": 4,
+  "full_read_lines": 271,
+  "semantic_units": 18,
+  "orphan_lines": 0,
+  "overlap_lines": 0,
+  "new_cards_validated": 3,
+  "new_evidence_collected": 29,
+  "new_evidence_applied": 0,
+  "images_archived_hash_checked": 20,
+  "images_visually_reviewed": 0,
+  "immutable_files_hash_checked": 2031,
+  "global_unique_evidence_ids": 1311,
+  "sources_original_bytes_preserved": true,
+  "scope": "摄入完整性与机械一致性；非独立史实核验"
+}

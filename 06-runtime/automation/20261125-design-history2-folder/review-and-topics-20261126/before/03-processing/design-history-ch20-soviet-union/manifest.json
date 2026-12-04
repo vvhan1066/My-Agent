@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch20-soviet-union",
+  "source": {
+    "path": "02-sources/design-history-ch20-soviet-union/full.md",
+    "sha256": "39d842b7479f1248c002372b6d28be6ad8ddcadefed52055e04f0b59da724e89",
+    "line_count": 429
+  },
+  "scope": {
+    "blocks_total": 27,
+    "blocks_read": 27,
+    "read_status": "full_text",
+    "images_archived": 19,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 429,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 27,
+    "mentions": 3,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 19
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "43ed1f09e15262c63e6355d7ad904acb5002da5a3538c7193c9706dc8b071218"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "a2c05d6956f14b6a5d0487150e145556afd821d35bb5fa6de169403e218c48bb"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "5058d23aee085120d016492d19458bf6001099958e701a7d76fb395fab96d3c0"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "03f1f7e599dca98ea8d04999ca2644472a9ef4c1df14fa890b22ad97500c51dc"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "9cda58e75aea77493649ea2043c3965babca6c7c9125cddf798d9d479b0996df"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "12b79b0959b48bd5aca538b2dcf9b23387705f7fe2886a8d3f843be74181c569"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "7be74e383933d82decde9b638ed6cb3cb385926b3a92c7432129f2a779678874"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "e5b7e12c0f1f01a9a4303af54219edb471dcfd790ee1d97fb051d39e4155d654"
+    }
+  ]
+}

@@ -1,0 +1,1402 @@
+[
+  {
+    "old_id": "ev-0b549385d9eead09",
+    "new_id": "ev-20261125-001",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 33,
+      "end": 33
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-3e50752b83f6fbc7",
+    "new_id": "ev-20261125-002",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 53,
+      "end": 53
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-6c492551ed5b3eb4",
+    "new_id": "ev-20261125-003",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 92,
+      "end": 92
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-aea39aa7cb0df500",
+    "new_id": "ev-20261125-004",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 94,
+      "end": 94
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-94d4bb8085bc33b7",
+    "new_id": "ev-20261125-005",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 104,
+      "end": 104
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-6caff3b85343190e",
+    "new_id": "ev-20261125-006",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 120,
+      "end": 120
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-171fd134423881e9",
+    "new_id": "ev-20261125-007",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 193,
+      "end": 193
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-b0f779a41e502953",
+    "new_id": "ev-20261125-008",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 218,
+      "end": 218
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-2bfe6fd8a95e037a",
+    "new_id": "ev-20261125-009",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 234,
+      "end": 234
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-e37dc15fc109c89f",
+    "new_id": "ev-20261125-010",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 272,
+      "end": 272
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-8b34df0926cc1d1a",
+    "new_id": "ev-20261125-011",
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "location": {
+      "start": 317,
+      "end": 317
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-19f681a6fc174cb6",
+    "new_id": "ev-20261125-012",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 26,
+      "end": 26
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-6c019f2aba3cb01c",
+    "new_id": "ev-20261125-013",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 28,
+      "end": 28
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-08aaff5d2b63f1e0",
+    "new_id": "ev-20261125-014",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 46,
+      "end": 46
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ed0fdebbaf9575b6",
+    "new_id": "ev-20261125-015",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 74,
+      "end": 74
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-e156b0e09f953408",
+    "new_id": "ev-20261125-016",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 107,
+      "end": 107
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-3c17204f50d15d33",
+    "new_id": "ev-20261125-017",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 147,
+      "end": 147
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-704695b18e1eb3e6",
+    "new_id": "ev-20261125-018",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 160,
+      "end": 160
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-6b7192ae52204004",
+    "new_id": "ev-20261125-019",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 189,
+      "end": 189
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ca8b38df942830e6",
+    "new_id": "ev-20261125-020",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 225,
+      "end": 225
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-6fb51e702f5deccb",
+    "new_id": "ev-20261125-021",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 257,
+      "end": 257
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d0ac62210bba001d",
+    "new_id": "ev-20261125-022",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 281,
+      "end": 281
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a57cb0910c3138d6",
+    "new_id": "ev-20261125-023",
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "location": {
+      "start": 330,
+      "end": 330
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-8e1581e6590f880a",
+    "new_id": "ev-20261125-024",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 9,
+      "end": 9
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9842a5d85f2f67ee",
+    "new_id": "ev-20261125-025",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 53,
+      "end": 53
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-4868c3870c10566c",
+    "new_id": "ev-20261125-026",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 92,
+      "end": 92
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-7acec81da3fe6b22",
+    "new_id": "ev-20261125-027",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 143,
+      "end": 143
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9b2ff802fbce1a9c",
+    "new_id": "ev-20261125-028",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 186,
+      "end": 186
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9af390a9bbaef422",
+    "new_id": "ev-20261125-029",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 200,
+      "end": 200
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-5f9758365cc3f3ce",
+    "new_id": "ev-20261125-030",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 217,
+      "end": 217
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-8c1cf48d9088b442",
+    "new_id": "ev-20261125-031",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 252,
+      "end": 252
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-335b026f364a2cdd",
+    "new_id": "ev-20261125-032",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 365,
+      "end": 365
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a21710d3de9271da",
+    "new_id": "ev-20261125-033",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 371,
+      "end": 371
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ec8d59a285be92ee",
+    "new_id": "ev-20261125-034",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 433,
+      "end": 433
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ec3b21117d0c1929",
+    "new_id": "ev-20261125-035",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 457,
+      "end": 459
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-686404cebdd35c86",
+    "new_id": "ev-20261125-036",
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "location": {
+      "start": 554,
+      "end": 554
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-4770e1baced63212",
+    "new_id": "ev-20261125-037",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 58,
+      "end": 58
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-eb035395c76fbed2",
+    "new_id": "ev-20261125-038",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 90,
+      "end": 90
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-54861343b863d1d7",
+    "new_id": "ev-20261125-039",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 113,
+      "end": 113
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-f585a239ad0bc321",
+    "new_id": "ev-20261125-040",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 125,
+      "end": 125
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-39e4e18bcc663d76",
+    "new_id": "ev-20261125-041",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 187,
+      "end": 187
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-99429778ba7b0d19",
+    "new_id": "ev-20261125-042",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 213,
+      "end": 213
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-c5815493997803f1",
+    "new_id": "ev-20261125-043",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 233,
+      "end": 233
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-74631a4f43ededbd",
+    "new_id": "ev-20261125-044",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 348,
+      "end": 348
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-e5a1c552fe762ec8",
+    "new_id": "ev-20261125-045",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 352,
+      "end": 352
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d4775e7e93fdb089",
+    "new_id": "ev-20261125-046",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 368,
+      "end": 368
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a5d2ceda3b5ac8bf",
+    "new_id": "ev-20261125-047",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 370,
+      "end": 370
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-344a8982846a00c0",
+    "new_id": "ev-20261125-048",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 401,
+      "end": 401
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-3b55242dfedb475c",
+    "new_id": "ev-20261125-049",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 411,
+      "end": 411
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-0d53faef7620741b",
+    "new_id": "ev-20261125-050",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 546,
+      "end": 546
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-558e557e9b6147ab",
+    "new_id": "ev-20261125-051",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 828,
+      "end": 828
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-26d2c0aa9c5c86f4",
+    "new_id": "ev-20261125-052",
+    "doc_id": "design-history-ch13-united-states",
+    "location": {
+      "start": 855,
+      "end": 855
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-66f53be7c735b1e3",
+    "new_id": "ev-20261125-053",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 11,
+      "end": 11
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-54471f9e6bd4daea",
+    "new_id": "ev-20261125-054",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 33,
+      "end": 33
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ade73116e5c191e5",
+    "new_id": "ev-20261125-055",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 45,
+      "end": 45
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-78d1a79cdf6e6a5d",
+    "new_id": "ev-20261125-056",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 102,
+      "end": 102
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-49e47505afde9331",
+    "new_id": "ev-20261125-057",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 112,
+      "end": 112
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ba3d82767234cd12",
+    "new_id": "ev-20261125-058",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 143,
+      "end": 143
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-fffe708c46330595",
+    "new_id": "ev-20261125-059",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 161,
+      "end": 161
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-bf91857981ea6a25",
+    "new_id": "ev-20261125-060",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 189,
+      "end": 189
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a70a91ed3c9fa59f",
+    "new_id": "ev-20261125-061",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 191,
+      "end": 191
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-3af1f66223e3a174",
+    "new_id": "ev-20261125-062",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 207,
+      "end": 207
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ba7e8ab22ce0bc80",
+    "new_id": "ev-20261125-063",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 281,
+      "end": 281
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d3136aaa4d3ce94d",
+    "new_id": "ev-20261125-064",
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "location": {
+      "start": 308,
+      "end": 308
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-e5e7d55704cb1c2f",
+    "new_id": "ev-20261125-065",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 40,
+      "end": 40
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-91f5b890055d9a2f",
+    "new_id": "ev-20261125-066",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 260,
+      "end": 260
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-5c9776986cad9798",
+    "new_id": "ev-20261125-067",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 262,
+      "end": 262
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-12505dc51c4701da",
+    "new_id": "ev-20261125-068",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 294,
+      "end": 294
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d1a66c4a4fd5094c",
+    "new_id": "ev-20261125-069",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 304,
+      "end": 304
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-3701ed4bb9bacf50",
+    "new_id": "ev-20261125-070",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 330,
+      "end": 330
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-676c002f866152a3",
+    "new_id": "ev-20261125-071",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 360,
+      "end": 360
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-b649ae30fa8dcbd7",
+    "new_id": "ev-20261125-072",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 393,
+      "end": 393
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-019ebba5a9dc27f6",
+    "new_id": "ev-20261125-073",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 397,
+      "end": 397
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-2307e1935fc870b4",
+    "new_id": "ev-20261125-074",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 436,
+      "end": 436
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d1dd69a077fc225c",
+    "new_id": "ev-20261125-075",
+    "doc_id": "design-history-ch15-early-industrialization",
+    "location": {
+      "start": 489,
+      "end": 489
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a327cfddf89f7884",
+    "new_id": "ev-20261125-076",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 15,
+      "end": 15
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-17207fb403c476f7",
+    "new_id": "ev-20261125-077",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 37,
+      "end": 37
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-c83abe9604e41a89",
+    "new_id": "ev-20261125-078",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 39,
+      "end": 39
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-b45adac1cf9e483b",
+    "new_id": "ev-20261125-079",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 61,
+      "end": 61
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9292db39af41f966",
+    "new_id": "ev-20261125-080",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 65,
+      "end": 65
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-07f4dfc2999da27a",
+    "new_id": "ev-20261125-081",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 67,
+      "end": 67
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-6cd903d101992eb7",
+    "new_id": "ev-20261125-082",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 84,
+      "end": 84
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-1238cf4f4d199c85",
+    "new_id": "ev-20261125-083",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 101,
+      "end": 101
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ac3fe0f9ac794956",
+    "new_id": "ev-20261125-084",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 113,
+      "end": 113
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-f3032f45f343e79e",
+    "new_id": "ev-20261125-085",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 117,
+      "end": 117
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-92461780150fd0af",
+    "new_id": "ev-20261125-086",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 125,
+      "end": 125
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-b8e579ab55bd9ef2",
+    "new_id": "ev-20261125-087",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 171,
+      "end": 171
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a8e9cb51762f6b14",
+    "new_id": "ev-20261125-088",
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "location": {
+      "start": 232,
+      "end": 232
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d225d9e71c996b93",
+    "new_id": "ev-20261125-089",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 49,
+      "end": 49
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-e60a7c3a09d06ace",
+    "new_id": "ev-20261125-090",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 79,
+      "end": 79
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a0daeefa6a723bc1",
+    "new_id": "ev-20261125-091",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 91,
+      "end": 91
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9d58afbe46828570",
+    "new_id": "ev-20261125-092",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 132,
+      "end": 132
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-6c861244021b9e4d",
+    "new_id": "ev-20261125-093",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 134,
+      "end": 134
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-1714a74f31838e06",
+    "new_id": "ev-20261125-094",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 154,
+      "end": 154
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-538d1070192c3d6f",
+    "new_id": "ev-20261125-095",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 164,
+      "end": 164
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-4822a6880f396ae7",
+    "new_id": "ev-20261125-096",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 186,
+      "end": 186
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-802bb25f46261511",
+    "new_id": "ev-20261125-097",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 188,
+      "end": 188
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-899fcbc6eccb1513",
+    "new_id": "ev-20261125-098",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 230,
+      "end": 230
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-562ce2bc3e93b229",
+    "new_id": "ev-20261125-099",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 240,
+      "end": 240
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-21ec276ded7a164e",
+    "new_id": "ev-20261125-100",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 342,
+      "end": 342
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d85ad30b8bef5651",
+    "new_id": "ev-20261125-101",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 366,
+      "end": 366
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-5b98a9f5bcba000f",
+    "new_id": "ev-20261125-102",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 370,
+      "end": 370
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-abef44156c6957b5",
+    "new_id": "ev-20261125-103",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 395,
+      "end": 395
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-e668c2d7e54996ad",
+    "new_id": "ev-20261125-104",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 397,
+      "end": 397
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-c7f2882e8fe9c8e1",
+    "new_id": "ev-20261125-105",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 416,
+      "end": 416
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9578b6cb83d298b6",
+    "new_id": "ev-20261125-106",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 481,
+      "end": 481
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-1dc0e56fbb36d707",
+    "new_id": "ev-20261125-107",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 487,
+      "end": 487
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d2475d407b823e84",
+    "new_id": "ev-20261125-108",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 503,
+      "end": 503
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-1e63ca4baf03e81b",
+    "new_id": "ev-20261125-109",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 505,
+      "end": 505
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9249993b64f6a4b7",
+    "new_id": "ev-20261125-110",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 539,
+      "end": 539
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ed3a413fb9dfc1e5",
+    "new_id": "ev-20261125-111",
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "location": {
+      "start": 631,
+      "end": 631
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-1e2469812f107129",
+    "new_id": "ev-20261125-112",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 13,
+      "end": 13
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-c4457bc2f9321bb2",
+    "new_id": "ev-20261125-113",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 21,
+      "end": 21
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-4b77f7d84123457b",
+    "new_id": "ev-20261125-114",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 40,
+      "end": 40
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9e036546c67a3534",
+    "new_id": "ev-20261125-115",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 64,
+      "end": 64
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-c21c3bc98b682513",
+    "new_id": "ev-20261125-116",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 73,
+      "end": 73
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-fc97ffa22a9f18be",
+    "new_id": "ev-20261125-117",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 81,
+      "end": 81
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-8d718fd7344c7d28",
+    "new_id": "ev-20261125-118",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 90,
+      "end": 90
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-1fb1a62583653fe2",
+    "new_id": "ev-20261125-119",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 99,
+      "end": 99
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-7b3797640521c612",
+    "new_id": "ev-20261125-120",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 181,
+      "end": 181
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-b2701580159914c1",
+    "new_id": "ev-20261125-121",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 393,
+      "end": 393
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-dd7bcfeb4941e8fd",
+    "new_id": "ev-20261125-122",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 438,
+      "end": 438
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-cea2d38c7c8d67b7",
+    "new_id": "ev-20261125-123",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 440,
+      "end": 440
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ec3d06dfc205fe51",
+    "new_id": "ev-20261125-124",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 453,
+      "end": 453
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9208657540ebb675",
+    "new_id": "ev-20261125-125",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 472,
+      "end": 472
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-01573e93f58dcf21",
+    "new_id": "ev-20261125-126",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 488,
+      "end": 488
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-18ba693a4f5e4bb9",
+    "new_id": "ev-20261125-127",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 505,
+      "end": 505
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-54df1d94d33c46ad",
+    "new_id": "ev-20261125-128",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 513,
+      "end": 513
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-806ff8a357545f17",
+    "new_id": "ev-20261125-129",
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "location": {
+      "start": 530,
+      "end": 530
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-7854ef0a137ac02e",
+    "new_id": "ev-20261125-130",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 21,
+      "end": 21
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-3f30c64fc414ed37",
+    "new_id": "ev-20261125-131",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 29,
+      "end": 29
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-11fdc717ff88c0ab",
+    "new_id": "ev-20261125-132",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 59,
+      "end": 59
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-ab3cacf6ad22fbdd",
+    "new_id": "ev-20261125-133",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 63,
+      "end": 63
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-5430fcdc29b8ac29",
+    "new_id": "ev-20261125-134",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 65,
+      "end": 65
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d4ff2390212f5518",
+    "new_id": "ev-20261125-135",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 69,
+      "end": 69
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9abd365732237717",
+    "new_id": "ev-20261125-136",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 71,
+      "end": 71
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-8f9bd7dde742bd5b",
+    "new_id": "ev-20261125-137",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 73,
+      "end": 73
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-af00d3f15c328f67",
+    "new_id": "ev-20261125-138",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 79,
+      "end": 79
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a29e937433b01d80",
+    "new_id": "ev-20261125-139",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 83,
+      "end": 83
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-64300bc27dab365d",
+    "new_id": "ev-20261125-140",
+    "doc_id": "design-history-ch19-first-world-war",
+    "location": {
+      "start": 85,
+      "end": 85
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  }
+]

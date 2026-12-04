@@ -1,0 +1,219 @@
+{
+  "doc_id": "design-history-ch21-weimar-germany",
+  "title": "第21章魏玛德国",
+  "source_file": "E:\\设计史论\\md 设计史2\\第21章魏玛德国.md",
+  "original_file": "original.md",
+  "original_sha256": "d5ac6708eb6f14c2b66536b93fff165c31d3f00a1d52fa3f35ae333469644c88",
+  "canonical_body": "full.md",
+  "body_sha256": "d5ac6708eb6f14c2b66536b93fff165c31d3f00a1d52fa3f35ae333469644c88",
+  "line_count": 594,
+  "assets": [
+    {
+      "path": "images/第21章魏玛德国/05919fdd54eaee71a7361abca48718fa69f7bfb60b4febafc7e4282f8ef21fac.jpg",
+      "bytes": 139872,
+      "sha256": "9ca9979225ccf30dcab7e2801635e01927dc400d97daafb568a3f7db66c2f070",
+      "source_line": 39,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/3ed2bc2789b58cbb22e53e06b276a5a916c55cdccf6b1048247144be937cfd6c.jpg",
+      "bytes": 169349,
+      "sha256": "94ef83c1c71d708eebe63a9c2749614afb660f24f082d96ae7983eb4b350bcba",
+      "source_line": 52,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/0ab442699b7ee15462d7dfdec5dfb32882ca0e11423d1af6b06d4f40d84de931.jpg",
+      "bytes": 93502,
+      "sha256": "cb3cf3e7d1bd90ce94fa14c0f76976b00c53a4937043ab5fcae64d9d93b9c9e0",
+      "source_line": 64,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/f06219367ed5ae7e965b71f67a0c0c73e08c95c8b188e8bd9bf937b8cee841d6.jpg",
+      "bytes": 176954,
+      "sha256": "4e23f543b5d8f1b82f00ca554e88150a48adfee21b6f0918c4bcbdfef7329cbc",
+      "source_line": 78,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/f653c59ba79e73a6f2c0c52d412e959993271b163737dc4a95afa0152ad8b70f.jpg",
+      "bytes": 163934,
+      "sha256": "779130bdea7e59e6ea5dba1d9546fdfd527332ec83ca62a109ceebe14b8cd4a8",
+      "source_line": 90,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/054f78008a27f7509e3948dd8785db3ea0852f50b8018d6a2b7239928bb0f1a3.jpg",
+      "bytes": 111837,
+      "sha256": "bc429d98bcbf6ca4454a4882c71c451c1898008128056f48195e0175ee067a1e",
+      "source_line": 94,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/f3a19a4e7c4e83fc00b9fdc17ffecedfe9f06112c7cd887ee9f4bd222b9a8484.jpg",
+      "bytes": 180626,
+      "sha256": "536d7ceca533eaaafd2b17c76accd6547da42226efb4f3e118e01410164370d7",
+      "source_line": 114,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/5b74f565a431b08c242704c5db55d7fb5ca840d32fcbb894d78dd66dd3352789.jpg",
+      "bytes": 72713,
+      "sha256": "3ad61108b92a56cb42517ad8872ae89834582fcc8a36a3adbb63bc3c624d7632",
+      "source_line": 122,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/8cd2ba14b6720a0bf64ef2c5a1db9e25e8fb1fecea14bc118b8f9d564737b88c.jpg",
+      "bytes": 69801,
+      "sha256": "48e24878e8c20757daa3247287e3335b5129db812be5b916c22e7939983485e3",
+      "source_line": 132,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/b4359ce0d0e036e2a8ed8f7c7b19110df024353ca4ef7b993c34c1e889f4db43.jpg",
+      "bytes": 49192,
+      "sha256": "de1ba40fb03f7d14f6036fee2f4ef031217804973238841960e0bf59ff0ae6cf",
+      "source_line": 144,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/6c7e7a16fbc2f141a3ed60572cc5d92ec7d914e60a8e44a11b09abc6bb1f8037.jpg",
+      "bytes": 68747,
+      "sha256": "98f110233ba14a5c143411a7f057bc667e98fb90f5fb63754b90b87f5eb19896",
+      "source_line": 151,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/0c64ae04632a475bf229d31839e81bcf459239a2d737d981ace8befa43927ac3.jpg",
+      "bytes": 79213,
+      "sha256": "3204d07e8821982b730d3ee39566bf834d1b237c0cba5bd3c9f43c9864d66ae5",
+      "source_line": 181,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/917081e2271ac43a0fec5518689ec70f230c16121a65af20e4562dcc11f431b5.jpg",
+      "bytes": 69375,
+      "sha256": "417a3af2684bc48701087c9737929f7ecf17ddd84277b20985fc4f0e84995b01",
+      "source_line": 189,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/8daa6593a21cdb45455a7b26b95ed3a03d0a2fcf40652721537e9eb33a5cc7c2.jpg",
+      "bytes": 123939,
+      "sha256": "ee9853be52d627d09d0dea02956185e5e491d49dcc6bde8e7316d8605352eee0",
+      "source_line": 198,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/ab2d8bee9a8345911e7ae1fb71c8f22704cedf64eb3492de9e5db106f005db1f.jpg",
+      "bytes": 105077,
+      "sha256": "3870f6761ff7cbc507fbb2110853bde07fc4df8f766bea3ff71778d612d2f3b8",
+      "source_line": 214,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/a727d62a12a2344fcbd9627508d155e93d7dd0ad9f44fe5cb1d9ea14cf7f0aee.jpg",
+      "bytes": 81648,
+      "sha256": "3ed44fd4943b2ae1878b427ce93bf45c32407389c92936a8702845c82efa79a1",
+      "source_line": 230,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/6023d5b4e2931f219d73b6e17f56380d8ce24820c9dfed917ee3f900b38dcfaf.jpg",
+      "bytes": 35667,
+      "sha256": "c6173b4a1b3e03daf52e41f70892acbdaf4710939648e73368c5030fe309cb9d",
+      "source_line": 244,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/7f590bd2b05fe039dedcb63af2338121394a9b42b2d846c2a33359740e9ad9f4.jpg",
+      "bytes": 56588,
+      "sha256": "079652fb1370856e3da746293bf6167494658f5ab613f498e218cb282656dc3f",
+      "source_line": 252,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/683f1fc52551dc813848b553fef3bd70b6d704576fd83bfe967d8e522086d781.jpg",
+      "bytes": 24222,
+      "sha256": "97c23b3454246a037af26079107207b2a3c8e7edf513b014404310ebfd963291",
+      "source_line": 258,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/f2fed7bd519d5330d84d23823114719c9be73d4125f2383a96f63f346dd55990.jpg",
+      "bytes": 94902,
+      "sha256": "8cc71e485ec263a4e1584864fed520c57f2f4d75b619b08a9b64ae8c6348e217",
+      "source_line": 324,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/174f4e59d7c3e8467933c86cee17ddd76722be03a350b3f37421a8d16a925b7c.jpg",
+      "bytes": 39840,
+      "sha256": "06fb2721e914919ae3e21a59d337c370d00152cca2623f3ee0bd0b6e98e6980f",
+      "source_line": 335,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/04d2ba94fedfc029706044192e2f983b3edf057964ad4878c2545c438ed18ff1.jpg",
+      "bytes": 91721,
+      "sha256": "b3909ab295b91ad84191d83b62f334ec956c70940a71dc815673236ff22721b3",
+      "source_line": 376,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/3dc6cc6c776d81d56ac85c8ba99592f7a4993c59ebbea9e102051a37d0f1d34e.jpg",
+      "bytes": 79654,
+      "sha256": "28e04a845b5fff1fa39c5dc61b6cc286fbf737b823ba5c41c9c48143074a7058",
+      "source_line": 391,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/f462b0abf28b0e4b6fce8a8cea9b6e80a87e9721df8a470c53b02604e1ed4e40.jpg",
+      "bytes": 102041,
+      "sha256": "be01f47b30a9dcb2e7740d30f3b53a67a9e39c4fc78fb77b998ad914178cc4cf",
+      "source_line": 407,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/fd9ab17f65f24baededa28e500b1e1fdb71e9bf2426b94761a5adc398b98e364.jpg",
+      "bytes": 94717,
+      "sha256": "8636209b28ccd68970b8dd95dee3e8390246e359dd58ffa886042b33de85122e",
+      "source_line": 431,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/ff03a14e109c329a02ed7143e8fa14f4c2d8e4fc0b62ef771faff8c64e9514dc.jpg",
+      "bytes": 35160,
+      "sha256": "d5691239e0fc415fb52f879ae521cd7d2067ea61bb193e964c4aee47c5b01558",
+      "source_line": 462,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/d5ed071c1e7814c583c20baaf1fb95c7df8d34721865e611fbff354c68ee36ac.jpg",
+      "bytes": 114645,
+      "sha256": "b57357ebc2588aa8cf4d2c04765e758f39b7d0e19ff16d9fe55892ce5fdfc1e8",
+      "source_line": 464,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/1503f426eb5b3160972a43421a74c23f8233b3e0c8070d0ea067e0d3de4324be.jpg",
+      "bytes": 40112,
+      "sha256": "7cbe6e1452cfd125d7eed44c8cb97423b655b62c81b9290f3084c5192e250ba0",
+      "source_line": 466,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第21章魏玛德国/83bf81f1a974c4a61e01fc3e79d1fcde4bb381103bb6e428cde97c7c052f44dc.jpg",
+      "bytes": 34310,
+      "sha256": "9153718d64b760b0bd77c615687831b5640caa494a3d91a6133ac45e65bc088a",
+      "source_line": 482,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

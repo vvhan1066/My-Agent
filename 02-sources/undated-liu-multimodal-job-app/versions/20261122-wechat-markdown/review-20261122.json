@@ -1,0 +1,55 @@
+{
+  "canonical_sha256": "2ba84edaac29ae8d0d5608ca242441614cbb01564a82b4d5dac8c7cf31e474a3",
+  "version_sha256": "90ad4fe71348664221eeeb7c39d2430c7deed67dd9b2053e49aed45339227ce9",
+  "same_bytes": false,
+  "same_text_ignoring_whitespace_and_markdown_images": true,
+  "canonical_lines": 145,
+  "version_lines": 145,
+  "canonical_image_refs": [
+    "images/e57b0aa613e8ec35a2617218add05fbab1ae52096ff4310778ccd84b53b16af8.jpg"
+  ],
+  "version_image_refs": [
+    "https://cdn-mineru.openxlab.org.cn/result/2026-11-22/a41e8631-e095-4be7-88c4-513e14f6b8fc/e57b0aa613e8ec35a2617218add05fbab1ae52096ff4310778ccd84b53b16af8.jpg"
+  ],
+  "same_text_after_replacing_only_image_target": false,
+  "changed_line_numbers": [
+    1,
+    3,
+    5,
+    7,
+    19,
+    25,
+    31,
+    35,
+    41,
+    45,
+    49,
+    53,
+    59,
+    63,
+    67,
+    71,
+    75,
+    79,
+    83,
+    87,
+    89,
+    98,
+    108,
+    114,
+    120,
+    126,
+    132,
+    138,
+    144
+  ],
+  "difference_types": [
+    "whitespace",
+    "image_link_target",
+    "image_alt_text_empty_vs_image"
+  ],
+  "same_linewise_text_ignoring_whitespace_and_image_markdown": true,
+  "text_review_status": "same_nonwhitespace_text_no_duplicate_card",
+  "image_review_status": "remote_image_bytes_not_compared",
+  "independent_evidence": false
+}

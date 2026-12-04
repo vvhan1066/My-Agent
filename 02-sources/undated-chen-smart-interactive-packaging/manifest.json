@@ -1,0 +1,131 @@
+{
+  "doc_id": "undated-chen-smart-interactive-packaging",
+  "title": "针对残障人士的智能交互包装设计探索",
+  "document_type": "research_article_ocr",
+  "language": "zh",
+  "acquired": "2026-11-21",
+  "source_file": "E:\\用户课程\\文献\\针对残障人士的智能交互包装设计探索_陈达强.pdf",
+  "original_file": "original.pdf",
+  "original_sha256": "04753bc60e8d76e667fa96cfb49a4914bb5e655d7111dac8599252f56037064d",
+  "original_bytes": 1203434,
+  "input_markdown": "E:\\用户课程\\文献\\针对残障人士的智能交互包装设计探索_陈达强.md",
+  "markdown_original_file": "original.md",
+  "canonical_body": "full.md",
+  "body_sha256": "b4a3723d0d7aa867c9e6cdf89241bd119e61bbe2b1cfff88d575cb1c9582de41",
+  "body_bytes": 14463,
+  "line_count": 121,
+  "char_count": 5697,
+  "figure_count": 8,
+  "images_localized": true,
+  "assets": [
+    {
+      "path": "images/针对残障人士的智能交互包装设计探索_陈达强/08c5f3340d034c65d0ac20b914af76e86f1e12b058aadfa07721bed5c6497b3a.jpg",
+      "bytes": 8310,
+      "sha256": "2b17cd5a54f46a920013a660cee959dfa4ecb5ee74b60065c3f7efb1cff325bf",
+      "source_lines": [
+        113
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/针对残障人士的智能交互包装设计探索_陈达强/1252942b02d491271a4fda9225183fd0f3a86b6b94eba8df4d481cf2d30cb092.jpg",
+      "bytes": 8887,
+      "sha256": "0216420ac14e49c26ed225022d6f4be1288d12eba9a1d1c187a65378a757c76e",
+      "source_lines": [
+        115
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/针对残障人士的智能交互包装设计探索_陈达强/4252de0348f7e2e9aacd134fe07a5300014c9eb93ad1f75583de47eb3cf45931.jpg",
+      "bytes": 30466,
+      "sha256": "521c3526c84333e7d4c0accab78b8712d43eeb9f0656df7d9f958d08d896242a",
+      "source_lines": [
+        42
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/针对残障人士的智能交互包装设计探索_陈达强/54f313c002a8ebcf891e2133e8b3bf1600ca5f39e9b64fedd662dd10b6556b86.jpg",
+      "bytes": 10358,
+      "sha256": "6da28978a1cfb7febfba25e2582dc4c87b3281dfd36fe916983a35fc67c43e73",
+      "source_lines": [
+        120
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/针对残障人士的智能交互包装设计探索_陈达强/60a08d6244b516aff14c4a46d834ab94a6167f5511e8e7d45abeda7f4e67c26e.jpg",
+      "bytes": 59589,
+      "sha256": "725ff0af5848efdd9dec91e6a43c5e9527be41427cc42fad890a73425167e3fd",
+      "source_lines": [
+        69
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/针对残障人士的智能交互包装设计探索_陈达强/846b0dd890b409d2c50786d3e66ad4e412faf5967e5ea6a676493cabcaf69423.jpg",
+      "bytes": 5336,
+      "sha256": "6ffd66da4f23c3f7d88916701a6a35bbd7bfb166a0e16e318295c3466bb02db6",
+      "source_lines": [
+        118
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/针对残障人士的智能交互包装设计探索_陈达强/c229b2c229cf26a5fe532daf7fa791862e4948e13a22a4136f80a6bb6f15b897.jpg",
+      "bytes": 34672,
+      "sha256": "619fae3787927b94db5ae0258570541e8a63aff252a854394b1f341dca23e671",
+      "source_lines": [
+        39
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/针对残障人士的智能交互包装设计探索_陈达强/c7a4b11c0cdfe0d2af0e4713e4f17332cdd4b9a193a0b21f6bbb629bb560967e.jpg",
+      "bytes": 36311,
+      "sha256": "ef305f89fae9e23b8b128b27d27f7e5838f447d90d4dec0dcc6e19d8a27d6d92",
+      "source_lines": [
+        73
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    }
+  ],
+  "independence_group": "g-undated-chen-smart-interactive-packaging",
+  "independence_note": "按不同论文底本分组仅供追溯；共享引用、同一调查资料和二次转述不能据此互证，不自动提升验证状态。",
+  "ocr_tool": "MinerU API v4 (model_version=vlm)",
+  "acquisition": "本对话中经用户同意将PDF上传mineru.net解析；读取已保存Markdown及图片，本次摄入没有再次外传。",
+  "body_preservation": "full.md与用户指定解析稿逐字节一致；为保留引用，images下的原始中文目录名原样留存，此为来源资产命名例外。"
+}

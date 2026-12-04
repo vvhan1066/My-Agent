@@ -1,0 +1,296 @@
+{
+  "doc_id": "design-history-ch13-united-states",
+  "title": "第13章美国",
+  "source_file": "E:\\设计史论\\md 设计史1\\第13章美国.md",
+  "original_file": "original.md",
+  "original_sha256": "a4368d45357f7dd6e8fd6bf924e7eab1f5f99f07a9762057bc813da54e31cb22",
+  "line_count": 1059,
+  "assets": [
+    {
+      "path": "images/第13章美国/408a8d01d35b45b6b313ce4f7be3ae457cd876aca13a0956dd027d8bc7f39e8c.jpg",
+      "bytes": 38701,
+      "sha256": "ec8185127bdc683248d92e017fd39ce5baae76c0b286b8dceab4256679fdb51a",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/7e373f864f2ce4615f5d56d1c02d9ae9911ab36ab405b224a2da3c7fb30f80bf.jpg",
+      "bytes": 62507,
+      "sha256": "dcc355121c93e24e6c7d1dc1ae94b6c2308bde2a21bd83960adc32f4aaebd17f",
+      "source_line": 38,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/e1ffbba42362f199ef619c55e5ee35a511f2720783d4014bc9d0a28bc2c90dc2.jpg",
+      "bytes": 146428,
+      "sha256": "b05b2268a90d74bc8d21c4faebaf739c3794438cd507701256edf339189e8eef",
+      "source_line": 74,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/ba531c0bfd7775d8a06ce9761bdf6a744d982141f0e9ebffe7c938d0c2843e89.jpg",
+      "bytes": 33101,
+      "sha256": "a75179bc0d665dffe181c3f8aa388354a51b80ef8f7ac30ce7129db0578e87b5",
+      "source_line": 84,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/0ed5d1c3d0a9626a23dfada90af33cb1e25b339270e25c9577d09543ba6cc720.jpg",
+      "bytes": 113612,
+      "sha256": "002776911b1983a2e038810b9d8c9ccfb464f0960935687d5ed8c09d9afacf66",
+      "source_line": 92,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/ed763d268a22f90b40da0a5def8c4e1757beb3149fc84e8ff575796b790e57c0.jpg",
+      "bytes": 146590,
+      "sha256": "e84806db27de19c7a3596394e61a3ffe52303d653d5ffbedb66677400201b62f",
+      "source_line": 102,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/7cec9b8187154b229501ad4aaae300b57a9cc357b0a6051a0a4653b465e3a1ec.jpg",
+      "bytes": 155922,
+      "sha256": "8de00a6e587ca72920013f079bf77bf3f09418cd4065d27a627eb743e51c2159",
+      "source_line": 160,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/9b13dcaba46c455b809c99b24ba085c231d80cd40667b703ee3e6625aa1898f0.jpg",
+      "bytes": 31544,
+      "sha256": "e907f504ee4e6d8b65bcf632467941ed6b35e1c896aa6774d2b2d2e8c425571a",
+      "source_line": 167,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/f5cad1af7854db1f21fa65bd69de46927a893bb3d5690fbcc63c5ebfe95a8dd7.jpg",
+      "bytes": 46940,
+      "sha256": "734dce96c361243f8138f49f0b59e55d42265638a08a5df388a79474481b6c96",
+      "source_line": 169,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/429c911435ee4450af532632799ccd22b7dec2a6df880284c4a1849cf0a5759d.jpg",
+      "bytes": 19194,
+      "sha256": "186f58ea84c4f960783a454ddec9cfc75acd35af59425d5a0e98bb8cc0dc9cc9",
+      "source_line": 239,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/f43daf11354d7665c778ae87cd4260fe7b387a61d000a0300ae157f5a5faa357.jpg",
+      "bytes": 25088,
+      "sha256": "c05f0c1760e1319c3b95c13122676c9d1eb9f9d5b3f3d05664b9d0a3953b7330",
+      "source_line": 241,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/03b14f663e36f52fc95bc6ef902a51e874d4270de5c1921c2606de653a1d4e11.jpg",
+      "bytes": 48081,
+      "sha256": "8647954e550e9732503c85ee838336a1a94e44febd5d637894d430afe8d13536",
+      "source_line": 273,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/3c2c94125b57be671286453a7ee001e224d72e5b64fbb78122a37849f7502c6a.jpg",
+      "bytes": 32596,
+      "sha256": "82fa8849e83dc629c67e44eb43c65eaa7a2e3d2bbd7c1240a6d59c9a4273688f",
+      "source_line": 324,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/140adf51de095414f91707b94d2b9d4a6b9d005d2709fc832005fb6eadfa01a6.jpg",
+      "bytes": 75963,
+      "sha256": "9115c202ced03014105c682e168f7db3797b7467ed8d81d852be6f06cd86a4e1",
+      "source_line": 337,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/d274cdd54bfe83d80dfb16d67b9f8a9d084ebac6899fa3dad83118623b12f2d0.jpg",
+      "bytes": 44543,
+      "sha256": "8826673b9541f7cda126ca2d552002ca8535a4529db706cda26861e5c6bbf8f3",
+      "source_line": 375,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/b91856b523529ce36e2175d6460728d94ce9a46b768a898858b0dd25e16204be.jpg",
+      "bytes": 68506,
+      "sha256": "7a285ee899776827f131ead0d53cacc8dfc57ce005c0d374acca2b0d9af37e62",
+      "source_line": 403,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/b649201642f1b706c0ce6d20b0fbd7fb10c79a99623a167a6c80875a415c05af.jpg",
+      "bytes": 35461,
+      "sha256": "12db74cb8290703a6ab9c31ad458f203f87d79c4eb4b2a7d531816c8dacbf877",
+      "source_line": 415,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/7ccb40ed29220869f875aa84075c15be8ce07b3227f1c6e05bd04cd383fc48af.jpg",
+      "bytes": 56629,
+      "sha256": "cb09f230524efb24a763581f8e9e46e10f81131dc79e0eabfeb698264805ec25",
+      "source_line": 440,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/8d78097048cf20733a95a51dc142f8a19df5798d12ce01b20eebc7141f0de50e.jpg",
+      "bytes": 276877,
+      "sha256": "15f79a3ba8065a417fc6ed9c78a638cfcd7db3f192860387b15ab227149c86ab",
+      "source_line": 450,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/20ba86b587ecd1df0d8de583478bb73a8d6013469ce244d09087345ad3e82225.jpg",
+      "bytes": 364550,
+      "sha256": "4d69ada00ec932554b2bd4492ebb49f6de367cc25fd939aa4f105467bf4c189a",
+      "source_line": 481,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/2aacd9835e4c2f0c78cfeca2f77d282e36d52e9c923932d4a6a755217bb20081.jpg",
+      "bytes": 299426,
+      "sha256": "1ba809bd7a0191ab3bc4060e25fc81f0f1650d9bed2f09c9874aff84074301d2",
+      "source_line": 491,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/47ec202892faed0742db1ea2360f6d19eaf41ec1de2a062315318537df6cce90.jpg",
+      "bytes": 201843,
+      "sha256": "4a7600c5d0f7bfca17f2bbd6f8f931fafca16e3f91bfacaaf534b46d08ecfcb9",
+      "source_line": 507,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/bccf87a693d6894ade0aaa00e9d68fe6dae759ef239452025c092d224e7b3370.jpg",
+      "bytes": 237846,
+      "sha256": "c26fcb8d92fa3f32936c684215bf10d9f05d89753c1ff6fc60def10dfbe47de9",
+      "source_line": 522,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/4354a1f3aba3a31d56e22dedee57b086e2562f8753a9ec51ced7ff9b4f5cac93.jpg",
+      "bytes": 19629,
+      "sha256": "58a6ae9fa357419c8358fc47c3e5404c8d37f66da30e54ae31c4a56acc9c00e3",
+      "source_line": 525,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/827523b9129c0b20a8016246fea477a6b36257de54f45f1b394c34ce853ed218.jpg",
+      "bytes": 43764,
+      "sha256": "9f95eb271c52e5c055af8368dd852ef765bbe9a34f79ab84afe12b0849ab3aa5",
+      "source_line": 528,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/8aa9b3c2442900d0741c72e38bafcbfc6775b196dd2ae7aed9e66d4e66199154.jpg",
+      "bytes": 13094,
+      "sha256": "7c34682c265e85f6f0147e6dc5cd8e6ff09cb6ca4ab057029a5f173a81c27549",
+      "source_line": 530,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/dd66f91f833e8634d69906ed493f8fc40b19743c79e037df2c512b59f72684c8.jpg",
+      "bytes": 16472,
+      "sha256": "bb3bac990463da1bbcc10dc119d1c4dfdaf4fa049eb09e3ca92918b588b36ff8",
+      "source_line": 532,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/e0ee36e3bc664a93947a9c4edf9125cbfc2160a212ad92182ac302308515221b.jpg",
+      "bytes": 67918,
+      "sha256": "6ec74ffb3ca85328fdefb099f593e78306771ace2f566a773ae0330d7f0d3efc",
+      "source_line": 535,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/7863340857c2607604f29b5d63030a4338823b891f3d4437686b8215677580e0.jpg",
+      "bytes": 7776,
+      "sha256": "f4738713db432af57744d6eeb76fc9d24b482124386c245ef575e40603c098d6",
+      "source_line": 566,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/d257f7191d4985999188db70ef9149a88a9767ee457356c8215c4e6296f811ee.jpg",
+      "bytes": 14988,
+      "sha256": "52dd59178d16ab760662a31fdfdc4c5758af44127c83f4e912422aec0bb0ce80",
+      "source_line": 645,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/f45cf897f4df35946856483f9d49c41e6136b11ba7be1c2a3c0556f57092be05.jpg",
+      "bytes": 14641,
+      "sha256": "ba254ec70085df137c5a42f20be92ee1c7dd2877fd408573b4b2416f4e823b57",
+      "source_line": 654,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/9df92be624759767e7f87afafb8cd213ca210eeb9120f72b1379ee8ed160ff5c.jpg",
+      "bytes": 17823,
+      "sha256": "538f2ed98da55f43b5a81d790ce4f48eff5b1179499d17ee21d93de4fb52bab4",
+      "source_line": 752,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/ed1f8ebe367bccac06bc3398dde175c5d2bfc9e4fab3e675dc01ccfa79a332ca.jpg",
+      "bytes": 11680,
+      "sha256": "907fb5e705999eaeecdb8b3549092d05397a44b10f702bb348d06db9dd2f4d70",
+      "source_line": 755,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/54ce731441166ee805b580da31ef03bfc89503477e446c87f6ffbbd2cbea6bd8.jpg",
+      "bytes": 273335,
+      "sha256": "b4f5f57d296fb9145d01f984aed6de4e5a89980b8997501837be269a14bce9c3",
+      "source_line": 774,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/788e19331bb557d66191adec0883fadaf87c7a489b94da4edc0c3e0d3465e48d.jpg",
+      "bytes": 61714,
+      "sha256": "1210fd8f1c79ecdbec1bf7951a74dbef7fb0b6461090eb14005216200c649483",
+      "source_line": 810,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/d2dc1dd48ae8060895a22a7f96659c3071e20768729f348b0f93c7798718c1b9.jpg",
+      "bytes": 88685,
+      "sha256": "c38db91310b7122a43f0690e60c16dafd7733f8c60bfac5485a946aa211afade",
+      "source_line": 824,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/5ff0e61eb39666fd178aa87d00e9d04735b064548031533d06f3f9ca2659f27a.jpg",
+      "bytes": 82817,
+      "sha256": "86ccfc35995ee1c1c4c868eafc110633ad1312a6e2875b190255b2179bf6998e",
+      "source_line": 836,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/1068868ff3025aa95ea271145439a517002933282b4e4c07e4f4b5d7de49f245.jpg",
+      "bytes": 40414,
+      "sha256": "4df5420293c1fa69af6bff0173d6425a507e4fd56a0faabd91d57c72a118af5f",
+      "source_line": 861,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/ec2cce3c28d6f3d4136472bfa43973d0869df962b605037148fd70ae1c95fccb.jpg",
+      "bytes": 14732,
+      "sha256": "231eeed537f26c820d527bb19f3c60482c94decb2cea6a5a12b152390448cc55",
+      "source_line": 871,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第13章美国/594c3f558fa1ce827c8f8e54b439f0da7d28c55f8c9c88a18ccdec0a14c009d1.jpg",
+      "bytes": 126947,
+      "sha256": "93e292a82f9f4fe8d0855ebb7ac3663611da7753e16d926ff414880e3bebc008",
+      "source_line": 885,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "a4368d45357f7dd6e8fd6bf924e7eab1f5f99f07a9762057bc813da54e31cb22"
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "doc_id": "undated-chen-smart-interactive-packaging",
+    "specific_deferred_added": 1,
+    "card_corrected": true,
+    "mention_correction": false
+  },
+  {
+    "doc_id": "2009-wang-accessible-information-platform",
+    "specific_deferred_added": 1,
+    "card_corrected": false,
+    "mention_correction": true
+  },
+  {
+    "doc_id": "2011-li-eye-controlled-painting",
+    "specific_deferred_added": 1,
+    "card_corrected": false,
+    "mention_correction": false
+  },
+  {
+    "doc_id": "2025-zhang-humanized-interaction-design",
+    "specific_deferred_added": 2,
+    "card_corrected": false,
+    "mention_correction": false
+  },
+  {
+    "doc_id": "undated-fang-sensory-compensation-packaging",
+    "specific_deferred_added": 2,
+    "card_corrected": true,
+    "mention_correction": false
+  },
+  {
+    "doc_id": "2017-gu-accessible-living-room-furniture",
+    "specific_deferred_added": 1,
+    "card_corrected": false,
+    "mention_correction": true
+  },
+  {
+    "doc_id": "undated-liu-context-aware-vui-design",
+    "specific_deferred_added": 1,
+    "card_corrected": false,
+    "mention_correction": false
+  },
+  {
+    "doc_id": "undated-wang-digital-reading-networks",
+    "specific_deferred_added": 1,
+    "card_corrected": false,
+    "mention_correction": false
+  },
+  {
+    "doc_id": "undated-yang-materializing-morality-apps",
+    "specific_deferred_added": 2,
+    "card_corrected": false,
+    "mention_correction": false
+  },
+  {
+    "doc_id": "undated-wang-color-recognition-interaction",
+    "specific_deferred_added": 1,
+    "card_corrected": true,
+    "mention_correction": false
+  }
+]

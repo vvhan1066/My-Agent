@@ -1,0 +1,81 @@
+{
+  "doc_id": "design-history-ch22-france",
+  "source": {
+    "path": "02-sources/design-history-ch22-france/full.md",
+    "sha256": "eb0042cbb5315a41970657ef36d7a1481b09ff5ba52668e0e277e580c8e9f2ac",
+    "line_count": 421
+  },
+  "scope": {
+    "blocks_total": 28,
+    "blocks_read": 28,
+    "read_status": "full_text",
+    "images_archived": 20,
+    "images_semantically_reviewed": 20,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 421,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 28,
+    "mentions": 2,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 21,
+    "candidates_rejected_after_review": 2,
+    "candidates_deferred_after_review": 1,
+    "candidates_no_delta_after_review": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "665f79720da643d5b3ac198e0c450d1fbbfea91d1e361ead0c8044402e305162"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "0cb828326470eefe77e98dd06c0d902abf2a86a378d7367fef3c263600a07ce8"
+    },
+    {
+      "file": "candidate-review-remaining-20261126.json",
+      "sha256": "fa3f200657c0bc7977de46a59b45ac71159f62d1bfd480343edc4245474aea63"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "c83bec234cba380d0981599078c4e93a73736ff1e0052eec2ed5a1484df3e089"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "d16dc8125fcff3f1afd9fa7bdbfbbf4264b75b496fe5396eb26cf46401e1dd4e"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "5258095e62e29f166e80c5b4fc964b26027c01dd7ac5bcfe7342adeaade747f0"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "0fc96175372ade592a4bb210dec4b56c43edccc3ccc99672e3944a70cce4ee5e"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "c32f04966a12fee20072ba4501d81edecb9aead1fde240c7f99043b50db03c55"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "80b6d9218f1defacb28cbd493319ca1d193ef8fb55f4f023af70fc4261ab5614"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "b4fa0514f0682b44a7a9069c8297e58665164e33ca006f8613065a021f6fe5de"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-remaining-20261126.json",
+    "result": "candidate_reviewed_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

@@ -1,0 +1,123 @@
+# 来源目录
+
+每个来源放在 `02-sources/<doc-id>/`，命名与结构见 `01-domain/naming-conventions.md`。
+
+`02-sources/` 只追加，不改写、不删除原始来源。
+
+## 登记表
+
+| doc_id | 来源名 | 路径 | 类型 | 独立性分组 | 获取方式 | 图片本地化 | 语言 | 状态 | 登记日期 |
+|---|---|---|---|---|---|---|---|---|---|
+| `prehistory-ch01` | 《第1章 史前时代》（设计史教材章节，MinerU OCR） | `02-sources/prehistory-ch01/` | 二次综述（教材章节） | `g1-设计史-综述教材` | 用户提供本地 Markdown（MinerU 提取），逐行复制为 `full.md` | 6/6 已本地化 | zh | 已登记，未阅读 | 2026-11-17 |
+| `design-history-lec01` | 《设计史论·第一讲 AI 时代的设计史论科研基础设施》（课程讲义，MinerU OCR） | `02-sources/design-history-lec01/` | 课程讲义（幻灯片 PDF） | `g2-设计史-课程课件` | 用户提供 PDF + MinerU 云端 API（vlm）重新 OCR，逐字节复制为 `full.md` | 19/19 已在库内 | zh | 已处理并验收（边界测试 5 项判据全 PASS；7 KU / 0 claim / 3 relation / 10 evidence）；预计无后续来源，证据不累积 | 2026-11-17 |
+| `early-civilizations-ch02` | 《第2章 早期文明》（用户提供MinerU Markdown；未附PDF） | `02-sources/early-civilizations-ch02/` | 二次综述（教材章节） | `g1-设计史-综述教材` | 用户提供Markdown，逐字节留存 | 0/11，远程链接未获取 | zh | processed_pending_user_review | 2026-11-20 |
+
+
+## 明细
+
+### prehistory-ch01
+
+| 项 | 值 |
+|---|---|
+| 来源名 | 《第1章 史前时代》 |
+| 路径 | `02-sources/prehistory-ch01/` |
+| 正文 | `full.md`（145 行，SHA-256 `304c24d0…ee344`） |
+| 书目信息 | `citation.md`（原书书名 / 作者 / 出版信息未知，未推测补全） |
+| 指纹与资产 | `manifest.json` |
+| 篇幅 | 10113 字 / 63 段 / 6 节 / 6 图（用户口径）；本库按 145 行、6 节、6 图登记 |
+| 独立性分组 | `g1-设计史-综述教材` —— 二次综述；参考文献 Honour & Fleming 1995、Ponting 2000、Roberts 1993、Stokstad 1995 若入库，同组，不计独立佐证 |
+| 获取方式 | 用户提供 `D:\MinerU_markdown_5第1章史前时代_2122601769166020608.md`；2026-11-17 复制入库；6 处图片链接改为本地相对路径，正文其余未改 |
+| 图片本地化状态 | 6/6 已本地化到 `images/`，均为有效 JPEG，尺寸与 SHA-256 见 `manifest.json` |
+| 已知缺陷 | `03-processing/prehistory-ch01/defects.md`：跨页截断、无行内引用、孤立版权行等 |
+| 图版字段 | `03-processing/prehistory-ch01/figures.md` |
+| 证据等级上限 | `source_backed_only`（正文无行内引用标记，仅章节末尾列参考文献） |
+| 作废来源 | `D:\5第1章史前时代.md` —— 用户声明作废，不登记、不入库 |
+
+### design-history-lec01
+
+| 项 | 值 |
+|---|---|
+| 来源名 | 《设计史论·第一讲 AI 时代的设计史论科研基础设施》 |
+| 路径 | `02-sources/design-history-lec01/` |
+| 原件 | `original.pdf`（25 页，8289546 字节，SHA-256 `ccc38e65…de4b27`） |
+| 正文 | `full.md`（680 行，13485 字符，SHA-256 `8a05ee8a…b8de`） |
+| 书目信息 | `citation.md`（授课人冯白帆，安徽工程大学·设计学院；课件，无出版信息） |
+| 指纹与资产 | `manifest.json` |
+| 篇幅 | 25 页幻灯片 / 680 行 / 81 个标题块 / 19 张图片（7 大幅 + 12 小图标） |
+| 独立性分组 | `g2-设计史-课程课件` —— 与 `g1` 不同底本、不同体裁；若课件引用 `g1` 同批著作，按实际引用再判，不自动视为独立佐证 |
+| 获取方式 | 用户提供微信文件 PDF；2026-11-17 用 MinerU 云端 API（vlm）重新 OCR，`full.md` 与 OCR 输出逐字节一致 |
+| 图片本地化状态 | 19/19 均在库内 `images/`，尺寸与 SHA-256 见 `manifest.json` |
+| 已知缺陷 | 已登记 D1–D7（`03-processing/design-history-lec01/defects.md`）：模板装饰文字、空标题、多栏乱序、符号丢失、标题层级压平、引号不配对、19 张图版无图题 |
+| 证据等级上限 | 单条引文最多 `source_backed_only`；课件观点不得升格为 claim，建卡按「该不该建卡」边界测试另行判断 |
+
+### early-civilizations-ch02
+
+- 来源：《第2章 早期文明》；368行，55634字节。
+- 原件：`original.md`；正文：`full.md`；二者SHA-256：`8f7abc673582ede83ea5f8c5a177dc18b8e84ef2eada54f15b621f42c4fd35ec`。原PDF未提供。
+- 图片：11个远程URL未本地化；图像本体不作证据。彩图2、3未附。
+- 已处理：35个覆盖块、35个语义单元、19个新KU、71条mention、11个deferred候选、36条collected证据；0 claim/0 relation写回。
+- 状态：processed_pending_user_review；无孤儿行或重叠行；未做外部验证。
+- 缺陷：见`03-processing/early-civilizations-ch02/defects.md`。本章与第一章同组，不互为独立佐证。
+
+### classical-byzantine-ch03
+
+| doc_id | 来源名 | 路径 | 类型 | 独立性分组 | 获取方式 | 图片本地化 | 语言 | 状态 | 登记日期 |
+|---|---|---|---|---|---|---|---|---|---|
+| `classical-byzantine-ch03` | 《第3章 古典时期和早期拜占庭》 | `02-sources/classical-byzantine-ch03/` | 二次综述（教材章节） | `g1-设计史-综述教材` | 用户提供MinerU Markdown，逐字节留存 | 0/7，未获取 | zh | processed_pending_user_review | 2026-11-20 |
+
+- 原件original.md与正文full.md：252行、34933字节；SHA-256 `90953df09cf2ca6047f58025ad9178c6a5d77a336b414ddc742dc6a999938c07`。
+- 30覆盖块、30语义单元、13新KU、91 mention、9 deferred、3 no_delta、17 collected证据；0 claim / 0 relation / 0结构写回。
+- 文本覆盖无孤儿、无重叠；图像本体未读；已知问题见处理包defects.md。
+
+
+## 2026-11-21 视障与残障交互设计文献摄入
+
+| doc_id | 来源名 | 路径 | 类型 | 独立性分组 | 获取方式 | 图片本地化 | 语言 | 状态 | 登记日期 |
+|---|---|---|---|---|---|---|---|---|---|
+| `undated-chen-smart-interactive-packaging` | 《针对残障人士的智能交互包装设计探索》 | `02-sources/undated-chen-smart-interactive-packaging/` | 研究文章（MinerU解析） | `g-undated-chen-smart-interactive-packaging` | 经用户授权云端转换，本次本地逐字节摄入 | 8/8 已归档 | zh | processed_pending_user_review | 2026-11-21 |
+| `2009-wang-accessible-information-platform` | 《视力残障人士信息交互平台》 | `02-sources/2009-wang-accessible-information-platform/` | 研究文章（MinerU解析） | `g-2009-wang-accessible-information-platform` | 经用户授权云端转换，本次本地逐字节摄入 | 6/6 已归档 | zh | processed_pending_user_review | 2026-11-21 |
+| `2011-li-eye-controlled-painting` | 《面向残障人士的基于眼动交互的绘画系统》 | `02-sources/2011-li-eye-controlled-painting/` | 研究文章（MinerU解析） | `g-2011-li-eye-controlled-painting` | 经用户授权云端转换，本次本地逐字节摄入 | 12/12 已归档 | zh | processed_pending_user_review | 2026-11-21 |
+| `2025-zhang-humanized-interaction-design` | 《基于人性化设计理念的交互创新设计研究》 | `02-sources/2025-zhang-humanized-interaction-design/` | 研究文章（MinerU解析） | `g-2025-zhang-humanized-interaction-design` | 经用户授权云端转换，本次本地逐字节摄入 | 8/8 已归档 | zh | processed_pending_user_review | 2026-11-21 |
+| `undated-fang-sensory-compensation-packaging` | 《感官代偿视域下视障群体包装多模态交互设计研究》 | `02-sources/undated-fang-sensory-compensation-packaging/` | 研究文章（MinerU解析） | `g-undated-fang-sensory-compensation-packaging` | 经用户授权云端转换，本次本地逐字节摄入 | 8/8 已归档 | zh | processed_pending_user_review | 2026-11-21 |
+| `2017-gu-accessible-living-room-furniture` | 《残障人客厅家具交互设计研究》 | `02-sources/2017-gu-accessible-living-room-furniture/` | 研究文章（MinerU解析） | `g-2017-gu-accessible-living-room-furniture` | 经用户授权云端转换，本次本地逐字节摄入 | 12/12 已归档 | zh | processed_pending_user_review | 2026-11-21 |
+| `undated-liu-context-aware-vui-design` | 《基于情境分析的视障人群语音用户界面设计方法研究》 | `02-sources/undated-liu-context-aware-vui-design/` | 研究文章（MinerU解析） | `g-undated-liu-context-aware-vui-design` | 经用户授权云端转换，本次本地逐字节摄入 | 1/1 已归档 | zh | processed_pending_user_review | 2026-11-21 |
+| `undated-wang-digital-reading-networks` | 《未见之见：视障者数字阅读界面的网络联结及秩序协商》 | `02-sources/undated-wang-digital-reading-networks/` | 研究文章（MinerU解析） | `g-undated-wang-digital-reading-networks` | 经用户授权云端转换，本次本地逐字节摄入 | 4/4 已归档 | zh | processed_pending_user_review | 2026-11-21 |
+| `undated-yang-materializing-morality-apps` | 《道德物化视阈下视障者智能手机应用程序的伦理困境审思》 | `02-sources/undated-yang-materializing-morality-apps/` | 研究文章（MinerU解析） | `g-undated-yang-materializing-morality-apps` | 经用户授权云端转换，本次本地逐字节摄入 | 2/2 已归档 | zh | processed_pending_user_review | 2026-11-21 |
+| `undated-wang-color-recognition-interaction` | 《面向视障者的交互设计色彩识别研究》 | `02-sources/undated-wang-color-recognition-interaction/` | 研究文章（MinerU解析） | `g-undated-wang-color-recognition-interaction` | 经用户授权云端转换，本次本地逐字节摄入 | 6/6 已归档 | zh | processed_pending_user_review | 2026-11-21 |
+
+本批记录：`06-runtime/automation/20261121-accessible-design-literature/summary.md`。正文、图片、原PDF指纹见各manifest；共享引用不自动计独立证据。
+
+
+## 2026-11-22 新来源登记（待完整阅读）
+
+| doc_id | 来源名 | 路径 | 状态 |
+|---|---|---|---|
+| `undated-li-smart-mobility-review` | 视障人群智能出行产品设计现状及发展趋势_李艳乔 | `02-sources/undated-li-smart-mobility-review/` | registered_pending_reading |
+| `undated-chang-sign-language-memory` | 基于卡通动物形象的聋哑儿童手语记忆创新设计研究——以《心育》APP为实践案例_常宝丹 | `02-sources/undated-chang-sign-language-memory/` | registered_pending_reading |
+| `undated-liu-multimodal-job-app` | 无障碍设计理念下视障用户求职APP多模态界面构建与实证研究_刘庆立 | `02-sources/undated-liu-multimodal-job-app/` | registered_pending_reading |
+| `undated-wan-accessible-taxi-app` | 针对视障人群的打车出行APP设计研究_万金 | `02-sources/undated-wan-accessible-taxi-app/` | registered_pending_reading |
+
+
+## 2026-11-22 三篇无障碍文献摄入
+
+| doc_id | 来源 | 路径 | 状态 |
+|---|---|---|---|
+| `undated-hu-low-vision-interactive-guidance` | 低视力人群交互导识设计需求与策略研究 | `02-sources/undated-hu-low-vision-interactive-guidance/` | processed_pending_user_review |
+| `2023-sun-context-vui-design` | 基于情境分析的视障者语音用户界面设计方法研究 | `02-sources/2023-sun-context-vui-design/` | processed_pending_user_review |
+| `2026-feng-inclusive-hearing-ride-hailing` | 包容性设计视角下听障用户网约车APP界面设计研究 | `02-sources/2026-feng-inclusive-hearing-ride-hailing/` | processed_pending_user_review |
+
+
+## 2026-11-22 校园与直播来源登记
+
+| doc_id | 路径 | 状态 |
+|---|---|---|
+| `undated-su-accessible-campus-wayfinding` | `02-sources/undated-su-accessible-campus-wayfinding/` | registered_pending_reading |
+| `undated-zhang-accessible-live-streaming` | `02-sources/undated-zhang-accessible-live-streaming/` | registered_pending_reading |
+
+
+## 2026-11-22 三篇无障碍文献摄入
+
+| doc_id | 来源 | 路径 | 状态 |
+|---|---|---|---|
+| `undated-su-accessible-campus-wayfinding` | 江苏高校智慧校园导视系统中的信息无障碍设计研究 | `02-sources/undated-su-accessible-campus-wayfinding/` | processed_pending_user_review |
+| `undated-zhang-accessible-live-streaming` | 人机融合智能视域下视障用户群体的无障碍直播平台的交互设计 | `02-sources/undated-zhang-accessible-live-streaming/` | processed_pending_user_review |

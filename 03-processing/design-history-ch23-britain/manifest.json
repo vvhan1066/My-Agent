@@ -1,0 +1,96 @@
+{
+  "doc_id": "design-history-ch23-britain",
+  "source": {
+    "path": "02-sources/design-history-ch23-britain/full.md",
+    "sha256": "87906284e98adfc1334d5eeaa16fde99916a6ba7c1eb2e379f12b364f1b7f7b8",
+    "line_count": 529
+  },
+  "scope": {
+    "blocks_total": 33,
+    "blocks_read": 33,
+    "read_status": "full_text",
+    "images_archived": 20,
+    "images_semantically_reviewed": 20,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 529,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 33,
+    "mentions": 3,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 0,
+    "candidates_rejected_after_review": 3,
+    "candidates_deferred_after_review": 0,
+    "candidates_no_delta_after_review": 0,
+    "evidence_total": 25,
+    "evidence_applied": 25
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "e14e2261299f8cb5bf81b7bcc612cb684b46187ce43abccc0e82114d2293d6c9"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "810b481d370aaee6823da58f74cb73c3a9d1422ffbc1d3c907a805785646e295"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "4d7fcb482e33b724639cfd3da78dcdd39313aaa6d238320e65f0a1437b36aaf9"
+    },
+    {
+      "file": "candidate-review-europe-visual-20261126.json",
+      "sha256": "f9862329263fa4445af6ecbce08196d9a8acf5aef20d7e42ebd238bf72b6dbda"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "3577b372b4343c73316b42d0f7b48aaacee508391f43cf335c98c8feb1a48269"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "276cc516aa2f62538149fd357693294d4c1e2b2537d017a6d8bb3bd6d2439d57"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "33e20c8e654c261ab50a3cac52d572bcad373e8876e282d64a55438dfe5d8f6a"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "697b383b3dd4a3cdec7bcf80d2d881f2394d909e4eb655838cde74dbbcba29e7"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "d57a68923da0c14445c008a9a88a32467c94e431682f2ed7d0937507696a7c65"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "f7f096ccd2bcc608b978f4d9129e9c21bf4c0060fde5852515a5081cb37df64b"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "abf5028ffc21c35449ff8487dd6dfb105d142b5370a8a4ad6fc7b46f455f89ee"
+    },
+    {
+      "file": "evidence-review-20261127.json",
+      "sha256": "c6a83e7cd08bc3327246efc4128a8636fd77408e847f1c0f6c19ae608c188bbc"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-europe-visual-20261126.json",
+    "result": "candidate_snapshot_and_image_review_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  },
+  "evidence_review": {
+    "file": "evidence-review-20261127.json",
+    "scope": "source_attributed_points_only",
+    "whole_card_status_changed": false
+  }
+}

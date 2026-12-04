@@ -1,0 +1,93 @@
+{
+  "doc_id": "design-history-ch30-chile-argentina",
+  "source": {
+    "path": "02-sources/design-history-ch30-chile-argentina/full.md",
+    "sha256": "3f46e1b02b0e60362cd22ad113eb5b31aa59ff7e0babe9fb94034733755428a3",
+    "line_count": 563
+  },
+  "scope": {
+    "blocks_total": 38,
+    "blocks_read": 38,
+    "read_status": "full_text",
+    "images_archived": 7,
+    "images_semantically_reviewed": 7,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 563,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 38,
+    "mentions": 0,
+    "candidates": 6,
+    "ku_applied": 1,
+    "evidence_collected": 44,
+    "candidates_rejected_after_review": 2,
+    "candidates_deferred_after_review": 1,
+    "candidates_no_delta_after_review": 1
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "fa6006ffe1f23ebd1aaa397201ba0e1b6938938f4476a2c2b5082d87d4978009"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "c5a15e6e40485ade3d8a6ac99c033453db073ef2fed18b821c5621c01bef0f39"
+    },
+    {
+      "file": "candidate-review-africa-asia-20261126.json",
+      "sha256": "612fdb1a25d40bd42646fe3361b085243a11387c19601459d057c71b60893ec1"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "fee80250ebebc3bb2bf2e935eea596f47490dd2a0638a9764c62c74d06d49e26"
+    },
+    {
+      "file": "candidate-review-pacific-visual-20261126.json",
+      "sha256": "d349c5e6ef18cf8c468f2a92391d2b94f03d261b19bc8b893ba097ff0f2b767b"
+    },
+    {
+      "file": "candidate-review-soviet-weimar-visual-20261126.json",
+      "sha256": "39857702a1c5923878b1c34d1d8553483299c35bd58020febe6fd473491fef0f"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "ba74a8d782ba7395f9146720378dd0199bd8de0c0fe0aa9d6ee8669346046e50"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "ad3b8fa774b3cccaaceb6e7776633cc39da19b736f2ccd11caa6f05b89ca11fe"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "df440a2564070fb2b456f694f273718dd8d776632413781d4d0e3538be93d0bb"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "604126c41aa0e130f3bc8734c96d31b77db4fb81aa7a552b87e5cd07401572c7"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "9d9531a0376e80c6c76d6bfccec871aae9f0fcf43947e95d86e28976ba0fadab"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "1c605da6f99a72f71c4c429d1911954bd1dd51c49035e500d1f5b5db43ab215a"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-soviet-weimar-visual-20261126.json",
+    "result": "candidate_snapshot_and_image_review_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

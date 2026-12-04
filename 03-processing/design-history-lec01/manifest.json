@@ -26,29 +26,37 @@
   },
   "outputs": [
     {
-      "file": "source-map.jsonl",
-      "records": 51,
-      "sha256": "1d1c61f6c5f168294c5ec3dc739b0afa303381f78a190e7ccb40566cdc93a59a"
+      "file": "candidate-ledger.jsonl",
+      "sha256": "c235fccb3a8394cd3c0b8ade80b48b87b68184e5e68ca97586cfc407386d1bf9"
     },
     {
-      "file": "semantic-units.jsonl",
-      "records": 17,
-      "sha256": "54bc0d611564a980eb6256cb026a35a2a494ad86647727a1d190eba7bdbdf8c2"
+      "file": "defects.md",
+      "sha256": "0fc364b79edf530d6d0b4324702a285cb99f6b159168909d38046941919bf650"
     },
     {
       "file": "mentions.jsonl",
-      "records": 68,
       "sha256": "691cb9e97681679beefd02b02f7e35004b3a7fa7c9ca6c8ec3edc7101c1810c8"
     },
     {
-      "file": "candidate-ledger.jsonl",
-      "records": 18,
-      "sha256": "4dbf113bcf22d47bbe84a48a74f88cd17bd8662f5806b47cf8898670b9024dd3"
+      "file": "review-20261122.md",
+      "sha256": "0d56a5400173351c2c4267596c7c2c9a58714b91347caf45109335648499aedc"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "54bc0d611564a980eb6256cb026a35a2a494ad86647727a1d190eba7bdbdf8c2"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "1d1c61f6c5f168294c5ec3dc739b0afa303381f78a190e7ccb40566cdc93a59a"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "f39aa031d592d6a2a8b4b69ccaee337dd1ec39818612aea84a417a9094b23ba1"
     }
   ],
   "counts": {
     "semantic_units": 17,
-    "candidates": 18,
+    "candidates": 20,
     "ku_applied": 7,
     "claim_applied": 0,
     "relation_applied": 3,
@@ -87,5 +95,19 @@
   ],
   "created": "2026-11-17",
   "mapping_granularity": "slide-block",
-  "granularity_note": "因 OCR 版式缺陷降级：81 个标题全被压成 ##，多栏顺序打散，无法按行块切分，改以幻灯片区块为登记单位"
+  "granularity_note": "因 OCR 版式缺陷降级：81 个标题全被压成 ##，多栏顺序打散，无法按行块切分，改以幻灯片区块为登记单位",
+  "review_status": "routine_reviewed_with_evidence_limits",
+  "review_work_package": "06-runtime/automation/20261122-history-version-review",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 3,
+    "existing_collected_applied": 0,
+    "new_evidence_applied": 3,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 13
+  },
+  "remaining_review_counts": {}
 }

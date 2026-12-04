@@ -1,0 +1,81 @@
+{
+  "doc_id": "design-history-ch35-china-siam",
+  "source": {
+    "path": "02-sources/design-history-ch35-china-siam/full.md",
+    "sha256": "95f7182ac7d84a9c974ea2e59308c2d4bf10d795441cbf9af3c1ccd00e0f0e28",
+    "line_count": 474
+  },
+  "scope": {
+    "blocks_total": 30,
+    "blocks_read": 30,
+    "read_status": "full_text",
+    "images_archived": 13,
+    "images_semantically_reviewed": 13,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 474,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 30,
+    "mentions": 0,
+    "candidates": 7,
+    "ku_applied": 1,
+    "evidence_collected": 48,
+    "candidates_rejected_after_review": 3,
+    "candidates_deferred_after_review": 2,
+    "candidates_no_delta_after_review": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "f5c245cfa371035bc77ab2ebb25f8779f5b140a07e8d0c3bd1838d54bb625d03"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "ce22d182067332ac5b30fdcbf3f18f3bb8d28f5ed58dd1d1c46644d1c198d971"
+    },
+    {
+      "file": "candidate-review-africa-asia-20261126.json",
+      "sha256": "e1ba5598a38c878c2cd4339dda29653057e0ddd88105c46b956edba64240c014"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "2bf77980bdf5ac960a702f36fa689b61b939e764770cc42df7b026ad181bc8f4"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "c3fd3f0f966a2383204cceabc52539be180e05aa52a5d3596484503b7b11828c"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "14d8688c86fbc47b22ad03f11e2dd12402347f3fe77198e808f31dead52d4ac9"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "ee9d1081f0340f2bf4410fd519cc7f99b0b1b14bf96cbd8ef5abc25c873a5005"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "311e208e3cc83e192789a60685cc80101c2376971eaa7ad84265da23d159bd51"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "29be9caa06204eb29c19bc1e5cfae3884ca140192293de49761287ad6d9284f9"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-africa-asia-20261126.json",
+    "result": "candidate_reviewed_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

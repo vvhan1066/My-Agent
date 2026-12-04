@@ -1,0 +1,105 @@
+{
+  "doc_id": "undated-wang-color-recognition-interaction",
+  "title": "面向视障者的交互设计色彩识别研究",
+  "document_type": "research_article_ocr",
+  "language": "zh",
+  "acquired": "2026-11-21",
+  "source_file": "E:\\用户课程\\文献\\面向视障者的交互设计色彩识别研究_王佳怡.pdf",
+  "original_file": "original.pdf",
+  "original_sha256": "e4c9990aa673cf82c20e5d0b42cd06ad407df5753614f486bb13b82760103263",
+  "original_bytes": 1744135,
+  "input_markdown": "E:\\用户课程\\文献\\面向视障者的交互设计色彩识别研究_王佳怡.md",
+  "markdown_original_file": "original.md",
+  "canonical_body": "full.md",
+  "body_sha256": "424a5e94d45891f9436e5f6cb655288911feed39f2f9c22347441a40a197bd91",
+  "body_bytes": 16515,
+  "line_count": 120,
+  "char_count": 7498,
+  "figure_count": 6,
+  "images_localized": true,
+  "assets": [
+    {
+      "path": "images/面向视障者的交互设计色彩识别研究_王佳怡/3f0abbd9717f0a94e3adf972a5034e9bd0d37d8b886d733293e69e320e2df5ef.jpg",
+      "bytes": 24306,
+      "sha256": "dd2ae7a1cfdbe65b57435b303117214632ec4fa8c2ae8e655838088f93def057",
+      "source_lines": [
+        37
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/面向视障者的交互设计色彩识别研究_王佳怡/63ab338bf2853cba2d12684a1b015bcea2af2855d1107ca72963a7e7ed91cf6e.jpg",
+      "bytes": 20827,
+      "sha256": "6e777d64be85f0eb86363d2e9fa95e931895822534447ba3b138576668e3f351",
+      "source_lines": [
+        86
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/面向视障者的交互设计色彩识别研究_王佳怡/72c8ef94348a7483c305bd4a595c1cd20e90d7ee336b498bce4efa29e6851d36.jpg",
+      "bytes": 28849,
+      "sha256": "ec172898b54113fe83ae555deedd8f04caac99f7c1b8345d257716e499c0ab7b",
+      "source_lines": [
+        43
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/面向视障者的交互设计色彩识别研究_王佳怡/7fc38deea978aa24d1173d2c60a164fa9ddb9886ed566a2874d515d428a4c634.jpg",
+      "bytes": 12977,
+      "sha256": "431de24f1b4030698e92c68d5abfbe558bfdfd671c821ce3167219679b2e9a6f",
+      "source_lines": [
+        101
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/面向视障者的交互设计色彩识别研究_王佳怡/87c391fac1f160d84c327d1a279384b39216466ff77f5b86e8fc77ec4cbe4452.jpg",
+      "bytes": 21653,
+      "sha256": "9cdff9035992a517562a5c1aada451815fab468ac91b1a87f1bcc9681ccb17dc",
+      "source_lines": [
+        88
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/面向视障者的交互设计色彩识别研究_王佳怡/e87052ff2c71d8d543e4faec9dac271caf07b30bae114b255b2d3da418844582.jpg",
+      "bytes": 23484,
+      "sha256": "5afd15160058c07d0353146ba31a3121a4ea5af80f5410ff621271e9e5a07676",
+      "source_lines": [
+        82
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    }
+  ],
+  "independence_group": "g-undated-wang-color-recognition-interaction",
+  "independence_note": "按不同论文底本分组仅供追溯；共享引用、同一调查资料和二次转述不能据此互证，不自动提升验证状态。",
+  "ocr_tool": "MinerU API v4 (model_version=vlm)",
+  "acquisition": "本对话中经用户同意将PDF上传mineru.net解析；读取已保存Markdown及图片，本次摄入没有再次外传。",
+  "body_preservation": "full.md与用户指定解析稿逐字节一致；为保留引用，images下的原始中文目录名原样留存，此为来源资产命名例外。"
+}

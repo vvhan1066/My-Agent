@@ -1,0 +1,188 @@
+{
+  "work_package_id": "20261120-ingest-early-civilizations",
+  "approved_by": "agent",
+  "authorized_by": "用户本次按ingest摄入指定来源的请求",
+  "state": "approved_exact_change_set",
+  "new_files": [
+    "02-sources/early-civilizations-ch02/citation.md",
+    "02-sources/early-civilizations-ch02/full.md",
+    "02-sources/early-civilizations-ch02/manifest.json",
+    "02-sources/early-civilizations-ch02/original.md",
+    "03-processing/early-civilizations-ch02/candidate-ledger.jsonl",
+    "03-processing/early-civilizations-ch02/defects.md",
+    "03-processing/early-civilizations-ch02/figures.md",
+    "03-processing/early-civilizations-ch02/manifest.json",
+    "03-processing/early-civilizations-ch02/mentions.jsonl",
+    "03-processing/early-civilizations-ch02/semantic-units.jsonl",
+    "03-processing/early-civilizations-ch02/source-map.jsonl",
+    "03-processing/early-civilizations-ch02/summary.md",
+    "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "04-knowledge/units/places/mohenjo-daro.md",
+    "04-knowledge/units/procedures/piece-mold-casting.md",
+    "04-knowledge/units/publications/kaogongji.md",
+    "04-knowledge/units/terms/bireme.md",
+    "04-knowledge/units/terms/cuneiform.md",
+    "04-knowledge/units/terms/cylinder-seal.md",
+    "04-knowledge/units/terms/ding-vessel.md",
+    "04-knowledge/units/terms/erlitou-culture.md",
+    "04-knowledge/units/terms/indus-seals.md",
+    "04-knowledge/units/terms/kamares-ware.md",
+    "04-knowledge/units/terms/longshan-culture.md",
+    "04-knowledge/units/terms/oracle-bone-script.md",
+    "04-knowledge/units/terms/papyrus.md",
+    "04-knowledge/units/terms/phoenician-alphabet.md",
+    "04-knowledge/units/terms/trireme.md",
+    "04-knowledge/units/terms/ubaid-culture.md",
+    "04-knowledge/units/terms/uruk-culture.md",
+    "04-knowledge/units/terms/yangshao-culture.md",
+    "04-knowledge/units/works/egyptian-folding-chair.md"
+  ],
+  "append_only_catalog": "02-sources/_catalog.md",
+  "catalog_before_sha256": "fa18f68a3ed60f6aa5b7ce26fb8d26d63d5c4c3b9e46e365fee0319bc97b2939",
+  "files": [
+    {
+      "path": "02-sources/_catalog.md",
+      "sha256": "b565090f49f29a45bd47d4ea44a03b076059fa151e0009abfd350c42e0fc2c7a"
+    },
+    {
+      "path": "02-sources/early-civilizations-ch02/citation.md",
+      "sha256": "1cc20efe794ceed8021208b8e2ce6ec6dfd1e429eb9b50dcfac7dbef0a429533"
+    },
+    {
+      "path": "02-sources/early-civilizations-ch02/full.md",
+      "sha256": "8f7abc673582ede83ea5f8c5a177dc18b8e84ef2eada54f15b621f42c4fd35ec"
+    },
+    {
+      "path": "02-sources/early-civilizations-ch02/manifest.json",
+      "sha256": "294124ea24396bd61b1fe6e6e245a413901f31613d81b2597f1fac18a7b5ce86"
+    },
+    {
+      "path": "02-sources/early-civilizations-ch02/original.md",
+      "sha256": "8f7abc673582ede83ea5f8c5a177dc18b8e84ef2eada54f15b621f42c4fd35ec"
+    },
+    {
+      "path": "03-processing/early-civilizations-ch02/candidate-ledger.jsonl",
+      "sha256": "6565210f53c14aac9fc4b13bfcb3fe21cf7300688bff3ede0d92b8b6ba1ce9c4"
+    },
+    {
+      "path": "03-processing/early-civilizations-ch02/defects.md",
+      "sha256": "4cb9af378d98b8f37c35c2643c82cf7a7a0b7d5d3b8f4e159cb035d14470c629"
+    },
+    {
+      "path": "03-processing/early-civilizations-ch02/figures.md",
+      "sha256": "8920b5649a9cd5717c039c58b355ad385e61f14e83e01e58a061c4d458cbd3bc"
+    },
+    {
+      "path": "03-processing/early-civilizations-ch02/manifest.json",
+      "sha256": "8276c1a3f438f082ae6ae1357ee6c2f3e0a58debdcca02245075b3f891fb0302"
+    },
+    {
+      "path": "03-processing/early-civilizations-ch02/mentions.jsonl",
+      "sha256": "961706405e2b588d092087538fda01afbb15e9e576bd11babcc84fdb49a514f0"
+    },
+    {
+      "path": "03-processing/early-civilizations-ch02/semantic-units.jsonl",
+      "sha256": "2fd7900799327e832dcdf109c780902111cac79ea7cf6aabe499823799364d0c"
+    },
+    {
+      "path": "03-processing/early-civilizations-ch02/source-map.jsonl",
+      "sha256": "b45b83319a64e2f2d09cb7b67eb785a833e13bd9a3acc7dcbff1e66b30d59965"
+    },
+    {
+      "path": "03-processing/early-civilizations-ch02/summary.md",
+      "sha256": "dcce3947d4055c4908fd0ac156d6076754a35d651202a8ed3cc965addf300c85"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+      "sha256": "d75f94c65e80fdb4b1f57b90f7b017083bfa4633b8716c968ca56e459eef72c8"
+    },
+    {
+      "path": "04-knowledge/units/places/mohenjo-daro.md",
+      "sha256": "26bcc32fc4b5839c3a980689f7c0d0a0fa1289ac9b2dc7d1f549e9bc377811a9"
+    },
+    {
+      "path": "04-knowledge/units/procedures/piece-mold-casting.md",
+      "sha256": "ffe4719d8aa0a351836247c6f1756bbbe5de5416172868d4a381250272bcb31e"
+    },
+    {
+      "path": "04-knowledge/units/publications/kaogongji.md",
+      "sha256": "8572388263a896198817b43d5a6df1c7c64192488cf19a36dfbd945effe59ba4"
+    },
+    {
+      "path": "04-knowledge/units/terms/bireme.md",
+      "sha256": "004beccd28cc6a5069e4aae4058d68cc1637136f72d0cbd3ac320bbefa5543f3"
+    },
+    {
+      "path": "04-knowledge/units/terms/cuneiform.md",
+      "sha256": "67144d23b99d8d4b4a4a49340f62dcbc1e7be65d6e853761735f2c93ef0e838b"
+    },
+    {
+      "path": "04-knowledge/units/terms/cylinder-seal.md",
+      "sha256": "90008577a1c9ec34959956182070a8dd0c43d84f779510536e5a451ffad3bbd2"
+    },
+    {
+      "path": "04-knowledge/units/terms/ding-vessel.md",
+      "sha256": "d0905b832720965b0823be3b2e13fc1eda7f440f18f533d5b86b40a2d6ae0a5a"
+    },
+    {
+      "path": "04-knowledge/units/terms/erlitou-culture.md",
+      "sha256": "adc233b2acd7b18cf0f875484b52eec7d931508a75fbfaf25f901662555a1f48"
+    },
+    {
+      "path": "04-knowledge/units/terms/indus-seals.md",
+      "sha256": "285f926b3cff741559ee4bac3955343064272c5e9d77c5ecbb93de82c450f5c3"
+    },
+    {
+      "path": "04-knowledge/units/terms/kamares-ware.md",
+      "sha256": "4ab97d4a04bd974bea21a9937f0e168aec624f02a5aa61ac49580694e7f8c246"
+    },
+    {
+      "path": "04-knowledge/units/terms/longshan-culture.md",
+      "sha256": "0f2d12ad0d28eac778f0e324a3616e63c2d75879fcb1cb8acffcb7540273120c"
+    },
+    {
+      "path": "04-knowledge/units/terms/oracle-bone-script.md",
+      "sha256": "8642f82cbd63e830e53e0577f84d7f9e63c16631a33624729feb9c2eaf41e2bb"
+    },
+    {
+      "path": "04-knowledge/units/terms/papyrus.md",
+      "sha256": "d9c4de2e664edf643f18b46238054b5966933abc1408fd9ffe421787e8b3a0fd"
+    },
+    {
+      "path": "04-knowledge/units/terms/phoenician-alphabet.md",
+      "sha256": "9b1d7d1a40995c2ef1642cb10d06589cfa3c7be6eaa9de8d32c5b1cb9f3617c4"
+    },
+    {
+      "path": "04-knowledge/units/terms/trireme.md",
+      "sha256": "463d884471ae7d98bbeca164d3923ed629d55a25bc6edeccaa5077db228e2200"
+    },
+    {
+      "path": "04-knowledge/units/terms/ubaid-culture.md",
+      "sha256": "2b083f0fe8186aa2ff6bc5add15856eefdd491f4544420dec253dba55f097674"
+    },
+    {
+      "path": "04-knowledge/units/terms/uruk-culture.md",
+      "sha256": "a7982cb7bc0bcb189bcffa5d802213ac415e9d945e43ef104dbb66e7da11346b"
+    },
+    {
+      "path": "04-knowledge/units/terms/yangshao-culture.md",
+      "sha256": "39f4da2efb13f8914a90cce065c98e2f6d6fd2f1ae7554554c2f34fe2cb3db4c"
+    },
+    {
+      "path": "04-knowledge/units/works/egyptian-folding-chair.md",
+      "sha256": "039ebb7c7f5ee9e5fbd8358dc885e82eca08db2047062fde93bc35113300e0c5"
+    }
+  ],
+  "counts": {
+    "semantic_units": 35,
+    "candidates": 30,
+    "ku_applied": 19,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "evidence_collected": 36,
+    "evidence_applied": 0,
+    "deferred": 11,
+    "mentions": 71,
+    "structure_nodes_created": 0
+  }
+}

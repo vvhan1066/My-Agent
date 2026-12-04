@@ -1,0 +1,92 @@
+[
+  {
+    "candidate_id": "cand-20261120-020",
+    "state": "applied",
+    "reason": "既有绳文卡合并补充来源，明确两个起始年代冲突；不新增卡、不裁定年代，不提升验证等级。",
+    "ledger": "03-processing/early-civilizations-ch02/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261120-029",
+    "state": "deferred",
+    "reason": "A1/A2仍未满足：A与B是不同文字系统，L177先笼统称未破译又分别叙述A/B，不能据此确认两者均未破译。逐一拆分后各自独立的有据属性不足三条；需分别补文字系统、破译状态与出土材料来源，暂不合卡也不凑分条。",
+    "ledger": "03-processing/early-civilizations-ch02/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261120-030",
+    "state": "deferred",
+    "reason": "A1/A4仍未满足：此项是“非洲冶铁起源”的争议命题，不是已明确边界的单一工艺或对象；L278自述起源未达一致。应按具体地区、遗址、炉址及测年拆出研究问题，不能晋升为统一传播或独立发明的结论。",
+    "ledger": "03-processing/early-civilizations-ch02/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261120-045",
+    "state": "deferred",
+    "reason": "A2及身份锚点未过：L87只有单条题注；“公元前538年”与查士丁尼称谓组合可疑，且未观察原始图版。不得仅把公元前改成公元后就视为核实。需原图及器物/铭文身份、年代依据。",
+    "ledger": "03-processing/classical-byzantine-ch03/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261120-046",
+    "state": "applied",
+    "reason": "年代缺项不妨碍对稳定器物身份、材质、双耳形式和套层浮雕的有限建档；以date:null及冲突说明解除原来整卡暂缓。",
+    "ledger": "03-processing/classical-byzantine-ch03/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261120-047",
+    "state": "deferred",
+    "reason": "对象与年代边界仍待补证：城市、帝国及沿革不能合建一个对象；L166末尾截断且337年改名说与博物馆所述330年建都/命名不合。需为历史城市限定独立范围并补足可靠定位，不把同一时代名称自动等同政体。",
+    "ledger": "03-processing/classical-byzantine-ch03/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261120-048",
+    "state": "applied",
+    "reason": "分离古城地名与帝国分期后，L170和L172可支持职业、著作及工程/装置内容；科学博物馆藏品说明亦定位于公元前人物，故解除整个人物因语境混用而暂缓的处理。",
+    "ledger": "03-processing/classical-byzantine-ch03/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261120-052",
+    "state": "applied",
+    "reason": "产地争议属于属性的不确定，不等于器物不存在；身份、材质、出土地与面板结构有足够内容，有限建卡并显式保留争议。",
+    "ledger": "03-processing/classical-byzantine-ch03/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261117-007",
+    "state": "deferred",
+    "reason": "A2未通过：L38只给考古学家身份及1930年代奥杜韦发现这一事件，无法形成三个独立的传记要点；把身份、地名、年份拆成三条会虚增内容。需原始传记或机构档案，保留deferred。",
+    "ledger": "03-processing/prehistory-ch01/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261117-018",
+    "state": "applied",
+    "reason": "原有候选经L81回读，身份、分类构成与分类目的可形成三个有据要点；缺失机构与活跃期按字段政策保留null，不因字段值未知一概阻止建卡。",
+    "ledger": "03-processing/prehistory-ch01/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261117-019",
+    "state": "applied",
+    "reason": "保留身份、1851年著述及术语传播三项来源事实，剔除陈列地点疑误，人物卡不连带确认本行全部叙述。",
+    "ledger": "03-processing/prehistory-ch01/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261117-028",
+    "state": "deferred",
+    "reason": "A2需收窄旧裁决：L216只有Context和容量上限的简短定义，L218为桌面类比，L220为超大窗口避免遗忘的推广性判断。剔除类比与未经验证的效果后不足三条独立有据要点；不照旧“概念簇限额”自动建卡。",
+    "ledger": "03-processing/design-history-lec01/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261117-029",
+    "state": "applied",
+    "reason": "定义、指令构成及可逐字回查的示例结构分别有据，示例仅证明课件如何举例，不转成包豪斯史实或提示效果断言。",
+    "ledger": "03-processing/design-history-lec01/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261117-030",
+    "state": "applied",
+    "reason": "具备任务范围、说明书构成及标明为设想的流程示例，记录为term概念；不建成agent实例类型，不确认自动执行效果。",
+    "ledger": "03-processing/design-history-lec01/candidate-ledger.jsonl"
+  },
+  {
+    "candidate_id": "cand-20261117-031",
+    "state": "applied",
+    "reason": "清楚区分概念与软件实例；课件对架构、模块与设想工作流有据，排除自主无误和自动完成的承诺，允许term概念有限建档。",
+    "ledger": "03-processing/design-history-lec01/candidate-ledger.jsonl"
+  }
+]

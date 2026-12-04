@@ -1,0 +1,1493 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 78,
+  "evidence_applied": 78,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-676",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 15,
+        "end": 15
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——地毯企业把工序和设计部门分离，以欧洲市场趣味组织样式，设计扩张可与制作劳动的技能削弱并存；75%市场数字未独立核实。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者并列地毯工序分工、设计部门和面向欧洲市场的样式，以及其对技能削弱的解释。",
+      "excluded_scope": "75%市场和工资统计、去技能化因果及所有工艺材料已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-677",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 31,
+        "end": 31
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——贸易行会承担学徒教育、技能提升和就业条件改善，生产组织也有培训任务。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章列举行会获赋的学徒技能和就业条件职责。",
+      "excluded_scope": "这些职责都已实现、政党译名银行史或制度全文已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-678",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 33,
+        "end": 33
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——飞机合资企业拥有制造维修设施仍可能因合作分歧关闭，产业方案不能只按技术设施判断。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分制造维修设施与合资分歧关停的叙述。",
+      "excluded_scope": "关停唯一原因、全部合资和航线采购史已外核，或有设施即项目可持续。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-679",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 37,
+        "end": 37
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工业激励和国产采购要求并不能立即弥补分散小作坊的生产条件，政策目标与实现能力有距离。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将工业激励与分散作坊条件和政策目标的距离并置。",
+      "excluded_scope": "历史法律完整范围、调查统计及现代化全部因果已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-680",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 47,
+        "end": 47
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——字母位置变体影响书写教学及排印工作，文字改革同时涉及使用学习和制作复杂度。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把位置变体、书写学习和印刷处理联系于文字改革提议。",
+      "excluded_scope": "所有阿拉伯字母固定相同变体数、语言天然低效或改革实际提高识字已验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-681",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 55,
+        "end": 55
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工业银行把工厂、职业教育、奖学金和零售连接起来，产业支持覆盖生产以外环节。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述银行涉及工厂职业教育奖学金和零售。",
+      "excluded_scope": "机构历史职权和价格控制成效已外核、所有国产商品实际更便宜。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-682",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 65,
+        "end": 65
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——展览通过巨幅照片、蒙太奇、文字放大和历史叙述组织国家工业形象，不独立证明生产成效。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述巨幅照片蒙太奇放大文字及历史图像组织国家工业展示。",
+      "excluded_scope": "先例相似即直接影响、国家工业成效和全部展览年表已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-683",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 71,
+        "end": 71
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家具产业供给不足使现代建筑师参与室内家具设计，空间方案需要产品制造配套。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将家具配套不足联系建筑师参与家具设计。",
+      "excluded_scope": "国内无人有设计能力、全部市场不足或所有人需求已由方案满足。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-684",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 73,
+        "end": 73
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——女子学院把厨房布局与多重家务任务纳入课程，同时维持妻母角色要求；效率论述不等于参与平等。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述女子课程的厨房布局和妻母角色要求。",
+      "excluded_scope": "厨房超高效率、创办者具体职责和女性参与平等已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-685",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 77,
+        "end": 77
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——文字改革要求排字人员和设备适应新增字符及新排印方式，视觉转型依赖制作能力调整。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述印刷人员设备适应文字变化的过程。",
+      "excluded_scope": "新增3字母、几乎所有出版物的统计与改革日期已外核，或人物图像代表真实服饰普及。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-686",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 85,
+        "end": 85
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——酒标通过人物服装及形象改型定位消费阶层，设计表达的目标受众不等于实际购买者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将酒标人物服装改型联系富裕阶层的定位。",
+      "excluded_scope": "购买者真实阶层、模特身份和销售成功已独立核实，或服装天然代表阶层。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-687",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 99,
+        "end": 99
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——百货海报把城乡不同服饰女性并置以联结消费群体，视觉类比服务销售和社会愿景。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述海报并置城乡服饰女性以表达消费联结。",
+      "excluded_scope": "城乡实际同等受益、全部政权形象归一人或储蓄政策效果已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-688",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 123,
+        "end": 123
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家庭杂志以现代住宅和电器图像呈现目标生活方式，不能把愿景当已普及的日常。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把家庭杂志的现代住宅电器图像解释为目标生活方式。",
+      "excluded_scope": "愿景已经普及、全部刊名日期及现代化接受程度已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-689",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 125,
+        "end": 125
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——字体需补充土耳其语字符限制可用字款，图形设计受文字供应条件约束；具体设计者原文也要求进一步调查。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将土耳其语字符补充联系可用字款限制，并明确设计者仍需调查。",
+      "excluded_scope": "具体3字母和所有生产限制已校勘、可用模型知识补定未知作者。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-690",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 135,
+        "end": 135
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——摄影通过角度、特写和灯光塑造现代国家形象，技术形式参与宣传立场。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述角度特写灯光参与现代国家宣传图像。",
+      "excluded_scope": "图像证明国家现代化成效、旧社会原始为客观等级或摄影影响已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-691",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 159,
+        "end": 159
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家政书籍面向不同经济条件的女性提供不同建议，家庭设计指导存在阶层假设；本段缺尾不补。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本段完整部分区分家政书面向的女性经济条件和家居建议。",
+      "excluded_scope": "可补结尾比较、所有阶层偏好和本土制造缺失已核实，或品位有客观标准。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-692",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 179,
+        "end": 179
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——航空公司的时刻表、行李标签和海报共同使用古迹图像吸引境外游客，本地运营并不等于本地制造飞机。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述航空宣传多载体使用古迹图像，并区分本地运营和国外飞机。",
+      "excluded_scope": "航线和采购来源比例已外核、所有地域称谓是当前主权归属或实际吸引客流。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-693",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 185,
+        "end": 185
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——阿拉伯字母改革包含拉丁化及增加元音等不同提议，但方案发表不等于实际采纳。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分文字拉丁化和元音等不同提议及有限实际变化。",
+      "excluded_scope": "方案发表就是采纳、研究院史与年表已外核或改革必然改善读写。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-694",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 192,
+        "end": 192
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——整行排字设备对字符数量和键位的限制影响阿拉伯字体制作，生产便利与书法形式存在张力。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将排字设备字符键位与生产处理及书法审美评价联系。",
+      "excluded_scope": "180和90键、首整行印字及字体术语已独立校勘，或族群商业能力是固有特征。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-695",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 194,
+        "end": 194
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——规模较大的报刊组织写作、商业、生产和设计团队，视觉制作属于出版分工。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章列出写作商业生产和设计团队分工。",
+      "excluded_scope": "电力轮转首创年表和全部刊物发展统计已外核，或所有报刊同样组织。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-696",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 198,
+        "end": 198
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——较高印刷和插图质量使杂志能承接更具视觉内容的广告，媒介制作条件影响商业表达。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者认为插图杂志制作条件可为视觉广告提供机会。",
+      "excluded_scope": "广告实际更有效、印刷质量有独立测试或率先引入各内容的优先权已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-697",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 220,
+        "end": 220
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——儿童图画书用封面和内页双色插图形成不同于纯文字封面的出版形式；首例未独立确认。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述儿童图书封面内页双色插图。",
+      "excluded_scope": "首次阿拉伯儿童图书和全部书目日期已外核，或独立政治导致所有文化繁荣。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-698",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 236,
+        "end": 236
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家电广告的吸引力受家务劳动安排与阶层条件影响，节省体力不必对所有家庭有同等意义。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将节省家务体力广告的吸引力联系阶层和佣人安排。",
+      "excluded_scope": "所有富裕女性同样反应、药品美容功效或服饰政策完整范围已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-699",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 238,
+        "end": 238
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——国货广告将产地与爱国身份联系，这是广告策略而非产品质量证据。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将国货产地和爱国身份联系为广告策略。",
+      "excluded_scope": "国货质量更好、吸烟等于爱国或实际购买认同和广告数量有统计。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-700",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 250,
+        "end": 250
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——电影海报可以突出明星脸部而非故事情节，传播组织随电影产业和明星制度变化。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述海报突出明星面部而非剧情的方式。",
+      "excluded_scope": "所有电影海报均如此、明星制度因果和印刷年表已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-701",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 284,
+        "end": 284
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——河流、沼泽和海洋航行对应不同手工船型，传统制造也包含面向场景的结构差异。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章列举适合河海沼泽航行的不同手工船型。",
+      "excluded_scope": "所有船型完整结构载荷及衰落原因已外核、地区特长为群体固有能力。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-702",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 294,
+        "end": 294
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工艺学校同时提供理论和实践，但缺电限制机械化工厂，训练与基础设施需要共同考虑。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者并列理论实践训练与缺电的制造条件。",
+      "excluded_scope": "仅安曼有电的覆盖和年表、缺电为唯一障碍或毕业就业效果已验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-703",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 306,
+        "end": 306
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——早期技能学校着重贫困青年的谋生训练，不能与以独特文化美学为目标的学校混为同一办学模式。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分谋生技能取向和Schatz的文化美学取向。",
+      "excluded_scope": "首校、15系与性别适合经商的译义已核实，或某性别天然适合特定职业。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-704",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 308,
+        "end": 308
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——贝扎雷董事会的海外销售目标与创办者的文化理想发生冲突，学校同时承担商业和文化任务。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述董事会海外商业目标与创办者文化理想的分歧。",
+      "excluded_scope": "完整建校年表与思想影响已外核、所有商业和文化任务必然冲突。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-705",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 310,
+        "end": 310
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——学校把艺术课程、工作坊夜校和博物馆结合，技能练习与图像资源收藏共同支持教学。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述艺术课工作坊夜校及博物馆收藏相结合。",
+      "excluded_scope": "全部工作坊年表和工艺起源已校勘、这些设置实际改善学习。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-706",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 314,
+        "end": 314
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——宗教符号、本地生活风景和历史物件构成教学与产品装饰资源，图像系统可跨材料应用。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述宗教生活景观和历史图像融入教学产品装饰。",
+      "excluded_scope": "形象忠实代表全部族群、所述影响方向和每件作品署名已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-707",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 324,
+        "end": 324
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——独立工作坊的组织和利润分配不同于其他工艺社群，名称相似不等于合作制度相同。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述离校人员作坊以学校分支形式运作并仍受管辖，作者另作利润分配比较。",
+      "excluded_scope": "离校即组织完全独立、其他工艺社群都共享利润或制度比较已有档案验证。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-708",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 340,
+        "end": 340
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——三语邮票以地点图像表达共享公共符号的意图，不能据此确认托管管理公平或族群关系和谐。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述三语地点邮票表达共居和共享图像的意图。",
+      "excluded_scope": "托管公平、族群实际和谐、三语识读或全部发行身份已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-709",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 355,
+        "end": 355
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——城市保存方案的多数工程没有实现，应把规划构想与实际手工艺项目区分。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述规划多数工程未实现，并区分手工艺项目。",
+      "excluded_scope": "族群天赋判断为事实、全部族群立场相同或完整实施范围已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-710",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 357,
+        "end": 357
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——陶瓷修复项目因资金和技术受阻后，参与工匠转而建立独立作坊，项目失败与后续技能实践并不相同。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述瓷砖工程未按期推进及参与工匠转设两家作坊。",
+      "excluded_scope": "工程最终彻底失败、巴基斯坦地区词正确或后续作坊成功和全部人员归属已核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-711",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 361,
+        "end": 361
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——三语陶瓷路标将公共语言与本地材料工艺结合，但本章未提供识读率或无障碍测试。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述委托三语陶瓷路标及其工艺传统解释。",
+      "excluded_scope": "原料产地已确认、读者识读和无障碍效果已测试或文化综合必然由作者所列因素造成。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-712",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 369,
+        "end": 369
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——政府大厦室内由设计者提出家具形式，再由当地木工、石工、织工和玻璃工制作，跨工艺协作不能只归总设计者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分家具形式设计与木石织玻璃等当地制作贡献。",
+      "excluded_scope": "全部群体合作和宗教关系普遍和谐、材料工艺细节及完整署名已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-713",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 379,
+        "end": 379
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Badran工作室寻求新技术与伊斯兰传统工艺结合，工艺实践可以回应技术变化而非仅重复旧形式。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述Badran工作室寻求新技术与传统工艺结合的目标。",
+      "excluded_scope": "目标全部实现、奖学金任期与关闭年份已独立核实或技术提高品质。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-714",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 389,
+        "end": 389
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——学校产品偏向游客和出口市场，未必充分回应本地日常用品需求。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者认为产品偏游客出口而少关注当地日用品。",
+      "excluded_scope": "各市场份额已统计、所有本地需求未被满足或这些产品无文化价值。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-715",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 391,
+        "end": 391
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——学校的文化理想缺乏可持续财政支持时仍可能关闭，作品和理念价值不等于运营可行性。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将学校财务困难与关闭联系，区分理想和经营支持。",
+      "excluded_scope": "Schatz转向工业的主语矛盾已解决、关闭唯一原因或全部受益群体已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-716",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 397,
+        "end": 397
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——进口农业机械可能不适应本地条件，缺乏维修技工也会阻碍使用，技术输入需要服务配套。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者并列进口农机适配、购买能力和维修技能问题。",
+      "excluded_scope": "所有进口机械不适用、Miqwe Ysrael即现代国家地理或Templars即中世纪骑士。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-717",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 401,
+        "end": 401
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——灌溉装备企业把进口、组装改造、备件和维修连接，供应系统支持持续使用。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述灌溉设备进口组装改造备件维修的组合服务。",
+      "excluded_scope": "蓄力技术译词和雅法门地理正确、全部产品可靠或企业贡献已独立测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-718",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 403,
+        "end": 403
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——维修进口器材的小作坊逐渐扩展到制造部件、水泵和机器，制造能力可以在维护实践中积累。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述作坊由维修扩展到金属部件水泵机器的路径。",
+      "excluded_scope": "所有国家工厂都循此路径、机器技术细节与企业规模年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-719",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 431,
+        "end": 431
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——接受现代美学的学校仍可能与工业联系有限，课程风格不能代替产业参与判断。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分现代美学课程和工业联系。",
+      "excluded_scope": "作者称不能叫设计学校即官方类型资格裁定、所有课程成效及地理限制因果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-720",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 445,
+        "end": 445
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——大型展会以建筑师和工程师组成的技术办公室协调多方面设计，跨专业管理是展览生产的一部分。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述建筑艺术与工程主管协调展览的办公室。",
+      "excluded_scope": "全部项目职责和人员任期已外核、跨专业管理必然提高效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-721",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 447,
+        "end": 447
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——蒙太奇照片被同时用于展馆、目录和广告，图形方法跨媒介延展。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述蒙太奇用于展馆目录广告等载体。",
+      "excluded_scope": "200企业和全部作品归属已核实、相似手法即确定跨国影响或宣传真实反映社会。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-722",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 465,
+        "end": 465
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——展馆叙事排除了现实存在的阿拉伯人，和平繁荣的展示图像不能代表完整社会状况。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者指出展馆叙事没有呈现现实中的阿拉伯人。",
+      "excluded_scope": "展馆和平图像是完整社会事实、起义全部因果和参与人数已独立调查。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-723",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 469,
+        "end": 469
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——大学研究与生产部门合作改进产品和材料使用，制造发展也依赖研究配套；战后影响仅本章解释。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述大学与生产部门合作，并报告改进产品和材料利用。",
+      "excluded_scope": "实际效率及战后经济影响因果已独立测量、全部工业归属和产量已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-724",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 483,
+        "end": 483
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——小型出版社兼营信纸、信封和邀请函等印刷业务，编辑与设计制作可能由同一经营者承担。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述小出版社兼营印刷和老板兼编辑，并以可能谈印刷者兼设计。",
+      "excluded_scope": "可能角色已经逐一确认、最兴隆及发行覆盖统计已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-725",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 485,
+        "end": 485
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——公共朗读让不识字听众接触印刷内容，信息获取可通过社会协作而非仅个人阅读实现。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述咖啡馆广场朗读让不识字听众接触文本。",
+      "excluded_scope": "普遍可访问性和理解效果已测试、每年不超20本及识字率已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-726",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 487,
+        "end": 487
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——公共空间以多语文字标识街道、公共建筑和定居点，语言布局与公共管理及商业传播共同变化。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述多语公共标识与商业文字传播变化。",
+      "excluded_scope": "全国全部街道有同等标识、管理公平和无障碍识读已验证或全部政治地理词为当前状态。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-727",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 503,
+        "end": 503
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Gill的阿拉伯字体方案未实际刻制，字形草图及排印设想不等于已投入生产或获使用者接受。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者明确说Gill方案未刻制，并记载书法家反对。",
+      "excluded_scope": "草图成功解决为实测结论、方案已生产或使用共同体均接受。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-728",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 536,
+        "end": 536
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——同一设计者在珠宝、仪式用品、建筑装饰和出版图形间工作，跨工艺能力不应被单一平面署名遮蔽。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述Raban跨珠宝仪式用品建筑装饰和出版图形工作。",
+      "excluded_scope": "首位排名与全套作品署名已外核、历史灵感可证人物所有思想。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-729",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 562,
+        "end": 562
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——标志把稳定字母形式与图像整合，使文字本身参与识别表达。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Irshay标志把字母样式与图像整合。",
+      "excluded_scope": "稳定样式等于完整标准字体规范、实际识别效果和所有委托归属已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-730",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 568,
+        "end": 568
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Krausz的妻子先为创作对象拍照，再由设计师转化为海报，图像成果也包含摄影协作。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确描述妻子摄影和Krausz据照片创作的分工。",
+      "excluded_scope": "可补妻子姓名、客户族群理解设计能力的概括或全部海报影响链已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-731",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 578,
+        "end": 578
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——标志复用于产品包装，并扩展为幽默海报及双语出版物设计，识别系统跨不同载体表达。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述橄榄油标志用于包装和海报，同时设计者另为双语杂志工作。",
+      "excluded_scope": "这些项目属于同一客户统一识别系统、全部风格影响链和品牌效果已核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-732",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 606,
+        "end": 606
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——职业组织以展览和小册子公布成员、作品与建议价格，职业化包含市场信息和行业资料的共享。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述行业册子展示成员作品建议价格及专业资料。",
+      "excluded_scope": "建议价格为强制标准、展览和机构完整年表或职业化成效已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-733",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 617,
+        "end": 617
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——电影海报由艺术家和技术人员雕刻油毡并分次印色，视觉效果来自设计与制作协作。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述艺术家技术人员共同雕刻油毡并分次印色。",
+      "excluded_scope": "完整制作工艺与所有作品署名已核实、混色效果或电影全外国的绝对范围成立。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-734",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 621,
+        "end": 621
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——影院经营者通过缩小尺寸和文字替代图像规范广告，生产规则变化可以结束某类视觉实践；影响来源仅可能。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述影院老板规范尺寸及文字替代图像的广告变化。",
+      "excluded_scope": "规范导致停止的唯一原因、Stenberg影响推测或作品归属年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-735",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 639,
+        "end": 639
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——字体改造关注笔画反差和字形流畅性，但本章的可读性评价不等于本轮用户测试。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Frank-Rühl的笔画反差调整和流畅性评价。",
+      "excluded_scope": "可读性更高已有测试、首创年份广泛采用及新艺术影响已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-736",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 641,
+        "end": 641
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——女性字体设计者Baruch从不同希伯来文字传统发展字形，现代字体并非只有放弃历史形式一条路径。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述Baruch依据不同希伯来传统设计字形。",
+      "excluded_scope": "出版社年代和全部字形谱系已校勘、传统来源必然改善现代阅读。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-737",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 665,
+        "end": 665
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——广告、商店标识和标准路标对应不同文字设计任务，日常语言发展也改变公共视觉形式。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将广告商店文字和路标字体区分为不同任务。",
+      "excluded_scope": "过目难忘已测试、标准路标完整规范及语言演变速度已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-738",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 667,
+        "end": 667
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——文字拉丁化提议因外部反对及支持者无法统一转写方案而受阻，技术方案需要使用共同体协调。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述拉丁转写提议受外部阻力与内部方案分歧。",
+      "excluded_scope": "拉丁语和拉丁字母等同、失败点燃运动译句无误或完整终止原因已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-739",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 669,
+        "end": 669
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——通过引入大小写和斜体等形式重新设计字母属于特定改革提议，不据此判定原有文字天然不足。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者转述引入大小写斜体等重新设计字母的特定提议。",
+      "excluded_scope": "原有文字天然不足、各方案实际制作采用或读写效果已验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-740",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 699,
+        "end": 699
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——职业学校针对机械、电工和纺织生产培训，课程面向工厂任务而非仅传统工匠；农具数量和抵制原因未独立核实。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述面向工厂机械电工纺织任务的培训。",
+      "excluded_scope": "164种犁和农民拒绝动机已独立核实、群体本性抵制技术。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-741",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 701,
+        "end": 701
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工业发展受资金贷款条件限制，企业家活动与殖民经济政策的作用不能仅由产品风格推断。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将工业活动联系资金贷款和殖民经济条件。",
+      "excluded_scope": "70%份额和垄断范围已核实、所有工业化原因或企业家固有能力由风格可判。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-742",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 711,
+        "end": 711
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——阿拉伯字体经历书法模型、境外雕刻、本地铸造和跨地区销售，字形生产具有跨地域分工。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述书法模型境外雕刻本地铸造及跨地区销售。",
+      "excluded_scope": "第一铸字厂和1836年表、全部谱系发行份额已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-743",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 758,
+        "end": 758
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——手写布横幅通过街头悬挂和游行携带传播政治内容，媒介场景影响制作及呈现；不执行其中号召。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述手写布横幅在街道悬挂或游行携带。",
+      "excluded_scope": "横幅内号召是当前指令、所有抗议者立场一致或开头缺失对象可补。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-744",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 764,
+        "end": 764
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——小规模出版面对审查、读者不足和竞争时，编辑可能兼任传统排版，设计投入受经营条件影响。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述小出版经营限制和编辑兼传统排版。",
+      "excluded_scope": "全部读者数量竞争原因和审查范围已外核、外观粗糙是客观品质测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-745",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 768,
+        "end": 768
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——面向女性的杂志可以广泛批评社会政治，受众定位不能仅据封面母婴图像推定全部内容。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分女性受众定位、母婴封面与广泛社会政治批评。",
+      "excluded_scope": "女性只关家庭、第一刊物及完整创办年表已外核或受众效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-746",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 772,
+        "end": 772
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——旅游海报可在法国设计印刷后运至叙利亚黎巴嫩，呈现地方景观不代表由本地生产。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述旅游海报在法国设计印刷后运至叙黎。",
+      "excluded_scope": "景观真实即本地生产、1911先例直接导致该系列或旅游增长已验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-747",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 808,
+        "end": 808
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——运输成本、生产经验和廉价进口竞争共同制约工厂，拥有机器不等于可以稳定经营。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将工厂经营困难联系运输成本经验和进口竞争。",
+      "excluded_scope": "唯一工业尝试与列举三厂的矛盾已解决、全部倒闭唯一原因已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-748",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 812,
+        "end": 812
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——正规学校把原由学徒传递的工艺纳入课程，技能保存与绘画雕刻教学可以并存。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述正规学校兼传统工艺绘画雕刻训练。",
+      "excluded_scope": "技能确实不会失传、建校合并年表及全部课程效果已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-749",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 822,
+        "end": 822
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——技术学校聘请专家培训工业人员，人才建设是工业政策的一部分，人数少不代表完全没有作用。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述技术学院以专家培训工业人员，并认为小规模也有作用。",
+      "excluded_scope": "具体人数和1924日期、关税完整制度及培训成效已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-750",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 828,
+        "end": 828
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——铁路将建设分包给不同国家的企业以减少单一依赖；铁路名称、路径与完工年疑误不确认。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述铁路跨国分包以避免过度依赖的意图。",
+      "excluded_scope": "铁路名路径通车年桥隧数已校勘、预算提前完工和依赖减少已验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-751",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 834,
+        "end": 834
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——运输、银行及不同层次专业人才不足限制工业目标，产业化需要多类条件配套。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者并列运输银行及不同层次专业人才的工业配套问题。",
+      "excluded_scope": "全部国家行业都缺同样人才、目标实现与否的因果已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-752",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 844,
+        "end": 844
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工厂采用既有飞机方案和部件生产，实际制造与自主研发应分开记录。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确区分用既有设计部件生产飞机与自主研发。",
+      "excluded_scope": "预算三分之一与飞机数量型号厂址已外核、制造等于完整研发能力。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-753",
+      "target": "ku-publication-design-history-ch32-near-middle-east",
+      "doc_id": "design-history-ch32-near-middle-east",
+      "location": {
+        "start": 880,
+        "end": 880
+      },
+      "source_ref": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——国家宣传杂志用女性劳动、运动和航空照片及排版塑造现代形象，不能据此确认女性社会地位或政策效果。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述宣传杂志用女性劳动运动航空与版式呈现代形象。",
+      "excluded_scope": "女性真实社会地位、现代化政策效果或刊物模板影响的可能性已成定论。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-near-middle-20261127"
+}

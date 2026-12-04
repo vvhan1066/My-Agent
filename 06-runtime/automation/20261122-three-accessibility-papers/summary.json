@@ -1,0 +1,32 @@
+{
+  "status": "processed_pending_user_review",
+  "sources": [
+    {
+      "doc_id": "undated-hu-low-vision-interactive-guidance",
+      "lines": 411,
+      "semantic_units": 15,
+      "remote_images": 11,
+      "evidence": 6,
+      "cards": 1
+    },
+    {
+      "doc_id": "2023-sun-context-vui-design",
+      "lines": 258,
+      "semantic_units": 14,
+      "remote_images": 8,
+      "evidence": 5,
+      "cards": 1
+    },
+    {
+      "doc_id": "2026-feng-inclusive-hearing-ride-hailing",
+      "lines": 303,
+      "semantic_units": 16,
+      "remote_images": 11,
+      "evidence": 7,
+      "cards": 1
+    }
+  ],
+  "new_cards": 3,
+  "external_verification": false,
+  "image_semantic_review": false
+}

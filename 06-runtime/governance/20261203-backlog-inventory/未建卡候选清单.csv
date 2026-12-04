@@ -1,0 +1,15 @@
+﻿candidate_id,type,state,title_or_proposition,origin_ref,reason,ledger,line
+cand-20261120-045,ku,deferred,查士丁尼门楣铭文（图3.04）,02-sources/classical-byzantine-ch03/full.md#L87-L88,题注公元前538年与称谓组合可疑，需原图、原PDF及年代依据；未取得图像。,03-processing/classical-byzantine-ch03/candidate-ledger.jsonl,15
+cand-20261120-046,ku,deferred,波特兰花瓶,02-sources/classical-byzantine-ch03/full.md#L103-L110,正文记公元前1世纪而题注记5–25年，先保留冲突，不择一补日期。,03-processing/classical-byzantine-ch03/candidate-ledger.jsonl,16
+cand-20261120-047,ku,deferred,拜占庭城市与君士坦丁堡沿革,02-sources/classical-byzantine-ch03/full.md#L166-L166,L166残句且城市与帝国称谓混用，改名时间需原文及独立来源核对，不建混合对象。,03-processing/classical-byzantine-ch03/candidate-ledger.jsonl,17
+cand-20261120-048,ku,deferred,拜占庭的菲隆,02-sources/classical-byzantine-ch03/full.md#L59-L172,本章把公元前工程师称为拜占庭早期居民，时代与地名语义需区分；先保留人物及著作证据定位。,03-processing/classical-byzantine-ch03/candidate-ledger.jsonl,18
+cand-20261120-052,ku,deferred,古讷斯楚普大锅,02-sources/classical-byzantine-ch03/full.md#L156-L156,来源明确称发源地有争议；人物识别与产地需补原图/独立文献，不裁决争议。,03-processing/classical-byzantine-ch03/candidate-ledger.jsonl,22
+cand-20261117-028,ku,deferred,上下文窗口（Context Window）,02-sources/design-history-lec01/full.md#L212-L221,四问通过但本轮不批量建卡：与 LLM/Token 同属概念簇，留待概念簇整体裁决，避免同一来源一次建卡过多,03-processing/design-history-lec01/candidate-ledger.jsonl,8
+cand-20261117-029,ku,deferred,提示词（Prompt）,02-sources/design-history-lec01/full.md#L222-L229,四问通过但本轮不批量建卡：留待概念簇整体裁决,03-processing/design-history-lec01/candidate-ledger.jsonl,9
+cand-20261117-030,ku,deferred,Agent Skill,02-sources/design-history-lec01/full.md#L248-L257,四问通过但本轮不批量建卡：留待概念簇整体裁决,03-processing/design-history-lec01/candidate-ledger.jsonl,10
+cand-20261117-031,ku,deferred,Agent（智能体）,02-sources/design-history-lec01/full.md#L258-L265,四问通过但本轮不批量建卡：留待概念簇整体裁决；与按需类型 agent 的名称冲突需先澄清，不误用类型,03-processing/design-history-lec01/candidate-ledger.jsonl,11
+cand-20261120-029,ku,deferred,克里特线形文字A与B,02-sources/early-civilizations-ch02/full.md#L177,单段混合讨论多系统，缺足够独立要点与破译边界，暂缓拆卡。,03-processing/early-civilizations-ch02/candidate-ledger.jsonl,29
+cand-20261120-030,ku,deferred,非洲冶铁起源,02-sources/early-civilizations-ch02/full.md#L278,起源为明确争论；缺可独立建档的特定工艺对象或研究问题计划。,03-processing/early-civilizations-ch02/candidate-ledger.jsonl,30
+cand-20261117-007,ku,deferred,路易斯·利基,02-sources/prehistory-ch01/full.md#L38,全来源只有一句提及（1930 年代在奥杜韦峡谷发现首批奥杜韦工具），不足以满足 §5 要点≥3 条且每条带证据标记；person 专有必填字段（roles / affiliations / active_period）无据。不建卡，保留候选,03-processing/prehistory-ch01/candidate-ledger.jsonl,7
+cand-20261117-018,ku,candidate,克里斯蒂安·托姆森,06-runtime/automation/20261117-step3-workflow-debug/summary.md#Q4,query 阶段发现：来源 L81 载其国籍、职业、生卒与三时代体系贡献，本轮不建卡，留待下一轮补足证据后决策,03-processing/prehistory-ch01/candidate-ledger.jsonl,18
+cand-20261117-019,ku,candidate,丹尼尔·威尔逊,06-runtime/automation/20261117-step3-workflow-debug/summary.md#Q4,query 阶段发现：来源 L81 载其生卒、1851 年专著与「史前」一词的传播；本轮不建卡,03-processing/prehistory-ch01/candidate-ledger.jsonl,19

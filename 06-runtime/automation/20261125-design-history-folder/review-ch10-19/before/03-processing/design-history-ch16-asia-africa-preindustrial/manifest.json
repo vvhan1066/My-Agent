@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch16-asia-africa-preindustrial",
+  "source": {
+    "path": "02-sources/design-history-ch16-asia-africa-preindustrial/full.md",
+    "sha256": "e2e3718b7de5347d874cb5b87d843c3949994b24b645b167d9212ba51679e89a",
+    "line_count": 326
+  },
+  "scope": {
+    "blocks_total": 25,
+    "blocks_read": 25,
+    "read_status": "full_text",
+    "images_archived": 14,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 326,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 25,
+    "mentions": 2,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 13
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "4ce1cdcdd3315e53e66cadeca1b9d3417614c219293ef2f72d32c40a797c018b"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "52c6a7abee7aa4e7cd36e96279770df43b51b3184c9686fe7eccc593b4e9afbf"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "b76f4f3eecfe6cfe3edc9a107881d38427b9ef9ec5c25e3d10f5a1ea47e272f2"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "5b1cab934690f599190f921303490a9714aec8099e831ce19bd1f943c9e34d57"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "7787daa825b489483eefcc76becfa42b167107913f01b45727b537aed63c3019"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "7645aa12870d4f3096143209bf989963bf05bdfde069cb91619bbae27089db10"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "23e76a705691474a942b408b53728d16d75fca3d2c2eb44debd6c5f5264d5a42"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "0d394198eb7fa1f5c3782a1703c14924641beb8858752a739665330b710dac1f"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "doc_id": "design-history-ch04-medieval-europe-islam",
+  "title": "第4章 中世纪欧洲和伊斯兰世界",
+  "source_file": "E:\\设计史论\\md 设计史1\\第4章 中世纪欧洲和伊斯兰世界.md",
+  "original_file": "original.md",
+  "original_sha256": "dedc4e1ae3021c9b889defef29663faf480d7cbfb55123fe4fe91056b7b736bb",
+  "line_count": 247,
+  "assets": [
+    {
+      "path": "images/第4章 中世纪欧洲和伊斯兰世界/b6ee3523178b8dd63f831087e9387efa7a5bf5cadfd680b530eda38f8bbe23f6.jpg",
+      "bytes": 45388,
+      "sha256": "77473ed10cb3751d07ae186285fa2efcde7f812ba878bfb038a98183d3b1c97f",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第4章 中世纪欧洲和伊斯兰世界/2aa4fb831f9007c130f9281525b0228493f42186f70add16762979fb8abba96a.jpg",
+      "bytes": 55463,
+      "sha256": "23b90db382a7b322f6b4102be71ae4bb25da04c3b0b367df9b097a6190920472",
+      "source_line": 47,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第4章 中世纪欧洲和伊斯兰世界/6b1e881575485ef034b25915bce1bf0fe943f522447dd3ee83e4ac8abd1e94fe.jpg",
+      "bytes": 57678,
+      "sha256": "ea7880a03f06c142fb4006e1376c5e4cfa683da9c2db123dd3a00872dd3387ba",
+      "source_line": 57,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第4章 中世纪欧洲和伊斯兰世界/b9700bb08f95b6c8777e984a3037f2fcc48a67516d4a96c34247a98846107914.jpg",
+      "bytes": 117115,
+      "sha256": "9fd1e5c752f3ddf14091951f21ae9153325c8d8a17967fe8dc0a2cafc2f0b3ac",
+      "source_line": 74,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第4章 中世纪欧洲和伊斯兰世界/25185705adcc21c99555489ada4cc29d20c3b5e8555ae2f0d878eef307d33c8c.jpg",
+      "bytes": 574706,
+      "sha256": "34ab145ce69d65e5969f2379a401942d41db3b80875f82cde352a8801cc185e6",
+      "source_line": 102,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第4章 中世纪欧洲和伊斯兰世界/4398d6a000df317839f5a3c3a97c66feba28ff79b15ef53e54bb63b1a2cb2b1d.jpg",
+      "bytes": 88883,
+      "sha256": "b0a34523bfb9ba57df7e5512b8a0b9b6cb459e0321749b6db89f1ad3e354acfa",
+      "source_line": 116,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第4章 中世纪欧洲和伊斯兰世界/4106ce1061dc02112f07068df182eed464be1d88926e5465da2a3fc132c2f62c.jpg",
+      "bytes": 83792,
+      "sha256": "fe74f52b0ad580ec604187802670364bd2c75b2e644b48d2c455a8b7adeee10e",
+      "source_line": 123,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第4章 中世纪欧洲和伊斯兰世界/91a3b7edf49eb08e67a4e49f37011ca638787a244d6357994e71ce93d91fc6f0.jpg",
+      "bytes": 307387,
+      "sha256": "478e454d85359d0f0c30bb2861f3b4688b4ea9cf3f880b4110850031e7fac166",
+      "source_line": 153,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第4章 中世纪欧洲和伊斯兰世界/765c505addb272398a6cccdd3b2070d0c8a2ff3e519bfce466a12a38a82c313e.jpg",
+      "bytes": 95505,
+      "sha256": "534740a50c11a544907893560051561ff2592ff434e645f8ef32c513f3127242",
+      "source_line": 189,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "dedc4e1ae3021c9b889defef29663faf480d7cbfb55123fe4fe91056b7b736bb"
+}

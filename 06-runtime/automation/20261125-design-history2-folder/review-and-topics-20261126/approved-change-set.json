@@ -1,0 +1,630 @@
+{
+  "approved": true,
+  "approved_at": "2026-11-26",
+  "user_approval_for_topics": {
+    "approved_by": "user",
+    "approved_at": "2026-11-26",
+    "answer": "A．应用五主题方案，并保留现有设计史主题为主归属（推荐）"
+  },
+  "agent_approval_for_candidate_review": "逐字原文与局部外部核验后的精确排除，不写替代事实或提升状态。",
+  "operations": [
+    {
+      "path": "04-knowledge/units/publications/design-history-vol2-introduction.md",
+      "before": "432a327bbcd797d1a1db773baaa84e98fd76465e7094274037854b5b34d636f9",
+      "after": "dbfed30cd363013b41f64732e79f414a2a906a80df2cb08ab5146031c1b8b279"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch20-soviet-union.md",
+      "before": "c0bc291db74f2eeff0caad916193e115ae07a96ce43e64123ee6854d68e094de",
+      "after": "56ac67144d7fcc35757c9c178c8b6d252752b305ef6ffe65108b67be080e1c90"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch21-weimar-germany.md",
+      "before": "fb87ad89e25f5fa0f6830562ef7e807f686fa278a85071401a3a9adf6727cd31",
+      "after": "2cc65e0945a3abda2ce0e8d6a00edfc391260c7b4e5bd035e27b11bddeb1aea0"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch22-france.md",
+      "before": "4fc7816930c31333746653ad41942c559bcc1e9481fd96bd4f3e7f1199471364",
+      "after": "ce8ea01437e2bc8c20d231e033ec88de679035b93cb4442e8649fc2080244161"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch23-britain.md",
+      "before": "9c0c457c7c06428675e2cf45f66823c0b19d4bf87abe1e1c0affdfab7561d15c",
+      "after": "c4e77a3d049218d63170ddf2e238cb6185f92bfd476970a25109acef5e2865a8"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch24-western-southern-europe.md",
+      "before": "31925135c16aff33af5d9dd6b55f2bdc1a7efe97e8b13c734d12ef13f881ab51",
+      "after": "d526c57e2c3c4d9bc92fa487a69d295ca2ba8adb1a8ce92c7b46e0cd5c5a399e"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch25-central-eastern-europe.md",
+      "before": "9d19dd95d287fdc67b13a8bef8e917d531cef26cff40b8caa6d6341bbb04e095",
+      "after": "d5ed07e3e25cb809e78b0b625c3970d57eb4a32c611abc2e1b5a58361d040499"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch26-scandinavia.md",
+      "before": "15f55bf286a564ff68e42b0453b68525ef51e4f666bc6bbd9f3d04b4ac0ebc0f",
+      "after": "e8734f54da6535e0f08f476fff9530a163f11941c1b8b8c0c74b802c8cb7e021"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch27-italy-germany-ussr-portugal.md",
+      "before": "10f89833b833b90a71d30c4a5318c6d1c4eb4a900c1918ebc0952be823850650",
+      "after": "87172ebb83a5074e8d3ff1f7bdc089899a74744878352f20d07f84ee5c913955"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch28-united-states.md",
+      "before": "6c043cf0bfd816d28e30811117fb79dfdbed49c6048ae9f8b9eca444d52f3a1e",
+      "after": "2aec314a19b6b3ca6dbfdb674ef564a11eb4a89af4fad25281b0d9be2b790c56"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch29-cuba-mexico-brazil.md",
+      "before": "afc8958ff13e933caa4665866089df6d535a516ccb631359987f36eeca8415d7",
+      "after": "ee3ac1525622f7ef2596104cb0fb471c6aa63677e3ff60c12f4c3adab32ca041"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch30-chile-argentina.md",
+      "before": "48dc4ea753b0c869c228b1e39a09759f649a6eae363bf6d67fea3e43e88efbc4",
+      "after": "dae75d463fb92b2e973a0acb977c1bcd2fc4f18ca9658b9b57d74d2f9a9c710d"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch31-canada-australia-new-zealand.md",
+      "before": "3cbc6d00226f56a0d830efb017e7eac012d752bbf582b0c3a1c5efa7c38a3058",
+      "after": "a527f2c393248934ee15c19afa923c457ec1863d5bd9f99f5c78982a6554809d"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch32-near-middle-east.md",
+      "before": "31656a7a0871b38cc368743f45ef5bdf47b324c733822ba1f1663c98b50e01f0",
+      "after": "a89152aba7fdf40ed35db298aafc9c32b0ad0b1f34543bbca7e197c9e88e9e5b"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch33-africa.md",
+      "before": "fcdfe7188a9ee17d9596e2b41167b154c65d7846c89fb6cddd4b6a1d71539839",
+      "after": "8bacaf86b302a4e4b899ecc4da104df34df6a76d58ba8af481626735ce5afcf0"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch34-india-burma-regions.md",
+      "before": "2ecd2b5de467dc36b7399b57e461f4b3679cbd5cea68c8be4e0541b362f3487d",
+      "after": "06f0eb96da3386c442d8defe3b3e78470d60e913bf8a334d88509fbab2f3e617"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch35-china-siam.md",
+      "before": "15cd0a2848ce3509bd08ac1634a9764cf555c366496129377bb768425bb7c117",
+      "after": "8de3e1fcb1171cb65a39bc068af7416079fd3ff95a99c33a157872d96e87f927"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch36-japan.md",
+      "before": "fc4c77c1be0922b2afe71c21caa18dc0282d69412ad34c207e3ff2a41cc60702",
+      "after": "9469a26acdac5a58d4bf9fd1a66bac96dfcd8312737c565b82cdc984198ff5fe"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch37-second-world-war.md",
+      "before": "35ecd1ab3d29c141aa818ba4ba7b37468ece5d61c81af03647dbdb69a600abca",
+      "after": "ab046d4a513f7a5ef15cef986f207377f2218d533c49e11dcf1dd06097c387bf"
+    },
+    {
+      "path": "04-knowledge/structure/topics/design-production-organization.md",
+      "before": null,
+      "after": "0bc5512cec3006529f6b4f73f90e2c821e04fcdbceb9dd7472858db379ecf114"
+    },
+    {
+      "path": "04-knowledge/structure/topics/design-information-visual-culture.md",
+      "before": null,
+      "after": "2b62dcde165538a72977916883183876d8642e9d2ffbc779b5ba3d06ed4ddafc"
+    },
+    {
+      "path": "04-knowledge/structure/topics/design-everyday-use-environments.md",
+      "before": null,
+      "after": "e18856f916aca480b8ae5b1f53a4df9d3515558a42519fefadbc063d5842811a"
+    },
+    {
+      "path": "04-knowledge/structure/topics/design-education-knowledge-transfer.md",
+      "before": null,
+      "after": "a3f39885577c58ccea70ccec94d1ed20db545e537a357bf42733daaf7e2ed889"
+    },
+    {
+      "path": "04-knowledge/structure/topics/design-politics-cultural-identity.md",
+      "before": null,
+      "after": "0ad6c365940562e05b56ca9bd1e378db6178b7d25f23be546c117dc1a46274f7"
+    },
+    {
+      "path": "04-knowledge/structure/topics/design-history-craft.md",
+      "before": "46709dd97014737fedbf9104cd9cc511b4f9b7310f6c66b8e4085c6027428807",
+      "after": "464d9fc50b0138a3249dd9351be48a7614c189d61dfc3516216409c07e9e6b86"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126/candidate-decisions.jsonl",
+      "before": null,
+      "after": "1f85eca5dccd2c751335ea94cd2324eff3cdbc83afa5950c000415e65a97094e"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126/visual-review.json",
+      "before": null,
+      "after": "c6374ca686cc4d69a6d69a1eccfb71d854f96664b4b06615686ab94e412d2547"
+    },
+    {
+      "path": "02-sources/design-history-ch26-scandinavia/pdf-review-supplement-20261126.json",
+      "before": null,
+      "after": "8d8406d464e53da096881df2fbdb0adcbe8127501736092119a8707c0d6de04c"
+    },
+    {
+      "path": "02-sources/design-history-ch36-japan/pdf-review-supplement-20261126.json",
+      "before": null,
+      "after": "355da70e38a3521860e6c31c198d19d0210b4099d8918c40e6a4e5f3babcaabb"
+    },
+    {
+      "path": "02-sources/design-history-ch37-second-world-war/pdf-review-supplement-20261126.json",
+      "before": null,
+      "after": "553cd4fc9bafe8df45546ad0d56b5a0f64f65dca66765788fd63be52e09ce69d"
+    },
+    {
+      "path": "02-sources/design-history-vol2-introduction/pdf-review-supplement-20261126.json",
+      "before": null,
+      "after": "f9bd35448463727b0491e545388573d8029576fa309c297ce95f58d45bc94aea"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126/pdf-page-review.json",
+      "before": null,
+      "after": "db9123397ebe1d727314849b4a5b7a73a5970b8c6f81a63e112452fdb1f5175b"
+    },
+    {
+      "path": "03-processing/design-history-vol2-introduction/topic-proposal.md",
+      "before": "a93b46990fd65d1690db9082bec12fcf25e1d8d91bcbf89b3f29f6ff06dc9785",
+      "after": "85229b861ec5dbb983353a1c8e237fef80d0d147dcebf05a37716cf32d7a2527"
+    },
+    {
+      "path": "03-processing/design-history-vol2-introduction/candidate-ledger.jsonl",
+      "before": "dd510017514207575b75d4482597ecc32b75b5b8d9d19c202e00bc524bcfbc61",
+      "after": "f1974e3306861a859f5c8ac0f760973673952daff0ca956ae8c9a2bfdf25d28c"
+    },
+    {
+      "path": "03-processing/design-history-vol2-introduction/candidate-review-20261126.json",
+      "before": null,
+      "after": "433b9d7908e6b4363c39d08953d2a0cf3744a183db926123c6b46dacef881161"
+    },
+    {
+      "path": "03-processing/design-history-vol2-introduction/manifest.json",
+      "before": "da4aec4f487f9ba4b711691c3fe94de879c2c8377c7184b2e90433c7ad3f8562",
+      "after": "709fac09521564b2f39460e56717a77f9af584bdecdd1552302344d4ddf8e4f9"
+    },
+    {
+      "path": "03-processing/design-history-ch20-soviet-union/topic-proposal.md",
+      "before": "e5b7e12c0f1f01a9a4303af54219edb471dcfd790ee1d97fb051d39e4155d654",
+      "after": "00f4d2fa1ce65394be91bd477026d9f1d7a275218e2f364c54f2e8824ec5ea03"
+    },
+    {
+      "path": "03-processing/design-history-ch20-soviet-union/candidate-ledger.jsonl",
+      "before": "43ed1f09e15262c63e6355d7ad904acb5002da5a3538c7193c9706dc8b071218",
+      "after": "41604644808708d806196029a6216fd85c2479b73622ae9186fed9211c8c261a"
+    },
+    {
+      "path": "03-processing/design-history-ch20-soviet-union/candidate-review-20261126.json",
+      "before": null,
+      "after": "2aaca6a909d322e63c5c8c30cb9585bd5ab51b7989100231e6676a660bd19992"
+    },
+    {
+      "path": "03-processing/design-history-ch20-soviet-union/manifest.json",
+      "before": "96c81a76e617ea40f900b763143e822125314a19cc7510611a32878a46690faa",
+      "after": "6ed15125f63531fa9f4ab8a8ea3e921c445a43f92738bd3d3e6e55391f6f7c29"
+    },
+    {
+      "path": "03-processing/design-history-ch21-weimar-germany/topic-proposal.md",
+      "before": "135e450f0098731846dbc8ec05f6a8e1a968bd4f8bb0671f2d233f5d64fbbd4a",
+      "after": "95cd4c2894f16a434e80e83eecaedc39b579f7e27415f691764b7adba11792f7"
+    },
+    {
+      "path": "03-processing/design-history-ch21-weimar-germany/candidate-ledger.jsonl",
+      "before": "0a246bb2cf75d808eda289e7fbb6ad3718ca389aa63a8961552ecacb71f5dc98",
+      "after": "10e12313f1de3ea73c66f4c068d4a707406dff756a7b8957b8f5fd2eb44a52e6"
+    },
+    {
+      "path": "03-processing/design-history-ch21-weimar-germany/candidate-review-20261126.json",
+      "before": null,
+      "after": "e9ba8b826bb1d02450c68397c419607a303273b36553dd334128b4ec2dfc0aee"
+    },
+    {
+      "path": "03-processing/design-history-ch21-weimar-germany/manifest.json",
+      "before": "b16c7befeca2a58d5a5956bd87939d870a235fe58976d990d0aec719eb6c042f",
+      "after": "e856b3457ccf6f810dcd2087a4ea608026d0ed471e9600b58b73e5329646455e"
+    },
+    {
+      "path": "03-processing/design-history-ch22-france/topic-proposal.md",
+      "before": "d945da59076cbf47d16c0c3957b7e135ed449b1d86796e11ca0971e8afc903cb",
+      "after": "b4fa0514f0682b44a7a9069c8297e58665164e33ca006f8613065a021f6fe5de"
+    },
+    {
+      "path": "03-processing/design-history-ch22-france/candidate-ledger.jsonl",
+      "before": "8cc0d680a190b8b680511449a3ae669ca024db09a4edf4e4daba32ddb7e8ac7c",
+      "after": "0ba89487353d587fcee8dfdc9544682977a0bee1a9b20e8c44de63dfb90a6eb7"
+    },
+    {
+      "path": "03-processing/design-history-ch22-france/candidate-review-20261126.json",
+      "before": null,
+      "after": "0cb828326470eefe77e98dd06c0d902abf2a86a378d7367fef3c263600a07ce8"
+    },
+    {
+      "path": "03-processing/design-history-ch22-france/manifest.json",
+      "before": "3582e2127e0b70a599da65152d6556922edd4025b1abe10ebd9b905b30832404",
+      "after": "3f43b7367521494116e82db7de11c8a345c7372bf0e7037af2af91da520e4b04"
+    },
+    {
+      "path": "03-processing/design-history-ch23-britain/topic-proposal.md",
+      "before": "f8b2ba4c009fd0fd51639fb72166c787033f0ba3f80ac97a34b2d328d005af2c",
+      "after": "abf5028ffc21c35449ff8487dd6dfb105d142b5370a8a4ad6fc7b46f455f89ee"
+    },
+    {
+      "path": "03-processing/design-history-ch23-britain/candidate-ledger.jsonl",
+      "before": "1bc918b5260f73e6a69bfd174e69dfcdac1b4c1229bcbefcde8ad2f4d85ad007",
+      "after": "7cb1fa459d3d55b6de7a6a59d71a6c557cad7ea35478ac716d9cc78406389e24"
+    },
+    {
+      "path": "03-processing/design-history-ch23-britain/candidate-review-20261126.json",
+      "before": null,
+      "after": "810b481d370aaee6823da58f74cb73c3a9d1422ffbc1d3c907a805785646e295"
+    },
+    {
+      "path": "03-processing/design-history-ch23-britain/manifest.json",
+      "before": "22745a1b746b0f96836b33d612e2d1a5b06cbeb563f0bd83663e93b6d4276e87",
+      "after": "61153ed742c11fd2e03f867dcccc4262b09da8773a1a84035bca44df74cf5103"
+    },
+    {
+      "path": "03-processing/design-history-ch24-western-southern-europe/topic-proposal.md",
+      "before": "b8c4c7aa6a74234dc49fdbe7c709192d4da69f3ebd9a248c77e456584f3818d3",
+      "after": "4add580dbf6081a471e0263651e52252dab60c9dfc973364730be1ccde4b8873"
+    },
+    {
+      "path": "03-processing/design-history-ch24-western-southern-europe/candidate-ledger.jsonl",
+      "before": "b1ba92097baea0b03b98668d0c85c897bff48473a9a57cfdb9c2278503ff1cce",
+      "after": "3760495dcf741880711a0438284a72b379438c199f9766ca0ef9f04d8f9367d6"
+    },
+    {
+      "path": "03-processing/design-history-ch24-western-southern-europe/candidate-review-20261126.json",
+      "before": null,
+      "after": "33ab03113618c65329452c4bf068e45b5fa2a1e5e3f5bb5d083e94cee22fbd78"
+    },
+    {
+      "path": "03-processing/design-history-ch24-western-southern-europe/figures.md",
+      "before": "858eca2478c885fa1f787375ec48cf48f8acdcbd9be67a388d164893e1a377c3",
+      "after": "544c4bcf1c8e42b28845e6290c089b68a7a5b372aa40e2294779c43be8d48192"
+    },
+    {
+      "path": "03-processing/design-history-ch24-western-southern-europe/manifest.json",
+      "before": "5b648a584615f0177c9f7963891147d945dbfee7569b929e23892d3736b0faeb",
+      "after": "1c7cf2f2607ed4bfe973bce2b7eb7f2c233a33d72543f28783758609a6422220"
+    },
+    {
+      "path": "03-processing/design-history-ch25-central-eastern-europe/topic-proposal.md",
+      "before": "07bfb4fc3f6909d8a3d11010bd14517f643e55a453c286f03b3673feb72bc5c1",
+      "after": "3dc4c5113d6febdaa2779c2e99a99169ef571b42185bf97ec5e02ca8faee96a9"
+    },
+    {
+      "path": "03-processing/design-history-ch25-central-eastern-europe/candidate-ledger.jsonl",
+      "before": "d56827a8ced473627c18e97ca6129e739ef7d615a24d96f70bcbfbe9be3d3aee",
+      "after": "9098b6314e282e8e46225224e4d9fd9e8ca3f7f1a9dcb12c4eed45e2e2c0e710"
+    },
+    {
+      "path": "03-processing/design-history-ch25-central-eastern-europe/candidate-review-20261126.json",
+      "before": null,
+      "after": "0cb828326470eefe77e98dd06c0d902abf2a86a378d7367fef3c263600a07ce8"
+    },
+    {
+      "path": "03-processing/design-history-ch25-central-eastern-europe/manifest.json",
+      "before": "0e890e1cfaabe0640ce4f6283e85dbc867bedce63e15dc77869675b47ca40c94",
+      "after": "aafa1bb2abba488009a634e90075bbec94f62b4b84e5256e47dfd97e42574e68"
+    },
+    {
+      "path": "03-processing/design-history-ch26-scandinavia/topic-proposal.md",
+      "before": "ad156280bb487b0d28a74b593f78decb6746072feb97dc455c09c372d770f8d5",
+      "after": "f500f610d99c44729f24aa6e30744b9957cbf6499dce17fb7aeab941f659be17"
+    },
+    {
+      "path": "03-processing/design-history-ch26-scandinavia/candidate-ledger.jsonl",
+      "before": "f9e6893e98b27cbffb63a44e5a159c8a872af517ab6b287bbc1dfc25e23b3281",
+      "after": "ddc92c12ce769cc5015cb987c2d4fbe1661728400db0de4d4d0846d7ab639cb1"
+    },
+    {
+      "path": "03-processing/design-history-ch26-scandinavia/candidate-review-20261126.json",
+      "before": null,
+      "after": "e0841040cc08350f1c8683b626838276aa6fbf420791fded89fd1f7962dd0ca1"
+    },
+    {
+      "path": "03-processing/design-history-ch26-scandinavia/figures.md",
+      "before": "22ec709e730868495e92dfe2da86d16a885d4b47a101e591dd439bd78b4d60ad",
+      "after": "6ffe187417dd17a7dceac0114f9e49d149a93b4e25b93dce68c626f18a494e6f"
+    },
+    {
+      "path": "03-processing/design-history-ch26-scandinavia/manifest.json",
+      "before": "a44203e2774bdae90fb3cade636caf1869970c0ff6aa348b41dbd777b682a578",
+      "after": "fdc49e0343d5dc067c94398b454a699cb713df495b6bc58e5f443fb0f68335c4"
+    },
+    {
+      "path": "03-processing/design-history-ch27-italy-germany-ussr-portugal/topic-proposal.md",
+      "before": "3f2b2f02e5a8b94ce3f0d358ea4d5a3ddf9e85ae22dbc1ffeaa2c76be4d3c192",
+      "after": "797d356730dfaec49822b3a3ca5be5a57a1afd622c1d543fb27e5e6a816ddcb2"
+    },
+    {
+      "path": "03-processing/design-history-ch27-italy-germany-ussr-portugal/candidate-ledger.jsonl",
+      "before": "97280977767e9892b46d96375b3dd6845270302792cb8f46359ec04ac653828d",
+      "after": "0524e6d39fc151d72e2e0e26d8b2fd6d30bcdcac4824436adf28e9c503411763"
+    },
+    {
+      "path": "03-processing/design-history-ch27-italy-germany-ussr-portugal/candidate-review-20261126.json",
+      "before": null,
+      "after": "a0c78a4cd96de6ed430a084cbfa00e147e2f9c60c9a6998c087bde9f28859b25"
+    },
+    {
+      "path": "03-processing/design-history-ch27-italy-germany-ussr-portugal/manifest.json",
+      "before": "01187fbcca0ffdce07ac463cce411e02645f182db69a4d0e7c5279f6abe72fb5",
+      "after": "99b31d37b80b5113a5582e9cddc452fcf30bf3c1f859c816c7d45894af41a8e7"
+    },
+    {
+      "path": "03-processing/design-history-ch28-united-states/topic-proposal.md",
+      "before": "1f1ad10219d7b6bacb8a9f1050263843aece8d5c272a414c4af19d7ea9d4e4c0",
+      "after": "4346c7d3cce5196a48de189919b787e39833e3ddb7e047b8334d762ecaf078b4"
+    },
+    {
+      "path": "03-processing/design-history-ch28-united-states/candidate-ledger.jsonl",
+      "before": "e808014e7cb26b00b52ddc0a9131c71ab10e48c54040baceeb927784ec1e4f5c",
+      "after": "b08313da5fc9660374ce4735a09155cc5e60efdbe167557e9a98c2d3f5c10ec2"
+    },
+    {
+      "path": "03-processing/design-history-ch28-united-states/candidate-review-20261126.json",
+      "before": null,
+      "after": "c91d9cfebfcb56f10f78745a9377c444a9f8cacb43b72da887a3d01f0d7b4e4d"
+    },
+    {
+      "path": "03-processing/design-history-ch28-united-states/manifest.json",
+      "before": "266712abf7de15a55687a9c072d359609e85a1478225d788b3ff098e819c83e0",
+      "after": "b2990908dde5a4577c513d96efe5c11f59f4882bd638540fa4fc14ae1111e2e7"
+    },
+    {
+      "path": "03-processing/design-history-ch29-cuba-mexico-brazil/topic-proposal.md",
+      "before": "2be7b633a9c23ed4b7a51b2fb533f2b1df74f882e92b99d6edcaf39c158b8443",
+      "after": "a77e61c9bcbc6ea2afd2e999f942c3c5258bae73395c5e96151adcace871c8ba"
+    },
+    {
+      "path": "03-processing/design-history-ch29-cuba-mexico-brazil/candidate-ledger.jsonl",
+      "before": "8150d16709153f789b866fc4981ac533ab31f6b3ee1669e4041dc51c41e88597",
+      "after": "5a4134cfaf8b733bf59294d7c72ec6ca9503819d4d5b7f42cc26e4999f4a8f14"
+    },
+    {
+      "path": "03-processing/design-history-ch29-cuba-mexico-brazil/candidate-review-20261126.json",
+      "before": null,
+      "after": "ce22d182067332ac5b30fdcbf3f18f3bb8d28f5ed58dd1d1c46644d1c198d971"
+    },
+    {
+      "path": "03-processing/design-history-ch29-cuba-mexico-brazil/manifest.json",
+      "before": "edc87a1d90f424490842c17d04caedd2fe1a6138ab28662e07000ff30d1daebc",
+      "after": "a84bf18fb52779c2632054bdf2b86cc5ad65e66d5510ba3b0a0e4f95b397ff76"
+    },
+    {
+      "path": "03-processing/design-history-ch30-chile-argentina/topic-proposal.md",
+      "before": "12b321e82499f5c340d92beb275dac90267e89b05bd4d1c6472d7a6fe6e159d2",
+      "after": "1c605da6f99a72f71c4c429d1911954bd1dd51c49035e500d1f5b5db43ab215a"
+    },
+    {
+      "path": "03-processing/design-history-ch30-chile-argentina/candidate-ledger.jsonl",
+      "before": "ad531ed29c92705242e8fe8f77d3147502a554c6f531a98bb6ae3aa02456ea6d",
+      "after": "783fda74ad329e2d30c7566685154ceefea274751aecadd58ec108b783e781ec"
+    },
+    {
+      "path": "03-processing/design-history-ch30-chile-argentina/candidate-review-20261126.json",
+      "before": null,
+      "after": "c5a15e6e40485ade3d8a6ac99c033453db073ef2fed18b821c5621c01bef0f39"
+    },
+    {
+      "path": "03-processing/design-history-ch30-chile-argentina/manifest.json",
+      "before": "04549bcd638ad2dabae371072f73ec8d0428d5db1418535af26b019d62ff8787",
+      "after": "f87a38a397e4ddb55b6fb97282344db40cc28f731302d9f50d254b0ceede84f3"
+    },
+    {
+      "path": "03-processing/design-history-ch31-canada-australia-new-zealand/topic-proposal.md",
+      "before": "36e5256d53618595452e74884389abdae40b06ce2bb485410287e28d892483b7",
+      "after": "0bcb072155d70ce2ed4b96cef9ece47cb2c525fe13ec45f86701d32e7dac101c"
+    },
+    {
+      "path": "03-processing/design-history-ch31-canada-australia-new-zealand/candidate-ledger.jsonl",
+      "before": "1de48085a7bd4c223dbc66ae7d59085983402edcf617fb7c61331b8564df5640",
+      "after": "8bbb551dcbc04a666d68ad22512e7d6ed74ff0eaac33e000c39c031453233a37"
+    },
+    {
+      "path": "03-processing/design-history-ch31-canada-australia-new-zealand/candidate-review-20261126.json",
+      "before": null,
+      "after": "c519727a36f3e20ca3fd6163e304c7dcfc2d6a285176dc4f9f752ecbb40a821d"
+    },
+    {
+      "path": "03-processing/design-history-ch31-canada-australia-new-zealand/manifest.json",
+      "before": "aeea705f9380c830406ee8fa05cd600b35103e47c1a2b8a5daa0b307eb4eeadc",
+      "after": "d82b65c08d44174224bf249731b3a86c833bb8cf42a8416634a8422ab4bc110c"
+    },
+    {
+      "path": "03-processing/design-history-ch32-near-middle-east/topic-proposal.md",
+      "before": "cf48137a0dbbb780364a5366cffca03b20f7779174ea22d4dcd7b06a99b8e9a6",
+      "after": "bac885eee13a3eb1ea590b22f90875e34e56a290c3f2724ca8d3fa375cb529cf"
+    },
+    {
+      "path": "03-processing/design-history-ch32-near-middle-east/candidate-ledger.jsonl",
+      "before": "451a51091f6ad7b659ed3167915fcee1707cce5f0bbbdc4d4870918c9b9e2d6e",
+      "after": "cb02a075a9c472392e29750d7b9198d25c266581ce0890e3b35a5902d841952d"
+    },
+    {
+      "path": "03-processing/design-history-ch32-near-middle-east/candidate-review-20261126.json",
+      "before": null,
+      "after": "40dac6fa9b4f22a55684ff6c27353f4fec2c7fff1a034ff0fe702d926595a835"
+    },
+    {
+      "path": "03-processing/design-history-ch32-near-middle-east/manifest.json",
+      "before": "2658701f31edb8850d1d8ec403afac96c105edafeeeb6417997b5e4cd2a64b95",
+      "after": "f4ed862da3897d650652037bc0ee63b970e2529000068ca58e855f6c3c25e18b"
+    },
+    {
+      "path": "03-processing/design-history-ch33-africa/topic-proposal.md",
+      "before": "b95048b035e3f35735cd8dea3856411b7349e9fe1ab8eb22727670f9d095dc12",
+      "after": "c3dec45ff7937807cf98c025aa1813e474b2900b2181101d2556fa7a5fa1ca6e"
+    },
+    {
+      "path": "03-processing/design-history-ch33-africa/candidate-ledger.jsonl",
+      "before": "21ded77195a282376d76b24d6d77e10bf7a47fa5db5ccc189c6830d7ed1c3a8b",
+      "after": "c0de88d7eeeedadc7bafc7162590530305d217646f5e2f172d40c82cfe4ef766"
+    },
+    {
+      "path": "03-processing/design-history-ch33-africa/candidate-review-20261126.json",
+      "before": null,
+      "after": "c44b39b901ff6c3fbea77539543c050074f2e5d8a8214f821800c74f14c5a596"
+    },
+    {
+      "path": "03-processing/design-history-ch33-africa/manifest.json",
+      "before": "a9d8ed5a51758fa978ad4599cb201c2a2dfe9e2ea8c45ccadb8b1db43ab4ab57",
+      "after": "b120c069996dd234272b986fc03e3721de8a296dd2792ec8e83296ba6f6e3aac"
+    },
+    {
+      "path": "03-processing/design-history-ch34-india-burma-regions/topic-proposal.md",
+      "before": "0d1e31690323d7fcd01386a35c96ef944f0663e9a4fc2c24742d54d7d2a70b6d",
+      "after": "906e4d314960966db456073f2600ae0560546116dbd87bfee2a61ddbeada78ff"
+    },
+    {
+      "path": "03-processing/design-history-ch34-india-burma-regions/candidate-ledger.jsonl",
+      "before": "673fd90845f2b26150e9992d943ba9cad95ad7eeb897b731286da2589f2b6d6c",
+      "after": "aa6044daca7aac0739f653498f09946115cfdf08b7eda92bec320b41f8d622e9"
+    },
+    {
+      "path": "03-processing/design-history-ch34-india-burma-regions/candidate-review-20261126.json",
+      "before": null,
+      "after": "c91d9cfebfcb56f10f78745a9377c444a9f8cacb43b72da887a3d01f0d7b4e4d"
+    },
+    {
+      "path": "03-processing/design-history-ch34-india-burma-regions/manifest.json",
+      "before": "66c2ccda4c972c354c2f8ad63491e7910d0d9663d2676cca1be7136d05e21e61",
+      "after": "e684e0a9355707c0b2074796ade841840311adb4771e3e48ea6a0b084cf07c8b"
+    },
+    {
+      "path": "03-processing/design-history-ch35-china-siam/topic-proposal.md",
+      "before": "7fcc53a763e4582a859ff4b59915d4da68cd3b437d06e176cf97ddb1de4a0e1d",
+      "after": "29be9caa06204eb29c19bc1e5cfae3884ca140192293de49761287ad6d9284f9"
+    },
+    {
+      "path": "03-processing/design-history-ch35-china-siam/candidate-ledger.jsonl",
+      "before": "ed5a35c7cfda6c4e3e2986be2410735ad7cda87c5b688e7cdecb0b158de88d2c",
+      "after": "7aca7a54799d205ded68d0205fca5e8acc05cc8bbce9010e2592f70f8e58779a"
+    },
+    {
+      "path": "03-processing/design-history-ch35-china-siam/candidate-review-20261126.json",
+      "before": null,
+      "after": "ce22d182067332ac5b30fdcbf3f18f3bb8d28f5ed58dd1d1c46644d1c198d971"
+    },
+    {
+      "path": "03-processing/design-history-ch35-china-siam/manifest.json",
+      "before": "808783e98d31feb3d7acf46c9db0face227b5720390691e1122dbbe84c5d7252",
+      "after": "e3da55fb7b23cd261c1ce97eb91bd08c9893253cc9b6344411986fcf6bb7bda6"
+    },
+    {
+      "path": "03-processing/design-history-ch36-japan/topic-proposal.md",
+      "before": "a9984e5def86fda3b6ce29ae78f44b5bc77443312f6487247ba901d231ad445d",
+      "after": "8b902dd050047c918bb1dbbc8fa6b7ea9f7ded9720063fb713ef804560455004"
+    },
+    {
+      "path": "03-processing/design-history-ch36-japan/candidate-ledger.jsonl",
+      "before": "9fd1a7d71f89ee548569808e9a4dc43ed32626ade879d1e593b9325b7db835a5",
+      "after": "438d688e35b4f21a47404f5c143b876fbc1019812e400233f84d9603f03e41da"
+    },
+    {
+      "path": "03-processing/design-history-ch36-japan/candidate-review-20261126.json",
+      "before": null,
+      "after": "ba2b9ab64f18b341791d15b5a7c99e0abcc50afa7024cc6cd6de297829cffb09"
+    },
+    {
+      "path": "03-processing/design-history-ch36-japan/manifest.json",
+      "before": "7a25e1ec1634a7a739eff209779db0ab1020d926fe0302eb57859af97a63ba7f",
+      "after": "e68aa3ad6c6de898842d88667f1ea1c3df55ca685d053ba081615aa053cfc63f"
+    },
+    {
+      "path": "03-processing/design-history-ch37-second-world-war/topic-proposal.md",
+      "before": "f95bf408279fd3508542f745836cadc929b6b69de525a9ba48ae15add95ec2a0",
+      "after": "286f3d74240ede27ca6b355cd0852ad61c9ae0238fbe9a9a96d9f2208c048f1d"
+    },
+    {
+      "path": "03-processing/design-history-ch37-second-world-war/candidate-ledger.jsonl",
+      "before": "41b7620fb28267a50d7d443ebf484787f9be149574fdd4f10afa6df913fce346",
+      "after": "821c80669a06029c22db5156526f2a3f7b20ba1e5fccf1ab15db62914e4a0ac9"
+    },
+    {
+      "path": "03-processing/design-history-ch37-second-world-war/candidate-review-20261126.json",
+      "before": null,
+      "after": "1f9df9c18dcf2830db35dc9c0119ef22fcee094d69d5f5aace5656bd1993ed17"
+    },
+    {
+      "path": "03-processing/design-history-ch37-second-world-war/manifest.json",
+      "before": "15098c690640436e710bd4248b8d27bd2de20c737e8acf07420118b22fa677db",
+      "after": "6586a9c2d174759819f8dc9b251ace934ab4bad906fbb062d645db2a1965ba72"
+    },
+    {
+      "path": "04-knowledge/structure/README.md",
+      "before": "e163ab24bcdc36d46fbfb57c61d87a3395bb87fd275b52853dd0560338ad3fe7",
+      "after": "a7652d21730a5ec7b485dc10fff304a492b1fa11bd8791843686f6c411ff844e"
+    },
+    {
+      "path": "04-knowledge/quality/verification-log.md",
+      "before": "11e7e70a65a6eccab8e0902532a02d70b067d6d24fb6b6d33d145b4c684e5082",
+      "after": "b5247956820d58edd6fd4dfcbd18abff1e0a8dc3fb2eeef0acc49b9ecfbea022"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126/external-checks.json",
+      "before": null,
+      "after": "2eb49c0b9f14ba1a3b2bb1f23c127616622867d955cc3a93a50485637fcd303a"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126/technical-access-limits.json",
+      "before": null,
+      "after": "7086e093100f3cc7d1d699d5112b3cac03166bacc9cfb57dc918bceae23cb7dd"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126/topic-plan-approved.json",
+      "before": null,
+      "after": "5506029ea0af250ddfcda9d90f71217c1cc2b02cdd4985b515e961f7aa77ae0b"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126/topic-plan.md",
+      "before": null,
+      "after": "1df21f1af9e5975b617bc4006f1ef24c9d9f3efef29e6fead19928bc4e2669e8"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126/review-summary.json",
+      "before": null,
+      "after": "a6a1a281c37cbdb4758203a3c6737ef724113eb8a43aabf7c0a62e68292884c7"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126/report.md",
+      "before": null,
+      "after": "ccedab0d41d186d4dfd8800eaa3b6b2de88a7c4ce3c747addeaa9e968959bd06"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/runner-state.json",
+      "before": "36cbd48b0ff71cfac9069123fbfdd3efb37e1e1d07e04a8109570c2b4e77d657",
+      "after": "a3a91de8f7b42d988a25a5e1d4899a7f6dc24c20d5c20a4f7686749561b1a4b1"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history2-folder/processing-summary.md",
+      "before": "6c367808d7b748e0f391665d698591667c61b6ae511faa6d03d16a17cc4e3d9d",
+      "after": "61a0cb8bf9a8915252800e3a952d46ace7e4b8af4f70063ae8abe3015ea9ec35"
+    }
+  ],
+  "binary_appends": [
+    {
+      "path": "02-sources/design-history-ch26-scandinavia/original-chapter-supplement-20261126.pdf",
+      "sha256": "628e389b8210fa252730cd1bf7b6f7a7a2ef398d7577e1d7a23858f7795f0696"
+    },
+    {
+      "path": "02-sources/design-history-ch36-japan/original-chapter-supplement-20261126.pdf",
+      "sha256": "8b44e93a6c3d5037716d006396240b82c6e306f894e7b26cd230c7a2d6bea2a4"
+    },
+    {
+      "path": "02-sources/design-history-ch37-second-world-war/original-chapter-supplement-20261126.pdf",
+      "sha256": "3ee7ebc16644fbd212bcc186a9c38227c72650e7287450c5c45b066dac07597c"
+    },
+    {
+      "path": "02-sources/design-history-vol2-introduction/original-chapter-supplement-20261126.pdf",
+      "sha256": "222b5d3794a0b4599c2115e7e658f17f217b2df1fc4de0f752034afa91cac84b"
+    }
+  ]
+}

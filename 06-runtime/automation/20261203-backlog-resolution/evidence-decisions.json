@@ -1,0 +1,2830 @@
+[
+  {
+    "old_evidence_id": "ev-5cf6f3be9bb1b813",
+    "evidence_id": "ev-20261203-003",
+    "file": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+    "location": {
+      "start": 15,
+      "end": 15
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章编号记为1009-3044(2009)30-8440-02；中文作者为王浩、刘红梅。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "此行仅支持所列文章编号1009-3044(2009)30-8440-02，不支持单凭该引文确认作者姓名。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-6b9c7b9aac595b07",
+    "evidence_id": "ev-20261203-004",
+    "file": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+    "location": {
+      "start": 47,
+      "end": 47
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "方案的主要转换链为汉字符号到拼音符号，再到盲文物理设备驱动信息。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "方案的主要转换链为汉字符号到拼音符号，再到盲文物理设备驱动信息。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-cc95c642599d06f6",
+    "evidence_id": "ev-20261203-005",
+    "file": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+    "location": {
+      "start": 55,
+      "end": 55
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "整体采用服务器、个人电脑和终端设备分工的客户端/服务器架构。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "整体采用服务器、个人电脑和终端设备分工的客户端/服务器架构。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-b1c60eb8f5599173",
+    "evidence_id": "ev-20261203-006",
+    "file": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+    "location": {
+      "start": 59,
+      "end": 59
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "终端硬件构想包含点字输入输出盘、核心控制处理器、存储器和接口。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "终端硬件构想包含点字输入输出盘、核心控制处理器、存储器和接口。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-c3c7c6d939d54e22",
+    "evidence_id": "ev-20261203-007",
+    "file": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+    "location": {
+      "start": 75,
+      "end": 75
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者提出利用语境关联及动态模糊逻辑处理多音多义转换，摘要明确其仍处探索阶段。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "支持作者提出通过语境关联与动态模糊逻辑处理多音多义的方案；本条不据摘要确认开发阶段，更不证明模块准确率。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-e2a9a4c5cb73e321",
+    "evidence_id": "ev-20261203-008",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 27,
+      "end": 27
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章设计并实现眼动绘画系统，使用聚类与平滑处理眼动数据。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文章设计并实现眼动绘画系统，使用聚类与平滑处理眼动数据。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-5fd15ad863ad185b",
+    "evidence_id": "ev-20261203-009",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 58,
+      "end": 58
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "注视点聚类联合考虑连续视点的时间与空间邻近性。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "注视点聚类联合考虑连续视点的时间与空间邻近性。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-7f2e079153022efe",
+    "evidence_id": "ev-20261203-010",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 97,
+      "end": 97
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "眼动行为通过兴趣区内注视及驻留时间阈值区分驻留和移动。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "眼动行为通过兴趣区内注视及驻留时间阈值区分驻留和移动。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-5904ad7025f584bb",
+    "evidence_id": "ev-20261203-011",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 118,
+      "end": 118
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "平滑窗口依据眼动状态和速度调整，以折衷抖动消除与响应延迟。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "平滑窗口依据眼动状态和速度调整，以折衷抖动消除与响应延迟。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-40fa363126ebab2d",
+    "evidence_id": "ev-20261203-012",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 153,
+      "end": 153
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "自由曲线模式以凝视起点开始、轨迹平滑绘制、凝视终点结束。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "自由曲线模式以凝视起点开始、轨迹平滑绘制、凝视终点结束。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-69ae0fae54fe1bc9",
+    "evidence_id": "ev-20261203-013",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 170,
+      "end": 170
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "可用性评价由普通用户模拟肢障使用，不能当作目标残障用户的充分验证。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "可用性评价由普通用户模拟肢障使用，不能当作目标残障用户的充分验证。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-ac8a106e8c23421a",
+    "evidence_id": "ev-20261203-014",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 58,
+      "end": 58
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "注视点聚类同时考虑时间和空间相似性，以降低短暂抖动的影响。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "注视点聚类同时考虑时间和空间相似性，以降低短暂抖动的影响。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-db023f64ce8873d4",
+    "evidence_id": "ev-20261203-015",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 97,
+      "end": 97
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "视点在同一区域内达到驻留时间阈值时，判为驻留行为以触发操作。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "视点在同一区域内达到驻留时间阈值时，判为驻留行为以触发操作。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-f273b45a7d878c52",
+    "evidence_id": "ev-20261203-016",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 118,
+      "end": 118
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "平滑窗口在注视时较大，在跳动时随速度增大而减小。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "平滑窗口在注视时较大，在跳动时随速度增大而减小。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-d636e44dcb0257a6",
+    "evidence_id": "ev-20261203-017",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 153,
+      "end": 153
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "自由曲线模式凝视起点开始，在平滑后绘制中间轨迹，再凝视终点结束。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "自由曲线模式凝视起点开始，在平滑后绘制中间轨迹，再凝视终点结束。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-098ad839add25ab8",
+    "evidence_id": "ev-20261203-018",
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "location": {
+      "start": 170,
+      "end": 170
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "该文可用性试验为普通用户模拟肢障使用，不代表目标残障群体已充分验证。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "该文可用性试验为普通用户模拟肢障使用，不代表目标残障群体已充分验证。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-880c1e15e6688d1c",
+    "evidence_id": "ev-20261203-019",
+    "file": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+    "location": {
+      "start": 10,
+      "end": 10
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章DOI为10.16610/j.cnki.jiaju.2017.04.019，文章编号载2017年。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文章DOI为10.16610/j.cnki.jiaju.2017.04.019，文章编号载2017年。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-cb868395fe867328",
+    "evidence_id": "ev-20261203-020",
+    "file": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+    "location": {
+      "start": 57,
+      "end": 57
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "研究以轮椅及助行器使用者为对象，通过测量、摄像和OpenCV轮廓提取分析交互。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "研究以轮椅及助行器使用者为对象，通过测量、摄像和OpenCV轮廓提取分析交互。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-b1645d57d1dbce0f",
+    "evidence_id": "ev-20261203-021",
+    "file": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+    "location": {
+      "start": 77,
+      "end": 77
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "女性示例中报告两组共同舒适纵向高度660–900 mm、横向距离小于535 mm，适用范围限该研究。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "支持作者在本段报告共同舒适高度660—900 mm及横向距离小于535 mm；单凭此行不确认样本性别或可普遍适用的标准。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-0215e7d7c8ccaf47",
+    "evidence_id": "ev-20261203-022",
+    "file": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+    "location": {
+      "start": 102,
+      "end": 102
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者提出家具随行为动态反馈和尺寸可调策略，以减少使用者移动。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "作者提出家具随行为动态反馈和尺寸可调策略，以减少使用者移动。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-182c285fda12f787",
+    "evidence_id": "ev-20261203-023",
+    "file": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+    "location": {
+      "start": 108,
+      "end": 108
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "设计实践利用电机、升降支架和Z形连接调节茶几高度及与沙发的水平距离。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "设计实践利用电机、升降支架和Z形连接调节茶几高度及与沙发的水平距离。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-701",
+    "evidence_id": "ev-20261122-701",
+    "file": "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl",
+    "location": {
+      "start": 5,
+      "end": 15
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章编号载明2023年，作者为孙大力和杨柳。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "文章编号载明2023年，作者为孙大力和杨柳。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-702",
+    "evidence_id": "ev-20261122-702",
+    "file": "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl",
+    "location": {
+      "start": 75,
+      "end": 75
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "研究以居家智能语音产品为例，分析用户、时间、环境及任务四类情境。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "研究以居家智能语音产品为例，分析用户、时间、环境及任务四类情境。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-703",
+    "evidence_id": "ev-20261122-703",
+    "file": "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl",
+    "location": {
+      "start": 108,
+      "end": 108
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "用户情境策略建议在语音基础上结合物理按键、灯光、震动及短音效。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "用户情境策略建议在语音基础上结合物理按键、灯光、震动及短音效。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-704",
+    "evidence_id": "ev-20261122-704",
+    "file": "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl",
+    "location": {
+      "start": 149,
+      "end": 149
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "环境策略建议传感器感知结合达到条件后主动提醒。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "环境策略建议传感器感知结合达到条件后主动提醒。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-705",
+    "evidence_id": "ev-20261122-705",
+    "file": "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl",
+    "location": {
+      "start": 157,
+      "end": 157
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "任务策略强调输入确认、及时反馈、暂停取消和物理按键等恢复方式。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "任务策略强调输入确认、及时反馈、暂停取消和物理按键等恢复方式。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-499eca35d1aed2cf",
+    "evidence_id": "ev-20261203-024",
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "location": {
+      "start": 29,
+      "end": 29
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者报告收集1991至2023年417份报道，并结合内容分析、文本分析与深度访谈研究媒介形象。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "作者报告收集1991至2023年417份报道，并结合内容分析、文本分析与深度访谈研究媒介形象。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-d4a6975954e6db66",
+    "evidence_id": "ev-20261203-025",
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "location": {
+      "start": 395,
+      "end": 395
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "矩阵范围为纸质报纸及客户端、微信、微博、快手、抖音，未穷尽全部平台。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "矩阵范围为纸质报纸及客户端、微信、微博、快手、抖音，未穷尽全部平台。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-e4ac969271e264e5",
+    "evidence_id": "ev-20261203-026",
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "location": {
+      "start": 417,
+      "end": 417
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "访谈报告20名听障人士，主要从微信群招募并以微信半结构访谈开展。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "访谈报告20名听障人士，主要从微信群招募并以微信半结构访谈开展。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-c5217d1006cf2060",
+    "evidence_id": "ev-20261203-027",
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "location": {
+      "start": 465,
+      "end": 465
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "样本筛选段明确417篇由297篇纸媒和120篇新媒体构成，数量仍需与后文及附录核对。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "样本筛选段明确417篇由297篇纸媒和120篇新媒体构成，数量仍需与后文及附录核对。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-096fbfd7dc575bc2",
+    "evidence_id": "ev-20261203-028",
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "location": {
+      "start": 471,
+      "end": 471
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "编码体系包括基本情况、报道体裁、报道主题、报道基调与传播效果五类。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "编码体系包括基本情况、报道体裁、报道主题、报道基调与传播效果五类。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-91da142ad2139410",
+    "evidence_id": "ev-20261203-029",
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "location": {
+      "start": 547,
+      "end": 547
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者报告约42份样本由两位编码者复核，编码信度为0.907，但未提供重算所需原始一致计数。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "作者报告约42份样本由两位编码者复核，编码信度为0.907，但未提供重算所需原始一致计数。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-0096ade27409b94e",
+    "evidence_id": "ev-20261203-030",
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "location": {
+      "start": 31,
+      "end": 31
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者归纳优秀青年、就业创业励志、回报社会榜样及被帮扶弱势四种形象，特征为多元化、青年化、正面化。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "作者归纳优秀青年、就业创业励志、回报社会榜样及被帮扶弱势四种形象，特征为多元化、青年化、正面化。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-0d6201190a0fbbb9",
+    "evidence_id": "ev-20261203-031",
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "location": {
+      "start": 2918,
+      "end": 2920
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "附录所载访谈时间为2023年9月1日至2024年3月15日。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "附录所载访谈时间为2023年9月1日至2024年3月15日。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-5d06705d4de1c106",
+    "evidence_id": "ev-20261203-032",
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "location": {
+      "start": 9,
+      "end": 9
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "论文从案例出发讨论信息获取、感官补偿和情感化原则。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "论文从案例出发讨论信息获取、感官补偿和情感化原则。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-d4c8e866f86bf739",
+    "evidence_id": "ev-20261203-033",
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "location": {
+      "start": 43,
+      "end": 43
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者将交互需求概括为可感知性、隐私与安全、易用与精确三类。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "作者将交互需求概括为可感知性、隐私与安全、易用与精确三类。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-3538c8c52a709674",
+    "evidence_id": "ev-20261203-034",
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "location": {
+      "start": 70,
+      "end": 70
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "视觉代偿举例包括文字输入Siri、闪光闹钟和声音转灯光门铃，均为来源案例转述。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "视觉代偿举例包括文字输入Siri、闪光闹钟和声音转灯光门铃，均为来源案例转述。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-7f4a740958992806",
+    "evidence_id": "ev-20261203-035",
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "location": {
+      "start": 77,
+      "end": 77
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "触觉代偿策略通过振动强度、频率和模式传达不同信息。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "触觉代偿策略通过振动强度、频率和模式传达不同信息。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-0131d01ff3804117",
+    "evidence_id": "ev-20261203-036",
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "location": {
+      "start": 116,
+      "end": 116
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "多模态部分以SignAloud、Kinect和Dropin说明手语转换、体感操作与音乐创作。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "多模态部分以SignAloud、Kinect和Dropin说明手语转换、体感操作与音乐创作。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-c4f03619a196dba8",
+    "evidence_id": "ev-20261203-037",
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "location": {
+      "start": 124,
+      "end": 124
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者主张同时关注信息获取、信息理解和避免特殊化歧视。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "作者主张同时关注信息获取、信息理解和避免特殊化歧视。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-59b93e07592db799",
+    "evidence_id": "ev-20261203-038",
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "location": {
+      "start": 150,
+      "end": 150
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "结语指出成本、穿戴轻便性、识别准确性及学习成本仍有不足。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "结语指出成本、穿戴轻便性、识别准确性及学习成本仍有不足。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-28a07527e5113303",
+    "evidence_id": "ev-20261203-039",
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "location": {
+      "start": 21,
+      "end": 21
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "论文的DOI为10.20055/j.cnki.1003-0069.002807。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "论文的DOI为10.20055/j.cnki.1003-0069.002807。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-8ad66cd2c2268169",
+    "evidence_id": "ev-20261203-040",
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "location": {
+      "start": 70,
+      "end": 70
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者结合嘉兴盲人按摩店面对面问答与线上问卷收集娱乐需求，未报告样本数。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "支持作者报告实地问答与线上问卷、受访者集中于嘉兴盲人按摩店，以及该段归纳的需求；本段未给样本数，不据此断言全文没有样本记录。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-96b18df50cd94a20",
+    "evidence_id": "ev-20261203-041",
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "location": {
+      "start": 87,
+      "end": 87
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "掌机采用可替换游戏面板，面板标注游戏名称盲文。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "掌机采用可替换游戏面板，面板标注游戏名称盲文。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-8acba2e1752842f3",
+    "evidence_id": "ev-20261203-042",
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "location": {
+      "start": 89,
+      "end": 89
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "掌机设计结合语音播报和振动提示呈现游戏状态。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "掌机设计结合语音播报和振动提示呈现游戏状态。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-541b4f92a93c2220",
+    "evidence_id": "ev-20261203-043",
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "location": {
+      "start": 111,
+      "end": 111
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "测试反馈记录长时间握持压痕和振动状态难区分，建议优化圆角、握把及强度分级。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "测试反馈记录长时间握持压痕和振动状态难区分，建议优化圆角、握把及强度分级。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-1a051f2659dd389c",
+    "evidence_id": "ev-20261203-044",
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "location": {
+      "start": 123,
+      "end": 123
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "穿戴设备方案包括与亲友协助相连的配套App，需另评估隐私和实现效果。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "穿戴设备方案包括与亲友协助相连的配套App，需另评估隐私和实现效果。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-801",
+    "evidence_id": "ev-20261122-801",
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "location": {
+      "start": 54,
+      "end": 54
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者报告招募10名南京听障人士，并陪同至少一次完整网约车行程。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "作者报告招募10名南京听障人士，并陪同至少一次完整网约车行程。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-802",
+    "evidence_id": "ev-20261122-802",
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "location": {
+      "start": 56,
+      "end": 56
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "访谈与观察结果转译为19条界面需求。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "访谈与观察结果转译为19条界面需求。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-803",
+    "evidence_id": "ev-20261122-803",
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "location": {
+      "start": 66,
+      "end": 66
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "Kano双因素问卷报告251份有效数据。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "Kano双因素问卷报告251份有效数据。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-804",
+    "evidence_id": "ev-20261122-804",
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "location": {
+      "start": 90,
+      "end": 90
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "AHP评分由10名用户、5名工业设计研究生及5名专家学者参与。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "AHP评分由10名用户、5名工业设计研究生及5名专家学者参与。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-805",
+    "evidence_id": "ev-20261122-805",
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "location": {
+      "start": 147,
+      "end": 147
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "界面一级架构为首页、历史、消息和我的，消息被设为一级入口。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "界面一级架构为首页、历史、消息和我的，消息被设为一级入口。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-806",
+    "evidence_id": "ev-20261122-806",
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "location": {
+      "start": 217,
+      "end": 217
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "尾号卡片发送前加入是否已上车的二次确认，以防误触。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "尾号卡片发送前加入是否已上车的二次确认，以防误触。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-807",
+    "evidence_id": "ev-20261122-807",
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "location": {
+      "start": 244,
+      "end": 244
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者报告100名听障用户对现有及优化界面作四维五点量表比较，未在正文列出显著性检验。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "支持作者报告100名听障用户、四维度五点量表比较；本段未给显著性检验，不能只凭得分方向证明设计因果效果。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-39b318d9dd559421",
+    "evidence_id": "ev-20261203-045",
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "location": {
+      "start": 37,
+      "end": 37
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者主张将无障碍需求融入视觉传达设计全流程，而非附加功能。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "作者主张将无障碍需求融入视觉传达设计全流程，而非附加功能。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-01a3f4198ad38778",
+    "evidence_id": "ev-20261203-046",
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "location": {
+      "start": 43,
+      "end": 43
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "视觉语言优化围绕色彩、字体、版式和图形四类要素展开。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "视觉语言优化围绕色彩、字体、版式和图形四类要素展开。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-83f9170f2561ddb3",
+    "evidence_id": "ev-20261203-047",
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "location": {
+      "start": 57,
+      "end": 57
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "数字媒介问题讨论读屏兼容及图片、图标替代文本。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "数字媒介问题讨论读屏兼容及图片、图标替代文本。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-e1c51e972ece24bd",
+    "evidence_id": "ev-20261203-048",
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "location": {
+      "start": 69,
+      "end": 69
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者建议对比、字间行间距、图形语义和信息层级协同优化。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "作者建议对比、字间行间距、图形语义和信息层级协同优化。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-0bf71f99c7089deb",
+    "evidence_id": "ev-20261203-049",
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "location": {
+      "start": 81,
+      "end": 81
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "差异化策略分别讨论视障、认知障碍、老年及听障群体的感知和表达需求。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "差异化策略分别讨论视障、认知障碍、老年及听障群体的感知和表达需求。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-ab6e63bba90c7489",
+    "evidence_id": "ev-20261203-050",
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "location": {
+      "start": 85,
+      "end": 85
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "实践范围覆盖空间导视、数字产品、公益教育及公共服务，但未给现场效果测量。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。",
+    "interpretation_after": "实践范围覆盖空间导视、数字产品、公益教育及公共服务，但未给现场效果测量。 仅支持本文报告或建议；不证明数据准确、效果因果或当前医学政策事实。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-037",
+    "evidence_id": "ev-20261120-037",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 6,
+      "end": 6
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：手工匠人（banausoi）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：手工匠人（banausoi）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-038",
+    "evidence_id": "ev-20261120-038",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 10,
+      "end": 10
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：手工匠人（banausoi）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：手工匠人（banausoi）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-039",
+    "evidence_id": "ev-20261120-039",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 43,
+      "end": 43
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：克里斯莫斯椅卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：克里斯莫斯椅卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-040",
+    "evidence_id": "ev-20261120-040",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 45,
+      "end": 45
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：克里斯莫斯椅卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：克里斯莫斯椅卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-041",
+    "evidence_id": "ev-20261120-041",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 34,
+      "end": 34
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：雅典赤陶基里克斯（水杯，图3.01）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：雅典赤陶基里克斯（水杯，图3.01）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-042",
+    "evidence_id": "ev-20261120-042",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 59,
+      "end": 59
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：汽转球卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：汽转球卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-043",
+    "evidence_id": "ev-20261120-043",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 67,
+      "end": 67
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：汽转球卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：汽转球卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-044",
+    "evidence_id": "ev-20261120-044",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 99,
+      "end": 99
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：罗马器物模具生产卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：罗马器物模具生产卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-045",
+    "evidence_id": "ev-20261120-045",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 103,
+      "end": 103
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：玻璃吹制卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持本章对玻璃吹制、表层雕刻，以及波特兰花瓶双耳形态和白色玻璃层的描述；不支持“发明彻底改变”之确定因果、精确制作年代或具体神话人物识别。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-046",
+    "evidence_id": "ev-20261120-046",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 120,
+      "end": 120
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：罗马公告（libelli）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：罗马公告（libelli）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-047",
+    "evidence_id": "ev-20261120-047",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 122,
+      "end": 122
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：罗马碑文字母制作卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：罗马碑文字母制作卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-048",
+    "evidence_id": "ev-20261120-048",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 124,
+      "end": 124
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：罗马字母卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：罗马字母卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-049",
+    "evidence_id": "ev-20261120-049",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 148,
+      "end": 148
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：罗马字母卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持本章续文声称中世纪添加三个字母并形成26字母系统这一叙述；该孤立续句不构成完整文字演变史的独立核验，不据此推定所有时期、语言均为26字母。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-050",
+    "evidence_id": "ev-20261120-050",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 154,
+      "end": 154
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：哈尔斯塔特文化卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：哈尔斯塔特文化卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-051",
+    "evidence_id": "ev-20261120-051",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 156,
+      "end": 156
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：拉坦诺文化卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持本章关于拉坦诺文化的来源转述，以及银制古讷斯楚普大锅的出土地、面板结构和产地仍有争议的记述；不确认每一面板均为希腊神灵，也不裁决制造地和制作年代。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-052",
+    "evidence_id": "ev-20261120-052",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 95,
+      "end": 95
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：克罗斯比·加勒特头盔卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：克罗斯比·加勒特头盔卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-053",
+    "evidence_id": "ev-20261120-053",
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "location": {
+      "start": 59,
+      "end": 59
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：亚历山大的希罗（Hero）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。",
+    "interpretation_after": "支持：亚历山大的希罗（Hero）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-001",
+    "evidence_id": "ev-20261120-001",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 13,
+      "end": 13
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：奥贝德文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：奥贝德文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-002",
+    "evidence_id": "ev-20261120-002",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 15,
+      "end": 15
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：奥贝德文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：奥贝德文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-003",
+    "evidence_id": "ev-20261120-003",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 25,
+      "end": 25
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：奥贝德文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：奥贝德文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-004",
+    "evidence_id": "ev-20261120-004",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 31,
+      "end": 31
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：乌鲁克文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：乌鲁克文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-005",
+    "evidence_id": "ev-20261120-005",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 37,
+      "end": 37
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：乌鲁克文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：乌鲁克文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-006",
+    "evidence_id": "ev-20261120-006",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 39,
+      "end": 39
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：楔形文字卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：楔形文字卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-007",
+    "evidence_id": "ev-20261120-007",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 41,
+      "end": 41
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：楔形文字卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：楔形文字卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-008",
+    "evidence_id": "ev-20261120-008",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 51,
+      "end": 51
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：楔形文字卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持本章所描述的商业、行政、教学及其他文字泥板用途；“生产动力”为作者解释，不据此确立单一历史因果。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-009",
+    "evidence_id": "ev-20261120-009",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 59,
+      "end": 59
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：圆柱印章卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持本章所述圆柱印章的图像压印和财产标识用途；不据“浮雕”译词确认印面正负形、实际产权制度或精确起源年。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-010",
+    "evidence_id": "ev-20261120-010",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 71,
+      "end": 71
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：圆柱印章卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：圆柱印章卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-011",
+    "evidence_id": "ev-20261120-011",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 124,
+      "end": 124
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：腓尼基字母卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：腓尼基字母卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-012",
+    "evidence_id": "ev-20261120-012",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 102,
+      "end": 102
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：双排桨快艇卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：双排桨快艇卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-013",
+    "evidence_id": "ev-20261120-013",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 104,
+      "end": 104
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：双排桨快艇卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：双排桨快艇卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-014",
+    "evidence_id": "ev-20261120-014",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 104,
+      "end": 104
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：三排桨座战船卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：三排桨座战船卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-015",
+    "evidence_id": "ev-20261120-015",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 111,
+      "end": 111
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：三排桨座战船卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：三排桨座战船卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-016",
+    "evidence_id": "ev-20261120-016",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 136,
+      "end": 136
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：纸莎草纸卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：纸莎草纸卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-017",
+    "evidence_id": "ev-20261120-017",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 150,
+      "end": 150
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：埃及折叠椅卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持本章对交叉相扣木框、支撑面和便携用途推测的记述；不采纳首件可折叠家具、首次负空间、折椅等同图坦卡蒙折叠床及中王朝单一定年的判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-018",
+    "evidence_id": "ev-20261120-018",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 152,
+      "end": 152
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：埃及折叠椅卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：埃及折叠椅卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-019",
+    "evidence_id": "ev-20261120-019",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 162,
+      "end": 162
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：埃及折叠椅卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：埃及折叠椅卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-020",
+    "evidence_id": "ev-20261120-020",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 171,
+      "end": 171
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：卡马瑞斯陶器卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：卡马瑞斯陶器卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-021",
+    "evidence_id": "ev-20261120-021",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 183,
+      "end": 183
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：摩亨佐达罗卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：摩亨佐达罗卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-022",
+    "evidence_id": "ev-20261120-022",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 191,
+      "end": 191
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：摩亨佐达罗卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：摩亨佐达罗卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-023",
+    "evidence_id": "ev-20261120-023",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 206,
+      "end": 206
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：摩亨佐达罗卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：摩亨佐达罗卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-024",
+    "evidence_id": "ev-20261120-024",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 185,
+      "end": 185
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：印度河印章卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：印度河印章卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-025",
+    "evidence_id": "ev-20261120-025",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 198,
+      "end": 198
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：印度河印章卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：印度河印章卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-026",
+    "evidence_id": "ev-20261120-026",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 214,
+      "end": 214
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：仰韶文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：仰韶文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-027",
+    "evidence_id": "ev-20261120-027",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 216,
+      "end": 216
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：仰韶文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：仰韶文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-028",
+    "evidence_id": "ev-20261120-028",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 218,
+      "end": 218
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：龙山文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：龙山文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-029",
+    "evidence_id": "ev-20261120-029",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 222,
+      "end": 222
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：二里头文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：二里头文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-030",
+    "evidence_id": "ev-20261120-030",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 224,
+      "end": 224
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：二里头文化卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持本章报告二里头存在青铜工坊以及随后关于模范和浇铸的一般过程描述；不确认“商朝最先”或以商代方法直接倒推二里头具体工序。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-031",
+    "evidence_id": "ev-20261120-031",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 224,
+      "end": 224
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：范铸法卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持本章对制模、压印泥范、范腔浇铸及预铸部件结合的过程描述；陶范剥离术语和考古复原细节待核，不确认商朝首创。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-032",
+    "evidence_id": "ev-20261120-032",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 230,
+      "end": 230
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：鼎卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：鼎卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-033",
+    "evidence_id": "ev-20261120-033",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 238,
+      "end": 238
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：鼎卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：鼎卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-034",
+    "evidence_id": "ev-20261120-034",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 252,
+      "end": 252
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：甲骨文卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：甲骨文卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-035",
+    "evidence_id": "ev-20261120-035",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 254,
+      "end": 254
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：甲骨文卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持：甲骨文卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261120-036",
+    "evidence_id": "ev-20261120-036",
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "location": {
+      "start": 248,
+      "end": 248
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "支持：考工记卡片所列该行的来源转述。不支持：独立交叉验证、最早发明归属或图片本体判断。",
+    "interpretation_after": "支持作者把《考工记》作为工种划分、检验评估及多工种协作的文本来介绍；周代定年、最早书籍、6类30工及具体工种译名均不在本次独立确认范围内。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-201",
+    "evidence_id": "ev-20261122-201",
+    "file": "04-knowledge/quality/evidence/undated-chang-sign-language-memory.jsonl",
+    "location": {
+      "start": 19,
+      "end": 19
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "设计面向6至12岁儿童，以角色互动和场景剧情组织手语练习。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "设计面向6至12岁儿童，以角色互动和场景剧情组织手语练习。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-202",
+    "evidence_id": "ev-20261122-202",
+    "file": "04-knowledge/quality/evidence/undated-chang-sign-language-memory.jsonl",
+    "location": {
+      "start": 57,
+      "end": 57
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者提出示范、模仿、反馈、强化的交互闭环，简化触屏手势。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "作者提出示范、模仿、反馈、强化的交互闭环，简化触屏手势。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-203",
+    "evidence_id": "ev-20261122-203",
+    "file": "04-knowledge/quality/evidence/undated-chang-sign-language-memory.jsonl",
+    "location": {
+      "start": 65,
+      "end": 65
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "角色分别承担基础指导、场景互动、反馈和成就激励。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "角色分别承担基础指导、场景互动、反馈和成就激励。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-204",
+    "evidence_id": "ev-20261122-204",
+    "file": "04-knowledge/quality/evidence/undated-chang-sign-language-memory.jsonl",
+    "location": {
+      "start": 83,
+      "end": 83
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "成就模块用勋章及角色装扮组织正向激励。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "成就模块用勋章及角色装扮组织正向激励。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-d7e55d14d467baf0",
+    "evidence_id": "ev-20261203-051",
+    "file": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+    "location": {
+      "start": 29,
+      "end": 29
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章将视觉、语言及听力障碍用户的生活需求作为智能交互包装探索的出发点。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文章将视觉、语言及听力障碍用户的生活需求作为智能交互包装探索的出发点。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-7c6336c20b1aadcf",
+    "evidence_id": "ev-20261203-052",
+    "file": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+    "location": {
+      "start": 35,
+      "end": 35
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者提出以屏幕阅读、图文转语音和语音输入参与包装交互。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "作者提出以屏幕阅读、图文转语音和语音输入参与包装交互。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-5a5b4ab370e5306d",
+    "evidence_id": "ev-20261203-053",
+    "file": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+    "location": {
+      "start": 45,
+      "end": 45
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "商场定位器方案以盲文按键、语音输入和商品位置检索组织购物流程。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "商场定位器方案以盲文按键、语音输入和商品位置检索组织购物流程。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-d56152f289cd85c2",
+    "evidence_id": "ev-20261203-054",
+    "file": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+    "location": {
+      "start": 55,
+      "end": 55
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "稻米包装方案包括称量、蒸煮时间和余量的语音提醒，仍属预想。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "稻米包装方案包括称量、蒸煮时间和余量的语音提醒，仍属预想。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-c601e966f757a027",
+    "evidence_id": "ev-20261203-055",
+    "file": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+    "location": {
+      "start": 88,
+      "end": 88
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章还展示手写转语音的包装交流构想，没有给出用户试验结果。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "支持作者提出包装发光、发声及手写板对话交流的构想；没有明确的手写转语音处理链及用户测试，不补写转换算法。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-1077378f9015d615",
+    "evidence_id": "ev-20261203-056",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 45,
+      "end": 45
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章将视障包装需求分为识别、操作及确认与安全保障三个层次。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文章将视障包装需求分为识别、操作及确认与安全保障三个层次。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-45b3c7d39969751f",
+    "evidence_id": "ev-20261203-057",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 80,
+      "end": 80
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者提出触觉优先、多模态协同及替代性、可区分性、安全易用三项原则。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "作者提出触觉优先、多模态协同及替代性、可区分性、安全易用三项原则。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-d0c56df333e093c2",
+    "evidence_id": "ev-20261203-058",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 86,
+      "end": 86
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "盲文信息分为必识、选识及辅助三级，并提出不同表面位置。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "盲文信息分为必识、选识及辅助三级，并提出不同表面位置。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-0b40d1a1c1322dc8",
+    "evidence_id": "ev-20261203-059",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 107,
+      "end": 107
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "开启引导方案通过凸起箭头、凹陷及撕口凸点提示操作位置与方向。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "开启引导方案通过凸起箭头、凹陷及撕口凸点提示操作位置与方向。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-f4c17478c09ca5cc",
+    "evidence_id": "ev-20261203-060",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 111,
+      "end": 111
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者以卡扣到位声音和气味标识作为触觉之外的辅助通道。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "作者以卡扣到位声音和气味标识作为触觉之外的辅助通道。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-5ff9aee661d46f7f",
+    "evidence_id": "ev-20261203-061",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 115,
+      "end": 115
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "论文展示软硅胶概念药盒，将分层盲文、形态和闭合提示整合，未给出使用试验结果。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "论文展示软硅胶概念药盒，将分层盲文、形态和闭合提示整合，未给出使用试验结果。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-36c0d823d7da08cd",
+    "evidence_id": "ev-20261203-062",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 45,
+      "end": 45
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文中以识别、操作、确认与安全保障组织包装需求。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文中以识别、操作、确认与安全保障组织包装需求。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-f682a31ad0264568",
+    "evidence_id": "ev-20261203-063",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 86,
+      "end": 86
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "盲文信息按照必识、选识和辅助分层组织，并配置不同表面位置。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "盲文信息按照必识、选识和辅助分层组织，并配置不同表面位置。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-e63fd473c40e996f",
+    "evidence_id": "ev-20261203-064",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 99,
+      "end": 99
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者建议在固定握持区域设置纹理，形成稳定触觉检索点。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "作者建议在固定握持区域设置纹理，形成稳定触觉检索点。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-72bc3b8cad6ed49e",
+    "evidence_id": "ev-20261203-065",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 107,
+      "end": 107
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "开启引导使用凸起箭头、定位凹坑及撕拉路径凸点。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "开启引导使用凸起箭头、定位凹坑及撕拉路径凸点。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-b7d3cd7cc103bc4c",
+    "evidence_id": "ev-20261203-066",
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "location": {
+      "start": 111,
+      "end": 111
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "触觉以外的辅助反馈包括闭合声和气味标识，均需单独验证适用性。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "触觉以外的辅助反馈包括闭合声和气味标识，均需单独验证适用性。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-601",
+    "evidence_id": "ev-20261122-601",
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "location": {
+      "start": 29,
+      "end": 29
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章将交互导识界定为操作过程中的提示、确认、纠错和协助机制。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "文章将交互导识界定为操作过程中的提示、确认、纠错和协助机制。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-602",
+    "evidence_id": "ev-20261122-602",
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "location": {
+      "start": 39,
+      "end": 39
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者报告30名低视力用户参加半结构访谈，表1展示部分样本。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "作者报告30名低视力用户参加半结构访谈，表1展示部分样本。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-603",
+    "evidence_id": "ev-20261122-603",
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "location": {
+      "start": 53,
+      "end": 53
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "需求被概括为看得清、找得到、能确认和可恢复四个层次。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "需求被概括为看得清、找得到、能确认和可恢复四个层次。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-604",
+    "evidence_id": "ev-20261122-604",
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "location": {
+      "start": 73,
+      "end": 73
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "设计将简洁及时的语音和震动作为互补确认通道。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "设计将简洁及时的语音和震动作为互补确认通道。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-605",
+    "evidence_id": "ev-20261122-605",
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "location": {
+      "start": 137,
+      "end": 137
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "原型测试报告40名用户完成扫码支付、电子凭证调取及公交路线查询的同用户前后比较。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "原型测试报告40名用户完成扫码支付、电子凭证调取及公交路线查询的同用户前后比较。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-606",
+    "evidence_id": "ev-20261122-606",
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "location": {
+      "start": 163,
+      "end": 163
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者明确样本分层不足、任务场景有限及长期学习效应待检验。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "作者明确样本分层不足、任务场景有限及长期学习效应待检验。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-101",
+    "evidence_id": "ev-20261122-101",
+    "file": "04-knowledge/quality/evidence/undated-li-smart-mobility-review.jsonl",
+    "location": {
+      "start": 43,
+      "end": 43
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章将导盲硬件归纳为传感器、控制器和执行器模块。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "文章将导盲硬件归纳为传感器、控制器和执行器模块。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-102",
+    "evidence_id": "ev-20261122-102",
+    "file": "04-knowledge/quality/evidence/undated-li-smart-mobility-review.jsonl",
+    "location": {
+      "start": 51,
+      "end": 51
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文中讨论手杖、穿戴及移动式导盲设备。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "文中讨论手杖、穿戴及移动式导盲设备。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-103",
+    "evidence_id": "ev-20261122-103",
+    "file": "04-knowledge/quality/evidence/undated-li-smart-mobility-review.jsonl",
+    "location": {
+      "start": 65,
+      "end": 65
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者提出用户参与、降低操作难度和提高容错性的设计建议。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "作者提出用户参与、降低操作难度和提高容错性的设计建议。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-104",
+    "evidence_id": "ev-20261122-104",
+    "file": "04-knowledge/quality/evidence/undated-li-smart-mobility-review.jsonl",
+    "location": {
+      "start": 71,
+      "end": 71
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章强调身体形态、穿戴习惯和个性化配置。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "文章强调身体形态、穿戴习惯和个性化配置。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-33243a2b8bba37d0",
+    "evidence_id": "ev-20261203-067",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 37,
+      "end": 37
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文中将语音用户界面定义为通过语音进行操作的人机交互界面，并描述ASR、NLP、TTS处理链。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文中将语音用户界面定义为通过语音进行操作的人机交互界面，并描述ASR、NLP、TTS处理链。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-d3c7db8d85a84c02",
+    "evidence_id": "ev-20261203-068",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 52,
+      "end": 52
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "研究采用用户、时间、环境、任务四类情境分析。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "研究采用用户、时间、环境、任务四类情境分析。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-b66694a006c40261",
+    "evidence_id": "ev-20261203-069",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 76,
+      "end": 76
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "用户情境策略强调清晰即时的确认信息与出错纠正建议。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "用户情境策略强调清晰即时的确认信息与出错纠正建议。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-b5fc3fd10181ef87",
+    "evidence_id": "ev-20261203-070",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 82,
+      "end": 82
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "时间情境策略允许个性化时间格式、提醒频率及触听反馈。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "时间情境策略允许个性化时间格式、提醒频率及触听反馈。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-478e710826c895ee",
+    "evidence_id": "ev-20261203-071",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 92,
+      "end": 92
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "环境策略提出耳机、音量调整和公共/私人空间适配以保护隐私。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "环境策略提出耳机、音量调整和公共/私人空间适配以保护隐私。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-cbc5c89a32520a9d",
+    "evidence_id": "ev-20261203-072",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 100,
+      "end": 100
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "任务策略包括导航中的实时引导、阅读中的分段朗读与关键词提取。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "任务策略包括导航中的实时引导、阅读中的分段朗读与关键词提取。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-0e53b972f387076d",
+    "evidence_id": "ev-20261203-073",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 37,
+      "end": 37
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "语音用户界面以语音进行人机操作，文中列出ASR、NLP和TTS作为相关技术。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "语音用户界面以语音进行人机操作，文中列出ASR、NLP和TTS作为相关技术。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-ac62302a715e7816",
+    "evidence_id": "ev-20261203-074",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 37,
+      "end": 37
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文中给出语音输入、识别、自然语言处理、意图理解、查询及语音合成返回的请求流程。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文中给出语音输入、识别、自然语言处理、意图理解、查询及语音合成返回的请求流程。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-31087b6cf15a1f6f",
+    "evidence_id": "ev-20261203-075",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 44,
+      "end": 44
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文中讨论了背景噪音、方言识别、隐私及公共空间适配等局限。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文中讨论了背景噪音、方言识别、隐私及公共空间适配等局限。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-56fc8b0f30869c20",
+    "evidence_id": "ev-20261203-076",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 52,
+      "end": 52
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文中将情境分为用户、时间、环境和任务四类，作为分析框架。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文中将情境分为用户、时间、环境和任务四类，作为分析框架。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-d169410ab59a77b2",
+    "evidence_id": "ev-20261203-077",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 76,
+      "end": 76
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "用户情境策略包含即时确认、明确纠错反馈和系统状态表达。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "用户情境策略包含即时确认、明确纠错反馈和系统状态表达。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-c529665939ffc47e",
+    "evidence_id": "ev-20261203-078",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 82,
+      "end": 82
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "时间情境策略支持提醒频率、时间格式及触听反馈个性化。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "时间情境策略支持提醒频率、时间格式及触听反馈个性化。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-013d2c6a4b684ff7",
+    "evidence_id": "ev-20261203-079",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 92,
+      "end": 92
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "环境情境策略根据公共或私人空间调整音量或耳机输出。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "环境情境策略根据公共或私人空间调整音量或耳机输出。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-047411cf59bf0734",
+    "evidence_id": "ev-20261203-080",
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "location": {
+      "start": 100,
+      "end": 100
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "任务情境策略将实时导航提示、分段朗读和关键词提取用于具体任务。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "任务情境策略将实时导航提示、分段朗读和关键词提取用于具体任务。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-301",
+    "evidence_id": "ev-20261122-301",
+    "file": "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl",
+    "location": {
+      "start": 35,
+      "end": 35
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者报告访谈10位18至48岁用户，其中全盲6人、低视力4人。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "作者报告访谈10位18至48岁用户，其中全盲6人、低视力4人。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-302",
+    "evidence_id": "ev-20261122-302",
+    "file": "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl",
+    "location": {
+      "start": 63,
+      "end": 63
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "方案包括岗位搜索投递、社区及个人中心三大模块。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "方案包括岗位搜索投递、社区及个人中心三大模块。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-303",
+    "evidence_id": "ev-20261122-303",
+    "file": "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl",
+    "location": {
+      "start": 83,
+      "end": 83
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者将核心求职流程压缩为岗位搜索、查看投递、联系三个环节。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "作者将核心求职流程压缩为岗位搜索、查看投递、联系三个环节。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-304",
+    "evidence_id": "ev-20261122-304",
+    "file": "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl",
+    "location": {
+      "start": 98,
+      "end": 98
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者报告10名视障用户参与高保真原型任务及五点量表评价。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "作者报告10名视障用户参与高保真原型任务及五点量表评价。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-305",
+    "evidence_id": "ev-20261122-305",
+    "file": "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl",
+    "location": {
+      "start": 108,
+      "end": 108
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者承认样本覆盖有限、自陈问卷依赖及外推性限制。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "作者承认样本覆盖有限、自陈问卷依赖及外推性限制。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1001",
+    "evidence_id": "ev-20261203-081",
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "location": {
+      "start": 15,
+      "end": 15
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章将导视按功能归为路径引导、空间定位和知识传播。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "文章将导视按功能归为路径引导、空间定位和知识传播。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1002",
+    "evidence_id": "ev-20261203-082",
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "location": {
+      "start": 35,
+      "end": 35
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "视障学生需求讨论盲文标识、触摸地图、盲道及可调语速语音导览。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "视障学生需求讨论盲文标识、触摸地图、盲道及可调语速语音导览。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1003",
+    "evidence_id": "ev-20261203-083",
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "location": {
+      "start": 39,
+      "end": 39
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "听障学生需求讨论高对比文字、图标及动态手语信息。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "听障学生需求讨论高对比文字、图标及动态手语信息。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1004",
+    "evidence_id": "ev-20261203-084",
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "location": {
+      "start": 43,
+      "end": 43
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "肢体障碍学生需求包括无障碍通道指引、电梯信息及安装高度适配。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "肢体障碍学生需求包括无障碍通道指引、电梯信息及安装高度适配。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1005",
+    "evidence_id": "ev-20261203-085",
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "location": {
+      "start": 100,
+      "end": 100
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者建议后勤与信息技术部门分工维护导视设施。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "作者建议后勤与信息技术部门分工维护导视设施。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1006",
+    "evidence_id": "ev-20261203-086",
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "location": {
+      "start": 102,
+      "end": 102
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章提出多途径用户反馈和周期巡检以保持校园导视数据更新。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "文章提出多途径用户反馈和周期巡检以保持校园导视数据更新。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-401",
+    "evidence_id": "ev-20261122-401",
+    "file": "04-knowledge/quality/evidence/undated-wan-accessible-taxi-app.jsonl",
+    "location": {
+      "start": 27,
+      "end": 27
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章比较打车平台、远程视觉协助和手机辅助功能三类方案。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "文章比较打车平台、远程视觉协助和手机辅助功能三类方案。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-402",
+    "evidence_id": "ev-20261122-402",
+    "file": "04-knowledge/quality/evidence/undated-wan-accessible-taxi-app.jsonl",
+    "location": {
+      "start": 62,
+      "end": 62
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者将开屏广告等低相关信息列为误触和读屏干扰来源。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "作者将开屏广告等低相关信息列为误触和读屏干扰来源。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-403",
+    "evidence_id": "ev-20261122-403",
+    "file": "04-knowledge/quality/evidence/undated-wan-accessible-taxi-app.jsonl",
+    "location": {
+      "start": 74,
+      "end": 74
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章讨论深层信息结构导致定位和返回困难。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "文章讨论深层信息结构导致定位和返回困难。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-404",
+    "evidence_id": "ev-20261122-404",
+    "file": "04-knowledge/quality/evidence/undated-wan-accessible-taxi-app.jsonl",
+    "location": {
+      "start": 88,
+      "end": 88
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者建议简化层级并对任务完成提供声音反馈。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "作者建议简化层级并对任务完成提供声音反馈。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-405",
+    "evidence_id": "ev-20261122-405",
+    "file": "04-knowledge/quality/evidence/undated-wan-accessible-taxi-app.jsonl",
+    "location": {
+      "start": 92,
+      "end": 92
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者提出乘客与司机视频协助寻找上车位置的方案。 仅支持论文内容及作者报告，不证明方案普遍有效。",
+    "interpretation_after": "作者提出乘客与司机视频协助寻找上车位置的方案。 仅支持论文内容及作者报告，不证明方案普遍有效。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-0ad805f0a96dce5f",
+    "evidence_id": "ev-20261203-087",
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "location": {
+      "start": 50,
+      "end": 50
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章从色觉混淆线出发讨论色彩通用设计的配色基础。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文章从色觉混淆线出发讨论色彩通用设计的配色基础。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-dd0c5df0c075be35",
+    "evidence_id": "ev-20261203-088",
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "location": {
+      "start": 56,
+      "end": 56
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文中整理的原则包括调整色彩、增加形状纹理文字冗余，以及标注颜色名称。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文中整理的原则包括调整色彩、增加形状纹理文字冗余，以及标注颜色名称。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-b692879f9db9091b",
+    "evidence_id": "ev-20261203-089",
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "location": {
+      "start": 62,
+      "end": 62
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "论文讨论对比度与可读性关系，但公式条件未充分给出。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "论文讨论对比度与可读性关系，但公式条件未充分给出。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-56e45b2a9efc90dd",
+    "evidence_id": "ev-20261203-090",
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "location": {
+      "start": 84,
+      "end": 84
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者梳理将颜色信息转化为凸起图案、纹理、振动或温度的触觉编码方向。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "作者梳理将颜色信息转化为凸起图案、纹理、振动或温度的触觉编码方向。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-13c309b70f87bed4",
+    "evidence_id": "ev-20261203-091",
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "location": {
+      "start": 99,
+      "end": 99
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "论文以HaptiColor手环说明将离散颜色编码为空间时间振动的设计方向，属文献转述。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "论文以HaptiColor手环说明将离散颜色编码为空间时间振动的设计方向，属文献转述。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-4643d492d83570e5",
+    "evidence_id": "ev-20261203-092",
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "location": {
+      "start": 50,
+      "end": 50
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文中强调避免易沿色觉混淆线混淆的配色。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文中强调避免易沿色觉混淆线混淆的配色。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-829359e370f2333e",
+    "evidence_id": "ev-20261203-093",
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "location": {
+      "start": 56,
+      "end": 56
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文中整理的通用设计原则要求不将颜色作为唯一标识，并加入形状、图示、纹理或字体差异。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文中整理的通用设计原则要求不将颜色作为唯一标识，并加入形状、图示、纹理或字体差异。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-4cfc21224e00e4df",
+    "evidence_id": "ev-20261203-094",
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "location": {
+      "start": 56,
+      "end": 56
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "另一个原则是在需要沟通颜色的位置标注颜色名称。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "另一个原则是在需要沟通颜色的位置标注颜色名称。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-2bf7b6191501c8cc",
+    "evidence_id": "ev-20261203-095",
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "location": {
+      "start": 72,
+      "end": 72
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "应用举例包括用叉号和勾号补充错误或正确状态，并用色彩模拟器检查视觉效果。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "应用举例包括用叉号和勾号补充错误或正确状态，并用色彩模拟器检查视觉效果。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-a86a827cf6fc4349",
+    "evidence_id": "ev-20261203-096",
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "location": {
+      "start": 21,
+      "end": 21
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "研究将数字阅读界面划分为终端、无障碍数据接口、应用和专品四个层次。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "研究将数字阅读界面划分为终端、无障碍数据接口、应用和专品四个层次。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-86b85018ef03a1bd",
+    "evidence_id": "ev-20261203-097",
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "location": {
+      "start": 35,
+      "end": 35
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者自述2023年开展网络民族志和北京田野，累计20场次观察与访谈，形成约14.9万字有效文本。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "作者自述2023年开展网络民族志和北京田野，累计20场次观察与访谈，形成约14.9万字有效文本。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-fb3a1065a850f162",
+    "evidence_id": "ev-20261203-098",
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "location": {
+      "start": 61,
+      "end": 61
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文中归纳的参与者包括视障者、立法行政机关、公益机构、科研机构和互联网企业。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文中归纳的参与者包括视障者、立法行政机关、公益机构、科研机构和互联网企业。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-2335ec1dffdc0d73",
+    "evidence_id": "ev-20261203-099",
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "location": {
+      "start": 97,
+      "end": 97
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "文章描述标注界面、视障测试反馈、开发修补的递归式无障碍优化流程。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "文章描述标注界面、视障测试反馈、开发修补的递归式无障碍优化流程。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-8ad1839a5003c55d",
+    "evidence_id": "ev-20261203-100",
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "location": {
+      "start": 105,
+      "end": 105
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "受访者表达希望保留与其他用户相同功能，而非被动接受删减版软件。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "受访者表达希望保留与其他用户相同功能，而非被动接受删减版软件。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-14dce14c3728cdab",
+    "evidence_id": "ev-20261203-101",
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "location": {
+      "start": 148,
+      "end": 148
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者承认收入、性别、城乡等差异信息未能充分收集分析。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "作者承认收入、性别、城乡等差异信息未能充分收集分析。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-75950cd4349d6d88",
+    "evidence_id": "ev-20261203-102",
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "location": {
+      "start": 43,
+      "end": 43
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "研究于2023年5月13日至12月13日采用参与式观察及深度访谈，滚雪球选取14名个体分析。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "研究于2023年5月13日至12月13日采用参与式观察及深度访谈，滚雪球选取14名个体分析。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-460d3287a3be8542",
+    "evidence_id": "ev-20261203-103",
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "location": {
+      "start": 65,
+      "end": 65
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者记录广告关闭按钮和读屏焦点导致误触与跳转的使用体验。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "作者记录广告关闭按钮和读屏焦点导致误触与跳转的使用体验。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-f5efa8d43fa79f43",
+    "evidence_id": "ev-20261203-104",
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "location": {
+      "start": 77,
+      "end": 77
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "受访者描述验证码限时及不允许粘贴导致操作困难。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "受访者描述验证码限时及不允许粘贴导致操作困难。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-e7114734bd2fe3ea",
+    "evidence_id": "ev-20261203-105",
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "location": {
+      "start": 97,
+      "end": 97
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "受访者强调应让视障用户参与无障碍设计、验收和检测。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "受访者强调应让视障用户参与无障碍设计、验收和检测。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-cac6831fb55860c6",
+    "evidence_id": "ev-20261203-106",
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "location": {
+      "start": 149,
+      "end": 149
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "论文建议通过焦点小组、用户测试及视障测试员岗位推进设计参与。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "论文建议通过焦点小组、用户测试及视障测试员岗位推进设计参与。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-3793580b9c0b2239",
+    "evidence_id": "ev-20261203-107",
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "location": {
+      "start": 159,
+      "end": 159
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "数字身份标注为作者提出的适配路径，文中也提示隐私权与匿名权保护。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "数字身份标注为作者提出的适配路径，文中也提示隐私权与匿名权保护。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-f7d4a61b3002127d",
+    "evidence_id": "ev-20261203-108",
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "location": {
+      "start": 169,
+      "end": 169
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "论文建议无障碍模式可自定义简化或隐藏非核心功能，不等于普遍用户偏好或已验证方案。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。",
+    "interpretation_after": "论文建议无障碍模式可自定义简化或隐藏非核心功能，不等于普遍用户偏好或已验证方案。 仅支持本论文的内容、方法或作者报告，不构成外部事实核验或普遍有效性证据。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1101",
+    "evidence_id": "ev-20261203-109",
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "location": {
+      "start": 59,
+      "end": 59
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "摘要明确评价核心样本为4名视障用户，另有6名眼部遮挡模拟用户，二者结论权重不同。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "摘要明确评价核心样本为4名视障用户，另有6名眼部遮挡模拟用户，二者结论权重不同。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1102",
+    "evidence_id": "ev-20261203-110",
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "location": {
+      "start": 605,
+      "end": 605
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "前期需求研究报告三名参与者，不能与后期4人核心实验样本混算。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "前期需求研究报告三名参与者，不能与后期4人核心实验样本混算。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1103",
+    "evidence_id": "ev-20261203-111",
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "location": {
+      "start": 674,
+      "end": 674
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "需求研究把直播行为归为探索发现、消费理解及互动表达三个阶段。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "需求研究把直播行为归为探索发现、消费理解及互动表达三个阶段。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1104",
+    "evidence_id": "ev-20261203-112",
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "location": {
+      "start": 808,
+      "end": 808
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "原型定位同时支持视障用户作为观众和主播，而非只解决观看。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "原型定位同时支持视障用户作为观众和主播，而非只解决观看。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1105",
+    "evidence_id": "ev-20261203-113",
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "location": {
+      "start": 1061,
+      "end": 1061
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者报告摄像头手势识别采用MediaPipe Hands进行手部关键点检测。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "作者报告摄像头手势识别采用MediaPipe Hands进行手部关键点检测。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1106",
+    "evidence_id": "ev-20261203-114",
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "location": {
+      "start": 1157,
+      "end": 1157
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "AI画面解说包含帧采样、视觉语言推理、文本处理及语音合成四环节。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "AI画面解说包含帧采样、视觉语言推理、文本处理及语音合成四环节。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  },
+  {
+    "old_evidence_id": "ev-20261122-1107",
+    "evidence_id": "ev-20261203-115",
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "location": {
+      "start": 1285,
+      "end": 1285
+    },
+    "quote_unchanged": true,
+    "interpretation_before": "作者明确4名真实用户结论是小样本探索性趋势，模拟组仅作辅助参考。 仅支持作者报告及本文内容，不构成外部验证。",
+    "interpretation_after": "作者明确4名真实用户结论是小样本探索性趋势，模拟组仅作辅助参考。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+    "decision": "apply_source_attributed_only",
+    "verification_level": "source_backed_only"
+  }
+]

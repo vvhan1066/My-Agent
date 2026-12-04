@@ -1,0 +1,49 @@
+{
+  "doc_id": "undated-yang-materializing-morality-apps",
+  "title": "道德物化视阈下视障者智能手机应用程序的伦理困境审思",
+  "document_type": "research_article_ocr",
+  "language": "zh",
+  "acquired": "2026-11-21",
+  "source_file": "E:\\用户课程\\文献\\道德物化视阈下视障者智能手机应用程序的伦理困境审思_杨先顺.pdf",
+  "original_file": "original.pdf",
+  "original_sha256": "461e256470d2b1ab832e854e13e52f236e48d5137b45fea9a95e4603e207a4f4",
+  "original_bytes": 1882212,
+  "input_markdown": "E:\\用户课程\\文献\\道德物化视阈下视障者智能手机应用程序的伦理困境审思_杨先顺.md",
+  "markdown_original_file": "original.md",
+  "canonical_body": "full.md",
+  "body_sha256": "37c73a76326bc6aff2199e9ae7594d3b83741d72b03b2e1b91f9ca8ff3e6c0d6",
+  "body_bytes": 71645,
+  "line_count": 299,
+  "char_count": 31693,
+  "figure_count": 2,
+  "images_localized": true,
+  "assets": [
+    {
+      "path": "images/道德物化视阈下视障者智能手机应用程序的伦理困境审思_杨先顺/414d510c937f2da5c0a2c7dbbb6b92201d50d9257f29e4fe857862367767044b.jpg",
+      "bytes": 91721,
+      "sha256": "8955b893884e948354702e06e3ec6e1f0e7a52de779d580f6ed27eb6de7c6e27",
+      "source_lines": [],
+      "unreferenced": true,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "解析导出的附带图片，正文未直接引用；保留资产但不推断内容。"
+    },
+    {
+      "path": "images/道德物化视阈下视障者智能手机应用程序的伦理困境审思_杨先顺/6087ba2f968256412d3cca94a5073c7d9e533a9c15547a35442e4f58b1e85900.jpg",
+      "bytes": 51323,
+      "sha256": "4d093d00f68dc4c3d41332b29cc7764c1c9d027468b5f8a1c219f6abc1f4e64d",
+      "source_lines": [],
+      "unreferenced": true,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "解析导出的附带图片，正文未直接引用；保留资产但不推断内容。"
+    }
+  ],
+  "independence_group": "g-undated-yang-materializing-morality-apps",
+  "independence_note": "按不同论文底本分组仅供追溯；共享引用、同一调查资料和二次转述不能据此互证，不自动提升验证状态。",
+  "ocr_tool": "MinerU API v4 (model_version=vlm)",
+  "acquisition": "本对话中经用户同意将PDF上传mineru.net解析；读取已保存Markdown及图片，本次摄入没有再次外传。",
+  "body_preservation": "full.md与用户指定解析稿逐字节一致；为保留引用，images下的原始中文目录名原样留存，此为来源资产命名例外。"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "nodes": 128,
+  "connections": 139,
+  "formal_relations_unchanged": 8,
+  "primary": 45,
+  "supporting": 70,
+  "hierarchy": 16,
+  "knowledge_files_changed": 0,
+  "newline_normalization_checked": true
+}

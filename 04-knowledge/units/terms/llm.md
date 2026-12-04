@@ -5,33 +5,36 @@ type: term
 sub_type: concept
 summary: 基于 Transformer 架构与海量语料预训练的高维概率推理与语义理解网络，在课件中被定位为科研基础设施的底层推理核心。
 aliases:
-  - LLM
-  - 大语言模型
-  - 大模型
-topic_memberships: []
+- LLM
+- 大语言模型
+- 大模型
+topic_memberships:
+- topic: structure/topics/ai-assisted-design-research.md
+  role: primary
 source_refs:
-  - "02-sources/design-history-lec01/full.md#L176-L210"
+- 02-sources/design-history-lec01/full.md#L176-L210
 source_count: 1
 semantic_unit_refs:
-  - su-04
+- su-04
 verification_status: source_backed_only
 verification_flags:
-  - needs_evidence
-  - external_not_found
+- needs_evidence
+- external_not_found
 created: 2026-11-17
-updated: 2026-11-17
+updated: '2026-12-04'
 missing_fields: []
 field_notes:
-  topic_status: "暂无已批准的 topic：cand-035（AI 辅助设计研究的基础设施与工具链）仍是 deferred 结构候选；未批准前不挂接，空值属合法状态"
-definition: "基于 Transformer 架构与海量语料预训练而成的高维概率推理与语义理解网络；它不是静态事实百科，而是通过概率预测重构逻辑的计算中枢。[S1, L198]"
+  topic_status: 暂无已批准的 topic：cand-035（AI 辅助设计研究的基础设施与工具链）仍是 deferred 结构候选；未批准前不挂接，空值属合法状态
+definition: 基于 Transformer 架构与海量语料预训练而成的高维概率推理与语义理解网络；它不是静态事实百科，而是通过概率预测重构逻辑的计算中枢。[S1,
+  L198]
 domain: 人工智能 / 设计研究基础设施
 synonyms:
-  - 大语言模型
-  - 大模型
+- 大语言模型
+- 大模型
 term_original: Large Language Model
 scope_note: 本卡只记录课件给出的技术定义与系统定位；参数规模、训练语料、基准性能及具体版本均不在本来源范围内。
 related_terms:
-  - ku-term-token
+- ku-term-token
 ---
 
 ## 概述

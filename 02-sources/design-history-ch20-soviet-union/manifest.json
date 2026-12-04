@@ -1,0 +1,149 @@
+{
+  "doc_id": "design-history-ch20-soviet-union",
+  "title": "第20章苏联",
+  "source_file": "E:\\设计史论\\md 设计史2\\第20章苏联.md",
+  "original_file": "original.md",
+  "original_sha256": "39d842b7479f1248c002372b6d28be6ad8ddcadefed52055e04f0b59da724e89",
+  "canonical_body": "full.md",
+  "body_sha256": "39d842b7479f1248c002372b6d28be6ad8ddcadefed52055e04f0b59da724e89",
+  "line_count": 429,
+  "assets": [
+    {
+      "path": "images/第20章苏联/e59239f03d21eedf321a44701bac4925c3db9cbe83ecc1a63f9017d6828d41f1.jpg",
+      "bytes": 40386,
+      "sha256": "008ced9c14500f7ae665864547ea689b9660e50413266d99abaebdc94b761e63",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/abf1076fac3929f50f4133eace035d53414b05f358e3c08051fd14122d68307b.jpg",
+      "bytes": 66792,
+      "sha256": "b1e3adaa6906bbc9c9251b07426d4f508879e629317c8681e80e496276d16097",
+      "source_line": 15,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/d59f0492292b4cfcf3c19f27a5aa6f07c3374a8ec5274d5c944c04fad6b2e343.jpg",
+      "bytes": 155692,
+      "sha256": "5e060c0d95b1fd99f010f377c6ae69db7b9ebda3d6a4e8087792edce041441b9",
+      "source_line": 31,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/fb8875dc76586c670f7eb11a53e477d1fc57ceaea8c33d2f66115042b8cf3793.jpg",
+      "bytes": 61416,
+      "sha256": "f08f4d431dd7c7408dc47efcfe133a73d6d157791a72d57b604a6d076244fa45",
+      "source_line": 43,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/cf4c981679f50abe74779966ace682d8524bc7fc7f0b9661a2edfa3dc6402011.jpg",
+      "bytes": 85441,
+      "sha256": "a7d1675342646230c74025f5386e93d8df506a1fc7dd8d1043b9ac07bcbbcd2b",
+      "source_line": 52,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/e1c3e7d87740e5aef5f3b19ac423312940cabac597e090b81b34a1de573d2ae0.jpg",
+      "bytes": 257963,
+      "sha256": "e9fb57eb8810a81042b6e2b23986850573a487796c07e4be31ec4d2960fb999a",
+      "source_line": 68,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/b69c196112c9508d205384abe6216c62d45d2508d01ec0f98134fd7715899351.jpg",
+      "bytes": 28943,
+      "sha256": "ffd492639d5a6c3af3ada2fb35509f6a58b2c0a0cad022dfcf7eeed52f89f580",
+      "source_line": 90,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/9b2fbbec23746e594b5c4710cf2674bdcafd89b24ada76c189788fae518bb774.jpg",
+      "bytes": 143753,
+      "sha256": "0c26ef93c2adf1aef178bc038c244efa88163911461eaff8907d97bcebcebecd",
+      "source_line": 107,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/5a6159de340e2cb727b6c910add360ab0db39537b861040eacf30da557df9c29.jpg",
+      "bytes": 179950,
+      "sha256": "5b9c9e8bea6eca369ebb9f9efb16d762fe364e6a9e3e883fd20f468638bd1ff8",
+      "source_line": 121,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/20a3102a8720c2a1a3c44e6b60edd082de12630767332e969f3940a9acf5bc22.jpg",
+      "bytes": 66019,
+      "sha256": "ad59a0d5ec022914844810faeae7381faa1f7d1134530ca77c760a1e01f54edb",
+      "source_line": 153,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/6b4175011b6c2918bd9de61aeabfc59d2bf31c94c2f3ae8bc5c5aad5b0255cdf.jpg",
+      "bytes": 108890,
+      "sha256": "c8b4ba4d0a496425c51b3c5b746ef8c4a79298987f8cb831da44b609921e67f5",
+      "source_line": 185,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/9e3027d1aae229000ad72197a924916ece7199cc676204466777333409b83652.jpg",
+      "bytes": 111816,
+      "sha256": "f9c9415301509d8dcae421e34be914545dd7282072ddd9c7fde153622f82817f",
+      "source_line": 195,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/3cd0559861b75445d627b35c7f89cdfeee34662b98fc4b3bd630e75cc6d950c8.jpg",
+      "bytes": 143924,
+      "sha256": "8153c73b6d7d689a2e8411122521ddafac118733f65723ef789d7a4fd44b622d",
+      "source_line": 204,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/a9daf9481f391d4ef91c97c0921132a9503f068fa73afe1a95eb9cd82df137c0.jpg",
+      "bytes": 64230,
+      "sha256": "f5406e7eafff52032507f9ccd031e79200b146ea91461f5ff7becbfb83adcbb9",
+      "source_line": 244,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/f9f566540dffcf02356b778449a98a5ea72d92da08e8c6b1284a7417958a4a2e.jpg",
+      "bytes": 118965,
+      "sha256": "2f96e672b900a692eb931290d7f968e1cb8c1feb0dd1a91069692053f729fed2",
+      "source_line": 264,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/01c554bcae7d0dec888c5965b539b1f8e6bac6b6dd916e44eff88c5aed666d60.jpg",
+      "bytes": 200252,
+      "sha256": "4e6ea37794597b8adf57761e49224c223467059bbee913c65cbc14fe1edf4a7b",
+      "source_line": 280,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/76f9ed4bcd1119675e0d2868a08d9b8d34b1fc861b3db2015163f612635586a2.jpg",
+      "bytes": 77921,
+      "sha256": "9e93da4db8a852dcb848586cf487b4479e1bb7a78e3dfca9384e7a2ad6dd0893",
+      "source_line": 293,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/fb7210993ca5042db208dfa31d9aaba01d3054b38173854ad3710698fe4fb69b.jpg",
+      "bytes": 125366,
+      "sha256": "41ad9ee7d5b4e2be5851e40b93b53133446ddc3c024ee233452a20b880a4870b",
+      "source_line": 300,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第20章苏联/526876e6b3ac40951f8fb74e3315fda42fdbd426e246d709c456c475f0a4be32.jpg",
+      "bytes": 130150,
+      "sha256": "355c2b6107b67b986110622b81654d86a6aad444d585ee3f4bc3a5c95b73513d",
+      "source_line": 308,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

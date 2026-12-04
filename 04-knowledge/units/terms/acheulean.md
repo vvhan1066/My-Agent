@@ -5,30 +5,32 @@ type: term
 sub_type: archaeological_culture
 summary: 奥杜韦之后的石器传统，又称 Mode 2，以心形、锥形、卵形手斧和两面加工技术为特征。
 aliases:
-  - Acheulean
-  - Mode 2
-topic_memberships: []
+- Acheulean
+- Mode 2
+topic_memberships:
+- topic: structure/topics/early-tools-objects-classification.md
+  role: primary
 source_refs:
-  - "02-sources/prehistory-ch01/full.md#L42-L44"
+- 02-sources/prehistory-ch01/full.md#L42-L44
 source_count: 1
 semantic_unit_refs:
-  - su-08
+- su-08
 verification_status: source_backed_only
 verification_flags:
-  - needs_evidence
+- needs_evidence
 created: 2026-11-17
-updated: 2026-11-17
+updated: '2026-12-04'
 missing_fields: []
 field_notes: {}
-definition: "奥杜韦之后的新式石器传统，由智人之前的原始人创造，以手斧等两面器为代表。[S1, L42-L44]"
+definition: 奥杜韦之后的新式石器传统，由智人之前的原始人创造，以手斧等两面器为代表。[S1, L42-L44]
 domain: 考古学 / 史前史
 synonyms:
-  - Mode 2
+- Mode 2
 term_original: Acheulean
 scope_note: 指 Mode 2 石器传统及其手斧、切肉刀、刮刀等器物，不包含后续 Mode 3 及更晚类型。
 related_terms:
-  - ku-term-oldowan
-  - ku-procedure-levallois-technique
+- ku-term-oldowan
+- ku-procedure-levallois-technique
 ---
 
 ## 概述

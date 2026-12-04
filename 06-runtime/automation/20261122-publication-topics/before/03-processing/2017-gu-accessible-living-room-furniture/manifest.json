@@ -1,0 +1,85 @@
+{
+  "doc_id": "2017-gu-accessible-living-room-furniture",
+  "source": {
+    "path": "02-sources/2017-gu-accessible-living-room-furniture/full.md",
+    "sha256": "005c01bdaf6688dcb23d2f7a89cb4b7bf56336232bc378537e369a0b45ea3772",
+    "line_count": 164
+  },
+  "mapping_granularity": "line-block",
+  "scope": {
+    "blocks_total": 14,
+    "blocks_read": 14,
+    "read_status": "full_text",
+    "images_archived": 12,
+    "images_semantically_reviewed": 12
+  },
+  "coverage": {
+    "source_lines": 164,
+    "content_lines": 164,
+    "noise_lines": 0,
+    "noise_line_numbers": [],
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 14,
+    "candidates": 5,
+    "ku_applied": 1,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "evidence_collected": 5,
+    "evidence_applied": 0,
+    "deferred": 2,
+    "mentions": 3,
+    "structure_nodes_created": 0
+  },
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "d3d670a0924c2aeb1fc060fd496f015c5fea1dcb4d7b8548f87160856ed44fc0"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "5c551698af426000bece417f0801798a26acae5f048df855298d882944a17d39"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "9f070de9c2a19787dc2119bd07b10cf637ba2d9469397cea898f74441a6a280d"
+    },
+    {
+      "file": "image-review-20261122.jsonl",
+      "sha256": "cdd1efb750e5af3bad32d0a44f615b83c912ab48929c7dd1659c66f69ef7fc6a"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e6c587654fb9162754093ef0428215e95b41e0c267671211a7c8761223fff854"
+    },
+    {
+      "file": "review-20261122.md",
+      "sha256": "7172d0c2b60f397515f5c177f0911bc69e7c6a02db171881f5d6e03f6adc84c2"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "85a169f1700d6b8db9cca731c162dd7657d0129e045d2ba870a0ba7ce82e564e"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "1ac879572ef50f6aea0fee39f8520e50655f43eb5ed9ee19e764b3806be4e48f"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "adf8ee2e6adf2662edd88f6ddb4b4efc0e5ef346f53f9cd84bb7c4d5b28fc13d"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-11-21",
+  "not_claimed": [
+    "外部交叉验证",
+    "图像语义阅读",
+    "目标用户效果验证",
+    "所有概念穷尽抽取"
+  ],
+  "review_status": "routine_corrections_applied_with_evidence_limits",
+  "review_work_package": "06-runtime/automation/20261122-repair-ten",
+  "image_review_work_package": "06-runtime/automation/20261122-image-review"
+}

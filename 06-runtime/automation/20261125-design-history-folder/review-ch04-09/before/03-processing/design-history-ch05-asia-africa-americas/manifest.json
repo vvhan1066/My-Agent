@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch05-asia-africa-americas",
+  "source": {
+    "path": "02-sources/design-history-ch05-asia-africa-americas/full.md",
+    "sha256": "22eb18d257f57467b306035c7ed537cad05bd3336210f2995deffcae61a42d1f",
+    "line_count": 269
+  },
+  "scope": {
+    "blocks_total": 20,
+    "blocks_read": 20,
+    "read_status": "full_text",
+    "images_archived": 11,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 269,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 20,
+    "mentions": 3,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 8
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "3ce1fdf442c01a3532f8583dc0abee374580a0a6d51a23bd4b667b5ff87751ce"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "b336093bf749d6d4615c982191f42257a4e594975f15a267f70aecb8c32051a2"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "9122931ca7df2f8ba28d96ede72a19e868058e40d55d3ad475eba6155c5879a8"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "40c2b932d404afa8667d4c8bb8c6bcc05a3bc743c8e31c528ee011d7dd7f0745"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "d8d487f707432403594f9539a5da00f9f5e5d677a2e7fa037525ad67ea199046"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "e9be3cf4571d2d99dd1ff2ee6a700795a6b954118ff7cb4edd017b57876e557c"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "abe2831c21ecacd0e5a57e25520b8ecd75bd048c9daab805ec7e64836fc9d2fb"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "0a52d0dc4e02bd8e5149a2ea8fbaefaf8bdb44ece38652cc86a67941e1e73262"
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+{
+  "plan_id": "history2-research-topics-20261126",
+  "status": "applied",
+  "approval": {
+    "approved_by": "user",
+    "approved_at": "2026-11-26",
+    "answer": "A．应用五主题方案，并保留现有设计史主题为主归属（推荐）"
+  },
+  "new_topics": [
+    {
+      "path": "04-knowledge/structure/topics/design-production-organization.md",
+      "id": "topic-design-production-organization",
+      "title": "设计生产与组织协作",
+      "type": "topic",
+      "parent_domain": "domains/design-research.md",
+      "research_question": "设计如何通过原型、标准化、制造、供应和服务组织实现？",
+      "inclusion": "讨论设计制造关系、标准化、研发或维修配套的历史研究。",
+      "exclusion": "只凭产品外形推断生产效果，或只罗列型号的材料。",
+      "members": [
+        "design-history-vol2-introduction",
+        "design-history-ch20-soviet-union",
+        "design-history-ch21-weimar-germany",
+        "design-history-ch23-britain",
+        "design-history-ch26-scandinavia",
+        "design-history-ch27-italy-germany-ussr-portugal",
+        "design-history-ch28-united-states",
+        "design-history-ch30-chile-argentina",
+        "design-history-ch32-near-middle-east",
+        "design-history-ch33-africa",
+        "design-history-ch34-india-burma-regions",
+        "design-history-ch35-china-siam",
+        "design-history-ch36-japan",
+        "design-history-ch37-second-world-war"
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/design-information-visual-culture.md",
+      "id": "topic-design-information-visual-culture",
+      "title": "信息设计与视觉传播史",
+      "type": "topic",
+      "parent_domain": "domains/design-research.md",
+      "research_question": "文字、图像、媒介和展示如何组织信息并面向不同受众？",
+      "inclusion": "讨论字体、书籍、广告、包装传播、展览及信息系统的历史研究。",
+      "exclusion": "未有传播或信息组织内容的纯形式描述；未经证实的销量因果。",
+      "members": [
+        "design-history-ch20-soviet-union",
+        "design-history-ch21-weimar-germany",
+        "design-history-ch22-france",
+        "design-history-ch23-britain",
+        "design-history-ch24-western-southern-europe",
+        "design-history-ch25-central-eastern-europe",
+        "design-history-ch27-italy-germany-ussr-portugal",
+        "design-history-ch28-united-states",
+        "design-history-ch29-cuba-mexico-brazil",
+        "design-history-ch30-chile-argentina",
+        "design-history-ch32-near-middle-east",
+        "design-history-ch34-india-burma-regions",
+        "design-history-ch35-china-siam",
+        "design-history-ch36-japan",
+        "design-history-ch37-second-world-war"
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/design-everyday-use-environments.md",
+      "id": "topic-design-everyday-use-environments",
+      "title": "日常生活与使用情境设计",
+      "type": "topic",
+      "parent_domain": "domains/design-research.md",
+      "research_question": "家庭、工作、移动与操作情境如何改变设计需求？",
+      "inclusion": "讨论家具、住房、厨房、照明、交通内装、人因或使用条件的历史研究。",
+      "exclusion": "将历史案例自动视为符合现代无障碍标准，或把设计目标当实测效果。",
+      "members": [
+        "design-history-ch21-weimar-germany",
+        "design-history-ch22-france",
+        "design-history-ch23-britain",
+        "design-history-ch24-western-southern-europe",
+        "design-history-ch25-central-eastern-europe",
+        "design-history-ch26-scandinavia",
+        "design-history-ch28-united-states",
+        "design-history-ch29-cuba-mexico-brazil",
+        "design-history-ch31-canada-australia-new-zealand",
+        "design-history-ch36-japan",
+        "design-history-ch37-second-world-war"
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/design-education-knowledge-transfer.md",
+      "id": "topic-design-education-knowledge-transfer",
+      "title": "设计教育与知识传播",
+      "type": "topic",
+      "parent_domain": "domains/design-research.md",
+      "research_question": "学校、工坊、职业组织和跨地区交流如何传递设计知识？",
+      "inclusion": "讨论设计课程、工艺训练、职业机会、专业刊物与知识迁移的历史研究。",
+      "exclusion": "仅凭形式相近推定师承、影响或独立佐证。",
+      "members": [
+        "design-history-ch20-soviet-union",
+        "design-history-ch21-weimar-germany",
+        "design-history-ch24-western-southern-europe",
+        "design-history-ch26-scandinavia",
+        "design-history-ch28-united-states",
+        "design-history-ch29-cuba-mexico-brazil",
+        "design-history-ch30-chile-argentina",
+        "design-history-ch31-canada-australia-new-zealand",
+        "design-history-ch33-africa",
+        "design-history-ch35-china-siam"
+      ]
+    },
+    {
+      "path": "04-knowledge/structure/topics/design-politics-cultural-identity.md",
+      "id": "topic-design-politics-cultural-identity",
+      "title": "设计政治与文化身份",
+      "type": "topic",
+      "parent_domain": "domains/design-research.md",
+      "research_question": "国家、殖民、消费和社会群体如何影响设计表达与参与？",
+      "inclusion": "讨论国家形象、殖民表征、宣传、群体机会、文化身份及设计伦理的历史研究。",
+      "exclusion": "把宣传表述当事实、把视觉现代化当政治正当性。",
+      "members": [
+        "design-history-vol2-introduction",
+        "design-history-ch20-soviet-union",
+        "design-history-ch22-france",
+        "design-history-ch25-central-eastern-europe",
+        "design-history-ch27-italy-germany-ussr-portugal",
+        "design-history-ch29-cuba-mexico-brazil",
+        "design-history-ch31-canada-australia-new-zealand",
+        "design-history-ch32-near-middle-east",
+        "design-history-ch33-africa",
+        "design-history-ch34-india-burma-regions",
+        "design-history-ch37-second-world-war"
+      ]
+    }
+  ],
+  "existing_topic": "04-knowledge/structure/topics/design-history-craft.md",
+  "card_changes": [
+    {
+      "doc_id": "design-history-vol2-introduction",
+      "title": "导论",
+      "path": "04-knowledge/units/publications/design-history-vol2-introduction.md",
+      "before_sha256": "432a327bbcd797d1a1db773baaa84e98fd76465e7094274037854b5b34d636f9",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "现代性、国家经济及区域比较"
+    },
+    {
+      "doc_id": "design-history-ch20-soviet-union",
+      "title": "第20章苏联",
+      "path": "04-knowledge/units/publications/design-history-ch20-soviet-union.md",
+      "before_sha256": "c0bc291db74f2eeff0caad916193e115ae07a96ce43e64123ee6854d68e094de",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "工坊学校、工业原型、书籍包装与革命宣传"
+    },
+    {
+      "doc_id": "design-history-ch21-weimar-germany",
+      "title": "第21章魏玛德国",
+      "path": "04-knowledge/units/publications/design-history-ch21-weimar-germany.md",
+      "before_sha256": "fb87ad89e25f5fa0f6830562ef7e807f686fa278a85071401a3a9adf6727cd31",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "包豪斯、合理化生产、社会住房与字体出版"
+    },
+    {
+      "doc_id": "design-history-ch22-france",
+      "title": "第22章法国",
+      "path": "04-knowledge/units/publications/design-history-ch22-france.md",
+      "before_sha256": "4fc7816930c31333746653ad41942c559bcc1e9481fd96bd4f3e7f1199471364",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "家具室内、交通视觉、奢侈市场与殖民展览"
+    },
+    {
+      "doc_id": "design-history-ch23-britain",
+      "title": "第23章英国",
+      "path": "04-knowledge/units/publications/design-history-ch23-britain.md",
+      "before_sha256": "9c0c457c7c06428675e2cf45f66823c0b19d4bf87abe1e1c0affdfab7561d15c",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "交通和室内任务、识别传播与设计职业组织"
+    },
+    {
+      "doc_id": "design-history-ch24-western-southern-europe",
+      "title": "第24章西欧与南欧",
+      "path": "04-knowledge/units/publications/design-history-ch24-western-southern-europe.md",
+      "before_sha256": "31925135c16aff33af5d9dd6b55f2bdc1a7efe97e8b13c734d12ef13f881ab51",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "可变空间、厨房家具、教育组织及多语公共传播"
+    },
+    {
+      "doc_id": "design-history-ch25-central-eastern-europe",
+      "title": "第25章中欧和东欧",
+      "path": "04-knowledge/units/publications/design-history-ch25-central-eastern-europe.md",
+      "before_sha256": "9d19dd95d287fdc67b13a8bef8e917d531cef26cff40b8caa6d6341bbb04e095",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "社会住房、出版海报及国家形象"
+    },
+    {
+      "doc_id": "design-history-ch26-scandinavia",
+      "title": "第26章 斯堪的纳维亚",
+      "path": "04-knowledge/units/publications/design-history-ch26-scandinavia.md",
+      "before_sha256": "15f55bf286a564ff68e42b0453b68525ef51e4f666bc6bbd9f3d04b4ac0ebc0f",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "照明及儿童疗养环境、量产协作与设计训练"
+    },
+    {
+      "doc_id": "design-history-ch27-italy-germany-ussr-portugal",
+      "title": "第27章意大利、德国、苏联和葡萄牙",
+      "path": "04-knowledge/units/publications/design-history-ch27-italy-germany-ussr-portugal.md",
+      "before_sha256": "10f89833b833b90a71d30c4a5318c6d1c4eb4a900c1918ebc0952be823850650",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "国家宣传、原型量产及企业视觉系统"
+    },
+    {
+      "doc_id": "design-history-ch28-united-states",
+      "title": "第28章美国",
+      "path": "04-knowledge/units/publications/design-history-ch28-united-states.md",
+      "before_sha256": "6c043cf0bfd816d28e30811117fb79dfdbed49c6048ae9f8b9eca444d52f3a1e",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "需求研究、模块产品、服务空间、商业传播及职业教育"
+    },
+    {
+      "doc_id": "design-history-ch29-cuba-mexico-brazil",
+      "title": "第29章 拉丁美洲：古巴、墨西哥和巴西",
+      "path": "04-knowledge/units/publications/design-history-ch29-cuba-mexico-brazil.md",
+      "before_sha256": "afc8958ff13e933caa4665866089df6d535a516ccb631359987f36eeca8415d7",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "本地使用、工艺教育、图文出版及文化身份"
+    },
+    {
+      "doc_id": "design-history-ch30-chile-argentina",
+      "title": "第30章 拉丁美洲：智利、阿根廷",
+      "path": "04-knowledge/units/publications/design-history-ch30-chile-argentina.md",
+      "before_sha256": "48dc4ea753b0c869c228b1e39a09759f649a6eae363bf6d67fea3e43e88efbc4",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "职业教育、视觉编辑及制造服务组织"
+    },
+    {
+      "doc_id": "design-history-ch31-canada-australia-new-zealand",
+      "title": "第31章英联邦国家：加拿大、澳大利亚和新西兰",
+      "path": "04-knowledge/units/publications/design-history-ch31-canada-australia-new-zealand.md",
+      "before_sha256": "3cbc6d00226f56a0d830efb017e7eac012d752bbf582b0c3a1c5efa7c38a3058",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "环境任务、技能与包容就业及殖民文化表征"
+    },
+    {
+      "doc_id": "design-history-ch32-near-middle-east",
+      "title": "第32章 近东及中东地区",
+      "path": "04-knowledge/units/publications/design-history-ch32-near-middle-east.md",
+      "before_sha256": "31656a7a0871b38cc368743f45ef5bdf47b324c733822ba1f1663c98b50e01f0",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "多语文字、国家形象、制作与维修配套"
+    },
+    {
+      "doc_id": "design-history-ch33-africa",
+      "title": "第33章非洲",
+      "path": "04-knowledge/units/publications/design-history-ch33-africa.md",
+      "before_sha256": "fcdfe7188a9ee17d9596e2b41167b154c65d7846c89fb6cddd4b6a1d71539839",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "生产消费网络、技能训练、劳动及殖民展览"
+    },
+    {
+      "doc_id": "design-history-ch34-india-burma-regions",
+      "title": "第34章 亚洲：印度、缅甸及其他地区",
+      "path": "04-knowledge/units/publications/design-history-ch34-india-burma-regions.md",
+      "before_sha256": "2ecd2b5de467dc36b7399b57e461f4b3679cbd5cea68c8be4e0541b362f3487d",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "工艺工业路线、生产配套、跨文字包装及文化身份"
+    },
+    {
+      "doc_id": "design-history-ch35-china-siam",
+      "title": "第35章亚洲：中国和暹罗",
+      "path": "04-knowledge/units/publications/design-history-ch35-china-siam.md",
+      "before_sha256": "15cd0a2848ce3509bd08ac1634a9764cf555c366496129377bb768425bb7c117",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "图文说明、企业教育团队、制造维修及字体生产"
+    },
+    {
+      "doc_id": "design-history-ch36-japan",
+      "title": "第36章亚洲：日本",
+      "path": "04-knowledge/units/publications/design-history-ch36-japan.md",
+      "before_sha256": "fc4c77c1be0922b2afe71c21caa18dc0282d69412ad34c207e3ff2a41cc60702",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "家务生活改革、摄影文字与原型制造服务"
+    },
+    {
+      "doc_id": "design-history-ch37-second-world-war",
+      "title": "第37章二战时期",
+      "path": "04-knowledge/units/publications/design-history-ch37-second-world-war.md",
+      "before_sha256": "35ecd1ab3d29c141aa818ba4ba7b37468ece5d61c81af03647dbdb69a600abca",
+      "before_topic_memberships": [],
+      "after_topic_memberships": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "系统生产、人因触觉区分、信息展示及设计伦理"
+    }
+  ],
+  "other_changes": [
+    "现有设计史主题追加19张主归属卡的导航链接，不改其范围",
+    "同步04-knowledge/structure/README.md主题索引",
+    "同步19章候选卡片哈希及03-processing产物清单；保留批准前版本",
+    "批准后更新图谱导航投影，不增加事实关系"
+  ],
+  "impact": {
+    "cards": 19,
+    "new_topics": 5,
+    "deleted_nodes": 0,
+    "independence_groups_unchanged": true,
+    "verification_status_unchanged": true,
+    "claim_or_relation_changes": 0
+  },
+  "rollback": "工作包保存全部被修改文件的批准前原件及SHA256；按清单恢复卡片、索引和候选哈希。新节点保留为retired并指向原设计史主题，不复用ID。",
+  "not_included": [
+    "设计史1的历史章节卡",
+    "原始来源和864条证据正文",
+    "确认作者、版次或出版日期",
+    "把各章视为独立佐证"
+  ]
+}

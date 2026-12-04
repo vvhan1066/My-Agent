@@ -1,0 +1,448 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 23,
+  "evidence_applied": 23,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-225",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 19,
+        "end": 19
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——制造联盟内存在对工业逐利与手工价值的不同意见，波尔兹格的判断受到博世反对，不应把联盟写成一致立场。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者以波尔兹格与博世的分歧描述制造联盟内对工业与手工价值的不同立场。",
+      "excluded_scope": "演讲原文、确切日期、人物拼写及联盟全体成员立场的独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-226",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 47,
+        "end": 47
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——柏林达达的蒙太奇从主流媒体取图，重新排列使图像产生不同乃至相反的意义。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述柏林达达从主流媒体取图，通过重新排列碎片改变乃至反转原有意义。",
+      "excluded_scope": "所有达达作品采用同一风格、观众实际解读一致或政治传播效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-227",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 100,
+        "end": 100
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——李西茨基在演出海报中结合图形文字和箭头，引导读者从不同方向通读公告；这是作者描述。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把李西茨基海报中的图形、文字与箭头描述为引导多方向阅读的构成。",
+      "excluded_scope": "读者确实按该路径阅读、识读效率提高或具体演出身份已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-228",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 108,
+        "end": 108
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——早期包豪斯工作室将艺术形式导师与工艺教学结合，艺术与制造的不同背景也可能产生张力。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述早期包豪斯工作室中艺术或形式导师与工艺或工作室导师的配置。",
+      "excluded_scope": "仅凭该段推出两类导师存在教学张力或冲突，或确认全部时期均沿用此配置。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-229",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 118,
+        "end": 118
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——基础课程以学生观察、分析和创造性训练为进入专业工作室的准备，不能据此确认教学效果。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将观察、分析和创造性训练描述为进入专业工作室前的基础课程内容及目标。",
+      "excluded_scope": "学生创造力提升、完人培养成功或教学效果已经测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-230",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 161,
+        "end": 161
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——布赫的儿童房以模块系统区别于缩小成人家具，为玩耍和想象提供构件；姓名按原文，效果未实测。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将原文称布赫的儿童房写为模块系统，强调其区别于缩小成人家具并以玩耍和想象为目标。",
+      "excluded_scope": "原文姓名、生卒和唯一女学生身份已核实，或儿童发展效果及市场成效已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-231",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 226,
+        "end": 226
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——德绍时期格罗皮乌斯将工作室界定为为批量生产创造产品范本的实验室，与早期手工理想不同。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章引述德绍时期为批量生产创造产品范本的工作室实验室定位。",
+      "excluded_scope": "所有范本已量产、生产效率已改善，或该转引等同校勘过的原始讲话。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-232",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 242,
+        "end": 242
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——康登灯通过灯罩与底座间可旋转支架调节照射角度，学校设计与外部生产商合作。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述康登灯的可旋转支架调节照射角度，并提到外部公司生产学校设计。",
+      "excluded_scope": "具体型号和合作者完整归属、最成功的产品排名、照明性能或现代使用安全。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-233",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 264,
+        "end": 264
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——亚伯斯模块字形展示形式实验，但作者指出逐字拼模块会增加排字劳动，形式系统不自动等于实用。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者认为逐字拼装模块的亚伯斯字形方案缺乏实用性，展示其对形式实验与排字方式的评价。",
+      "excluded_scope": "排字劳动或耗时已经比较测量，以及所有场景均无应用价值的普遍判断。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-234",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 266,
+        "end": 266
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——包豪斯丛书结合教师理论、现代艺术建筑和学校生活照片，露西娅的摄影参与不应在署名中消失。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章把教师理论、现代艺术建筑及学校生活照片纳入包豪斯丛书，并明确提及露西娅的摄影参与。",
+      "excluded_scope": "精确出版计划数量和年代、每张照片的作者归属，或公众认识实际加深的效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-235",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 274,
+        "end": 274
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——迈耶引入科学、工程、社会学讲师并以廉价家具研究和公寓展览联系课程与社会经济需求。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将科学工程社会学讲师、廉价家具研究和公寓展览并列为迈耶时期课程实践。",
+      "excluded_scope": "政治冲突的确定因果、师资影响和家具社会效益已测量，或首展与作品归属已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-236",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 282,
+        "end": 282
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——米斯时期室内设计和纺织由丽丽·莱许管理，不能把学校末期成果全部归于校长。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者提及米斯时期由丽丽·莱许主管室内设计部门及纺织工作室，保留校长以外的参与者。",
+      "excluded_scope": "每项末期成果均归其个人、所有职务与任期已独立核实或组织调整的实际效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-237",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 300,
+        "end": 300
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——黎曼学校把橱窗展示、商业艺术及摄影等作为重要课程，提供与手工艺学校不同的职业训练路径。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "结合L298的校名上下文，本段描述黎曼学校的橱窗展示、商业艺术和摄影等职业课程。",
+      "excluded_scope": "创校年、学生数及国际招生已核实，或缺少手工传统必然导致该课程发展的因果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-238",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 310,
+        "end": 310
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——新法兰克福团队结合建筑、规划、家具和图形设计，并以模块门窗及预制建筑组件探索成本控制。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述新法兰克福的多学科团队，以及以模块门窗和预制组件降低成本的计划。",
+      "excluded_scope": "实际成本或性能已改善、所有建筑均采用同一结构，或将政治种族表征当作群体事实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-239",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 312,
+        "end": 312
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——市政非营利家具生产一方面向新住户供应标准化家具，另一方面为失业木工提供工作。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把市政非营利家具生产写为向新租户供应标准化家具并给失业木工提供工作。",
+      "excluded_scope": "实际价格、就业规模和舒适度已核实；不接受同段Kramer-Ofen被写作铸铁熨斗的物件身份。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-240",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 320,
+        "end": 320
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——法兰克福厨房采用可在工厂完成再到建筑内组装的独立组件；效率与健康是目标，不是本轮评估结论。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述法兰克福厨房以工厂制成的独立组件在既有建筑内组装，舒适健康属于所述目标。",
+      "excluded_scope": "效率、健康和舒适实际改善或组装难易已测试；不由这一段确定设计师国籍。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-241",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 327,
+        "end": 327
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——城市环境项目同时包含广告摆放、户外灯光、医疗专业识别和海报书籍监管，构成跨媒介信息系统。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "结合L322的项目开头，本段描述广告位置、灯光、医疗专业识别及海报书籍监管的跨媒介安排。",
+      "excluded_scope": "赴苏1925—1930的年代、人物生卒及城市覆盖程度全部核实，或项目实际社会成效。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-242",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 383,
+        "end": 383
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——埃姆克为展览管理标志、颜色、包装邮票、地图和观众标识，企业及展览识别不限于单一标志。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述埃姆克为展览协调标志颜色、包装邮票、地图及观众标识，识别安排跨越单一标志。",
+      "excluded_scope": "出版社译名、印书数量、字体分类及年代全部正确，或每一种物件都实际使用该标志。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-243",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 405,
+        "end": 405
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——伦纳的Futura不仅考虑广告大号字形，也包含用于正文的小号字样，使用场景影响字形设计。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述伦纳为Futura考虑广告大号字形和正文小号字样，区分其使用场景。",
+      "excluded_scope": "最常用字体排名、具体发布日期、各铸字厂和字体归属全部核实，或可读性实测。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-244",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 425,
+        "end": 425
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——作者认为新版式虽有广泛影响，其准则仍有争议和实践矛盾，不能当成普适设计定律。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者在叙述新版式影响的同时，明确提出其准则存在争议和实践矛盾。",
+      "excluded_scope": "由此裁定所有新版式作品成败，或把准则提升为普遍有效的设计规律。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-245",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 429,
+        "end": 429
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——广告构造工作室以产品细节摄影和生产过程蒙太奇服务工业客户，目录成为技术传播媒介。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述广告构造工作室在工业客户目录中以摄影展现产品细节、以蒙太奇展现生产过程。",
+      "excluded_scope": "德国第一个工作室或瑞士风格创始人的优先权、段首人物生卒，以及客户实际理解效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-246",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 448,
+        "end": 448
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——洛伦特通过双页、大图及照片并置组织故事，图片编辑的工作涉及叙事和版面整体。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述洛伦特以双页、大图和照片并置组织照片叙事与版面。",
+      "excluded_scope": "电影经历导致该能力的确定因果、艺术总监排名或绝大多数摄影记者的迁移比例。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-247",
+      "target": "ku-publication-design-history-ch21-weimar-germany",
+      "doc_id": "design-history-ch21-weimar-germany",
+      "location": {
+        "start": 456,
+        "end": 456
+      },
+      "source_ref": "02-sources/design-history-ch21-weimar-germany/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——哈特菲尔德把封面、封底和书脊作为相关联的传播空间，以图像组合和文字呈现书籍主题。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述哈特菲尔德使封面封底图像互补，并在书脊使用醒目文字组织书籍传播。",
+      "excluded_scope": "他设计全部封面的绝对范围、各译本数量和年代，或蒙太奇图像构成的真实人物关系。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-intro-soviet-weimar-20261126"
+}

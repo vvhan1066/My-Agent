@@ -1,0 +1,94 @@
+{
+  "doc_id": "early-civilizations-ch02",
+  "source": {
+    "path": "02-sources/early-civilizations-ch02/full.md",
+    "sha256": "8f7abc673582ede83ea5f8c5a177dc18b8e84ef2eada54f15b621f42c4fd35ec",
+    "line_count": 368
+  },
+  "mapping_granularity": "line-block",
+  "scope": {
+    "blocks_total": 35,
+    "blocks_read": 35,
+    "read_status": "full_text_only",
+    "image_bodies_read": 0
+  },
+  "coverage": {
+    "source_lines": 368,
+    "content_lines": 368,
+    "noise_lines": 0,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "36ffa89c5d9b705516847f09f394bf16f5e37b371cef7bebde4481f338f3e931"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "68e313e9d19f2e5b75212e363a6e3d6d4406840cbcceb10affb44cedf19d6cca"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "8920b5649a9cd5717c039c58b355ad385e61f14e83e01e58a061c4d458cbd3bc"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "961706405e2b588d092087538fda01afbb15e9e576bd11babcc84fdb49a514f0"
+    },
+    {
+      "file": "review-20261122.md",
+      "sha256": "0d56a5400173351c2c4267596c7c2c9a58714b91347caf45109335648499aedc"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "2fd7900799327e832dcdf109c780902111cac79ea7cf6aabe499823799364d0c"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "b45b83319a64e2f2d09cb7b67eb785a833e13bd9a3acc7dcbff1e66b30d59965"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "512c488fb13a442da822199c4fae2b1d36db9d3d0e9b84c36be290337bed06eb"
+    }
+  ],
+  "counts": {
+    "semantic_units": 35,
+    "candidates": 31,
+    "ku_applied": 19,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "evidence_collected": 36,
+    "evidence_applied": 0,
+    "deferred": 11,
+    "mentions": 71,
+    "structure_nodes_created": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-11-20",
+  "notes": [
+    "source-map read指文本及图像链接登记，不含图像本体阅读",
+    "Agent已批准exact change-set；证据仅collected，不伪造verify日志",
+    "无结构节点；topic_memberships按既有库保持空",
+    "既有来源及KU不修改，来源目录只新增文件并追加目录登记"
+  ],
+  "review_status": "routine_reviewed_with_evidence_limits",
+  "review_work_package": "06-runtime/automation/20261122-history-version-review",
+  "topic_classification_work_package": "06-runtime/automation/20261122-publication-topics",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 0,
+    "existing_collected_applied": 36,
+    "new_evidence_applied": 1,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 37
+  },
+  "remaining_review_counts": {
+    "deferred": 5,
+    "rejected": 3
+  }
+}

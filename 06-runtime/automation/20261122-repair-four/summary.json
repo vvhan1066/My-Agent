@@ -1,0 +1,30 @@
+[
+  {
+    "doc_id": "undated-li-smart-mobility-review",
+    "semantic_units_rewritten": 17,
+    "figure_refs": 0,
+    "local_refs_valid": true,
+    "state": "routine_corrections_applied_pending_final_review"
+  },
+  {
+    "doc_id": "undated-chang-sign-language-memory",
+    "semantic_units_rewritten": 24,
+    "figure_refs": 0,
+    "local_refs_valid": true,
+    "state": "routine_corrections_applied_pending_final_review"
+  },
+  {
+    "doc_id": "undated-liu-multimodal-job-app",
+    "semantic_units_rewritten": 24,
+    "figure_refs": 1,
+    "local_refs_valid": true,
+    "state": "routine_corrections_applied_pending_final_review"
+  },
+  {
+    "doc_id": "undated-wan-accessible-taxi-app",
+    "semantic_units_rewritten": 18,
+    "figure_refs": 1,
+    "local_refs_valid": true,
+    "state": "routine_corrections_applied_pending_final_review"
+  }
+]

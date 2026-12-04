@@ -1,0 +1,226 @@
+{
+  "approved_by": "user",
+  "approved_at": "2026-11-22",
+  "approval_message": "好",
+  "plan_sha256": "eba105d9e386a8d88daa9b5d2617071755434f6d4485ec0319d7425a0a278a29",
+  "operations": [
+    {
+      "target": "04-knowledge/structure/domains/design-research.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "2810218c0a13abfc194c7fec1399a736f3876392e00a11cd8fe256c13aeee2a1",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\domains\\design-research.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/accessible-packaging.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "5fe3d4169ec9e7bfb7a430789c8b51185e3522360783d0a7580684820e5c3c7a",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\topics\\accessible-packaging.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-chen-smart-interactive-packaging.md",
+      "operation": "modify",
+      "before_sha256": "9bf8be7d6342e4e65cadfde2e522dbe35a20b2097b580e54450fcdf702c78ef5",
+      "after_sha256": "9f712b6895873f3699c72ba9ba8c9b008afaa76d738ccaf9bef3c216b66a8271",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-chen-smart-interactive-packaging.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-fang-sensory-compensation-packaging.md",
+      "operation": "modify",
+      "before_sha256": "942cc08b6e87d366ebad8b417a6c0001447526800addc0f666e8262b2a4c9cd0",
+      "after_sha256": "60aa6e41e0d69b6643333395a26306668eeffd03af8a9f421a140dbde8dfa1e9",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-fang-sensory-compensation-packaging.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/accessible-mobility.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "80f51c00c3de0a4e811ba87f72e4d0f2c53b4a578d1b265080867aa0aec24958",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\topics\\accessible-mobility.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-li-smart-mobility-review.md",
+      "operation": "modify",
+      "before_sha256": "d063e9e31831060a2f2cb8e229b24e81deac8295ca351fc8b28a1029616cd05e",
+      "after_sha256": "016b9f15094aeedffff84beb0ac966a7d13e48cae15973019d12ec2c1eb69370",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-li-smart-mobility-review.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-wan-accessible-taxi-app.md",
+      "operation": "modify",
+      "before_sha256": "b52e2117ae82e98a05cd0029b4f0e7311dcdc9897a629f6c84e2938080a5bdb5",
+      "after_sha256": "03314e6f6d97020f2572ff62e9d7d8081b6f1f34a6d337387d92f7af9dd135fe",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-wan-accessible-taxi-app.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/2026-feng-inclusive-hearing-ride-hailing.md",
+      "operation": "modify",
+      "before_sha256": "d195c563cb5beb1a6a9afe8c6fff314817e3a58f7ecb2f68b46fd0b4ef1cd482",
+      "after_sha256": "d3fa5010ece54375e3ca6569db8087430d2c05e1c375ed2c8baba5f3d48379e4",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\2026-feng-inclusive-hearing-ride-hailing.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/accessible-spaces-furniture.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "e400401b3d0831f325605fb96c66425806859a130d5e2d4c39812aaa4c6b92fb",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\topics\\accessible-spaces-furniture.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-su-accessible-campus-wayfinding.md",
+      "operation": "modify",
+      "before_sha256": "e646558e50101e50487498f557ff9f444c9f1c1249ff21e89b582bdbd4ba49b1",
+      "after_sha256": "b9a69cabcd02fc1a6826717e9608b0a4708dcf9fe9ea5aeabd350936e26a14fa",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-su-accessible-campus-wayfinding.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/2017-gu-accessible-living-room-furniture.md",
+      "operation": "modify",
+      "before_sha256": "2e4a05ae5e0aa9bf723de3431a9f22ccb63f8649b1474eef27175bd5767190d9",
+      "after_sha256": "9e93abafbdeaa749b953bd6678c71030174b81c6d8160fe7e340f3e5b7065d0e",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\2017-gu-accessible-living-room-furniture.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/contextual-voice-interfaces.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "b6e7735c9bd245f4f74b9d952280d13da3eec6d73b352d09d8417cf33600cce9",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\topics\\contextual-voice-interfaces.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-liu-context-aware-vui-design.md",
+      "operation": "modify",
+      "before_sha256": "dda209702595cbf83ed70dbe67e9689b3cc358e6b7ac983ccc4d66e790b24458",
+      "after_sha256": "d02e74cf5c677acb70e25f1112d60edbdf90f7d4667e51fd4977b113395b807e",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-liu-context-aware-vui-design.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/2023-sun-context-vui-design.md",
+      "operation": "modify",
+      "before_sha256": "55e3711c18c12fb3a714851cfb009b9e06b14a75b3f753d2118d03b2d783a24d",
+      "after_sha256": "f21dbf518f1509f2b946b4697d8eb3c4cb723761f1296a229a02ee7506ad9d99",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\2023-sun-context-vui-design.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/accessible-information-encoding.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "0d8633eda238d17f30fa2327b9facd40ab7e75b43bd39a240c5f905f112d7228",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\topics\\accessible-information-encoding.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/2009-wang-accessible-information-platform.md",
+      "operation": "modify",
+      "before_sha256": "f49b4f7cdab215a6dbdc652a78e82bf3d06b4e650d7a89e108258e59504dafd3",
+      "after_sha256": "bbe13ab3f009fe84aebc6dd4cd0b51b537ef8819386779a6dbf9fc12ecc9e6f5",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\2009-wang-accessible-information-platform.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-hu-low-vision-interactive-guidance.md",
+      "operation": "modify",
+      "before_sha256": "84c781706f55a7a35e7dd17d38806a339a33f0c4a037dee6272ee524459e4799",
+      "after_sha256": "cc3d5644577a06f0d6ef66a89aa2e58cca6a5126a3fed5d877c634d8adf94a58",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-hu-low-vision-interactive-guidance.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-wang-color-recognition-interaction.md",
+      "operation": "modify",
+      "before_sha256": "5e6eedda9c5bcabea4e06e04a347fe688431a59394342373b25c99dfadc2143f",
+      "after_sha256": "b4a48a399da8b19d1dcfc32186f23dfd70d3394ca59ce8dac93fd43c792fb4c5",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-wang-color-recognition-interaction.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/accessible-learning-employment.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "5a2465cbe952710283f13974f61ffbeea9a28b5fc2cfa18ca20e626874c69031",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\topics\\accessible-learning-employment.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-chang-sign-language-memory.md",
+      "operation": "modify",
+      "before_sha256": "81c43881e33beed3bc6d304f92de611afc4b3460c111c7fb3441c1e9381c9ab2",
+      "after_sha256": "6a86117b5af606ddb7eea2c96211a598cd14740be1a00ea7150c96f1c0b02dbd",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-chang-sign-language-memory.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-liu-multimodal-job-app.md",
+      "operation": "modify",
+      "before_sha256": "6e462e87af5c9705caa1378509a7f113697708523f8cbedd005985e88a8d452a",
+      "after_sha256": "9539887bdce6a0532c43eb22c97a3ad5a7ac7baefa599762c19e7e65758c1339",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-liu-multimodal-job-app.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/accessible-creative-entertainment.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "1b1e8b79e20d4c5eaef931a77e9dd4339d229bf6cc6ce2b0a49cdd7f8bc6b9ee",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\topics\\accessible-creative-entertainment.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/2011-li-eye-controlled-painting.md",
+      "operation": "modify",
+      "before_sha256": "4c9e53b440140aae839a1a53550022d4218ac688ba17e7e073190202baaa8452",
+      "after_sha256": "7ada3316c584a52f4bd32196d49f81adae76da6ec3590f6d1b269f4d1a8b748e",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\2011-li-eye-controlled-painting.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/2025-zhang-humanized-interaction-design.md",
+      "operation": "modify",
+      "before_sha256": "8dd0cce93b97ff04cfd1deeafe334ca614a1c8694ebc65d47fde08f13dc8d85f",
+      "after_sha256": "9f1f9ecb611e2cb2ea166ca44bfa69a7d11cc7d4ba2a8295476af2b475213bd3",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\2025-zhang-humanized-interaction-design.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-zhang-accessible-live-streaming.md",
+      "operation": "modify",
+      "before_sha256": "dedaa8a16e805eb51747d4eeef592d8cf27315c66be2dacf78d112f530c4d1fb",
+      "after_sha256": "9bf8b38c9731eed18aa72a865d2b59d4af889d4f5dcecbc0fda58fa8b7a519a5",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-zhang-accessible-live-streaming.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/accessible-digital-reading.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "7aa860f621b8f049e950619424f9ae7e71388133438669f2b41a775344c077d0",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\topics\\accessible-digital-reading.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-wang-digital-reading-networks.md",
+      "operation": "modify",
+      "before_sha256": "084384ea318a52f90715b7f16f85c19f991561e1fe50519b1799b88849951960",
+      "after_sha256": "2af399d21c629720901655620f129b612c414f1ef31a0f4e1f06ad14f7ea1527",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-wang-digital-reading-networks.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/accessibility-ethics-participation.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "12649fdaa09292b2208806eca12b18398bcf6eadfac0e8581ced1ed8b9a53bff",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\topics\\accessibility-ethics-participation.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/undated-yang-materializing-morality-apps.md",
+      "operation": "modify",
+      "before_sha256": "3493d59d5c3ba589d7cea2b4849833944ff96b323c61ac2d96c26e7639f2753e",
+      "after_sha256": "7db413b53757d761a85e5f9f38812b7414bfa29ab0cec4d9549de64e53139053",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\undated-yang-materializing-morality-apps.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/design-history-craft.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "46709dd97014737fedbf9104cd9cc511b4f9b7310f6c66b8e4085c6027428807",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\structure\\topics\\design-history-craft.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/kaogongji.md",
+      "operation": "modify",
+      "before_sha256": "8572388263a896198817b43d5a6df1c7c64192488cf19a36dfbd945effe59ba4",
+      "after_sha256": "873ebe14d29a62ada778e4a49743184c58b7bdf5a7363a3339be3ee6479ec756",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\研究主题分类方案\\staged\\04-knowledge\\units\\publications\\kaogongji.md"
+    }
+  ],
+  "status": "applied"
+}

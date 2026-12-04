@@ -1,0 +1,38 @@
+{
+  "checks": {
+    "exact_write_matches": true,
+    "original_source_hashes_unchanged": true,
+    "inventory_no_errors": true,
+    "95_deferred_claims": true,
+    "six_unbuilt_ku": true,
+    "11_candidate_outcomes_match": true,
+    "120_cards": true,
+    "1324_evidence_unchanged": true,
+    "139_nodes_18_topics": true,
+    "formal_relations_8": true,
+    "graph_input_hashes_current": true
+  },
+  "all_passed": true,
+  "outcomes": {
+    "rejected": 10,
+    "deferred": 1
+  },
+  "counts": {
+    "knowledge_units": 120,
+    "topics": 18,
+    "domains": 1,
+    "nodes": 139,
+    "edges_by_kind": {
+      "formal": 8,
+      "primary": 64,
+      "supporting": 70,
+      "hierarchy": 18
+    },
+    "status": {
+      "source_backed_only": 120
+    }
+  },
+  "remaining_claims": 95,
+  "remaining_ku": 6,
+  "note": "没有重新运行浏览器交互测试：本轮不改页面脚本、节点、关系或主题结构；JSON输入哈希及JavaScript语法已复检。"
+}

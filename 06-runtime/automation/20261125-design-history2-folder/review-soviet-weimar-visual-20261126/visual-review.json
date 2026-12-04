@@ -1,0 +1,770 @@
+[
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 1,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/e59239f03d21eedf321a44701bac4925c3db9cbe83ecc1a63f9017d6828d41f1.jpg",
+    "sha256": "008ced9c14500f7ae665864547ea689b9660e50413266d99abaebdc94b761e63",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "黑底章节标题页，下部偏右为章名和起讫年份；不是作品图版，也不是独立的出版信息依据。",
+    "asset_role": "chapter_title_page",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 15,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/abf1076fac3929f50f4133eace035d53414b05f358e3c08051fd14122d68307b.jpg",
+    "sha256": "b1e3adaa6906bbc9c9251b07426d4f508879e629317c8681e80e496276d16097",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "刊物上方有粗黑刊名栏，下方骷髅状人物举臂，暗背景衬托面部与手部。可记录讽刺画的明暗组织，不据图确认署名或所指政治人物。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 31,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/d59f0492292b4cfcf3c19f27a5aa6f07c3374a8ec5274d5c944c04fad6b2e343.jpg",
+    "sha256": "5e060c0d95b1fd99f010f377c6ae69db7b9ebda3d6a4e8087792edce041441b9",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "三名人物持不同器物并列，上方为飘带、星形与环绕文字，下方有徽章形图案。可观察群体动员的符号组织，不把人物形象当作实际职业身份或社会构成的统计。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 43,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/fb8875dc76586c670f7eb11a53e477d1fc57ceaea8c33d2f66115042b8cf3793.jpg",
+    "sha256": "f08f4d431dd7c7408dc47efcfe133a73d6d157791a72d57b604a6d076244fa45",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "正面人物伸手指向观者，帽徽、粗大字样和后方烟囱形成前中后层次。可见直视与指向的招募式表达；不能由图判断实际招募成效。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 52,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/cf4c981679f50abe74779966ace682d8524bc7fc7f0b9661a2edfa3dc6402011.jpg",
+    "sha256": "a7d1675342646230c74025f5386e93d8df506a1fc7dd8d1043b9ac07bcbbcd2b",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "六组简化人物与器物分行排列，图下各有短文字，顶帽、刀、纸张和星形构成反复符号。只能记录连环图文的形式，不从低清图直接翻译全文或推断观众识字率。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 68,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/e1c3e7d87740e5aef5f3b19ac423312940cabac597e090b81b34a1de573d2ae0.jpg",
+    "sha256": "e9fb57eb8810a81042b6e2b23986850573a487796c07e4be31ec4d2960fb999a",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "一节车厢的侧壁布满人物图像和横排文字，窗洞与门将画面分段。照片只能呈现一个侧面，不足以核验全列车编组、内部设施或宣传覆盖范围。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 90,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/b69c196112c9508d205384abe6216c62d45d2508d01ec0f98134fd7715899351.jpg",
+    "sha256": "ffd492639d5a6c3af3ada2fb35509f6a58b2c0a0cad022dfcf7eeed52f89f580",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "大三角形插入圆形留白，周边散置小几何块和不同方向的文字。归档图为黑白，不能凭此核实作品原有配色，也不能从形式直接推定传播效果。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 107,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/9b2fbbec23746e594b5c4710cf2674bdcafd89b24ada76c189788fae518bb774.jpg",
+    "sha256": "0c26ef93c2adf1aef178bc038c244efa88163911461eaff8907d97bcebcebecd",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "封面用两组尺度悬殊的粗体字和一个黑底细字长方框构成层级，整体留白明显。字形观察不等于作者、版本和全文观点均核实。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 121,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/5a6159de340e2cb727b6c910add360ab0db39537b861040eacf30da557df9c29.jpg",
+    "sha256": "5b9c9e8bea6eca369ebb9f9efb16d762fe364e6a9e3e883fd20f468638bd1ff8",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "室内陈列中可见高大螺旋框架与交错斜杆，旁有站立人物和顶部标语。照片提供模型的外观与尺度参照，不能证明设想的建筑已建成、可运行或能承受荷载。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 153,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/20a3102a8720c2a1a3c44e6b60edd082de12630767332e969f3940a9acf5bc22.jpg",
+    "sha256": "ad59a0d5ec022914844810faeae7381faa1f7d1134530ca77c760a1e01f54edb",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "展室内斜置书刊架、直立图板与多张圆环扶手椅相连，墙面和地面以明暗分区。可观察阅读与展示家具的布置，不能据静态照片确认机构活动、可调机制或使用效率。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 185,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/6b4175011b6c2918bd9de61aeabfc59d2bf31c94c2f3ae8bc5c5aad5b0255cdf.jpg",
+    "sha256": "c8b4ba4d0a496425c51b3c5b746ef8c4a79298987f8cb831da44b609921e67f5",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "带盖、有流嘴和大弧形把手的高身容器，表面用圆、三角和直线作装饰。不能由黑白照片确定原配色、胎体材质、设计者、约年或倒水性能。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 195,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/9e3027d1aae229000ad72197a924916ece7199cc676204466777333409b83652.jpg",
+    "sha256": "f9c9415301509d8dcae421e34be914545dd7282072ddd9c7fde153622f82817f",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "海报中央为放大的眼睛，下部两张仰视人脸与放射状线条呼应，上下配置大字。只能记录蒙太奇和尺度对照，不把拼接画面当同一现场或实际观看反应。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 204,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/3cd0559861b75445d627b35c7f89cdfeee34662b98fc4b3bd630e75cc6d950c8.jpg",
+    "sha256": "8153c73b6d7d689a2e8411122521ddafac118733f65723ef789d7a4fd44b622d",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "舞台装置画面中有轮状构件、台阶、平台及交叉支架，后景较淡。可观察空间层次，不据图确认装置运动方式、戏名译法或演出时的安全性。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 244,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/a9daf9481f391d4ef91c97c0921132a9503f068fa73afe1a95eb9cd82df137c0.jpg",
+    "sha256": "f5406e7eafff52032507f9ccd031e79200b146ea91461f5ff7becbfb83adcbb9",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "中央建筑形象被向上倾斜字带和下方弧形文字包围，整体形成近菱形轮廓。可记录标志或广告的视觉结构，不从这张图判定完整商标注册史。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 264,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/f9f566540dffcf02356b778449a98a5ea72d92da08e8c6b1284a7417958a4a2e.jpg",
+    "sha256": "2f96e672b900a692eb931290d7f968e1cb8c1feb0dd1a91069692053f729fed2",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "大幅面部特写与站立人物叠合在电车窗框样线条中，数字和标题穿插。只能观察拼接及框架组织，不确认演员身份、剧情或实际电车车型。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 280,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/01c554bcae7d0dec888c5965b539b1f8e6bac6b6dd916e44eff88c5aed666d60.jpg",
+    "sha256": "4e6ea37794597b8adf57761e49224c223467059bbee913c65cbc14fe1edf4a7b",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "飞行器、笔状长形物和人物被拼接成斜向运动，上方大数字与底部大字形成层级。不把不合比例的组合视为纪实，也不由此核实刊物全部内容。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 293,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/76f9ed4bcd1119675e0d2868a08d9b8d34b1fc861b3db2015163f612635586a2.jpg",
+    "sha256": "9e93da4db8a852dcb848586cf487b4479e1bb7a78e3dfca9384e7a2ad6dd0893",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "正面人像占封面主体，上下大字横排，黑白边框将题名与作者栏分区。不能凭人像外貌确认模特身份或书籍的具体版次。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 300,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/fb7210993ca5042db208dfa31d9aaba01d3054b38173854ad3710698fe4fb69b.jpg",
+    "sha256": "41ad9ee7d5b4e2be5851e40b93b53133446ddc3c024ee233452a20b880a4870b",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "多个人像、奖杯、勺子、容器和城市场景按不同尺度拼贴，局部物件兼作人物框架。可记录视觉并置，不据图建立所示人物与物件之间的真实事件关系。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "source_line": 308,
+    "image_path": "02-sources/design-history-ch20-soviet-union/images/第20章苏联/526876e6b3ac40951f8fb74e3315fda42fdbd426e246d709c456c475f0a4be32.jpg",
+    "sha256": "355c2b6107b67b986110622b81654d86a6aad444d585ee3f4bc3a5c95b73513d",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "书籍跨页左侧用字形与线条形成船帆状图案，右页用放大字形与斜线构成标题，外缘有带符号的阶梯索引。可观察导航构思，不能直接认定查找速度或无障碍可用性。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 39,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/05919fdd54eaee71a7361abca48718fa69f7bfb60b4febafc7e4282f8ef21fac.jpg",
+    "sha256": "9ca9979225ccf30dcab7e2801635e01927dc400d97daafb568a3f7db66c2f070",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "大块不规则黑形与字母旋转交错，底部文字打散排列，字号和基线变化明显。只能描述编排形式，不由外观确认组织成员或实际活动。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 52,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/3ed2bc2789b58cbb22e53e06b276a5a916c55cdccf6b1048247144be937cfd6c.jpg",
+    "sha256": "94ef83c1c71d708eebe63a9c2749614afb660f24f082d96ae7983eb4b350bcba",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "上部粗大报头与密集小字并置，下部扇形轮廓中拼入多张人脸。暗部不能准确逐个辨认人物，也不能从讽刺性拼贴推断人物曾同场出现。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 64,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/0ab442699b7ee15462d7dfdec5dfb32882ca0e11423d1af6b06d4f40d84de931.jpg",
+    "sha256": "cb3cf3e7d1bd90ce94fa14c0f76976b00c53a4937043ab5fcae64d9d93b9c9e0",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "人物面孔上方叠入机械零件和管线，背景为室内物体、地图及另一人物。可以观察人物与机器的蒙太奇，不据此认定真实生理状态或具体工程功能。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 78,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/f06219367ed5ae7e965b71f67a0c0c73e08c95c8b188e8bd9bf937b8cee841d6.jpg",
+    "sha256": "4e23f543b5d8f1b82f00ca554e88150a48adfee21b6f0918c4bcbdfef7329cbc",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "粗大刊名、大号空心数字和斜向黑色长条形成构图，多个语种字样沿不同方向排列。只能观察版式，不能单靠此图确认每一语种、版本和出版地。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 90,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/f653c59ba79e73a6f2c0c52d412e959993271b163737dc4a95afa0152ad8b70f.jpg",
+    "sha256": "779130bdea7e59e6ea5dba1d9546fdfd527332ec83ca62a109ceebe14b8cd4a8",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "刊名和数字占左上，粗线、向下箭头、分栏小字及几何图形组成页面。图内期号外观不直接用作逐字证据，保留图注名称与期号需要文字核对的边界。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 94,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/054f78008a27f7509e3948dd8785db3ea0852f50b8018d6a2b7239928bb0f1a3.jpg",
+    "sha256": "bc429d98bcbf6ca4454a4882c71c451c1898008128056f48195e0175ee067a1e",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "大字刊名与椭圆黑块、竖排词和指向手形混排，文字方向和密度反复变化。只能记录演出宣传的图文组织，不证明节目实际执行或受众体验。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 114,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/f3a19a4e7c4e83fc00b9fdc17ffecedfe9f06112c7cd887ee9f4bd222b9a8484.jpg",
+    "sha256": "536d7ceca533eaaafd2b17c76accd6547da42226efb4f3e118e01410164370d7",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "尖顶建筑由密集黑白刻线构成，放射状星芒与斜线在顶端交错。可观察宣言配图的象征性空间，不将其视作已建成建筑的测绘或纪实。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 122,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/5b74f565a431b08c242704c5db55d7fb5ca840d32fcbb894d78dd66dd3352789.jpg",
+    "sha256": "3ad61108b92a56cb42517ad8872ae89834582fcc8a36a3adbb63bc3c624d7632",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "圆形边界内用折线表现侧面人脸，外圈以细长大写字母环绕。只能确认标志的几何构成，不能凭单图证明所有历史版本和使用范围。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 132,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/8cd2ba14b6720a0bf64ef2c5a1db9e25e8fb1fecea14bc118b8f9d564737b88c.jpg",
+    "sha256": "48e24878e8c20757daa3247287e3335b5129db812be5b916c22e7939983485e3",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "小桌与数把直杆椅置于几何纹样地毯上，地毯含三角、方块和条带。可观察家具与地面图案的组合，照片不足以确认纤维、颜色、儿童适用性或实际制作分工。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 144,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/b4359ce0d0e036e2a8ed8f7c7b19110df024353ca4ef7b993c34c1e889f4db43.jpg",
+    "sha256": "de1ba40fb03f7d14f6036fee2f4ef031217804973238841960e0bf59ff0ae6cf",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "半球形灯罩位于直立支柱上，圆盘底座与下垂拉线开关可见。只能观察外形与控件位置，不能据图确认玻璃或金属种类、照度及绝缘性能。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 151,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/6c7e7a16fbc2f141a3ed60572cc5d92ec7d914e60a8e44a11b09abc6bb1f8037.jpg",
+    "sha256": "98f110233ba14a5c143411a7f057bc667e98fb90f5fb63754b90b87f5eb19896",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "椅子用方截面直杆组成，横向扶手向前伸出，靠背为独立横板，座面呈编织纹理。不能凭外观确认木种、连接工艺或坐感。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 181,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/0c64ae04632a475bf229d31839e81bcf459239a2d737d981ace8befa43927ac3.jpg",
+    "sha256": "3204d07e8821982b730d3ee39566bf834d1b237c0cba5bd3c9f43c9864d66ae5",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "上下两个近球形透明容器以中间连接部相接，横向手柄从连接处伸出。能记录器具形态，不能由静态照片确认完整冲煮过程、耐热指标或操作者安全。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 189,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/917081e2271ac43a0fec5518689ec70f230c16121a65af20e4562dcc11f431b5.jpg",
+    "sha256": "417a3af2684bc48701087c9737929f7ecf17ddd84277b20985fc4f0e84995b01",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "带盖茶壶、带流嘴小罐和带盖碗以相近的深浅横带组织外形。不能从黑白照片判定原配色、胎体、各件用途或联合设计者的具体分工。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 198,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/8daa6593a21cdb45455a7b26b95ed3a03d0a2fcf40652721537e9eb33a5cc7c2.jpg",
+    "sha256": "ee9853be52d627d09d0dea02956185e5e491d49dcc6bde8e7316d8605352eee0",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "开放式小汽车有直立前窗、外置轮罩和圆形车灯，停在不平整地面。单张照片不足以确认品牌型号、悬架结构、动力参数或越野性能。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 214,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/ab2d8bee9a8345911e7ae1fb71c8f22704cedf64eb3492de9e5db106f005db1f.jpg",
+    "sha256": "3870f6761ff7cbc507fbb2110853bde07fc4df8f766bea3ff71778d612d2f3b8",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "封闭式长车身有圆拱轮罩、前部独立车灯与宽车窗，侧前方视角突出流线过渡。不能据图证明具体车型名称、行驶阻力或实际舒适程度。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 230,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/a727d62a12a2344fcbd9627508d155e93d7dd0ad9f44fe5cb1d9ea14cf7f0aee.jpg",
+    "sha256": "3ed44fd4943b2ae1878b427ce93bf45c32407389c92936a8702845c82efa79a1",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "长条建筑正面为密集窗格，端部实墙上竖排大字，地面层较暗。只能描述这一侧外立面，不能核验内部平面、结构体系和教学活动。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 244,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/6023d5b4e2931f219d73b6e17f56380d8ce24820c9dfed917ee3f900b38dcfaf.jpg",
+    "sha256": "c6173b4a1b3e03daf52e41f70892acbdaf4710939648e73368c5030fe309cb9d",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "座椅以连续弯折的细管框架支承多条柔性带状座背面与扶手，框架围合出开放空间。不能据图确定管材牌号、表面工艺、可折叠性或舒适度。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 252,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/7f590bd2b05fe039dedcb63af2338121394a9b42b2d846c2a33359740e9ad9f4.jpg",
+    "sha256": "079652fb1370856e3da746293bf6167494658f5ab613f498e218cb282656dc3f",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "倾斜灯罩与弯曲支杆连接，底座为低矮圆盘状，灯罩朝向侧下方。照片未展示完整调节机构，不能由外形认定调整范围、稳定性或照明性能。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 258,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/683f1fc52551dc813848b553fef3bd70b6d704576fd83bfe967d8e522086d781.jpg",
+    "sha256": "97c23b3454246a037af26079107207b2a3c8e7edf513b014404310ebfd963291",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "字母表以近几何轮廓排列，右侧放大单个字形，下方配若干单词示例。图中可见的形态统一不能直接证明识读效率、大小写改革效果或无障碍适读性。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 324,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/f2fed7bd519d5330d84d23823114719c9be73d4125f2383a96f63f346dd55990.jpg",
+    "sha256": "8cc71e485ec263a4e1584864fed520c57f2f4d75b619b08a9b64ae8c6348e217",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "狭长厨房两侧设工作台与柜架，尽端为窗，中央有高凳，近侧可见连续带把手容器。能记录空间与储物布置，不能从透视照片推算精确尺寸或证明劳动节省比例。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 335,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/174f4e59d7c3e8467933c86cee17ddd76722be03a350b3f37421a8d16a925b7c.jpg",
+    "sha256": "06fb2721e914919ae3e21a59d337c370d00152cca2623f3ee0bd0b6e98e6980f",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "座椅侧面用连续弯曲管件形成悬臂形轮廓，座面和靠背有编织纹理，后侧无独立落地腿。能观察支承形式，但不能验证弹性、承重或疲劳寿命。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 376,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/04d2ba94fedfc029706044192e2f983b3edf057964ad4878c2545c438ed18ff1.jpg",
+    "sha256": "b3909ab295b91ad84191d83b62f334ec956c70940a71dc815673236ff22721b3",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "执伞人物占海报中心，背后有飞鸟、树形和远景，下方为装饰性大字。仅是旅游宣传的视觉选择，不能证明当地一般气候或游客体验。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 391,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/3dc6cc6c776d81d56ac85c8ba99592f7a4993c59ebbea9e102051a37d0f1d34e.jpg",
+    "sha256": "28e04a845b5fff1fa39c5dc61b6cc286fbf737b823ba5c41c9c48143074a7058",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "海报上部大面积机械或工厂样几何形象配斜线，下部用多行整齐字列出展览信息。不能仅凭插画判断具体机械种类或行业实际生产水平。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 407,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/f462b0abf28b0e4b6fce8a8cea9b6e80a87e9721df8a470c53b02604e1ed4e40.jpg",
+    "sha256": "be01f47b30a9dcb2e7740d30f3b53a67a9e39c4fc78fb77b998ad914178cc4cf",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "宣传表单以粗横线、细长大写字母和大字号品牌名形成分区，下部留出姓名及地址填写区域。可观察信息字段，不等于真实填写流程或识别效率已经验证。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 431,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/fd9ab17f65f24baededa28e500b1e1fdb71e9bf2426b94761a5adc398b98e364.jpg",
+    "sha256": "8636209b28ccd68970b8dd95dee3e8390246e359dd58ffa886042b33de85122e",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "封面左侧大面积暗区，右侧白色长方区中拼入面孔、线框与标题，下部为放大的机械照片。不能据图确认模特身份、机械用途或完整书籍内容。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 462,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/ff03a14e109c329a02ed7143e8fa14f4c2d8e4fc0b62ef771faff8c64e9514dc.jpg",
+    "sha256": "d5691239e0fc415fb52f879ae521cd7d2067ea61bb193e964c4aee47c5b01558",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "狭长书衣侧片上部为人物和动物线描，下部为密集介绍文字，顶端配置作者与题名。这里只观察到书衣的一部分，不能单独判定前后封及折口的全部关系。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 464,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/d5ed071c1e7814c583c20baaf1fb95c7df8d34721865e611fbff354c68ee36ac.jpg",
+    "sha256": "b57357ebc2588aa8cf4d2c04765e758f39b7d0e19ff16d9fe55892ce5fdfc1e8",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "展开书衣中并置大幅人脸、钻井架、烟柱和竖向标题，图像跨越多个版面区。可以记录连续包封的构图，不把人脸、油井与数字并置视为真实事件或销量证据。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 466,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/1503f426eb5b3160972a43421a74c23f8233b3e0c8070d0ea067e0d3de4324be.jpg",
+    "sha256": "7cbe6e1452cfd125d7eed44c8cb97423b655b62c81b9290f3084c5192e250ba0",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "另一狭长书衣片上部为人物和大号钱币符号，下方为多段介绍文字。可描述商品传播符号，具体折口位置及与相邻图的装订关系仍需整件实物。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "source_line": 482,
+    "image_path": "02-sources/design-history-ch21-weimar-germany/images/第21章魏玛德国/83bf81f1a974c4a61e01fc3e79d1fcde4bb381103bb6e428cde97c7c052f44dc.jpg",
+    "sha256": "9153718d64b760b0bd77c615687831b5640caa494a3d91a6133ac45e65bc088a",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T11:53:18+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "人物胸腔以透视式拼贴显露硬币状圆片和肋骨，服装上有政治符号。是政治讽刺图像，不能当成真实医学影像或据此直接认定具体资金关系。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "doc_id": "undated-liu-multimodal-job-app",
+  "source_sha256": "2ba84edaac29ae8d0d5608ca242441614cbb01564a82b4d5dac8c7cf31e474a3",
+  "line_count": 145,
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "blocks_read": 24,
+  "semantic_units": 24,
+  "ku_applied": 1,
+  "evidence_collected": 5,
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "546e0fad3d477c97136526e3dbde260af5d8062ab8490b4d7de87026cd26578c"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "6ae5c6c5404e6a221c7d86f0edb4c34729d2cb01e637ba49534193ca746da624"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "513a33f44632e2630204be7f35c6e1809244b389bd45cdd694665689404d2464"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "9adbeea649eff9d99eccef4f5a735334daa7690d88d9c33aba637577512d6a0b"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "c4478e03c428113ae80dc7b692f42b9de4f59940522f58c43d651e61e01082de"
+    }
+  ]
+}

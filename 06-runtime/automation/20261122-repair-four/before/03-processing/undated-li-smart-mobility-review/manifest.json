@@ -1,0 +1,40 @@
+{
+  "doc_id": "undated-li-smart-mobility-review",
+  "source_sha256": "c0f37c4d82da84a07cd8c8f339bdc2e6f5c3659b9d01b9e6574dde041815176c",
+  "line_count": 162,
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "blocks_read": 17,
+  "semantic_units": 17,
+  "ku_applied": 1,
+  "evidence_collected": 4,
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "a6ca36d69af40d1b2e99987aaee4d60e23217828e58f9c89f505bc2e7e6dad21"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "9a456b0a616a040d10cae671e260cd010a0504b70d872db95b4179a9629c8cbc"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "979dcfc10d4bcf443aa6cc57d16757ee0fed3ca40641a11b773faffc16bbac47"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "574c08f1d5ae06915a7377703f479cdc7d51496c010cf83c722fea0bc60dd668"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "f7aa0a871c2c06d1f3cb5088eedbc867bc22882f72e40e002efb78f480e5c73a"
+    }
+  ]
+}

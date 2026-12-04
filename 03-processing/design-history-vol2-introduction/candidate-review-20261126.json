@@ -1,0 +1,12 @@
+{
+  "scope": "deferred_candidate_admissibility",
+  "reviewed_candidates": 2,
+  "rejected_candidates": 1,
+  "deferred_candidates": 1,
+  "external_candidates_checked": 1,
+  "knowledge_verification_status": "source_backed_only",
+  "full_card_864_evidence_review": "not_performed",
+  "images_targeted_visually_reviewed": 0,
+  "details": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126/candidate-decisions.jsonl",
+  "user_approval": "A．应用五主题方案，并保留现有设计史主题为主归属（推荐）"
+}

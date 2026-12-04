@@ -1,0 +1,129 @@
+{
+  "doc_id": "2025-zhang-humanized-interaction-design",
+  "title": "基于人性化设计理念的交互创新设计研究",
+  "document_type": "research_article_ocr",
+  "language": "zh",
+  "acquired": "2026-11-21",
+  "source_file": "E:\\用户课程\\文献\\基于人性化设计理念的交互创新设计研究_张夏楠.pdf",
+  "original_file": "original.pdf",
+  "original_sha256": "4a0b75f5ceb1cbd804294a64a02a3cecf14522212067f5e38f10f265cee5073f",
+  "original_bytes": 2267210,
+  "input_markdown": "E:\\用户课程\\文献\\基于人性化设计理念的交互创新设计研究_张夏楠.md",
+  "markdown_original_file": "original.md",
+  "canonical_body": "full.md",
+  "body_sha256": "ac2b43616d8b6951cbb7c332abb5b613cc0b08030996d9401d6e6c7b9eb1abd6",
+  "body_bytes": 26723,
+  "line_count": 168,
+  "char_count": 11311,
+  "figure_count": 8,
+  "images_localized": true,
+  "assets": [
+    {
+      "path": "images/基于人性化设计理念的交互创新设计研究_张夏楠/14dedadafd04c7fa540330b63f27831da79ecc0c3ec67290092c1ad64779c96b.jpg",
+      "bytes": 27177,
+      "sha256": "dcd275ca340475c52676dad3019cee792361b2166268f570a282a7b72d3b2274",
+      "source_lines": [
+        35
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/基于人性化设计理念的交互创新设计研究_张夏楠/1c7131aaf2d774981f500c607eba48a1fd1593aa3f641a106f55052500fecfcf.jpg",
+      "bytes": 20382,
+      "sha256": "032712b89985e05c70049085de0b246944a172e65ac8fbd04dd1cd5454013802",
+      "source_lines": [],
+      "unreferenced": true,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "解析导出的附带图片，正文未直接引用；保留资产但不推断内容。"
+    },
+    {
+      "path": "images/基于人性化设计理念的交互创新设计研究_张夏楠/2223e12fc3877b39fed759ce85c1c54f940a062fe7f26e580e3ac49178a13569.jpg",
+      "bytes": 185814,
+      "sha256": "b727d4ce6937cec2cd40bba07fb35071d7e07dcafaa6cddb4696217d607f0263",
+      "source_lines": [
+        135
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/基于人性化设计理念的交互创新设计研究_张夏楠/2808ab8c5e79beb7b85de265a801b7cf9f0c21942f684cfb54b239558ba606da.jpg",
+      "bytes": 25584,
+      "sha256": "2ecace6ba41762118a2a8e86922d33fe845b37ffc04b762cab85531a3f1faef6",
+      "source_lines": [
+        91
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/基于人性化设计理念的交互创新设计研究_张夏楠/4b249ef33a4be238c78207d56eec17e102372641a4f820a3a05416a284bfe343.jpg",
+      "bytes": 35767,
+      "sha256": "12bbc4a2a412db718797789f2d1e235e066089dcd41a5d1500c4c9162465926e",
+      "source_lines": [
+        94
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/基于人性化设计理念的交互创新设计研究_张夏楠/9f383b8f041b6247e87993459b4c8aa1d29770cb4bd098f5734b7f339706ec39.jpg",
+      "bytes": 163401,
+      "sha256": "debb4f87ab8c8f96d4143bbc65b87d79684170ce9a9a5f7d55d9fc97d46b97a4",
+      "source_lines": [
+        128
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/基于人性化设计理念的交互创新设计研究_张夏楠/a4e95a958eebdb29cf14e17670acafd16c4019feede91f0478e2c3fbf5b1d614.jpg",
+      "bytes": 26236,
+      "sha256": "f7036c7663234370c33b786375405b73246b4de8b26cac51444bf0c961d645c9",
+      "source_lines": [
+        76
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/基于人性化设计理念的交互创新设计研究_张夏楠/dfb518da7f4ada8a8f26fc39e091bae1ac7c4bfb11703218a083801d6b6010a7.jpg",
+      "bytes": 72586,
+      "sha256": "037139e50429534d8b939ff6422a2b8685d2603ecb6e2536a47eff5617e98d59",
+      "source_lines": [
+        125
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    }
+  ],
+  "independence_group": "g-2025-zhang-humanized-interaction-design",
+  "independence_note": "按不同论文底本分组仅供追溯；共享引用、同一调查资料和二次转述不能据此互证，不自动提升验证状态。",
+  "ocr_tool": "MinerU API v4 (model_version=vlm)",
+  "acquisition": "本对话中经用户同意将PDF上传mineru.net解析；读取已保存Markdown及图片，本次摄入没有再次外传。",
+  "body_preservation": "full.md与用户指定解析稿逐字节一致；为保留引用，images下的原始中文目录名原样留存，此为来源资产命名例外。"
+}

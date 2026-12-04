@@ -1,0 +1,58 @@
+{
+  "doc_id": "2026-feng-inclusive-hearing-ride-hailing",
+  "source": {
+    "path": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+    "sha256": "12da822af307a74c7d13620171ccd1025a5a1a6b46ec58cb2f35c542c3b8b0b5",
+    "line_count": 303
+  },
+  "scope": {
+    "blocks_read": 16,
+    "images_read": 0
+  },
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 16,
+    "mentions": 2,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 7
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "00e140d70285fd4a935dd63891110e5277519911f5af10412908277209949dac"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "d865baa59a9c4ae1b3cac4616975a537b036b927fb2779e6ab927fe268a31405"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "6bcdf09835f2ee59688b51e973b051e9dee9b26155a360e7483a275d9554a516"
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "4016907f4f5d6b65a7f7f5f815cafb27bf52d046ad6dc0ac6f11a29201a13901"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "b866661ab6aec40c30c720bbd867635860bcafdcd3857aa991f8a7c509a35f75"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "3dd1c1441bde61fd572feb25cfd6e43d8b5204c11caeec56c8f2aad975111a1d"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "189133d12e25d0a837aa8fd31ff4eee01655d6756cae17037f1362f4e76e839f"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "8050719bec3fadb072cd1383be375c40154a8199142b0d8146df92e58b5f6944"
+    }
+  ]
+}

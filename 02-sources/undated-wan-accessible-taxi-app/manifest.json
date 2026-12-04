@@ -1,0 +1,26 @@
+{
+  "doc_id": "undated-wan-accessible-taxi-app",
+  "title": "针对视障人群的打车出行APP设计研究_万金",
+  "canonical_body": "full.md",
+  "body_sha256": "fdde1f413dec79b2c13c87b3ceb85ee9bf7392456387811ed47792d072512dc2",
+  "original_file": "original.md",
+  "original_sha256": "fdde1f413dec79b2c13c87b3ceb85ee9bf7392456387811ed47792d072512dc2",
+  "line_count": 121,
+  "acquired": "2026-11-22",
+  "independence_group": "g-undated-wan-accessible-taxi-app",
+  "assets": [
+    {
+      "path": "images/3ec23393cf28b274459739a9e7e7221f77eb63dab590642df2a64c3672ce3d54.jpg",
+      "bytes": 44542,
+      "sha256": "6d109e5123c87566b1e139916befa8b5fcb5fc30f143a561a897215a699eb4f9"
+    },
+    {
+      "path": "images/5c9a55163c3f5b42474d6a8d8f1618f19b5f3898599c8be15220938d9f14114d.jpg",
+      "bytes": 15980,
+      "sha256": "2814d53818d801d9659d94727f08141f415827bfed7758489b9edc64dd2ee9bc"
+    }
+  ],
+  "source_file": "E:\\用户课程\\文献\\张紫博文献\\针对视障人群的打车出行APP设计研究_万金.pdf-6c4f4ab5-9e16-4622-9a7d-f706550f00f3\\MinerU_markdown_202611221733684_22053007.md",
+  "status": "registered_pending_reading",
+  "original_pdf_provided": false
+}

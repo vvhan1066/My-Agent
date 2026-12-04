@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch30-chile-argentina",
+  "source": {
+    "path": "02-sources/design-history-ch30-chile-argentina/full.md",
+    "sha256": "3f46e1b02b0e60362cd22ad113eb5b31aa59ff7e0babe9fb94034733755428a3",
+    "line_count": 563
+  },
+  "scope": {
+    "blocks_total": 38,
+    "blocks_read": 38,
+    "read_status": "full_text",
+    "images_archived": 7,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 563,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 38,
+    "mentions": 0,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 44
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "ad531ed29c92705242e8fe8f77d3147502a554c6f531a98bb6ae3aa02456ea6d"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "cb4d87c8d488f23677ba738bd98962743c433fd4a42c7507725bef8f0bff4443"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "f6cf5a08a617242c134b95f67a93cbc1fd8bf36f2156fbccdc0413093b0dd67a"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "df440a2564070fb2b456f694f273718dd8d776632413781d4d0e3538be93d0bb"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "604126c41aa0e130f3bc8734c96d31b77db4fb81aa7a552b87e5cd07401572c7"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "9d9531a0376e80c6c76d6bfccec871aae9f0fcf43947e95d86e28976ba0fadab"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "12b321e82499f5c340d92beb275dac90267e89b05bd4d1c6472d7a6fe6e159d2"
+    }
+  ]
+}

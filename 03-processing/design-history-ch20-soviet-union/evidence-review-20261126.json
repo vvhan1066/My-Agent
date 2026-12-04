@@ -1,0 +1,372 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 19,
+  "evidence_applied": 19,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-206",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 37,
+        "end": 37
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——作者把海报的戏剧化图像与不识字读者背景及民间图文传统联系，不提供传播效果测试。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把海报的戏剧化形象与其所述的不识字受众、民间图文和宗教图像传统联系。",
+      "excluded_scope": "识字率、传播效果、民间图文起源年代或实际接受机制的独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-207",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 58,
+        "end": 58
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——罗斯塔之窗以连续版面、图像和短韵诗组织时事与政治寓言，并借助不同城市的制作传播网络。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章所述罗斯塔之窗以连续画面和短韵诗组织时事，制作活动分布于不同城市。",
+      "excluded_scope": "段中人物生卒年、源行开头残句所缺的制作技术，或受众实际理解效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-208",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 64,
+        "end": 64
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——宣传列车将人员交流、电影放映、印刷和车外绘画结合为移动传播设施。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将宣传列车描述为结合人员交流、电影放映、印刷及车外绘画的传播设施。",
+      "excluded_scope": "首列的优先权、抽象绘画失败或字幕电影更有效的结论；不将随后船舶容量归给列车。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-209",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 95,
+        "end": 95
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——利西茨基用不同大小粗细文字和对角线布局整合文字图像，去冗余与更快获取信息是设计目标而非本轮实测结果。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述利西茨基用文字大小粗细、对角线和图文组合组织信息，并把去冗余、快速获取信息作为追求。",
+      "excluded_scope": "信息获取速度和识读性的实测改善、首创或段内所有书目身份。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-210",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 101,
+        "end": 101
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——斯特拉霍夫被转述为主张画家接受技术训练、工程师加深美学学习，是跨专业教育倡议。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述斯特拉霍夫关于画家学习技术、工程师学习美学的跨专业教育倡议。",
+      "excluded_scope": "讲话原文与确切日期的独立核实，或该倡议已经实施并产生效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-211",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 115,
+        "end": 115
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——罗德琴科的信息亭方案组合时钟、广告牌、演讲台、海报及书报销售，设计跨越单一对象用途。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章把罗德琴科的信息亭方案描述为时钟、广告、演讲台、海报和书报销售的组合。",
+      "excluded_scope": "方案已建成、实际运行、使用效果或多功能信息亭的首创。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-212",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 141,
+        "end": 141
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——学校设置基础课程后分专业学习，并为进入高等课程有困难的工人提供支持；不以Rabfak译名确定组织性质。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确描述基础课程包含形式与通识内容，学生其后进入专业系学习。",
+      "excluded_scope": "Rabfak的译名、教员组织性质、工人身份与入学路径；这些未纳入本次接受的要点。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-213",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 147,
+        "end": 147
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——罗德琴科要求精确图纸和模型，辅以工程师教授生产技术，使设计构思与制造条件相联系。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述罗德琴科要求精确图纸和模型，并由工程师教授生产技术的教学安排。",
+      "excluded_scope": "第一套苏联工业设计课程的优先权，或教学对生产能力的实际提升。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-214",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 149,
+        "end": 149
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——金工系被描述为实验室，学生以可拆装入盒的书架等原型探索材料及结构；评价不等同实际量产。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把金工系称为实验室，并描述可拆装入盒的书架原型以说明材料和结构探索。",
+      "excluded_scope": "结构强度、材料效率已测试，或该原型已投入量产。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-215",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 171,
+        "end": 171
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——斯捷潘诺娃从工业产品角度讨论服装，区分工作服和运动服，并强调特定功能；设计数与投产数不相等。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述斯捷潘诺娃从工业产品与特定功能讨论服装，区分工作服和运动服，并区分设计与投产。",
+      "excluded_scope": "设计和投产数量的独立核实、全部设计均量产或功能效果已实测。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-216",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 183,
+        "end": 183
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——学生把至上主义装饰调整到既有弯曲器形上，马列维奇实验茶壶则被明确写为未投产。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述在既有弯曲器形上调整至上主义装饰，并将本段马列维奇实验器具写为未投产。",
+      "excluded_scope": "厂名及人物年代全部准确、外形笨拙导致未投产的确定因果，或所有后续版本从未生产。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-217",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 202,
+        "end": 202
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——舞台设计把演员动作、可交互结构和便于活动的服装一起考虑，不能单独以造型评估。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将演员活动和交互的舞台结构、便于动作的服装结合讨论。",
+      "excluded_scope": "表演或人体工学效果、工作服理论的确定因果发展；不把戏剧动作等同聋人手语。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-218",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 214,
+        "end": 214
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——全联盟印刷展目录被描述为由独立文档组成的文件夹，展览设计同时涉及三维结构、文字与检索。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者同时描述展览的三维结构、文字和目录组织；目录被写为由独立文档组成的文件夹。",
+      "excluded_scope": "原要点多出的检索功能或检索效率；也不核实合作者名字、最成功与最优秀等排名。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-219",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 220,
+        "end": 220
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——图波列夫设计局通过工程师、制模工、金工机械木工共同完成全尺寸实体模型及飞机建造。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述工程师、制模工、金工、机械师和木匠协作完成全尺寸模型及飞机建造。",
+      "excluded_scope": "人物生卒、任命日期、设计中心排名、实际飞机性能或协作的因果效益。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-220",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 236,
+        "end": 236
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——马雅科夫斯基负责文案、罗德琴科及学生负责图形设计，商业广告生产依赖合作分工。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述马雅科夫斯基写文案，罗德琴科与学生制作图形材料的合作分工。",
+      "excluded_scope": "俄国此前没有广告传统、所有行业必须靠广告生存、促销成效或段尾残句中的客户完整身份。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-221",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 240,
+        "end": 240
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——莫塞普罗姆的识别项目覆盖徽章、海报、包装、价目表及销售人员服装，传播不止单张海报。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述莫塞普罗姆识别项目跨越徽章、海报、包装、价目表和销售人员服装。",
+      "excluded_scope": "把全部作品归给一个人、核实机构层级和电影年代，或将审美评价当作效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-222",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 249,
+        "end": 249
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——糖纸上的图像及短文字可按顺序组织成故事，包装被用作连续叙事媒介。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述图像和短文字糖纸按顺序组合成政治故事，可作为包装连续叙事的来源案例。",
+      "excluded_scope": "混同段内两个品牌、糖果销售或识字学习效果；不以包装故事证明真实战况。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-223",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 306,
+        "end": 306
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——对于声音为各首诗配置标签和图形标记，并使用跨页排布，整体阅读组织不同于只设计封面。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述《对于声音》以各诗的标签、图形标记和双页布局组织整体阅读。",
+      "excluded_scope": "实际查找或阅读效率、排版首创、打印设备及技术过程的独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-224",
+      "target": "ku-publication-design-history-ch20-soviet-union",
+      "doc_id": "design-history-ch20-soviet-union",
+      "location": {
+        "start": 320,
+        "end": 320
+      },
+      "source_ref": "02-sources/design-history-ch20-soviet-union/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——儿童读物以陶瓷制作、器具、报纸和旅行等日常主题展开科学技术内容，并结合轮廓、粗体和色彩对比。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章以陶瓷制作、器具、报纸和旅行等主题说明科学技术儿童读物，并描述粗体、轮廓及色彩对比。",
+      "excluded_scope": "缺失姓氏的姐妹身份和分工、数量及年代准确，或儿童理性和学习能力因此提高。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-intro-soviet-weimar-20261126"
+}

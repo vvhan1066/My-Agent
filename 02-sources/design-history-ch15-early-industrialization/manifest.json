@@ -1,0 +1,142 @@
+{
+  "doc_id": "design-history-ch15-early-industrialization",
+  "title": "第15章其他各个地区的初步工业化",
+  "source_file": "E:\\设计史论\\md 设计史1\\第15章其他各个地区的初步工业化.md",
+  "original_file": "original.md",
+  "original_sha256": "963519a3d44f7068c1f2f911f0a08bd595d82311f8ec88b4a4fa9a6c44a6c286",
+  "line_count": 610,
+  "assets": [
+    {
+      "path": "images/第15章其他各个地区的初步工业化/732c02289fbe6b6062a5eee9a5bf114151c8e6d542dce753dfd04f0c1658a776.jpg",
+      "bytes": 46084,
+      "sha256": "24fd0e92cc00c2026d9e4ba3b7aec21dbf9726f2d2f4f2c9e1a5898ef13f5837",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/1c9cfe957b107de73cb8b9c0a845d2ea3681b8b88c0e5a9d6db0a224c00e6062.jpg",
+      "bytes": 269685,
+      "sha256": "25a751838139cf65591b99f7f52b1999e4a166272f3ca6f8f731e905485f04ee",
+      "source_line": 28,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/3573e030ebcf64f8482a361af71e4f186dd705c64d7c23c454b85be91d2f73f7.jpg",
+      "bytes": 233286,
+      "sha256": "7b238f25af39936d145ce311641853989871fba0b5d61acb695e79634c49cbe6",
+      "source_line": 50,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/bd2dbcb30727c476f31a14459feab9f68bb87e268adb10964304566e872ee911.jpg",
+      "bytes": 2424,
+      "sha256": "cb91d134f4aa0b0cab9748399bdb898f13c543ad3ef6c2d7dba577b0b3e9618c",
+      "source_line": 52,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/18c66d64e8dbad6de4b4188037f973c108df0ab9f255b1b1c143a855586aca03.jpg",
+      "bytes": 1742,
+      "sha256": "8e28fabcf80cb5ae6c1d48a4b76ee1c99bf0952db91ba886098c39fe2a12e78c",
+      "source_line": 126,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/e42c02de584e725af5c27990ca8cbb31c9bab94fadc80f7f5aaa5219be118940.jpg",
+      "bytes": 1838,
+      "sha256": "5bfb1e22c3aed0a4a700377eaca1eea359f21e916add3e3a73d7808e9754e0eb",
+      "source_line": 164,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/6f2e2e82acd273d9fa10bbfdbd1d83769c3fab8739848417206996808548d9be.jpg",
+      "bytes": 1412,
+      "sha256": "e1aaa06845584565d31c2385a81be2ed0f085c7cd5839c14bd9666783ff0360f",
+      "source_line": 166,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/06a6361f175bf95661daa75b7b1ff43986f16e30017102abc51b62c9ef6300d5.jpg",
+      "bytes": 87619,
+      "sha256": "38f112a161ce0e8b7f8cd92494a7b03adeacf8a3ec9923cf10999e3d3366232f",
+      "source_line": 216,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/b8ebb8dc53612022b1ac65919a913199a9c6ea5486f3357c5747472acac5ee4d.jpg",
+      "bytes": 56139,
+      "sha256": "6e614ed46746175d1e4c9a380dbdf14a9d9be7c493a7fa734557455ff8d6982b",
+      "source_line": 218,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/f7694f2d8357f76ba1156ad750fc093bf48f40b2f8d331964a23261855efc1ca.jpg",
+      "bytes": 98091,
+      "sha256": "61d810c50391b5a8fedf39b62311574dd4e1a37fe099c97992755b677c6f5aef",
+      "source_line": 244,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/319b856bb4ca32c863afa5417c54f221795bc2e09d747193e564a32bbe97ac39.jpg",
+      "bytes": 88253,
+      "sha256": "2cb00a0d8d1e9b91e4a960336b13444901b96e82498187365a3788bb3faa37b8",
+      "source_line": 280,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/0670a6ef2723485d17e30b52bffd845cf88f1d483b302f094c0c61893c8fdcd4.jpg",
+      "bytes": 160529,
+      "sha256": "9ac9739ff185432415f1b75eebd1f04b8812e62487cce07dc2400d5798927d50",
+      "source_line": 334,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/d19cc1c84315ca48366df41cc5da4990a1fdc16d05f23051990316d8da13667f.jpg",
+      "bytes": 175553,
+      "sha256": "e8b87f7608e3ee6753a01688e4fa1d0b8b8495326f2ef110c2c74bccd5c1a570",
+      "source_line": 336,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/4e82e0f659c48dfe94fbf291835b9b0dceef0770276d7d496110c329d030433f.jpg",
+      "bytes": 107565,
+      "sha256": "600c0c3400671a3a8fbc5a8df36e8ff6ea87c07eaf565a24b948d063ba24e69c",
+      "source_line": 383,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/9e0813f76d4f3db4f52db470dc6a5f6f58e8a94a60b02f7b0b7942a0def19208.jpg",
+      "bytes": 97729,
+      "sha256": "bcc8ef74978ca9cc862861d988f4be67339b28280b1bdba529d87912d2b36ae5",
+      "source_line": 399,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/ba9e62b5a407067b3fb91b187ffc631061e9c7638a03493c4fba53e480443d4c.jpg",
+      "bytes": 47088,
+      "sha256": "9a4837744284c83dec0cc2a80be1927e48c69541c2893128f06325540cb883eb",
+      "source_line": 433,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/4a9b9711a830bdecc6289976c8fbd7c76d1d808f3755d6ce5fdd7a58bee2c49d.jpg",
+      "bytes": 310116,
+      "sha256": "4c48e04e19a32f81ef6df2988dde3aad0689718c72e2c6c49b7753712e066d59",
+      "source_line": 457,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第15章其他各个地区的初步工业化/d88a1ed8800294f7c75091ba6e6dc0a5caea3d4a54a2e8cd43320adae2253c52.jpg",
+      "bytes": 71398,
+      "sha256": "6d8ac646763bd6264cd4b0ae3dee899a6aa586c4f26c6e076e4f67ead8d5b23f",
+      "source_line": 462,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "963519a3d44f7068c1f2f911f0a08bd595d82311f8ec88b4a4fa9a6c44a6c286"
+}

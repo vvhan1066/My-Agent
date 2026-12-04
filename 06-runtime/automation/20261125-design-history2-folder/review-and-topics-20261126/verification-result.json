@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "cards_validated": 19,
+  "rejected": 35,
+  "deferred": 51,
+  "external_log_rows": 28,
+  "pdf_hashes": 4,
+  "pdf_pages_visually_checked": 6,
+  "images_targeted_visually_reviewed": 3,
+  "topics": 16,
+  "graph_nodes": 125,
+  "graph_connections": 131,
+  "evidence_total": 1282,
+  "knowledge_status_upgrades": 0,
+  "scope": "机械对应与已记录范围；不是全部事实或864证据整批语义复核"
+}

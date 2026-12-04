@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "exact_written_bytes": true,
+    "original_hashes_unchanged": true,
+    "unique_ids": true,
+    "collected_remaining_zero": true,
+    "all_211_applied_and_logged": true,
+    "all_211_quotes_match": true,
+    "no_virtual_validation_target": true,
+    "inventory_no_errors": true,
+    "120_cards": true,
+    "six_deferred_ku": true
+  },
+  "all_passed": true,
+  "counts": {
+    "applied": 1322
+  },
+  "remaining_ku": [
+    "cand-20261120-045",
+    "cand-20261120-047",
+    "cand-20261117-028",
+    "cand-20261120-029",
+    "cand-20261120-030",
+    "cand-20261117-007"
+  ]
+}

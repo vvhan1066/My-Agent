@@ -1,0 +1,84 @@
+{
+  "doc_id": "classical-byzantine-ch03",
+  "title": "第3章 古典时期和早期拜占庭",
+  "document_type": "book_chapter_ocr_markdown",
+  "language": "zh",
+  "acquired": "2026-11-20",
+  "source_file": "D:\\MinerU_markdown_第3章_古典时期和早期拜占庭_2123754112368619520.md",
+  "original_file": "original.md",
+  "original_sha256": "90953df09cf2ca6047f58025ad9178c6a5d77a336b414ddc742dc6a999938c07",
+  "original_bytes": 34933,
+  "original_pdf_provided": false,
+  "canonical_body": "full.md",
+  "body_sha256": "90953df09cf2ca6047f58025ad9178c6a5d77a336b414ddc742dc6a999938c07",
+  "line_count": 252,
+  "figure_count": 7,
+  "images_localized": false,
+  "independence_group": "g1-设计史-综述教材",
+  "independence_note": "按连续教材章节保守同组，原书身份待确认，不构成独立佐证。",
+  "assets": [
+    {
+      "source_line": 30,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/b43ad49f-e03f-4046-952d-e7ea7a371988/32cd2762c787c9fae552db6b87c6eaf738a9f52debe3b09b680f32c30ee28900.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 49,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/b43ad49f-e03f-4046-952d-e7ea7a371988/32879f69903f2069e9e77ccd80f452efe362fb022d1a308c778af33333b325e1.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 63,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/b43ad49f-e03f-4046-952d-e7ea7a371988/fa4afa7a724a94f63ade057ce9f7b6b0008b1fb942925b7711728ff9f2a85d36.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 83,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/b43ad49f-e03f-4046-952d-e7ea7a371988/7d284365ba8a088afee9bda9848c0d21f996a71f69fc3c49991b0e17862044d9.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 105,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/b43ad49f-e03f-4046-952d-e7ea7a371988/39f11f88af88b501c0790b90b38299678fd66dfe871c0106ee0bc8811a29ee44.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 126,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/b43ad49f-e03f-4046-952d-e7ea7a371988/4e18de8022d193c38f0351cbd61a2aec91031c25f25c3be0dc1257097d9f7519.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 137,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/b43ad49f-e03f-4046-952d-e7ea7a371988/b780373894fab52c70cc6ceb4ec241e16ee15e85760ce9fdab3e5fa19fb9d56b.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    }
+  ]
+}

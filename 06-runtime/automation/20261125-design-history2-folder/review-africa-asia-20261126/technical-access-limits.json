@@ -1,0 +1,26 @@
+{
+  "not_recorded_as_not_found": [
+    "NASA网页PDF文本可读，web截图没有返回可供目视的图像；本地HTTP下载长时间未完成后终止，所得临时PDF经pdfinfo判为不完整，未归档及未记为视觉核验。",
+    "委内瑞拉国民议会PDF因体积过大未读全文，改读法政学院作者史论的具体页；未把检索摘录当读完18MB原书。",
+    "广汇美术馆正文请求超时，仅用馆方检索摘录作线索；Cats收藏图片页面cache miss，但7A技术正文可读，未声称看过该车照片。",
+    "Global Design History检索只找到Gadgil书目与不同章节词语，未核清四阶段及印度维修原句，不作纠错证据。"
+  ],
+  "extra_read_urls": [
+    {
+      "url": "https://www.academia.edu/5851692/_Alejandro_Sirio_en_Buenos_Aires_Arte_y_cosmopolitismo_La_Gloria_de_Don_Ramiro_Escenarios_de_una_novela_1908_2008_Buenos_Aires_Museo_de_Arte_Espa%C3%B1ol_Enrique_Larreta_2008_pp_49_57_ISBN_978_987_20664_1_3",
+      "scope": "署名Rodrigo Gutiérrez Viñuales的2008馆刊研究，核插画工作与1928取材、1929出版之别；不逐图定年。"
+    },
+    {
+      "url": "https://www.imeche.org/news/news-article/future-of-flight-interface-simulation-exploring-the-future-of-flight-information-and-control",
+      "scope": "机构刊载的模拟器研发推广文章；其历史段记起落架轮形与襟翼木楔形，只作辅助，不采用零事故效果或当一手战时图纸。"
+    },
+    {
+      "url": "https://revistes.uab.cat/grafica/article/download/v5-n9-munoz-velez/59-pdf-es/696",
+      "scope": "署名研究仍转述Posada在Coltabaco40年以上；作为冲突保留，未据此抹除生卒矛盾。"
+    },
+    {
+      "url": "https://aspace.library.jhu.edu/repositories/3/resources/1801",
+      "scope": "TGP档案目录检索摘录列海报、broadsides及传单；不从未列茶盘推断从未做过。"
+    }
+  ]
+}

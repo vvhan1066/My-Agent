@@ -1,0 +1,140 @@
+{
+  "review_id": "rev-20261125-design-history-ch19-first-world-war",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-130",
+      "old_evidence_id": "ev-7854ef0a137ac02e",
+      "location": {
+        "start": 21,
+        "end": 21
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "本章记录早期坦克操作中的低能见度、有害气体、高温和陷车困难，技术效能不能替代操作环境评价。"
+    },
+    {
+      "evidence_id": "ev-20261125-131",
+      "old_evidence_id": "ev-3f30c64fc414ed37",
+      "location": {
+        "start": 29,
+        "end": 29
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "战争使飞机从观察用途扩展到攻击用途，体现设计使用目的随制度需求改变。"
+    },
+    {
+      "evidence_id": "ev-20261125-132",
+      "old_evidence_id": "ev-11fdc717ff88c0ab",
+      "location": {
+        "start": 59,
+        "end": 59
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "沃利斯与普拉特在飞艇项目中协作，并将后续研究转向商业服务；具体气动性能未独立核验。"
+    },
+    {
+      "evidence_id": "ev-20261125-133",
+      "old_evidence_id": "ev-ab3cacf6ad22fbdd",
+      "location": {
+        "start": 63,
+        "end": 63
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "战时宣传结合高速印刷与运输媒介，传播覆盖海报、报刊、明信片、邮票和传单。"
+    },
+    {
+      "evidence_id": "ev-20261125-134",
+      "old_evidence_id": "ev-5430fcdc29b8ac29",
+      "location": {
+        "start": 65,
+        "end": 65
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "宣传面向国内动员和对外说服设置不同目标，公共信息的命名不意味着中立内容。"
+    },
+    {
+      "evidence_id": "ev-20261125-135",
+      "old_evidence_id": "ev-d4ff2390212f5518",
+      "location": {
+        "start": 69,
+        "end": 69
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "英国招募海报借助指向观者、家庭义务及羞辱情绪进行动员，属于需批判阅读的传播策略。"
+    },
+    {
+      "evidence_id": "ev-20261125-136",
+      "old_evidence_id": "ev-9abd365732237717",
+      "location": {
+        "start": 71,
+        "end": 71
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "美国公共信息委员会将媒体和绘画宣传分工组织，设计生产依赖机构及职业网络。"
+    },
+    {
+      "evidence_id": "ev-20261125-137",
+      "old_evidence_id": "ev-8f9bd7dde742bd5b",
+      "location": {
+        "start": 73,
+        "end": 73
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "部分美国战争海报把敌人兽化并借用性别形象，图像的说服力包含伦理和刻板印象问题。"
+    },
+    {
+      "evidence_id": "ev-20261125-138",
+      "old_evidence_id": "ev-af00d3f15c328f67",
+      "location": {
+        "start": 79,
+        "end": 79
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "德国宣传海报使用传统黑字以强调民族认同，字体选择承担政治语境。"
+    },
+    {
+      "evidence_id": "ev-20261125-139",
+      "old_evidence_id": "ev-a29e937433b01d80",
+      "location": {
+        "start": 83,
+        "end": 83
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "伤残基金海报以拐杖、工具和简化背景塑造受伤士兵形象；这是历史表征，不是伤残康复效果证据。"
+    },
+    {
+      "evidence_id": "ev-20261125-140",
+      "old_evidence_id": "ev-64300bc27dab365d",
+      "location": {
+        "start": 85,
+        "end": 85
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者指出强烈的宣传需求并未自动带来先锋形式创新，传播规模与形式创新应分开判断。"
+    }
+  ]
+}

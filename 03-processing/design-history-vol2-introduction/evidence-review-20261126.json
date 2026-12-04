@@ -1,0 +1,87 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 4,
+  "evidence_applied": 4,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-202",
+      "target": "ku-publication-design-history-vol2-introduction",
+      "doc_id": "design-history-vol2-introduction",
+      "location": {
+        "start": 7,
+        "end": 7
+      },
+      "source_ref": "02-sources/design-history-vol2-introduction/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——作者以德国大规模生产、法国奢侈品和英国生产改革对照战后经济策略；这是卷首比较框架。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "导论以德国的大规模生产、法国的奢侈品和英国的生产改革形成比较框架。",
+      "excluded_scope": "该比较的历史完备性、德国工业排名或1924年金融细节的独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-203",
+      "target": "ku-publication-design-history-vol2-introduction",
+      "doc_id": "design-history-vol2-introduction",
+      "location": {
+        "start": 15,
+        "end": 15
+      },
+      "source_ref": "02-sources/design-history-vol2-introduction/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——导论指出现代设计在不同地区的接受并不一致，形式传播涉及阶层、传统和民族身份。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述现代设计在各地区接受不一，并提出阶层、传统和民族记忆等解释线索。",
+      "excluded_scope": "把作者带有疑问的解释改成确定因果，或确认各国接受程度排名。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-204",
+      "target": "ku-publication-design-history-vol2-introduction",
+      "doc_id": "design-history-vol2-introduction",
+      "location": {
+        "start": 17,
+        "end": 17
+      },
+      "source_ref": "02-sources/design-history-vol2-introduction/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——作者将美国流线型产品语言与萧条时期鼓励消费的乐观传播联系；未提供独立因果检验。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将美国流线型设计与萧条时期鼓励消费的乐观传播意图联系。",
+      "excluded_scope": "流线型实际改善消费、销售或社会情绪的因果效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    },
+    {
+      "evidence_id": "ev-20261125-205",
+      "target": "ku-publication-design-history-vol2-introduction",
+      "doc_id": "design-history-vol2-introduction",
+      "location": {
+        "start": 23,
+        "end": 23
+      },
+      "source_ref": "02-sources/design-history-vol2-introduction/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——导论把拉美贸易中断与进口替代相联系，并讨论精英趣味对现代形式选择的影响。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "导论把拉美与欧洲贸易中断、进口替代及精英的形式偏好放在一起讨论。",
+      "excluded_scope": "将其推广为所有拉美国家的共同机制，或核实市场份额及民族固有特征。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-26"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-intro-soviet-weimar-20261126"
+}

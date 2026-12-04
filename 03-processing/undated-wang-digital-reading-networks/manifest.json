@@ -1,0 +1,100 @@
+{
+  "doc_id": "undated-wang-digital-reading-networks",
+  "source": {
+    "path": "02-sources/undated-wang-digital-reading-networks/full.md",
+    "sha256": "1110d231500f77e16448fd2260925c1951f69d55afb5ea2fbe04f61d6049e885",
+    "line_count": 202
+  },
+  "mapping_granularity": "line-block",
+  "scope": {
+    "blocks_total": 13,
+    "blocks_read": 13,
+    "read_status": "full_text",
+    "images_archived": 4,
+    "images_semantically_reviewed": 4
+  },
+  "coverage": {
+    "source_lines": 202,
+    "content_lines": 202,
+    "noise_lines": 0,
+    "noise_line_numbers": [],
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 13,
+    "candidates": 5,
+    "ku_applied": 1,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "evidence_collected": 6,
+    "evidence_applied": 0,
+    "deferred": 2,
+    "mentions": 3,
+    "structure_nodes_created": 0
+  },
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "268a5e55a37d3a13e79f4ee8f70eb7fc0095f15e2a5491db9a3b28202596fab8"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "c4a13280f9185a12189cb7adf86d69af66b5767537e2fc140a6e7cd3408eeb56"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "286500a3637afdb144a356583902aedda246745b25429c531daff7aed9b5639b"
+    },
+    {
+      "file": "image-review-20261122.jsonl",
+      "sha256": "6d45a9a6d8d6bbc32dcf71b6130e5ceb5e09f77fd33cd8886419760785e138db"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "ffbb456110077ab3ff80d7b3b3ce0bec4e0720363e6eec241ca91d26bf5d543b"
+    },
+    {
+      "file": "review-20261122.md",
+      "sha256": "7172d0c2b60f397515f5c177f0911bc69e7c6a02db171881f5d6e03f6adc84c2"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "1392706d79a5f201e03f96b6656034cf118e1e2e3a2843da250c4621ff101e39"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "893cdb2a336467b372ffea915f57bd2ce37808f2493779908aa6fa882f906c76"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "96495ebdf1313b42bd9e9b512307b8de514f0f272879d227921450a8b0f16d8d"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-11-21",
+  "not_claimed": [
+    "外部交叉验证",
+    "图像语义阅读",
+    "目标用户效果验证",
+    "所有概念穷尽抽取"
+  ],
+  "review_status": "routine_corrections_applied_with_evidence_limits",
+  "review_work_package": "06-runtime/automation/20261122-repair-ten",
+  "image_review_work_package": "06-runtime/automation/20261122-image-review",
+  "topic_classification_work_package": "06-runtime/automation/20261122-publication-topics",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 0,
+    "existing_collected_applied": 6,
+    "new_evidence_applied": 0,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 6
+  },
+  "remaining_review_counts": {
+    "deferred": 2
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "doc_id": "design-history-ch27-italy-germany-ussr-portugal",
+  "title": "第27章意大利、德国、苏联和葡萄牙",
+  "source_file": "E:\\设计史论\\md 设计史2\\第27章意大利、德国、苏联和葡萄牙.md",
+  "original_file": "original.md",
+  "original_sha256": "00c78291d020edf4edc82051506cc04835855087e78f1629b210f69816a5759a",
+  "canonical_body": "full.md",
+  "body_sha256": "00c78291d020edf4edc82051506cc04835855087e78f1629b210f69816a5759a",
+  "line_count": 923,
+  "assets": [
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/73f8abf0b08ff37fe2f8368ec59f05ce2a58282621d39e24d42ec57ffd370a51.jpg",
+      "bytes": 47209,
+      "sha256": "d5e2329e3c39e40844509e193da1c9c9296c6d6162203f7cdd58ba689161293c",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/777eb1396e81abaa677bb6299c192225b4db8d205f1344db3ecff69539c92edf.jpg",
+      "bytes": 88545,
+      "sha256": "a8c5a53ad43440451e55508cedcfe5619fe7e916c1a3441c06677a2b8ecbe259",
+      "source_line": 36,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/44fe0a7250e0cc13470d6b784be8d0d32fbe1850956f3331e1cc126fc9c217c9.jpg",
+      "bytes": 66677,
+      "sha256": "a8eac2591a405948bc34ddd4257690bedc8e80404373a6e0ecf076471455d8a9",
+      "source_line": 49,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/177472d45168ee3ec7d894419f8640f0739f4c778579a06182fff5039c5f3a80.jpg",
+      "bytes": 62775,
+      "sha256": "e5c8bfa87703d9b9c5b616f55344fe5eabf4712bea5dbb2f5d4ad34a4949ad7c",
+      "source_line": 72,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/f163cb838c866e23378e8e1b062a154dfd596ae1de0466a0a289fb734c4d7795.jpg",
+      "bytes": 103946,
+      "sha256": "21c38b418a00ce0fb94c9b472531553bf15bc5eefe219b1312ce27354e91ed2c",
+      "source_line": 79,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/f4141ef1345ac8f742c4759ecce30df81a810f4435dd2152c7d79bec4b22c17e.jpg",
+      "bytes": 67508,
+      "sha256": "8e6b69fd064fbf1a6e3ed1a5ca079807a189b573fd329e1ba2a62aed1a643fc5",
+      "source_line": 88,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/9c4f707923f94bb5acab1b6d353d9239ba785d7938db61aa3ec14715a4e1bcc0.jpg",
+      "bytes": 84441,
+      "sha256": "e6cfc900ee09528c04d8c188da1984a2d7ade00a0e7f1373f8b5db20054ebc06",
+      "source_line": 97,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/d2650998e20d4b58892937b9b1e82e5adca2fdb7f50976505e812fcfa905f7ac.jpg",
+      "bytes": 85506,
+      "sha256": "36c5cdf7f7b09edbd23465162a6246add7681364bc4c15319bc34b3de501fb10",
+      "source_line": 133,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/fca609790265063bbd02477609683cc7b08366940f36f570b76ce8d04ca9f7ce.jpg",
+      "bytes": 228772,
+      "sha256": "ee161a024359d0b144045b39c0a727e1e71523157dedcbddee9b7035ab5304fb",
+      "source_line": 159,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/22c13bfdf15d2d635e279d371b4adf66540398309bdb4fb3c0f41c310b994ee7.jpg",
+      "bytes": 160117,
+      "sha256": "37ade84ed46bf0cda3c43f30c6e57efed703001e5bea3311524a44020a1157b6",
+      "source_line": 170,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/176f54419f2c932335257900efe36062e86c1b77e8673cb38879c70238848e53.jpg",
+      "bytes": 134098,
+      "sha256": "4c2db05c8dadfc88ad9494f82897f083b85557cad09fe093d485a1c91e269b71",
+      "source_line": 185,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/dc13d203f10a1258ecd206394e414cf8a023f8434e4761798486e4d8cace822b.jpg",
+      "bytes": 24072,
+      "sha256": "073411589ab10437a06cda8766f893dc4cff4ddb0a19fbdc1f03cc4694bdb73e",
+      "source_line": 222,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/cd2458badda8c381913f0ed28555e9cad16b67ced4f5e02de21d38f74bed675f.jpg",
+      "bytes": 85578,
+      "sha256": "bbbe3a7186272a4990ed127dd4003f97c4646af6552612aec23bd35e8dc0cf5b",
+      "source_line": 229,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/c71719e99c8284c9d041bf46d9246c45f8f3012628e0a16ca7e7fdd24bc07a42.jpg",
+      "bytes": 43255,
+      "sha256": "f18b86e390bd8d66dc8e33ecd33c071693dbea7c7b1642479e6809bfd8c0f337",
+      "source_line": 236,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/22cfaab7740f8a39221c6de10afab0c6714fdd4f61720bc7a61d6250604f02dc.jpg",
+      "bytes": 134172,
+      "sha256": "a0e11946aa1a824168f91bc0766592b6fa4cb88df1a25231101b60125879d316",
+      "source_line": 257,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/8f6d9c9e67bc379a3d39bc978216a11022bfdfd046d0498166c92db25d26d514.jpg",
+      "bytes": 143924,
+      "sha256": "d2e1d8f88f20550fddbb0baf91686f354502696925ce159b1b4eef977d3f7495",
+      "source_line": 266,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/b5c4372363fe774dfa203b8395a8ae59ac954e3e349f57cef39f57b8af315e60.jpg",
+      "bytes": 92495,
+      "sha256": "653d44ca701fa8b692fd83ea487195ee7f330131bc056d374cd0770775978e9d",
+      "source_line": 287,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/0fde1843a125183b8cfc5a818b225fab953872ea98d4fed7d8a3a3aa46c2ac92.jpg",
+      "bytes": 45942,
+      "sha256": "c13298e7aa3332a5ed3c496e605757b3367f468523ffac3f9c78d906e46251e6",
+      "source_line": 306,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/366579b114d20fb1279e4607dd4d19d43f40d9e99699535a243d2a5037676e85.jpg",
+      "bytes": 138661,
+      "sha256": "811aca9095a08dc69b658e89d2464ec3469fb2a3234943502da8ce87b27c1b93",
+      "source_line": 315,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/15b8df07db25db2b018e8057ccf50b4d6b5f472b78a1c89d41bdfd7df940f7ac.jpg",
+      "bytes": 64934,
+      "sha256": "ff6ede4dc170723c6ea87963a15b7b9aa0ef89b413b5b29bd2406437c8f720b8",
+      "source_line": 322,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/873447c4ba23b27dd701e853349e1bfc378f401ed6b3059350151d4b140dc21e.jpg",
+      "bytes": 134612,
+      "sha256": "1882878ca65c86b3d3333ee9e604a47e26349f3014f1c7e1877bd5ded774303e",
+      "source_line": 367,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/0d18f49ec10486be592c9807deb4986aec9815210890fa0a1646e1cdf20c24ea.jpg",
+      "bytes": 98790,
+      "sha256": "eb3ab9d143be26fd9cb1b03d1e9098680beba95c883f80705bcc3bf79e0a06f0",
+      "source_line": 388,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/71fa604d4dd3e24cea755c545335fbbe67d6f6863c44f8dcfe304d9cafb72aed.jpg",
+      "bytes": 113002,
+      "sha256": "7c9559288616eac3c36cf6e70fd45d2a8e572451d87ef6d0427e5a0614615459",
+      "source_line": 397,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/50adc78aba53f589790e9987776a8d4d30213f3aeac4c3542d4112978e81bd64.jpg",
+      "bytes": 181303,
+      "sha256": "c088c2bff7e842aab2fd83dd020e7bc0fb739048d1e1f717a5785b5bd60a2267",
+      "source_line": 408,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/37eb17de448ec0b6b2c60432b3326ad55f23bd194a93e459ac72e0a16eeb486c.jpg",
+      "bytes": 90731,
+      "sha256": "dbd3d34bde63bb9b01f6e90e27c587898de9a48de31f5b7b64150da28a3cf669",
+      "source_line": 447,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/689adeb1e4315df8ea8fb983255b6ab38efd8c980bc2f79d81097bf88e9d72a9.jpg",
+      "bytes": 191688,
+      "sha256": "70f10f46e52a934cd40608252ef9ac3c52ec557b24c98726dc8e459d14f2ceda",
+      "source_line": 458,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/ed66c6a0b7c6571a482f7214ac309752d7f61c650c79b50f22f51ea160b197fd.jpg",
+      "bytes": 54749,
+      "sha256": "6870a27be0a5d887521c3976338f73dd8c4ab2a2081b64ffc5fa6377060ffdf6",
+      "source_line": 466,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/8fb8e7ac551cbca90f9d365b5e727669d1c40ad3cd3a0a4f0e6e9839a75da7df.jpg",
+      "bytes": 55844,
+      "sha256": "728ac5d86df941c718118760fa4be295d7cd3225ddd749545d77a80c7448fd94",
+      "source_line": 475,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/84b9dc36c271af09768a548bc23b2f8032ff89d6fd8cf1b7abad975c3912771e.jpg",
+      "bytes": 155100,
+      "sha256": "e9dd6305625f9b1722844d6a5ca1f4d777fd62796cc22a63006c70027df22eef",
+      "source_line": 480,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/37cc0dabdb490fbfa9198292f0143f404ce0e6b38ac2fd6d115a63c147fdb13b.jpg",
+      "bytes": 227721,
+      "sha256": "4e5fe7ed6c8afa7be1a4f1f9125ace86390fd3e9b8f0a18cf64feab3cc8e48ff",
+      "source_line": 519,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/c698be8454551256bbe0f824d5eb522db5bf29a3c88217c542bc823097b4c76e.jpg",
+      "bytes": 96661,
+      "sha256": "93f15d1fe1257ace4867f06db1b038ee5105186b101d628c0d26040a511c7b01",
+      "source_line": 524,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/7d68df356272651c8ba8f9cc4052a95c162d027ec55605ab27e6dbcdfc01f352.jpg",
+      "bytes": 138355,
+      "sha256": "3ff09016ab85f80bb565bbc0524e4881cb95aa6d0d5b2fbf9eb038e0107d9524",
+      "source_line": 531,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/382299902759b950c9fcf9ecc3c4c9155a7a0b6a0fc2762c88bba47d09cbc40d.jpg",
+      "bytes": 167474,
+      "sha256": "4fa17bbaaba724576358bd36368d05390a35b39fb0726d3c231e0771715267b4",
+      "source_line": 542,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/8ea72d8856741146393201c3e7774108b175c6341e380b69d614883e970e907c.jpg",
+      "bytes": 146244,
+      "sha256": "5b7d5ed8972eb83b41ac8729a0474a3b5d3847cea60fd07aaa116f5e62f82798",
+      "source_line": 556,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/b26432a76213dc88dd9f5db791b82ff653fb66a5d4917c7ba78715f733c0b6e2.jpg",
+      "bytes": 138258,
+      "sha256": "59a83d6ce75fc39607bcea37a5beb275f4fb4c6fb512e29647ac462182bdfd47",
+      "source_line": 568,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/3d8e3d76842d2abfdb1b19b47bc9a60834869a5c1ce95c239a1048616234a6e3.jpg",
+      "bytes": 212273,
+      "sha256": "ce98bf27c0356f3c899c310aec8061a7fef96f25bef600285c52041d355b1075",
+      "source_line": 583,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/cb7d8d23ee5fad244694344273878d5a6da4b1198c300c9cafbae70fb6a00a72.jpg",
+      "bytes": 210237,
+      "sha256": "8b81d66ba74dd8339c9a47a7b8b599dc962817ac0f2d78c0ce1e4c38a1adf1ca",
+      "source_line": 586,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/a60f5bc00770b9fe950f68907af82a9a3eae2ce5b34045e63614012c20c14bd2.jpg",
+      "bytes": 123868,
+      "sha256": "093972dc7387b43026b9aafc1e04c6cb9b73fafbf5d452be9341db6dcf601d91",
+      "source_line": 605,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/9d3c21cb6452c89819b4ff7d3e56d8910419e0d390abf5bf800f1ac5a00f5649.jpg",
+      "bytes": 85947,
+      "sha256": "60705ed33d72e6ba0c0a882bacd3f1170d8f459eb898b3543bc892dc6d5ced79",
+      "source_line": 616,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/0ef86fb4eb71a0140476a1960b7c3e2c40a1905390572246529ebad12bac45f9.jpg",
+      "bytes": 123598,
+      "sha256": "44810ff05d3e5a7e8635920b2713fa3fb38229023f6a996dfa8c15920e078311",
+      "source_line": 631,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/ebd43bd41b275fb033a1c76d57dad50743c2fb5150318b0cbf72abba45e7be1f.jpg",
+      "bytes": 191344,
+      "sha256": "0f4851f58871589df8577b6cd49abbb2e14ee8c3ac9909d643838dcd8ae43032",
+      "source_line": 638,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第27章意大利、德国、苏联和葡萄牙/6ab4bf71599ce42f6fde85d0907830bb90c4c9520484db6e1a3f8c605c248abd.jpg",
+      "bytes": 257457,
+      "sha256": "a748b1b5cc8b8a56f658a441d19d7e1382de971608c19990354ebf1d7e621117",
+      "source_line": 647,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

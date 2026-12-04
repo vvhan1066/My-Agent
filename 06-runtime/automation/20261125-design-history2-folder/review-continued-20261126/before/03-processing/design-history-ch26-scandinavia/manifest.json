@@ -1,0 +1,75 @@
+{
+  "doc_id": "design-history-ch26-scandinavia",
+  "source": {
+    "path": "02-sources/design-history-ch26-scandinavia/full.md",
+    "sha256": "2ab9f4c1516daf09560401b692c15f247e0291672a003eb397fb279919e49d95",
+    "line_count": 415
+  },
+  "scope": {
+    "blocks_total": 32,
+    "blocks_read": 32,
+    "read_status": "full_text",
+    "images_archived": 20,
+    "images_semantically_reviewed": 2,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 415,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 32,
+    "mentions": 3,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 29,
+    "candidates_rejected_after_review": 1
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "ddc92c12ce769cc5015cb987c2d4fbe1661728400db0de4d4d0846d7ab639cb1"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "e0841040cc08350f1c8683b626838276aa6fbf420791fded89fd1f7962dd0ca1"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "f9f82e5d304830e075c20ae3f997dc5f709c83881790b64a1ff5fb6fde916850"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "6ffe187417dd17a7dceac0114f9e49d149a93b4e25b93dce68c626f18a494e6f"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "4f10519acf0605765f43638d8300673a253c8bfb20c6f1b2038fc48234f625f2"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "96499f38d57104bace4526f4a50b2af27a820044d6a50ccd9dd39bc8bfdf92a9"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "c25c87386e8969983dddfe682f1f8faa89051e2b203fd6156d6d083a1873ae98"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "828fff31e83cba64e22215ac8cb12c26cc8a65bd779b65aa951dc016d77bd8f6"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "f500f610d99c44729f24aa6e30744b9957cbf6499dce17fb7aeab941f659be17"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-20261126.json",
+    "result": "candidate_reviewed_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "doc_id": "undated-chang-sign-language-memory",
+  "source_sha256": "b78b40607ab55761a2d570e84f7bb89f93d79899b030cff0849e84bf6a08a3ce",
+  "line_count": 116,
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "blocks_read": 24,
+  "semantic_units": 24,
+  "ku_applied": 1,
+  "evidence_collected": 4,
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "8d9385c7f612f267f6eda6e75243738dfe5e9c789366c4f583f881dad500806b"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "0ae5b54b6c817e09e0533222317e5691f084a440ddfb9d49c87337e15606994a"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "fb96afbc9abb8581b84037a5b82f938c39f0598d9020fea7e08fcbc87cf58fd0"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "cc5d2adaa94939408d148e27bde3e8a92d3800deee4964891b9d6f75596c6ed2"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "e062041383829116a62a10724e1e9b22389611721fc36a8284ece2ae6d061abd"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "a9c871a7911a9587920a4341610ab0f306e65ac35adc8a84ad8ee7f9f97eac0a"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "d62dadbb7f49d0f5815429f043f8ff5141a639b6c545078d58d4f8c4fff404d3"
+    }
+  ],
+  "review_status": "routine_corrections_applied_pending_final_review",
+  "repair_work_package": "06-runtime/automation/20261122-repair-four"
+}

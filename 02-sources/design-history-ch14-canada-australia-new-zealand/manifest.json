@@ -1,0 +1,142 @@
+{
+  "doc_id": "design-history-ch14-canada-australia-new-zealand",
+  "title": "第14章 加拿大、澳大利亚和新西兰",
+  "source_file": "E:\\设计史论\\md 设计史1\\第14章 加拿大、澳大利亚和新西兰.md",
+  "original_file": "original.md",
+  "original_sha256": "01377ae2d3af41406330f91b3ddd8e2d8d68623a0f44dc3909b4d9a7f69f2189",
+  "line_count": 503,
+  "assets": [
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/49962f326b3486df1695e5b0f7c3236164db3130d48a5d4053144ad87ad5981a.jpg",
+      "bytes": 214268,
+      "sha256": "dd3d7eee72de53d37abb9ae1a2df2c2d071b261872937444a6043bfaecb8ac55",
+      "source_line": 16,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/98ca2c8bda3052f568ef5c4aedb13a436c30c3f8819b577c4f60a91553624921.jpg",
+      "bytes": 87693,
+      "sha256": "7508af74d3c06a707c4a1ca335254f32f95c51fb07384c3639b734c77bdfee1b",
+      "source_line": 53,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/432409288d2b3303dc68b37b29c8bad63e186d22ad1480cbdffe4a8f0dbf6822.jpg",
+      "bytes": 25894,
+      "sha256": "a1d3d284030911b6244151842f8c5f1058ba1c62ec419fb4c28d74ba3e99a594",
+      "source_line": 57,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/2580986aa72e8e692d87f9541650da46e5ca7e506e1f4958c8714384667824fe.jpg",
+      "bytes": 215693,
+      "sha256": "e960239214bc00505a1ec6ce40bff0c4f546bca5330a35fc3b515ac85a81a603",
+      "source_line": 66,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/215a5d5b076585c5e98c4cbd577b3cd229306aa5f147ff8866ab0265c8d8d032.jpg",
+      "bytes": 122789,
+      "sha256": "a04b4fd3246da4b9fa91e4301ea9bd20900b8332e698dba953f16e9eac4d8673",
+      "source_line": 78,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/12d204e200391f7d5fc3333e625d2a30f46ee33dcc8570306f64d3124689f99b.jpg",
+      "bytes": 138945,
+      "sha256": "7be5e91ac10e592f59bd25d0adf06674b5de63d6f4d325109599e74b77e2a5b4",
+      "source_line": 88,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/3e17f1136da8d411b2a5167067429fc9eb4a6a9757f5ab936f3b54ecdbf39a77.jpg",
+      "bytes": 132553,
+      "sha256": "ce8426eba4ac042b40e61b2118f4e22cc3199d994da4d944310369ceee3ffc10",
+      "source_line": 132,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/a1eb6037f5d3a3a434832d332ff0f3fcb74d0aba7e4bff644741eff75ede8fbe.jpg",
+      "bytes": 75678,
+      "sha256": "d54fc826ff2803533f228d76da9a10273fba86278497077235b65261ae95380e",
+      "source_line": 145,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/456430be1aa457d563e54049e0976af9202b673419f302a78a807df1e3aae8f5.jpg",
+      "bytes": 196622,
+      "sha256": "9bde038ab846434a994b1a69ed9034bfc89efb3a7d3f33e2213a51285fa40387",
+      "source_line": 155,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/e4ecf8f47233973a42c559ef4bdb19e29ec7865a99e1a11366210c9c8b9dce08.jpg",
+      "bytes": 45862,
+      "sha256": "a8cdf94b45b1a652807b33c8f1dfba6a5fa0625c52ada93abc31ba908aba111a",
+      "source_line": 165,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/ff3f984fdf6857e8c981dc77ba69332b3fe88a12780138f8853643f6e538fa8c.jpg",
+      "bytes": 95599,
+      "sha256": "7359a29d740f5a11734a85fb58dcc58be604900627c702983f3bf74c7f8318be",
+      "source_line": 221,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/238a9c2ec6715fc97c4720d3f16ec4f8e63f11f65d71fe24084ecf073dd6aef9.jpg",
+      "bytes": 91023,
+      "sha256": "91e51fe7a054a9f039b29e351d1ec0ece49114167db5d4e6973e624695d0ce7f",
+      "source_line": 232,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/950bec647e3a39eefda5d7a5e30dd9b30fdbb12900e66156b17390edc05d9019.jpg",
+      "bytes": 164223,
+      "sha256": "f36dacd490c2f0bbee0fd5d6b3b7200da1bca928a169a90bea6249012974e238",
+      "source_line": 242,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/f7b836f9eb6db958d422910cc9d73cbdfeb3dfb4318e1195947e7371999cd397.jpg",
+      "bytes": 63346,
+      "sha256": "7017a5ae09dc815a736d85a81c3fbaf72312bd97de472e8a4c0060a5008132d1",
+      "source_line": 261,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/dd82cc48f9ec15f9483ce779d376b265f1659d19e13462e39e78462b924d9a78.jpg",
+      "bytes": 161145,
+      "sha256": "53251128031ab17aebcc86f7633597e6a632f007c72be370e256198ff31558ea",
+      "source_line": 271,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/f8a87ae843ea203d14d7446893b52cbad2207680aa20b3930ea4b6afb1aee95b.jpg",
+      "bytes": 54700,
+      "sha256": "4717a4c6bf43fc666dd1613294679447e7f088a4fcb723ef2ac2727a046fbc38",
+      "source_line": 305,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/2e5f9118e0e3639edf8c65845c5f86a6a7118c08d274e95a29a8a299eb3acc7f.jpg",
+      "bytes": 158144,
+      "sha256": "19c031f7487e293bf67f81bc799d23fae59e7c41fc427a15e7554b5b6c796b79",
+      "source_line": 332,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第14章 加拿大、澳大利亚和新西兰/7d00f4589e3789a9549f16236f1992dfdd745be80c75b61f20a4623404cbea1f.jpg",
+      "bytes": 256033,
+      "sha256": "49c226872b3d31ff17308ae7109460d8157f7b6e18f9d1e517798abc68bf1c7a",
+      "source_line": 340,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "01377ae2d3af41406330f91b3ddd8e2d8d68623a0f44dc3909b4d9a7f69f2189"
+}

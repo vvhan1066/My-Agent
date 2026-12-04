@@ -1,0 +1,56 @@
+{
+  "doc_id": "undated-su-accessible-campus-wayfinding",
+  "source": {
+    "path": "02-sources/undated-su-accessible-campus-wayfinding/full.md",
+    "sha256": "00ae6b192fe844b4431be1496ad0a92ba583112df5801e9c416b0c9b5b4afd88",
+    "line_count": 128
+  },
+  "scope": {
+    "blocks_read": 13,
+    "images_read": 0
+  },
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 13,
+    "mentions": 2,
+    "candidates": 2,
+    "ku_applied": 1,
+    "evidence_collected": 6
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "91bbdc31865dfb99c0d50c4f0cdc947136bc4ae94a5a55bd97bbc2a8a38f539d"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "7feb0fd4f223f2b31ac104d66c8bd275e749eb92f8137678c55482f80dff0087"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "2e1b788cbb506bb724f8144dd3f0de7fe82b92cb22da4618717d025b216d82a8"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "6f76a8578f586970088bc7d573c27fad106b27a6278f805048e44090f270a835"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "52c0caed08339e3a86e3d05258d4c669addf78ff07b6ab6ae7a19847a132b6d6"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "78c45f6213e6c09a95af69e8cba55b3ac0a7831dc2d69bfaabeeb8338303dbe2"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "f2a7f07ac0830d8b893b754b485ec918f99314290a0b79290799faff49c76a17"
+    }
+  ],
+  "review_status": "routine_reviewed_with_evidence_limits",
+  "review_work_package": "06-runtime/automation/20261122-review-five"
+}

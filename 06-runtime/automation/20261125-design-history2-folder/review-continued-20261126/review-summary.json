@@ -1,0 +1,28 @@
+{
+  "scope": "targeted_candidate_and_image_review_not_whole_card_verification",
+  "new_candidate_reviews": 17,
+  "new_rejected": 13,
+  "new_no_delta": 1,
+  "new_still_deferred": 3,
+  "cumulative_reviewed_candidates": 86,
+  "cumulative_rejected": 48,
+  "cumulative_no_delta": 1,
+  "cumulative_deferred": 37,
+  "new_external_candidates_checked": 17,
+  "cumulative_external_candidates_checked": 45,
+  "cumulative_external_conclusions": {
+    "inconsistent": 33,
+    "partial": 11,
+    "consistent": 1
+  },
+  "new_images_targeted_visually_reviewed": 18,
+  "cumulative_images_targeted_visually_reviewed": 21,
+  "ch26_images_targeted_visually_reviewed": 20,
+  "images_remaining_without_visual_observation": 391,
+  "evidence_status_changes": 0,
+  "knowledge_verification_status_changes": 0,
+  "new_formal_claims": 0,
+  "formal_relations_added": 0,
+  "source_bodies_changed": 0,
+  "topic_changes": 0
+}

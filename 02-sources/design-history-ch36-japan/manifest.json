@@ -1,0 +1,114 @@
+{
+  "doc_id": "design-history-ch36-japan",
+  "title": "第36章亚洲：日本",
+  "source_file": "E:\\设计史论\\md 设计史2\\第36章亚洲：日本.md",
+  "original_file": "original.md",
+  "original_sha256": "29a4f7d26ae80afc3eb5a055768b7b14122f23990c5f9b06efdd000051654ba8",
+  "canonical_body": "full.md",
+  "body_sha256": "29a4f7d26ae80afc3eb5a055768b7b14122f23990c5f9b06efdd000051654ba8",
+  "line_count": 676,
+  "assets": [
+    {
+      "path": "images/第36章亚洲：日本/78726afe66316913d1652e61c4161d8d3a778ff00705c5e856fe5b15e6a29549.jpg",
+      "bytes": 80203,
+      "sha256": "ada806a4d5e1092402a27ad4547e2723fd67070401799b55da929252b4954fd9",
+      "source_line": 77,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/8daad9c9eea9a4e30eb56605218e20ef0bbc05be377cc2fb0ebe461eaa5c1aed.jpg",
+      "bytes": 67331,
+      "sha256": "492a2602fc3e72737aaccecf8fc76de421a35fe4b79046a43b247750cc8a2502",
+      "source_line": 209,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/ddc6750579fff7ac041f286945fde0ae19a19f53047bb328f015637c4b54b010.jpg",
+      "bytes": 163883,
+      "sha256": "3ff67c31b0a2c638d4fdaf8bb46fd6755a47e9c6387772f50a463ec78362c09c",
+      "source_line": 215,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/3320fa0ea1f36fd1d660b787fb7ab3c4eecf7ba81d05bf500a13f9606aca749e.jpg",
+      "bytes": 398985,
+      "sha256": "5d6d70f941ea67056cd2fbe59acecf0861563450d514a416b6cf18601c26bde2",
+      "source_line": 219,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/b6a632072b32c26b9d19b8aae2eea0a5b31645680472313636d5e495666ea4b5.jpg",
+      "bytes": 52930,
+      "sha256": "3d0da9bf2f16c86e16f656b453782aff7fa4d0510ecfc2af0b8ef3057a12d7c8",
+      "source_line": 248,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/b7a3af05e70900e47ddf45577ccd30cfa93ea77163ea26da39a2ac924ff55252.jpg",
+      "bytes": 30113,
+      "sha256": "ad5500b4137f85a04880165e9f7c42bd788c650963ee955476d439144d05cf6f",
+      "source_line": 257,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/0ee9e0c9f8bff07382f419b4336587667d989a71b3fc9a357d4057b5b9185311.jpg",
+      "bytes": 183695,
+      "sha256": "0f7421246f43d1a3cf7574b1da02a4efd094a84420ac234bbeef9a725154c926",
+      "source_line": 288,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/842b3ae550968e024d133c007153671d090f578c2989effa3c96de6c7d27d145.jpg",
+      "bytes": 87689,
+      "sha256": "dc73d640745c8ac139bbe4d824b1c19368250a7fb2541c911dcc1db3d9543359",
+      "source_line": 299,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/e33c181d6ac7601603ad9b7677de30833156f5c1f14233a8c3701156c55e5e05.jpg",
+      "bytes": 57120,
+      "sha256": "41b375c0ee3ae10a7dc52a972ce6f2370b92edf2a707ce7dec5ef6d786e3365c",
+      "source_line": 324,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/1023098d9daabe99b1ff6e8a49b1916475f0797536cf1d52f5625af89f8e898e.jpg",
+      "bytes": 70619,
+      "sha256": "ab52b7a841931269771b2a4142158f089edcda338cd26ff957e5037961db4ae7",
+      "source_line": 350,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/acf281a29dfa20d79b976e76320924a2d4971793b0e44e2aec75c352c4da81a4.jpg",
+      "bytes": 91951,
+      "sha256": "dfc474bf4f4b05d112be22e0c821f743a9a03eee9d477a6817f0f36b3d1407c1",
+      "source_line": 378,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/af847fe5974e73c4489ce1215eec3093e2eef61667edafad9c0c8d43bd6735cd.jpg",
+      "bytes": 157334,
+      "sha256": "d2b0605da17000666e938e6df6f36392a26daf86afc48b2216a52b00e7fd3d76",
+      "source_line": 405,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/faf5da2d36593ed65d54831c2912645aaaddcb160178e6397688fa15cb932cf8.jpg",
+      "bytes": 193829,
+      "sha256": "65fa1cc54b884724751e564cbefe398b0994a81dbdd3843b80d433849f0e7f07",
+      "source_line": 433,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第36章亚洲：日本/db0716711c58d2106583fbeea98a6294a1c5f7928aeccdfc8a82ef63febf4d84.jpg",
+      "bytes": 124545,
+      "sha256": "595ae26354282700974cbe99deccc676ade48e10e5223e6d2fc9d496c1d69509",
+      "source_line": 470,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

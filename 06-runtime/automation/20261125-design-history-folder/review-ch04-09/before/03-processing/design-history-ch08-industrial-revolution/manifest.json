@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch08-industrial-revolution",
+  "source": {
+    "path": "02-sources/design-history-ch08-industrial-revolution/full.md",
+    "sha256": "b29274b6c714726beea1dc80bc75e9d5d36dcbe9c2073a09568dbe47d6315f42",
+    "line_count": 802
+  },
+  "scope": {
+    "blocks_total": 37,
+    "blocks_read": 37,
+    "read_status": "full_text",
+    "images_archived": 20,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 802,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 37,
+    "mentions": 4,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 13
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "99e3b9586b38366183fdd9251233e38cdd3cac5f37ccb947468aaee1da63aa38"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "e61c83f85a96d15e75ef4ea50669b0b58348a03c702687d7c538615b3712c20e"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "bbd2a203993582e0dfeb0fbe854628c1d083e112810ac1948c40c6513b6362f7"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "5c8076d6ba22c75bd3c873f1bc0c60a2a5ccf0f6f054bfd10e8ea00f98423874"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "7680870e9a9cbfdd9bbdf0ce12afd4882d0f82d7c026d343747d690caf44edb7"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "339d6b97dec7367b9bba13c4f69a64b0dcc1818526ce32e89d71572d8e9b9e54"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "6cab3ec7c6a23d14e44bfaa37c84981d2aee3ee1620eb21df313f9a9c5c05037"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "aed0091465a616d443049e67e141bc83a068967d34a8b57460bea56b9961c912"
+    }
+  ]
+}

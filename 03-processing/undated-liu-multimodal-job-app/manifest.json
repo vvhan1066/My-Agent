@@ -1,0 +1,64 @@
+{
+  "doc_id": "undated-liu-multimodal-job-app",
+  "source_sha256": "2ba84edaac29ae8d0d5608ca242441614cbb01564a82b4d5dac8c7cf31e474a3",
+  "line_count": 145,
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "blocks_read": 24,
+  "semantic_units": 24,
+  "ku_applied": 1,
+  "evidence_collected": 5,
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "e91c77f8929833610969794aa296b6fb8005eadc342b7ebfcaf0e2c98bc36269"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "6ae5c6c5404e6a221c7d86f0edb4c34729d2cb01e637ba49534193ca746da624"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "62b1d166c131ab8cea1d80c4739b01f0af9e7f0d003ea0b9c65edc6f518959a3"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "541d2db9162cb69e97adf9749ae18fe8ed5555460520176fb4d0899d16569689"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "15b7853084dc2033918782b19f3c8975b5923275f51d25ee434f8fddb101ec98"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "9adbeea649eff9d99eccef4f5a735334daa7690d88d9c33aba637577512d6a0b"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "fe68ec147c2021d26efc3118798f3a8abe407f1a94443169302b79747fcf83bb"
+    }
+  ],
+  "review_status": "routine_corrections_applied_pending_final_review",
+  "repair_work_package": "06-runtime/automation/20261122-repair-four",
+  "counts": {
+    "candidates": 4
+  },
+  "topic_classification_work_package": "06-runtime/automation/20261122-publication-topics",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 0,
+    "existing_collected_applied": 5,
+    "new_evidence_applied": 0,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 5
+  },
+  "remaining_review_counts": {
+    "no_delta": 1
+  }
+}

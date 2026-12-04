@@ -1,0 +1,33 @@
+{
+  "approved": true,
+  "approval_basis": "用户批准三卡研究主题方案后同步只读投影，不推断事实关系",
+  "operations": [
+    {
+      "path": "05-outputs/graph/graph-with-topics.json",
+      "staged": "outputs\\设计史补充图谱\\知识图谱-含主题.json",
+      "before": "1fda1ff4a9b660cc8bec92c118cbb41be75a431c205b3f8df65377b19d0c5f89",
+      "after": "784bc443a97a3246040b5fa4d3e8f7e6d9ee6d8a21b39ff64e67d7c8e0eaaa28"
+    },
+    {
+      "path": "05-outputs/graph/graph-with-topics.html",
+      "staged": "outputs\\设计史补充图谱\\知识图谱-研究主题.html",
+      "before": "b4975b8596d14f53423bc9ba0221f4d725fcdfd402daf377233256cc08c4498a",
+      "after": "72fda09f680583030785b7432f45e1f9ea2c269d83f7c92b8d3320ba96ab9232"
+    },
+    {
+      "path": "05-outputs/graph/topics.html",
+      "staged": "outputs\\设计史补充图谱\\topics.html",
+      "before": "59971be32947225f84700e37ab1b5c93bf8d9f374164a1a0b9e637789742e3e4",
+      "after": "e0d6031ad22ab8cb4aa7624cc14c8e8b7532422efd02f4b0cde15ea1ce29e82d"
+    }
+  ],
+  "nodes": 128,
+  "edges": 139,
+  "counts": {
+    "formal": 8,
+    "primary": 45,
+    "supporting": 70,
+    "hierarchy": 16
+  },
+  "normalization_note": "初次写回后的哈希核对发现暂存CRLF与事务LF不一致；内容未变，逐字节比对规范化后确认一致，记录真实最终哈希。"
+}

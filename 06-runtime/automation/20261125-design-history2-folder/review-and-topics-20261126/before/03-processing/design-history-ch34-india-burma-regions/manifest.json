@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch34-india-burma-regions",
+  "source": {
+    "path": "02-sources/design-history-ch34-india-burma-regions/full.md",
+    "sha256": "bb58bf74bd8a6a632c31fa50a076819bc2ece2bbe47f85209851ea39c841c1eb",
+    "line_count": 425
+  },
+  "scope": {
+    "blocks_total": 25,
+    "blocks_read": 25,
+    "read_status": "full_text",
+    "images_archived": 10,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 425,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 25,
+    "mentions": 0,
+    "candidates": 6,
+    "ku_applied": 1,
+    "evidence_collected": 39
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "673fd90845f2b26150e9992d943ba9cad95ad7eeb897b731286da2589f2b6d6c"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "1de99b0ec6bb4cf34ed63a5421881437a9fc3edd0afbe03617723e22cc56290d"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "8f9ad545c9028279a7cc3078c1ced399223620d1a01f85007ed9183b6589ca61"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "fa61095199579750b711b83b4f2d5e12235fa4a28c7101a63c8f0c5471939a52"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "909dbe539c720928cd55fb03c1fb9d30ea9b978122296b986d44140c745cc54e"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "068447c218a9cb7c8efeaac116d6d93571e360cf31e63d3bbfe29a24fe3cc3be"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "0d1e31690323d7fcd01386a35c96ef944f0663e9a4fc2c24742d54d7d2a70b6d"
+    }
+  ]
+}

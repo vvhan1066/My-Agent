@@ -1,0 +1,3 @@
+{"unit_id": "su-design-history-supplement-contents-01", "blocks": ["b01"], "span": {"start": 1, "end": 30}, "label": "开篇及前工业章节导航", "key_points": ["主编序、作者序、总论、导论及前七章的导航。"], "evidence_cap": "navigation_only", "excluded": ["作者观点不等于独立史实核验", "伴随目录图像未逐图判读"]}
+{"unit_id": "su-design-history-supplement-contents-02", "blocks": ["b02"], "span": {"start": 31, "end": 56}, "label": "工业革命与欧美章节导航", "key_points": ["第八章以后部分章名序号页码错位，不能自动修复对应。"], "evidence_cap": "navigation_only", "excluded": ["作者观点不等于独立史实核验", "伴随目录图像未逐图判读"]}
+{"unit_id": "su-design-history-supplement-contents-03", "blocks": ["b03"], "span": {"start": 57, "end": 72}, "label": "后期章节及附录导航", "key_points": ["亚非地区、现代设计、先锋派、一战及附录导航。"], "evidence_cap": "navigation_only", "excluded": ["作者观点不等于独立史实核验", "伴随目录图像未逐图判读"]}

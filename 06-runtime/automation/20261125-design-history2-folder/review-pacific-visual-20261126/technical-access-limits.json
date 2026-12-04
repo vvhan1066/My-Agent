@@ -1,0 +1,28 @@
+{
+  "not_recorded_as_not_found": [
+    {
+      "url": "https://www.domusweb.it/en/from-the-archive/2011/04/07/franco-albini-mobili-1938-1959.amp.html",
+      "result": "cache_miss",
+      "interpretation": "仅此AMP地址失败；非AMP同页已读"
+    },
+    {
+      "url": "https://www.fondazionefrancoalbini.com/portfolio/veliero/",
+      "result": "not_accessible_via_web_tool",
+      "interpretation": "未读取该地址内容；不是证明基金会无记录"
+    },
+    {
+      "url": "https://www.cassina.com/it/it/prodotti/veliero.html.html",
+      "result": "not_accessible_via_web_tool",
+      "interpretation": "意大利语路径失败；英文官方产品页可读"
+    }
+  ],
+  "extra_read_urls": [
+    {
+      "url": "https://www.domusweb.it/en/from-the-archive/2011/04/07/franco-albini-mobili-1938-1959.html",
+      "author": "Vittorio Prina",
+      "publication_context": "Domus729/1991-07；网页重刊2011-04-07",
+      "access": "page_text",
+      "scope": "作者回顾文章L85–86描述两立柱之间的张拉结构与悬挂玻璃层板；仅作寻找原版术语的线索，不确认伸缩或原书误译，不登记为正式来源。"
+    }
+  ]
+}

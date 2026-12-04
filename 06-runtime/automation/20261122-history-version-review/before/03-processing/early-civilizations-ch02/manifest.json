@@ -1,0 +1,76 @@
+{
+  "doc_id": "early-civilizations-ch02",
+  "source": {
+    "path": "02-sources/early-civilizations-ch02/full.md",
+    "sha256": "8f7abc673582ede83ea5f8c5a177dc18b8e84ef2eada54f15b621f42c4fd35ec",
+    "line_count": 368
+  },
+  "mapping_granularity": "line-block",
+  "scope": {
+    "blocks_total": 35,
+    "blocks_read": 35,
+    "read_status": "full_text_only",
+    "image_bodies_read": 0
+  },
+  "coverage": {
+    "source_lines": 368,
+    "content_lines": 368,
+    "noise_lines": 0,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "6565210f53c14aac9fc4b13bfcb3fe21cf7300688bff3ede0d92b8b6ba1ce9c4",
+      "records": 30
+    },
+    {
+      "file": "defects.md",
+      "sha256": "4cb9af378d98b8f37c35c2643c82cf7a7a0b7d5d3b8f4e159cb035d14470c629"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "8920b5649a9cd5717c039c58b355ad385e61f14e83e01e58a061c4d458cbd3bc"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "961706405e2b588d092087538fda01afbb15e9e576bd11babcc84fdb49a514f0",
+      "records": 71
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "2fd7900799327e832dcdf109c780902111cac79ea7cf6aabe499823799364d0c",
+      "records": 35
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "b45b83319a64e2f2d09cb7b67eb785a833e13bd9a3acc7dcbff1e66b30d59965",
+      "records": 35
+    },
+    {
+      "file": "summary.md",
+      "sha256": "dcce3947d4055c4908fd0ac156d6076754a35d651202a8ed3cc965addf300c85"
+    }
+  ],
+  "counts": {
+    "semantic_units": 35,
+    "candidates": 30,
+    "ku_applied": 19,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "evidence_collected": 36,
+    "evidence_applied": 0,
+    "deferred": 11,
+    "mentions": 71,
+    "structure_nodes_created": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-11-20",
+  "notes": [
+    "source-map read指文本及图像链接登记，不含图像本体阅读",
+    "Agent已批准exact change-set；证据仅collected，不伪造verify日志",
+    "无结构节点；topic_memberships按既有库保持空",
+    "既有来源及KU不修改，来源目录只新增文件并追加目录登记"
+  ]
+}

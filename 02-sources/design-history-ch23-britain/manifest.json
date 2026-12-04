@@ -1,0 +1,156 @@
+{
+  "doc_id": "design-history-ch23-britain",
+  "title": "第23章英国",
+  "source_file": "E:\\设计史论\\md 设计史2\\第23章英国.md",
+  "original_file": "original.md",
+  "original_sha256": "87906284e98adfc1334d5eeaa16fde99916a6ba7c1eb2e379f12b364f1b7f7b8",
+  "canonical_body": "full.md",
+  "body_sha256": "87906284e98adfc1334d5eeaa16fde99916a6ba7c1eb2e379f12b364f1b7f7b8",
+  "line_count": 529,
+  "assets": [
+    {
+      "path": "images/第23章英国/b0c7233713c2d5a78e2e281021d2c1192516bb4474ccc01695ebfdb351a9bdb1.jpg",
+      "bytes": 38639,
+      "sha256": "e4cb04cc61f5dbdc041b9a140f343019554a6b70f0fa563bde74c930a4dd11d6",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/671689bed4dd26157a5382ad03f07cb8c73a7b3ed64616d6f1d087fdad11e406.jpg",
+      "bytes": 42670,
+      "sha256": "4ac3d0d6ad6eac0fa99eec11f6ec47e17a048c965f4ca72d913a015cbc4eba55",
+      "source_line": 25,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/865e21458873abeceeb342f8a59279960af70e53ac320da27a98a431160d0c4d.jpg",
+      "bytes": 22079,
+      "sha256": "b1efe160774efab1cd7734ae08929cb20ee40c5cea37c9d60d7264c76e09c4d5",
+      "source_line": 33,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/4272928e809e22c40f5d77a41dd5b2ca4ad17cf4f5e9a3915bce3a90051c302c.jpg",
+      "bytes": 59517,
+      "sha256": "15662253c7db77ca8c05a72cc6e6e6dca20ec33e588781406c1318dae554692a",
+      "source_line": 39,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/5827b3c2ae0b4fa4d69bd77f00f155ce869261c281a0986721db89176861ddfd.jpg",
+      "bytes": 34545,
+      "sha256": "1d3fbe6e1de50b2683907ce63313168b210674c2b372f5da5644c5ff01ac8469",
+      "source_line": 45,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/ed22d8697d7cd76f2606a7c3c1c1c793dc2f86af168f621490f0a03dae290507.jpg",
+      "bytes": 31403,
+      "sha256": "6fc0e4c1f938f4bac6d52c7ab825529aafeb5f72e5d128ee03e9c902585adfbe",
+      "source_line": 107,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/4eee0c20f6899952927d9fe3b164057f3784565ed63aab328fe072920bc9cc03.jpg",
+      "bytes": 61287,
+      "sha256": "e38b434727274fa169f00661f8d460bbdd81626c773a3176a10a4167bebd158b",
+      "source_line": 123,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/0eadee5cede6d8e66ad6f25534c2e501596c3c90feba9a68baac839dcd0eb3f7.jpg",
+      "bytes": 37961,
+      "sha256": "6f5ce46f017ae0f75e1ea8993fdc7a6339d85e3dc2227c09b835c347f95c1f11",
+      "source_line": 145,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/2ea05046241eb729c2e89d6b0bc457acdcc0c8e7c8141afcd68e8af7248f7892.jpg",
+      "bytes": 38684,
+      "sha256": "5ddad95df3991c597eb752547b2b85864130e708e4e8447a5c74622cdde6ef5d",
+      "source_line": 153,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/d267c0feec1c8bd728001e55bfdea53d53a6a5719cc478e1a25090dfd976d903.jpg",
+      "bytes": 38920,
+      "sha256": "118f939e9bb420206b7bb63284ac22c572128690690da54b59be0417d71a8f93",
+      "source_line": 187,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/03e43235a3127f63d52dcb11bb9e8d92fad0137ea3510ae05cce7808e9727df0.jpg",
+      "bytes": 46494,
+      "sha256": "048cc86240b0ae745e008116e909212288b10a7cd90cc28a931a2047759f720f",
+      "source_line": 199,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/13dccf97e4f89ee455dd263756b8a0e7e9b4d756ee0279b43c0fbcf7c77d4cde.jpg",
+      "bytes": 53209,
+      "sha256": "20b913a5499b77ce1b22f3398444e258e8afd6d39f23cc211b55fb0e0cd6943f",
+      "source_line": 212,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/4cc257d23001930391594cf4cd088b26be6603402d0bd4ce4e04c1a8268cdb5c.jpg",
+      "bytes": 28311,
+      "sha256": "d98dc77cf797a2d38bbed20c8fab74c02078bb7874ab7ee1d89a6ca44c21e77a",
+      "source_line": 225,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/77bd2903b757fb22387936576026830779d2948128e37e78e1b5d29eaa0d7620.jpg",
+      "bytes": 44086,
+      "sha256": "06628737ea0be3a38e91a17088ed829015dbfad8ce9350aed2abb0ec71882d59",
+      "source_line": 237,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/3cc6b8df3918752c661399d45b93a2d41f79be36d86d5e37b22293e9849dc355.jpg",
+      "bytes": 68110,
+      "sha256": "d15b3052b01556b043c6f4aea72b281b985ef69ddfbe33567659eed996e80cd9",
+      "source_line": 257,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/418e6abed09b362e14f8a4bc6150c72ae0e4874ea8b50bb7ed65f3876cde2d54.jpg",
+      "bytes": 111449,
+      "sha256": "96916a5e2209bbfdd501864e135499b9d54030000edf6c619b82b5c7ec4938fc",
+      "source_line": 267,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/c8807073a68c8a6966db68c26f5e9610e1ade4c9642e344050b9427653c1ec0a.jpg",
+      "bytes": 49729,
+      "sha256": "3b0e6c7129ac250420aabc32e0107855578c1b404099617fc145427c833f8a13",
+      "source_line": 324,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/3bf12d66ad668c582d34d7a0f6dbc90491c8d3be1df0afccb813f8e6551e183e.jpg",
+      "bytes": 69217,
+      "sha256": "8097fd35bb7594e216b7730bd928a29ce40b2e8d09d3b8cba786e174bda201d5",
+      "source_line": 340,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/f4fa310787c44d5dedb0472ca36f6497f826296860591a7b021d0dc342e5260c.jpg",
+      "bytes": 114200,
+      "sha256": "2c0804aa4e109a2ff5f99965638fb7fa93dfed3e03560b3b82abae84859bee62",
+      "source_line": 350,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第23章英国/dc44542b096c73be5415e08de01aa566f02fdf96b29fae896a9083ef717cf3d8.jpg",
+      "bytes": 46596,
+      "sha256": "d54a6ac6fa7859c8670359939e45f33d4c41a44697eaed25cb77235df3590fa4",
+      "source_line": 362,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

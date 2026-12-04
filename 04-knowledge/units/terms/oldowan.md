@@ -5,29 +5,31 @@ type: term
 sub_type: archaeological_culture
 summary: 以坦桑尼亚奥杜韦峡谷得名的早期石器文化，其工具又称 Mode 1，是现存最早可辨识的石器工具传统。
 aliases:
-  - Oldowan
-  - Mode 1
-topic_memberships: []
+- Oldowan
+- Mode 1
+topic_memberships:
+- topic: structure/topics/early-tools-objects-classification.md
+  role: primary
 source_refs:
-  - "02-sources/prehistory-ch01/full.md#L38-L40"
+- 02-sources/prehistory-ch01/full.md#L38-L40
 source_count: 1
 semantic_unit_refs:
-  - su-07
+- su-07
 verification_status: source_backed_only
 verification_flags:
-  - needs_evidence
+- needs_evidence
 created: 2026-11-17
-updated: 2026-11-17
+updated: '2026-12-04'
 missing_fields: []
 field_notes: {}
-definition: "得名于坦桑尼亚奥杜韦峡谷的早期石器文化，工具以溪流岩心打制，与能人及东非直立人、直立猿人相关。[S1, L38-L40]"
+definition: 得名于坦桑尼亚奥杜韦峡谷的早期石器文化，工具以溪流岩心打制，与能人及东非直立人、直立猿人相关。[S1, L38-L40]
 domain: 考古学 / 史前史
 synonyms:
-  - Mode 1
+- Mode 1
 term_original: Oldowan
 scope_note: 仅指与能人及东非直立人、直立猿人相关的石器工具制造传统，不泛指所有早期石器。
 related_terms:
-  - ku-term-acheulean
+- ku-term-acheulean
 ---
 
 ## 概述

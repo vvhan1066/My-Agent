@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "changed_text_files_checked": 23,
+  "immutable_files_hash_checked": 741,
+  "cards_validated": 19,
+  "sources_and_full_reading_coverage_checked": 21,
+  "source_image_hashes_checked": 412,
+  "candidate_states": {
+    "rejected": 70,
+    "deferred": 15,
+    "no_delta": 1
+  },
+  "external_unique_candidates": 62,
+  "external_log_history_rows": 71,
+  "images_targeted_visually_observed": 329,
+  "images_without_visual_observation": 83,
+  "new_separately_tracked_image_doubts": 1,
+  "unresolved_image_doubts": 4,
+  "batch_collected_evidence_unchanged": 864,
+  "global_evidence_total_unchanged": 1282,
+  "applied_evidence_log_pairs_unchanged": 216,
+  "graph_nodes_unchanged": 125,
+  "graph_connections_unchanged": 131,
+  "scope": "机械一致性及记录的有范围语义判断；不表示全部事实、图片属性或864证据已整批核验"
+}

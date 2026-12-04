@@ -1,0 +1,16 @@
+{
+  "doc_id": "design-history-vol2-introduction",
+  "original_path": "E:\\设计史论\\世界设计史II_章节切分\\导论.pdf",
+  "archived_pdf": "02-sources/design-history-vol2-introduction/original-chapter-supplement-20261126.pdf",
+  "sha256": "222b5d3794a0b4599c2115e7e658f17f217b2df1fc4de0f752034afa91cac84b",
+  "independence": "same_chapter_not_new_independent_source",
+  "canonical_body_unchanged": true,
+  "review_scope": "only_the_listed_pages_not_the_whole_PDF",
+  "pages_visually_checked": [
+    {
+      "pdf_page_1based": 3,
+      "printed_page": "017",
+      "observation": "1929签署协定也见纸面，不能只归OCR。"
+    }
+  ]
+}

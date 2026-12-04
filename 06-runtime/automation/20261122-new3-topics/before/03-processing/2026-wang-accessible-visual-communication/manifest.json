@@ -1,0 +1,62 @@
+{
+  "doc_id": "2026-wang-accessible-visual-communication",
+  "source": {
+    "path": "02-sources/2026-wang-accessible-visual-communication/full.md",
+    "sha256": "0a95c7b5f1ba83a3156f8be40783bb26b491076d13fef0aca3b2b7d2810c7dc1",
+    "line_count": 111
+  },
+  "scope": {
+    "blocks_total": 11,
+    "blocks_read": 11,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 111,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 11,
+    "mentions": 2,
+    "candidates": 2,
+    "ku_applied": 1,
+    "evidence_collected": 6
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "eb98a3b91f0a3f842b9a8abccffb3c92a5ce02c033f4b56781f30fc10f4da394"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "f55767ccdc0e3ed8ca52bd2440416b1314b41812b33cd734b98c4d8abdfe7ec5"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "8364c770eb44f78e6370d4f2d6219eb794872482ac659d5ab02007468c3a9f1a"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "cf217da978bc86b03f1d3caafa34646e16665cbaa7eabf15a83206799cc29326"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "72919c132d1c911462e334f42f834aa9d25626775e4a9faf26ad5b8360d54ebe"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "22b7f0e11272d51907a22344145bad672666baa1c215721d8e7c368d214ba7c7"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "0b46d258dadb3302ea398a6a7f6b934b0b9ccb6ea76523c90d99006d19537c07"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "e2b7804d99cb0c97fa493a21d87322386125bfacd30624e98b77d80fcad44e4a"
+    }
+  ]
+}

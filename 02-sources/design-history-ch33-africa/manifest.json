@@ -1,0 +1,100 @@
+{
+  "doc_id": "design-history-ch33-africa",
+  "title": "第33章非洲",
+  "source_file": "E:\\设计史论\\md 设计史2\\第33章非洲.md",
+  "original_file": "original.md",
+  "original_sha256": "adeee141c13cb7b23975e5c946b8ee2cc987dd117e864631fc3d0261b032ffc2",
+  "canonical_body": "full.md",
+  "body_sha256": "adeee141c13cb7b23975e5c946b8ee2cc987dd117e864631fc3d0261b032ffc2",
+  "line_count": 686,
+  "assets": [
+    {
+      "path": "images/第33章非洲/c52f81a19897c86f5dbc5360db8e1e1634be92eaaa8c4b4679d892777459d38d.jpg",
+      "bytes": 39114,
+      "sha256": "2e1372ba42025e3ba124de3bb227f64caf8c181034f93ed3bee9a1e3d69263d3",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/b2762815cec5300033498c8af13b22d22355aad6c3d85718e3bd3f14aff1897b.jpg",
+      "bytes": 43162,
+      "sha256": "a28329241965c24352d6b538121a357ab346962fbee7fc6dd5b35a76b37f4a96",
+      "source_line": 73,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/9a6a11ce6ecaf0b155e9e01eab97ee1179dacd4792474640441e6eab6d95b5dd.jpg",
+      "bytes": 50199,
+      "sha256": "3e2c103c28de1ffde0d286389086b5c8b6df34b6ad8e1c8a1963cf8f9c816a3f",
+      "source_line": 192,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/6603d089e60c095bf73149ea042d0ad974a551a55046f317458ed0a769d490ec.jpg",
+      "bytes": 120370,
+      "sha256": "177de64afabfaf40b49cc399c009b271b503e312b9f38def7f0f62de89fcf5c0",
+      "source_line": 202,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/5eae5c405d809dd68fa1c3833ea00e0b5cf36c71df802d0d53342c063f7f25f9.jpg",
+      "bytes": 104904,
+      "sha256": "7daf47502a2bb261d86c5e87ce4586bcfe84ee1fce73f8a8115d4896bc25a331",
+      "source_line": 243,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/b25f124469c59d95be50438727db52a3108d2b0453ae0a77c31461b5fd22ad25.jpg",
+      "bytes": 86817,
+      "sha256": "0a0ecfabb4f589ab7e56cfd79518c46d9a1eae47fa2369461310cdb84c229258",
+      "source_line": 260,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/4aec0b7a8a1017e5fdd5504a4265071602c88bba91332bbbc9f2698857aca634.jpg",
+      "bytes": 160411,
+      "sha256": "41ad77551d86ad89fd59b4436033b3a72c640037ac8d71ffdaeadddd799ad046",
+      "source_line": 274,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/bd32444103af5ac6a498e3f83d5ccb6162505ec046570789a4f06f8102df9741.jpg",
+      "bytes": 198290,
+      "sha256": "e945ea965ad0e303b696e212135f8240726c370beadb41a2f38f9de7453a1d60",
+      "source_line": 290,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/0de8bb83a3e13fdb4bed71ebdf2c9d5e45b58bb85c65f72439f731b950170c0b.jpg",
+      "bytes": 126878,
+      "sha256": "fa3a35f806feca69c82ba326d17e3e7679ce1f561de067a68cb04d593f788e26",
+      "source_line": 370,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/59b7a34abf00dd94a5349a42f369c2088015812f8c0a2a6ce96df433d5b0e09c.jpg",
+      "bytes": 157319,
+      "sha256": "b546601968ef1cb3e21eb9f35052392f1e2e238ffd7ce5f19b7c0eca5b2b49cd",
+      "source_line": 380,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/03d18b846b89a088b8c838ee479af1f77669cab0fcbf57e378b3675b58065a14.jpg",
+      "bytes": 143459,
+      "sha256": "5868c5ef4fb0ea23b67de1ca036b13fb37c578e51f7bda121f4f4d2b006120c4",
+      "source_line": 399,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第33章非洲/82ce3bb548188117e4b9cdeeeecb940257226a365691e8679d56e707892ef8de.jpg",
+      "bytes": 135025,
+      "sha256": "79bd8a9886d0afa283446b25af0bf5286c62d7325708390a8ef9d04c59125de4",
+      "source_line": 416,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

@@ -1,0 +1,261 @@
+{
+  "sources_registered": 21,
+  "assets_hash_verified": 412,
+  "sources_read_and_processed": 21,
+  "publication_cards": 19,
+  "evidence_collected": 864,
+  "processed": [
+    "design-history-vol2-bibliography",
+    "design-history-vol2-introduction",
+    "design-history-vol2-contents",
+    "design-history-ch20-soviet-union",
+    "design-history-ch21-weimar-germany",
+    "design-history-ch22-france",
+    "design-history-ch23-britain",
+    "design-history-ch24-western-southern-europe",
+    "design-history-ch25-central-eastern-europe",
+    "design-history-ch26-scandinavia",
+    "design-history-ch27-italy-germany-ussr-portugal",
+    "design-history-ch28-united-states",
+    "design-history-ch29-cuba-mexico-brazil",
+    "design-history-ch30-chile-argentina",
+    "design-history-ch31-canada-australia-new-zealand",
+    "design-history-ch32-near-middle-east",
+    "design-history-ch33-africa",
+    "design-history-ch34-india-burma-regions",
+    "design-history-ch35-china-siam",
+    "design-history-ch36-japan",
+    "design-history-ch37-second-world-war"
+  ],
+  "pending_full_reading": [],
+  "status": "processed_pending_user_review",
+  "note": "内容待用户复核；图片未视觉判读；未作外部史实核验。",
+  "checked_at": "2026-11-26T01:45:05+08:00",
+  "semantic_units": 803,
+  "source_lines": 13655,
+  "cards_contract_and_exact_approval_verified": 19,
+  "deferred_candidates": 86,
+  "topic_proposals_unapplied": 19,
+  "images_visually_reviewed": 0,
+  "global_evidence_ids_unique": true,
+  "checks": [
+    "输入文件集合与登记一致",
+    "原始正文、归档和图片SHA256一致，见进度核对",
+    "每行恰好覆盖一次且覆盖产物哈希一致，见进度核对",
+    "19张卡片契约通过且与候选批准哈希一致",
+    "864条证据原文位置和精确引文通过，状态均collected",
+    "全库证据ID唯一；check_evidence_log.py 10/10通过"
+  ],
+  "documents": [
+    {
+      "doc_id": "design-history-vol2-bibliography",
+      "title": "参考文献",
+      "lines": 347,
+      "semantic_units": 14,
+      "evidence": 0,
+      "images": 0,
+      "publication_card": null,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-vol2-introduction",
+      "title": "导论",
+      "lines": 27,
+      "semantic_units": 5,
+      "evidence": 4,
+      "images": 0,
+      "publication_card": "04-knowledge/units/publications/design-history-vol2-introduction.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-vol2-contents",
+      "title": "目录",
+      "lines": 73,
+      "semantic_units": 5,
+      "evidence": 0,
+      "images": 0,
+      "publication_card": null,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch20-soviet-union",
+      "title": "第20章苏联",
+      "lines": 429,
+      "semantic_units": 27,
+      "evidence": 19,
+      "images": 19,
+      "publication_card": "04-knowledge/units/publications/design-history-ch20-soviet-union.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch21-weimar-germany",
+      "title": "第21章魏玛德国",
+      "lines": 594,
+      "semantic_units": 37,
+      "evidence": 23,
+      "images": 29,
+      "publication_card": "04-knowledge/units/publications/design-history-ch21-weimar-germany.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch22-france",
+      "title": "第22章法国",
+      "lines": 421,
+      "semantic_units": 28,
+      "evidence": 21,
+      "images": 20,
+      "publication_card": "04-knowledge/units/publications/design-history-ch22-france.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch23-britain",
+      "title": "第23章英国",
+      "lines": 529,
+      "semantic_units": 33,
+      "evidence": 25,
+      "images": 20,
+      "publication_card": "04-knowledge/units/publications/design-history-ch23-britain.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch24-western-southern-europe",
+      "title": "第24章西欧与南欧",
+      "lines": 956,
+      "semantic_units": 51,
+      "evidence": 38,
+      "images": 33,
+      "publication_card": "04-knowledge/units/publications/design-history-ch24-western-southern-europe.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch25-central-eastern-europe",
+      "title": "第25章中欧和东欧",
+      "lines": 911,
+      "semantic_units": 51,
+      "evidence": 37,
+      "images": 27,
+      "publication_card": "04-knowledge/units/publications/design-history-ch25-central-eastern-europe.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch26-scandinavia",
+      "title": "第26章 斯堪的纳维亚",
+      "lines": 415,
+      "semantic_units": 32,
+      "evidence": 29,
+      "images": 20,
+      "publication_card": "04-knowledge/units/publications/design-history-ch26-scandinavia.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch27-italy-germany-ussr-portugal",
+      "title": "第27章意大利、德国、苏联和葡萄牙",
+      "lines": 923,
+      "semantic_units": 43,
+      "evidence": 46,
+      "images": 42,
+      "publication_card": "04-knowledge/units/publications/design-history-ch27-italy-germany-ussr-portugal.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch28-united-states",
+      "title": "第28章美国",
+      "lines": 1373,
+      "semantic_units": 67,
+      "evidence": 82,
+      "images": 31,
+      "publication_card": "04-knowledge/units/publications/design-history-ch28-united-states.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch29-cuba-mexico-brazil",
+      "title": "第29章 拉丁美洲：古巴、墨西哥和巴西",
+      "lines": 885,
+      "semantic_units": 38,
+      "evidence": 36,
+      "images": 18,
+      "publication_card": "04-knowledge/units/publications/design-history-ch29-cuba-mexico-brazil.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch30-chile-argentina",
+      "title": "第30章 拉丁美洲：智利、阿根廷",
+      "lines": 563,
+      "semantic_units": 38,
+      "evidence": 44,
+      "images": 7,
+      "publication_card": "04-knowledge/units/publications/design-history-ch30-chile-argentina.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch31-canada-australia-new-zealand",
+      "title": "第31章英联邦国家：加拿大、澳大利亚和新西兰",
+      "lines": 896,
+      "semantic_units": 57,
+      "evidence": 70,
+      "images": 14,
+      "publication_card": "04-knowledge/units/publications/design-history-ch31-canada-australia-new-zealand.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch32-near-middle-east",
+      "title": "第32章 近东及中东地区",
+      "lines": 1175,
+      "semantic_units": 74,
+      "evidence": 78,
+      "images": 49,
+      "publication_card": "04-knowledge/units/publications/design-history-ch32-near-middle-east.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch33-africa",
+      "title": "第33章非洲",
+      "lines": 686,
+      "semantic_units": 37,
+      "evidence": 60,
+      "images": 12,
+      "publication_card": "04-knowledge/units/publications/design-history-ch33-africa.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch34-india-burma-regions",
+      "title": "第34章 亚洲：印度、缅甸及其他地区",
+      "lines": 425,
+      "semantic_units": 25,
+      "evidence": 39,
+      "images": 10,
+      "publication_card": "04-knowledge/units/publications/design-history-ch34-india-burma-regions.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch35-china-siam",
+      "title": "第35章亚洲：中国和暹罗",
+      "lines": 474,
+      "semantic_units": 30,
+      "evidence": 48,
+      "images": 13,
+      "publication_card": "04-knowledge/units/publications/design-history-ch35-china-siam.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch36-japan",
+      "title": "第36章亚洲：日本",
+      "lines": 676,
+      "semantic_units": 42,
+      "evidence": 65,
+      "images": 14,
+      "publication_card": "04-knowledge/units/publications/design-history-ch36-japan.md",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "doc_id": "design-history-ch37-second-world-war",
+      "title": "第37章二战时期",
+      "lines": 877,
+      "semantic_units": 69,
+      "evidence": 100,
+      "images": 34,
+      "publication_card": "04-knowledge/units/publications/design-history-ch37-second-world-war.md",
+      "status": "processed_pending_user_review"
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "doc_id": "2009-wang-accessible-information-platform",
+  "title": "视力残障人士信息交互平台",
+  "document_type": "research_article_ocr",
+  "language": "zh",
+  "acquired": "2026-11-21",
+  "source_file": "E:\\用户课程\\文献\\视力残障人士信息交互平台_王浩.pdf",
+  "original_file": "original.pdf",
+  "original_sha256": "a9b7a6a3ec411159386611b6aa42d4fae08794cc4eeeb45fc1f495121aef79c4",
+  "original_bytes": 304218,
+  "input_markdown": "E:\\用户课程\\文献\\视力残障人士信息交互平台_王浩.md",
+  "markdown_original_file": "original.md",
+  "canonical_body": "full.md",
+  "body_sha256": "236a3bb4821dacc6910265bbd7fccb9313231ab2eb8b248d55db51be10b3f47c",
+  "body_bytes": 16083,
+  "line_count": 137,
+  "char_count": 9661,
+  "figure_count": 6,
+  "images_localized": true,
+  "assets": [
+    {
+      "path": "images/视力残障人士信息交互平台_王浩/2038908858e1eeeb2edcf4f005027f3d81834af3a5fcdfc11e2e32a4dde9a31b.jpg",
+      "bytes": 22675,
+      "sha256": "5ab229af390e975ba741edfd13feaac9d463fd49dbf3ac7fa9f805d1cb7d2cf4",
+      "source_lines": [
+        102
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "异文图片，不属于目标论文。"
+    },
+    {
+      "path": "images/视力残障人士信息交互平台_王浩/2a45bf42fcb02da7f029e9026c84dacbb3acfc06c940b4e0657e6cba9703059b.jpg",
+      "bytes": 12662,
+      "sha256": "226611b23c272c34351ea3e20e93e0d57bfc83d5193d5cb15bd10d12a71db98a",
+      "source_lines": [
+        91
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/视力残障人士信息交互平台_王浩/7dc3afab5d2f7b9bf6293de4b4ad4d2a86291ddbfcfffe72a2272fe1f282aea4.jpg",
+      "bytes": 26850,
+      "sha256": "97d5fa306c5dafb1280a2ee93baa53538d56a27774d917fad57d281e5c48e615",
+      "source_lines": [
+        88
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/视力残障人士信息交互平台_王浩/bbb982c922e3bcda4336f100202bf7286ac9f467db149018ab7c536dcd7c23bf.jpg",
+      "bytes": 18508,
+      "sha256": "c5361a95f14b5f85f125a88e18fa98dee572b2a85ffd3ec2394a5c720fd401e3",
+      "source_lines": [
+        79
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/视力残障人士信息交互平台_王浩/c9cbde9573edf80f0d1103c9e67ff17dec0b4da9eb602cd853f95814af5e9472.jpg",
+      "bytes": 19124,
+      "sha256": "dc463172f3ba8d3f04d0aadb7b282dea02d4bf07eef91c8ec961a84b49ab330b",
+      "source_lines": [
+        85
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/视力残障人士信息交互平台_王浩/d432dbc399b3198fbd561d8942b632fd5713f6c8fa81bbcc0f674ec643a776e9.jpg",
+      "bytes": 35983,
+      "sha256": "47f8a94e3f1f00df17df38a4dc5c1f93c08bc1c29bb1b162475225e23f111141",
+      "source_lines": [
+        82
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    }
+  ],
+  "independence_group": "g-2009-wang-accessible-information-platform",
+  "independence_note": "按不同论文底本分组仅供追溯；共享引用、同一调查资料和二次转述不能据此互证，不自动提升验证状态。",
+  "ocr_tool": "MinerU API v4 (model_version=vlm)",
+  "acquisition": "本对话中经用户同意将PDF上传mineru.net解析；读取已保存Markdown及图片，本次摄入没有再次外传。",
+  "body_preservation": "full.md与用户指定解析稿逐字节一致；为保留引用，images下的原始中文目录名原样留存，此为来源资产命名例外。"
+}

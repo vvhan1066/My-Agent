@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-vol2-introduction",
+  "source": {
+    "path": "02-sources/design-history-vol2-introduction/full.md",
+    "sha256": "97480a878e4ecef63909a30193f427280c0e792df194a1fb9307013a202cea0d",
+    "line_count": 27
+  },
+  "scope": {
+    "blocks_total": 5,
+    "blocks_read": 5,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 27,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 5,
+    "mentions": 0,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 4
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "dd510017514207575b75d4482597ecc32b75b5b8d9d19c202e00bc524bcfbc61"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "da44f27eef45b4917765270eed582771f8d14afccf6c39df3b290a4289c8f568"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "93ac719b54cf01a08eff0aa134ca37bdbcdff41d5c1a686aad50716253e422d5"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "464b4e29bc936ec395843abb7c5d4e0ba096e3a39505ba802e745c0620fd06d4"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "d78d8efde1626c62e265336ec6caf81d6d95c07b47737263d20efc6cdd763a40"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "060201e62367475c223f4a67b0458e8e89db99283fd95231b2af32014ecf789f"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "a93b46990fd65d1690db9082bec12fcf25e1d8d91bcbf89b3f29f6ff06dc9785"
+    }
+  ]
+}

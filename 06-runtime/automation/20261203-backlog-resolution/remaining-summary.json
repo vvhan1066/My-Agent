@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-03",
+  "knowledge_cards": 120,
+  "processing_ledgers": 67,
+  "pending_ku_records": 6,
+  "unbuilt_ku_candidates": 6,
+  "existing_card_conflict_candidates": 0,
+  "undecided_ku_candidates": 0,
+  "deferred_unbuilt_ku_candidates": 6,
+  "deferred_structure_records": 2,
+  "deferred_claim_records": 119,
+  "collected_evidence": 0,
+  "collected_evidence_files": 0,
+  "collected_quote_check_passed": 0,
+  "collected_legacy_id_format": 0,
+  "mentions": 364,
+  "other_pool_records": 0
+}

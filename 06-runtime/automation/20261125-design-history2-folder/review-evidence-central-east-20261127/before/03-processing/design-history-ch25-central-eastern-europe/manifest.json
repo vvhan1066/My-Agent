@@ -1,0 +1,85 @@
+{
+  "doc_id": "design-history-ch25-central-eastern-europe",
+  "source": {
+    "path": "02-sources/design-history-ch25-central-eastern-europe/full.md",
+    "sha256": "c564c99d39d1af6df5ef716ee3b1c330d5a62a18edd2fbd947c544031bb1076a",
+    "line_count": 911
+  },
+  "scope": {
+    "blocks_total": 51,
+    "blocks_read": 51,
+    "read_status": "full_text",
+    "images_archived": 27,
+    "images_semantically_reviewed": 27,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 911,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 51,
+    "mentions": 3,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 37,
+    "candidates_rejected_after_review": 3,
+    "candidates_deferred_after_review": 0,
+    "candidates_no_delta_after_review": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "796c37f0ea36bfc883a79ea7498784d82befd7bb54fd487409ff40c62efe0314"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "0cb828326470eefe77e98dd06c0d902abf2a86a378d7367fef3c263600a07ce8"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "4d7fcb482e33b724639cfd3da78dcdd39313aaa6d238320e65f0a1437b36aaf9"
+    },
+    {
+      "file": "candidate-review-europe-visual-20261126.json",
+      "sha256": "e92b762ac323e29cab8069070eaeb2209567a1207b81009f4e4f46c0f3b5ccb2"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "d9ff2164c6ff51cb7c2da572fb278ebf5b994ed639376b1b66986275e29650b6"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "ecba12eb675e1a4137e1f274bf843dd72476aa5629d5d92f11aa7d4a91c36078"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "89cb617ebee5a1add2ea4d393e0a0d4cf1d9e103ba638f9238359f1f5b844c09"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "08c1078affe76b06bfab64255d5d1243ec6d8245bcda062eb624a13e2cd94eaf"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "c5b981f3369cc54b68751e2c192f763bf345129b5cf54609a056b88437b087d9"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "ff92a9b4a14ea3faa33aa46e4a184d4e2639ae6e6d16055b9f2425724907e778"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "3dc4c5113d6febdaa2779c2e99a99169ef571b42185bf97ec5e02ca8faee96a9"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-europe-visual-20261126.json",
+    "result": "candidate_snapshot_and_image_review_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

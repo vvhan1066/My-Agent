@@ -1,0 +1,77 @@
+{
+  "doc_id": "2025-wang-hearing-sensory-compensation",
+  "source": {
+    "path": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+    "sha256": "ef6067ed4dd2cf64cd892804de12c828369838d895ce15f744afee6b15a9417a",
+    "line_count": 190
+  },
+  "scope": {
+    "blocks_total": 12,
+    "blocks_read": 12,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 190,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 12,
+    "mentions": 3,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 7
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "b2e21376c1a52fdddd1a4655b8d4d7fc83cc399e94b34d1b9e151c691b3a624f"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "d3c9f8f76ca93dcddff1f0b9af32e2bc0dfdb420d5d38c0d1c7e6194a5c9eba6"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "38b2ee181a9752844d58b9c17c26b00f412aa998e59d26cd93c0a31119090abf"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "964e495bcbaff82ac8f03bcdbdbdd57392759e57ce74e631f96379fafc880b44"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "ba4a90c510eb4a2290d76089ed69cefe8a9c5cc286327caf0e26bb91d02521e6"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "ad1ed849edad9de69419e43a7c4ba009c069bf74555934501f8bcca2a9a51d47"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "3cad549652dcb6295efb38e86bd7b2fee2cf8e00a2ea843294cb05842af16d16"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "6fd4646bf776eb0a4b8d22bbdd89823c33137f3e87956f5e71548b7dd86692a1"
+    }
+  ],
+  "topic_classification_work_package": "06-runtime/automation/20261122-new3-topics",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 0,
+    "existing_collected_applied": 7,
+    "new_evidence_applied": 0,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 7
+  },
+  "remaining_review_counts": {
+    "deferred": 2
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "doc_id": "early-civilizations-ch02",
+  "title": "第2章 早期文明",
+  "document_type": "book_chapter_ocr_markdown",
+  "language": "zh",
+  "acquired": "2026-11-20",
+  "source_file": "D:/MinerU_markdown_6第2章早期文明_2123750047257567232.md",
+  "original_file": "original.md",
+  "original_sha256": "8f7abc673582ede83ea5f8c5a177dc18b8e84ef2eada54f15b621f42c4fd35ec",
+  "original_bytes": 55634,
+  "original_pdf_provided": false,
+  "canonical_body": "full.md",
+  "body_sha256": "8f7abc673582ede83ea5f8c5a177dc18b8e84ef2eada54f15b621f42c4fd35ec",
+  "line_count": 368,
+  "char_count": 22512,
+  "figure_count": 11,
+  "images_localized": false,
+  "independence_group": "g1-设计史-综述教材",
+  "independence_note": "按连续教材章节保守同组，书目身份未确认；非独立佐证。",
+  "assets": [
+    {
+      "source_line": 17,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/82850cd2f9834335d66e75dfb6eadeecd8000288b7ba3fee1949a5bd9b7cc2bc.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 43,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/0fe573d8942b36fe0946ffc846efee2466d6d6b81ec736914ddfb14ea8a58e7e.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 67,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/064bcc7ce1ef6c0896c1db627d798eb62de3a61088779b1a800a51c1db07e418.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 78,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/7f87849186b2c7423c9dd7146bfa187210edc576d87ab426855007745b37072f.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 108,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/75d7e333a683384c3df611a335de12a1d45e96f297b0d07b5d1b8e62b6517af0.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 115,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/9accad821c2b139c25775fe0f4c8adcaf2b42655db6c8d98899e1b7f219f64df.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 158,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/55df6bffd7cc75775d4e23c16457b88e37ab4d5fa5ddc01794a425c64d68ec1a.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 187,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/bae2467acdd19d42d63a8b1c11ae702a10b845ceb1c552d7f3a29b9af9183df4.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 202,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/36dc6dc3e618f0638df13422197f3dc0de88de584a8e70f8c41e9d091ac15980.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 234,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/2c7df8bf1b8268c176b7bb7d9718e5ed87eedda2b108cb57e3bf608cc234859e.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    },
+    {
+      "source_line": 256,
+      "source_url": "https://cdn-mineru.openxlab.org.cn/result/2026-11-20/c86e21ca-ca52-43d2-9caf-34f9071cb04e/3d83efa6ce9ff3d015cb2f8e499975cc6dc832b74d23c08878f9f6da0851bc1e.jpg",
+      "localized": false,
+      "path": null,
+      "sha256": null,
+      "read_status": "not_acquired",
+      "exclude_from_evidence": true
+    }
+  ]
+}

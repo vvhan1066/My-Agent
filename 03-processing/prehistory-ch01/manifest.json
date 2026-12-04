@@ -15,28 +15,41 @@
   },
   "outputs": [
     {
-      "file": "source-map.jsonl",
-      "records": 63,
-      "sha256": "7f052de04c29291f6d39f36f075764b183abea3cf0edec6ef0c9069e4a029c6b"
+      "file": "candidate-ledger.jsonl",
+      "sha256": "b7b00819ab64c5aa64ec526a4631a4c02aba17757f162bd7013e97f83b22f54f"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "78a755eacb7d1508d841a4856ac74eb0b24fb7edc67b508c35d772ac24b4806e"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "2ec163a7e7f134382b27cce428aaa6cae2d67082f7f2b774b04b0d9039df7973"
+    },
+    {
+      "file": "review-20261122.md",
+      "sha256": "0d56a5400173351c2c4267596c7c2c9a58714b91347caf45109335648499aedc"
     },
     {
       "file": "semantic-units.jsonl",
-      "records": 21,
-      "sha256": "6ee76bbea687a198fd338332542566644b2bcd6ec5f5c2a385790783fcd57e7f"
+      "sha256": "43f36cd131f34661f4c3d4d916f4f532db76f02fab7cf755a20a564df32a3a95"
     },
     {
-      "file": "candidate-ledger.jsonl",
-      "records": 20,
-      "sha256": "dbbc302faa528d5fa7e1306e70a2374376468398ae0f01e659e134cf6d225551"
+      "file": "source-map.jsonl",
+      "sha256": "7f052de04c29291f6d39f36f075764b183abea3cf0edec6ef0c9069e4a029c6b"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "69220f20723c1a3aafd387f15fc31e43797a211b648fde40686693868dc933a6"
     }
   ],
   "counts": {
     "semantic_units": 21,
-    "candidates": 20,
-    "ku_applied": 7,
+    "candidates": 22,
+    "ku_applied": 8,
     "claim_applied": 3,
     "relation_applied": 5,
-    "evidence_applied": 5,
+    "evidence_applied": 7,
     "deferred": 2,
     "structure_nodes_created": 0
   },
@@ -49,10 +62,24 @@
   ],
   "declared_status": "processed_pending_user_review",
   "not_claimed": [
-    "未做外部交叉验证，所有知识停留在 source_backed_only",
-    "未建结构节点，7 个 KU 的 topic_memberships 为空",
-    "未运行 lint / audit-confidence / reconcile"
+    "未运行 lint / audit-confidence / reconcile",
+    "新卡仍为source_backed_only；仅对三时代名称/分类做部分外核，未全面核实整章。",
+    "未为新术语添加主题归属或正式关系。"
   ],
   "created": "2026-11-17",
-  "mapping_granularity": "line-block"
+  "mapping_granularity": "line-block",
+  "review_status": "routine_reviewed_with_evidence_limits",
+  "review_work_package": "06-runtime/automation/20261122-history-version-review",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 2,
+    "existing_collected_applied": 0,
+    "new_evidence_applied": 2,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 9
+  },
+  "remaining_review_counts": {}
 }

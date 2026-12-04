@@ -1,0 +1,74 @@
+{
+  "doc_id": "undated-wang-color-recognition-interaction",
+  "source": {
+    "path": "02-sources/undated-wang-color-recognition-interaction/full.md",
+    "sha256": "424a5e94d45891f9436e5f6cb655288911feed39f2f9c22347441a40a197bd91",
+    "line_count": 120
+  },
+  "mapping_granularity": "line-block",
+  "scope": {
+    "blocks_total": 11,
+    "blocks_read": 11,
+    "read_status": "full_text",
+    "images_archived": 6,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 120,
+    "content_lines": 120,
+    "noise_lines": 0,
+    "noise_line_numbers": [],
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 11,
+    "candidates": 3,
+    "ku_applied": 2,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "evidence_collected": 9,
+    "evidence_applied": 0,
+    "deferred": 1,
+    "mentions": 3,
+    "structure_nodes_created": 0
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "b8d8cfae718a758e665b7fecb3e540907892a3d499cebb8cfe7793f405fdb936"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "4706710bb053051ac169bbef7c0c888601dbc4551499634b2eec08541af9342a"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "3ecae96e74a523418214935563a8269bfbd585e00ce39e62ca880fbd2183595b"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "285538c339d3d90145eeb011ae94c7be63017fc2c9657042d0dbf3cd9d1f380f"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "1580af8d6acef8b91ec94e047fb3f1d0ef0f8d2c71bd98368cf1812782a34aac"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "2c333d9c94b92cd3de6cb89e9591d575161ea054da51e31934161eeecaa5168e"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "b9e5e0c67ff303d1ddc9d71cfb779000250b9fedffd0336ce83288c587fb70f4"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-11-21",
+  "not_claimed": [
+    "外部交叉验证",
+    "图像语义阅读",
+    "目标用户效果验证",
+    "所有概念穷尽抽取"
+  ]
+}

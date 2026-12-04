@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "same_id_collected_to_applied": 29,
+  "matching_log_rows": 29,
+  "cards_validated": 3,
+  "points_narrowed": 1,
+  "images_individually_observed": 20,
+  "primary_memberships_added": 3,
+  "supporting_memberships_added": 5,
+  "global_unique_evidence_ids": 1311,
+  "global_applied_log_pairs": 1109,
+  "immutable_files_hash_checked": 2093,
+  "whole_card_status_changes": 0,
+  "formal_relations_added": 0
+}

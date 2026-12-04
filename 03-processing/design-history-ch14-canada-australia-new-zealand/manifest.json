@@ -1,0 +1,83 @@
+{
+  "doc_id": "design-history-ch14-canada-australia-new-zealand",
+  "source": {
+    "path": "02-sources/design-history-ch14-canada-australia-new-zealand/full.md",
+    "sha256": "01377ae2d3af41406330f91b3ddd8e2d8d68623a0f44dc3909b4d9a7f69f2189",
+    "line_count": 503
+  },
+  "scope": {
+    "blocks_total": 26,
+    "blocks_read": 26,
+    "read_status": "full_text",
+    "images_archived": 18,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 503,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 26,
+    "mentions": 3,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 12,
+    "evidence_applied": 12
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "a4a24d828a9ff13c69014f6c5a0a241d0387ce07ac6593158e2050f3bddd355e"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "2dbab7d0208be980cf716c3d389f707fcc4f29967823188d06ea47783603d59f"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "12ad7112ce0f693ef0e001ad6211ed23dfe55a4b1945928c5d7559b67c84f4ec"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "775538eedcc5c760cf386c1a95ba1113ae9178996c464bc4e9165a5b790f2b55"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "9abf76c7752f26a4e63329e253f74008e43e502259884d7038ea7b01c37b2593"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "927a9613bc4c062abf19d8f1b5f0cd8b0a013720934d23e106335c41e037a509"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "38e09f7b3e4f62c31baaae2a407ab919de688c7e0529cb860f727e607876eb1c"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "2797b40bb2c72a05f9075c69a16421d79e0bd671791be8782eed551ac0bfc641"
+    },
+    {
+      "file": "review-20261125.json",
+      "sha256": "3d9f079448f4a7290817e9113a017af0bdd5a6943fcc2a9a9801fa2837715f07"
+    }
+  ],
+  "review": {
+    "file": "review-20261125.json",
+    "result": "reviewed_at_source_level",
+    "reviewer": "agent",
+    "verification_status": "source_backed_only",
+    "external_pending": true,
+    "human_review_pending": true
+  },
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-history-review-round3",
+  "remaining_review_counts": {
+    "deferred": 2
+  },
+  "round3_candidate_counts": {
+    "rejected": 1
+  }
+}

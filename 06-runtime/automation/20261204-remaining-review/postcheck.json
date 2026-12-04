@@ -1,0 +1,45 @@
+{
+  "all_passed": true,
+  "checks": {
+    "exact_files_match": true,
+    "original_hashes_unchanged": true,
+    "inventory_no_errors": true,
+    "cards_still_120": true,
+    "remaining_claims_105": true,
+    "remaining_ku_6": true,
+    "no_remaining_structure_proposals": true,
+    "119_decisions_match_ledgers": true,
+    "139_nodes": true,
+    "18_topics": true,
+    "formal_edges_8": true,
+    "navigation_edges_152": true,
+    "graph_inputs_unchanged": true,
+    "19_memberships": true,
+    "evidence_ids_unique": true,
+    "1324_applied_evidence": true,
+    "new_evidence_logged_and_exact": true
+  },
+  "counts": {
+    "knowledge_units": 120,
+    "topics": 18,
+    "domains": 1,
+    "nodes": 139,
+    "edges_by_kind": {
+      "formal": 8,
+      "primary": 64,
+      "supporting": 70,
+      "hierarchy": 18
+    },
+    "status": {
+      "source_backed_only": 120
+    }
+  },
+  "claim_decisions": {
+    "deferred": 105,
+    "rejected": 10,
+    "no_delta": 4
+  },
+  "remaining_claims": 105,
+  "remaining_ku_candidates": 6,
+  "remaining_structure_candidates": 0
+}

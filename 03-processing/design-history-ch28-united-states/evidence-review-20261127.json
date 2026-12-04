@@ -1,0 +1,1569 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 82,
+  "evidence_applied": 82,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-444",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 27,
+        "end": 27
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——胡佛推动简化尺寸规格和标准化减少工业浪费，效率也是产品系统的组织问题。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将简化规格和标准化作为减少工业浪费的政策目标。",
+      "excluded_scope": "浪费已经减少、原文废物与浪费术语已校勘，或胡佛任职和政策成效已外核。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-445",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 31,
+        "end": 31
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——蔡斯关注独立产品评估与消费者信息组织，产品质量需要超出广告的评价途径；机构年代仅按本章。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述蔡斯关注独立产品评价及信息发布组织。",
+      "excluded_scope": "机构成立年、名称和法定职权已核实，或独立评价必然准确且可替代全部消费者判断。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-446",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 35,
+        "end": 35
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——消费者工程与减少浪费的主张存在冲突，设计促进购买不等于资源和代际利益改善。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章批评消费者工程的资源充裕假设，将促购与浪费及代际负担区分。",
+      "excluded_scope": "消费者真实偏好、资源供给和代际成本已测量，或术语起源及作者身份已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-447",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 75,
+        "end": 75
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——移民现代设计者的单件小批实践与工业顾问不同，也可能为大厂提供先例，不用一条职业起源覆盖所有路径。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分移民设计者小批工艺实践和顾问路径，并叙述其为大型制造商提供先例。",
+      "excluded_scope": "所有移民均属同一路径、工业设计职业起源及影响链已独立证明。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-448",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 101,
+        "end": 101
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——韦伯航线椅考虑结构和运输成本，即使有迪斯尼订单也没有实现大众市场生产，订单与量产须分开。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述航线椅结构与运输考虑，并区分迪斯尼订单和大众市场生产。",
+      "excluded_scope": "订单数量、实际运输成本、制造史和最著名排名已核实，或有订单就证明量产。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-449",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 103,
+        "end": 103
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——冯内森的现代灯具与妻子格瑞塔密切合作，未量产产品的行业评价不等于普及销量。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确提及冯内森与格瑞塔合作，并将未量产灯具赋予行业评价。",
+      "excluded_scope": "新标准为正式规范、玻璃纤维年代和履历已核实，或评价等于销量普及。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-450",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 129,
+        "end": 129
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——AUDAC集合工业、建筑、摄影、工艺和室内等设计者，反对只由建筑师领导应用艺术的观点。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述AUDAC多专业成员及反对建筑师独占领导的主张。",
+      "excluded_scope": "成立与回应展览的时间逻辑已校勘、全部成员立场一致或展览影响有测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-451",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 139,
+        "end": 139
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——无线城室内由手工艺人和艺术家协作，露丝李维斯参与壁纸地毯，材料和空间贡献不能只归总规划者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "结合L137的协作上下文，本段明确描述露丝·李维斯的壁纸地毯与其他室内设计贡献。",
+      "excluded_scope": "所有空间和材料归一个人、现代生活适配效果及完整年表署名已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-452",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 167,
+        "end": 167
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——MoMA允许Castleton使用博物馆名字，同时保留每件设计投产前审核权，机构推广会直接约束产品。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者叙述MoMA允许使用名称同时保留产品投产前审核权。",
+      "excluded_scope": "协议原件和权利范围已独立核实、所有产品实际均审核或审核改善市场效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-453",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 169,
+        "end": 169
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——蔡塞尔餐具从1943准备到战后投产，并受到博物馆对釉色和统一外观的要求，方案与量产阶段须分开。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分餐具准备和战后投产，并描述博物馆对釉色外观的要求。",
+      "excluded_scope": "具体审核文件、年份及全部款式已核实，或包豪斯美学等于客观更优。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-454",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 196,
+        "end": 196
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——罗德以模块家具连接不同空间用途，并发展经理办公室组合系统；本段任期和生卒矛盾不确认。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述罗德的跨空间模块家具和办公室组合系统。",
+      "excluded_scope": "任职生卒、15模块400组合和市场优势已外核，或实际组合均可用。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-455",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 200,
+        "end": 200
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——玛丽负责拉塞尔赖特设计的宣传和产品命名，市场组织也是合作成果的一部分。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将赖特宣传及浅色家具系列的金发女郎命名归于玛丽。",
+      "excluded_scope": "全部产品命名均由她承担、60件规模和市场成败已独立核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-456",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 206,
+        "end": 206
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——美国现代餐具以多种颜色和功能单品组合，部分餐盘设置食物分隔，不必固定购买同样式整套。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述美国现代餐具按颜色功能组合，部分餐盘分隔食物。",
+      "excluded_scope": "可以组合使用就等于证实可按单件购买、首冠名产品及具体上市颜色史已外核。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-457",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 212,
+        "end": 212
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——美国方式项目虽汇集设计者工匠厂商，却因合同管理复杂而失败，合作数量不等于组织可行性。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将美国方式项目的失败联系复杂合同管理。",
+      "excluded_scope": "合作人数合同数量及唯一失败原因已独立核实，或多方合作必然失败。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-458",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 214,
+        "end": 214
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——菲斯塔提供可混搭的彩色单件，家具和餐具均出现从固定套装转向用户自由搭配的方向。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确描述Fiesta等以彩色单件供用户混合搭配，并类比家具。",
+      "excluded_scope": "生产年表数量和销量已外核、所有家具均如此或存在确定直接影响。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-459",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 223,
+        "end": 223
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——提革分析Steuben销售生产后提出产品、命名、广告与身份定位的整体策略，工业设计不限于器形。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述提革分析产品生产销售，并提出命名、广告和身份定位的整体建议。",
+      "excluded_scope": "实际顾客获得精英身份、策略带来销量或完整设计归属已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-460",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 227,
+        "end": 227
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Libbey通过工程部门处理杯口抗碎结构，并以安全边缘商标销售；抗碎性能未本轮检测。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述工程部杯口珠唇结构及No-Nik安全边缘商标。",
+      "excluded_scope": "抗碎安全性能已检测、专利保护范围及机器首创已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-461",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 231,
+        "end": 231
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Libbey的项目涉及外部工业设计师、驻厂负责人和长期女性顾问戴蒙德，应保留不同决策和设计贡献。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者分别描述外部设计师、驻厂主管及戴蒙德的长期顾问参与。",
+      "excluded_scope": "女性天然更懂消费者、公司合并和个人完整任期及产品署名已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-462",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 243,
+        "end": 243
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——斯坦奇将火柴、方糖、眼镜等日常物摄影转化为织物抽象图案，阴影也参与图案形成。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述以日常物摄影和阴影形成织物抽象图案。",
+      "excluded_scope": "所有拍摄工艺细节及最新颖排名已核实，或图案实际带来商业成功。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-463",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 263,
+        "end": 263
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——盖迪斯通过问卷把清洁需求转化为电炉挡板和炉面盖，并处理釉面制造问题；清洁效果与首创未实测。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者叙述问卷清洁需求、挡板炉盖和釉面问题的设计处理。",
+      "excluded_scope": "样本代表全国女性、清洁效果和首创已测试，或白色普及由其设计单独造成。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-464",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 265,
+        "end": 265
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——电炉用标准零件组合形成不同方案，并以设计师名字促销；量产系统和作者营销可同时存在。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述标准零件组合不同电炉方案，并以设计师署名促销。",
+      "excluded_scope": "销售量提高的因果、唯一作者及艺术品高效的宣传主张已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-465",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 267,
+        "end": 267
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——流线型从减阻技术发展成效率现代感的视觉象征，不能仅凭外观确认空气动力性能。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者及所引历史学家区分流线型减阻解释与效率现代感的视觉象征。",
+      "excluded_scope": "每种流线外观实际减阻、首提概念和公众反应已独立测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-466",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 280,
+        "end": 280
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——德雷夫斯对GE冰箱的再设计涉及隐藏冷凝器、取消传统家具式腿部，改变整机布局而非只装饰外壳。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述GE冰箱隐藏冷凝器和取消传统家具式腿的布局改动。",
+      "excluded_scope": "完整委托年表和单人作者归属已核实，或这些布局实际提升性能。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-467",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 284,
+        "end": 284
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Toperator把控制器放在榨干臂上，并整合发动机洗衣桶外壳；具体控制可达性未评价。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述洗衣机控制器置于榨干臂，并以整体外壳包覆动力部件和洗衣桶。",
+      "excluded_scope": "发动机一词的精确技术类别已校勘、控制可达性与安全或销量已验证。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-468",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 286,
+        "end": 286
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——贝尔电话项目从分析用户反馈走向设计者与工程师协作，原文句尾缺失不能补出完整技术过程。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本段完整部分描述用户反馈分析及设计师与贝尔工程师合作。",
+      "excluded_scope": "段尾未完的完整技术比较、302投产和爱立信影响关系已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-469",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 298,
+        "end": 298
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——顾问事务所包含工程师、建筑师、绘图员和模型师，公众熟悉的个人署名不代表单人完成。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述顾问事务所由工程师建筑师绘图员模型师等共同组织。",
+      "excluded_scope": "罗维个人完成全部工作、展示客户必然有效或所有事务所均同一组织。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-470",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 303,
+        "end": 303
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——冷点冰箱实际主设计师为霍奇曼；原文又将年度适度改型与最初彻底重设计区分，不能全归罗维个人。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确提及霍奇曼为项目主设计师，并区分首次重设计与年度调整。",
+      "excluded_scope": "全部作品归罗维、销量成功与废止策略成效已有数据，或型号年表已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-471",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 305,
+        "end": 305
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——万国收割机委托从机械外壳延伸到标志、替换零件包装和标准服务中心，产品与服务接触物共同设计。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述万国收割机产品外壳、标志、零件包装和服务中心的跨载体委托。",
+      "excluded_scope": "首批量拖拉机优先权、原设计危险卫生程度和新方案安全改善已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-472",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 309,
+        "end": 309
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——提革把生产条件、市场研究、草图和最终模型组织为设计过程，形式选择依赖制造与商业背景。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述提革以生产市场研究、草图和模型组织的过程。",
+      "excluded_scope": "方法普遍有效、商业效益已测量或完整步骤就是现代必行流程。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-473",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 319,
+        "end": 319
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——CBS委托莱斯凯泽处理播音空间、麦克风外壳和视觉识别，建筑项目也可引出产品与传播设计。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述CBS改造播音空间的委托包含麦克风外壳与视觉识别。",
+      "excluded_scope": "未建办公楼已经落地、全部设计归属和任职年份已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-474",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 331,
+        "end": 331
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——西尔斯零售扩展需要导向、展示装置和灯具等空间规范，不只增加产品品类。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述西尔斯零售规划中的导向、展示和灯具设置。",
+      "excluded_scope": "全部商店执行统一规范、对手直接导致组织建立或首整车保险杠已证实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-475",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 333,
+        "end": 333
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——斯文森领导建筑产品包装团队，从评估外部供货商品质量外观到重新设计自有产品，内部设计具有采购协调职责。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述斯文森团队由评估外部供货转为重新设计自有产品。",
+      "excluded_scope": "第一女性主管排名、完整采购职权和全部产品改善效果已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-476",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 341,
+        "end": 341
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——GE组合厨房以模块家电安排空间，将冰箱、垃圾处理和洗碗设备纳入系统，不仅是家具布局。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述组合厨房用模块家电组织空间，包含冰箱垃圾处理和洗碗设备。",
+      "excluded_scope": "所有住宅可适配、效率与便利已测试，或上市年表和德国先例全已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-477",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 343,
+        "end": 343
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——多纳直接进入西屋工程团队开发方案，与把设计者限制为色彩造型的组织方式不同。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分多纳进入工程团队和其他组织仅安排造型色彩的方式。",
+      "excluded_scope": "全部公司和工程师均如此、人物生卒及任职无误或该组织必然更有效。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-478",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 361,
+        "end": 361
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——富勒把模块住宅与用水过滤循环、废物处理和资源节约联系，建设速度与量产首例仍待核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将富勒模块住宅与过滤循环、废物处理和资源节约目标联系。",
+      "excluded_scope": "一天建房和首量产卫浴、系统性能及全部创新后来普及已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-479",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 366,
+        "end": 366
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Dymaxion汽车停留原型阶段，不能将性能宣称写为已获得大众市场采用。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把Dymaxion车写为未超出原型阶段。",
+      "excluded_scope": "100迈11人等指标已验证、垂直起飞计划实现或原型等于大众采用。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-480",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 378,
+        "end": 378
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——科根叙述女性设计者面对工程能力偏见，并聘其他女性参与工作，缺少职业机会不能推为缺少能力。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述科根面对机械能力偏见并聘用女性的经历。",
+      "excluded_scope": "女性先天更懂消费或更有决心、首雇非裔的优先权及群体能力概括成立。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-481",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 380,
+        "end": 380
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——温斯洛把黑人设计者的局限联系到制造销售与工业参与条件，艺术作品存在不自动带来商品化渠道。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者及温斯洛引述将黑人设计机会联系制造销售和工业参与条件。",
+      "excluded_scope": "杂志译名日期与引文已校勘、所有黑人经历一致或存在艺术就证明机会平等。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-482",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 394,
+        "end": 394
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——女性发明者在照明、电力及其他领域参与技术开发，不能用行业署名稀少替代能力判断。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章举女性在照明和电力等技术开发的案例，并把行业机会与能力区分。",
+      "excluded_scope": "计算机等同现代计算机、专利内容和个人完整署名已查档，或所有参与限制只有单一原因。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-483",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 404,
+        "end": 404
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——设计手册将机械外壳、按钮、面板和指针的视觉关系纳入产品设计，界面呈现与机械功能需要联系。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者转述设计手册将按钮面板指针的视觉安排与机械功能联系。",
+      "excluded_scope": "按钮必然优于操作杆、界面可用性已实测或流线型形式普遍更好。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-484",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 447,
+        "end": 447
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——通用以全尺寸油泥模型呈现设计，模型师是团队的一部分，不把厄尔当作模型技术唯一发明者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述通用的全尺寸油泥模型及模型师参与，并提及更早使用者。",
+      "excluded_scope": "厄尔唯一发明模型技术、1916和具体首创归属已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-485",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 449,
+        "end": 449
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——通用从工程、广告、建筑等背景培养造型者，并通过具体零部件任务训练，职业能力可跨领域发展。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述从不同职业招募、通过零部件任务训练汽车造型者。",
+      "excluded_scope": "所有人胜任、教学或就业效果已测量，或全部个人职业年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-486",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 453,
+        "end": 453
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——通用在若干标准车身基础上用格栅、车灯、仪表盘和内饰形成车型差异，标准平台与变体设计并存。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述标准车身外壳通过格栅车灯仪表内饰等形成车型变化。",
+      "excluded_scope": "四类平台和所有车型兼容已核实、制造效率提升已测量或正式接口规范已提供。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-487",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 463,
+        "end": 463
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Y-Job以概念车测试公共反应和潜在量产特征，展示价值与实际量产必须区分，世界首例尚未核验。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将Y-Job概念展示与观察公众诉求及潜在量产特征联系，明确未量产。",
+      "excluded_scope": "世界第一概念车、反应测试方法及最具远见声誉有独立数据。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-488",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 481,
+        "end": 481
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——克莱斯勒造型部门受工程体系控制，部门名称相似不代表与通用拥有相同决策权。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述克莱斯勒造型办公室在工程体系下的职责与汇报关系。",
+      "excluded_scope": "相同部门名称就等于相同决策权、完整年表已外核或可补段尾残句。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-489",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 489,
+        "end": 489
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Airflow整合技术革新但商业失败，本章还记录制造缺陷及公众趣味，不能只把失败归结外形超前。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者同时以公众趣味和早期制造缺陷解释Airflow商业失败。",
+      "excluded_scope": "唯一原因已确定、销量及缺陷有独立调查或所有版本同样失败。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-490",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 493,
+        "end": 493
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Nash座椅可变为睡觉空间，汽车行业也有女性参与内饰和仪表盘设计；段中公司归属存在疑点。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本段描述可变后座睡眠用途，并提及女性参与内饰和仪表盘设计。",
+      "excluded_scope": "纳什斯图特贝克归属混写已解决、首雇女性优先权与睡眠安全已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-491",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 495,
+        "end": 495
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Scarab取消乘客固定座位以形成灵活排列，但高价和手工小批限制市场，不宜以先进等同成功。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Scarab乘客座椅灵活布局，并将高价手工小批与市场限制联系。",
+      "excluded_scope": "首迷你厢式车、9辆及价格倍数已外核，或先进技术必然成功。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-492",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 497,
+        "end": 497
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Texaco加油站以基本原型和多种变体组织品牌、油泵与保养区域，服务流程与识别共同设计。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述Texaco基本原型及变体结合标志、油泵和保养区域。",
+      "excluded_scope": "全国采用覆盖率、最流行款及服务效率识别效果已有测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-493",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 524,
+        "end": 524
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——联合太平洋列车采用可旋转偏振玻璃减眩和不同观景休息设施，技术与服务体验共同变化；效果未实测。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述偏振玻璃调角减眩的方案和不同列车休息观景设施。",
+      "excluded_scope": "实际减眩舒适效果、型号城市译名和首流线列车的年表已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-494",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 530,
+        "end": 530
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Zephyr外形工程师与建筑内饰团队合作，座椅、非直射照明及颜色构成客舱方案。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分Zephyr外形工程师与建筑内饰团队，并描述座椅灯光颜色。",
+      "excluded_scope": "末段M10000交错主语已校勘、全部内饰归属及舒适效果已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-495",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 540,
+        "end": 540
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Mercury通过改造既有车体控制成本，选择再设计可改变项目可行性；统一设计首例未核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将Mercury既有车体改造与降低开支、使项目继续的解释联系。",
+      "excluded_scope": "首统一设计优先权、实际节省金额或项目唯一可行方案已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-496",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 553,
+        "end": 553
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——20世纪特快在餐具、文具、火柴盒上重复字体色彩，并可把餐车转换成夜间娱乐场景，识别与时段用途结合。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "结合列车上下文，本段描述跨物件字体色彩重复与餐车夜间用途转换。",
+      "excluded_scope": "全部细节归同一人、豪华趣味为客观等级或转换便利与服务成效已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-497",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 574,
+        "end": 574
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Frances Waite Geddes设计中国快艇内饰，以减座位换取可变卧铺空间，并使用可拆洗面层；不把该项目全部归丈夫。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确把内饰交弗朗西斯设计，并描述减座、卧铺转换和可拆洗面层。",
+      "excluded_scope": "全部贡献归丈夫、三分之一数据和飞机身份已外核或乘坐卫生安全已验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-498",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 589,
+        "end": 589
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——DC3由大型工程绘图团队开发，并因原有机身不适合卧铺而提出更大机型，需求可影响基本结构。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将狭窄机身的卧铺需求联系更大DC3机型及工程绘图团队。",
+      "excluded_scope": "400多人和首靠载客盈利、所有因果及性能已有独立数据。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-499",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 595,
+        "end": 595
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——航空服务设计延伸到休息室、订票程序、交通控制和机场，不能只按飞机外观理解行业发展。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述服务延伸到休息室、集中订票、交通控制和机场。",
+      "excluded_scope": "集中程序等于完整全流程系统、首空管优先权和普通乘客实际准入已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-500",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 603,
+        "end": 603
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Aerocycle的流线装饰增加重量并使踩踏更难，视觉上的速度感可能与实际使用负担冲突。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者认为Aerocycle的流线装饰增加重量和踩踏负担。",
+      "excluded_scope": "首充气胎优先权、实际重量踩踏测试与停产唯一原因已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-501",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 615,
+        "end": 615
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——职业设计教育包含材料、模型、工业流程和工厂参观，里德的雕塑教学参与不能被忽略。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述材料模型工业流程和工厂参观教学，并提及里德雕塑教学参与。",
+      "excluded_scope": "第一工业设计教育项目、人物矛盾卒年及全部任职已外核，或教学效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-502",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 627,
+        "end": 627
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——克兰布鲁克重视导师学徒社区，但严格课程改革遭到抵触，教育组织存在不同目标而非天然统一。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者并列导师社区模式与严格课程改革抵触，保留洛哈等教师实践。",
+      "excluded_scope": "所有师生统一反对改革、商业成功和离任原因已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-503",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 637,
+        "end": 637
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——莫霍利学校虽由企业资助，仍以实验性思维而非传统产业岗位训练为重点，资助与教学目标不必相同。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分企业资助和学校实验性思维培养的目标。",
+      "excluded_scope": "实验教学实际更有效、企业全都支持或财务及并校年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-504",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 641,
+        "end": 641
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Kepes照明车间结合摄影、电影、字体和版式，以光空间线色及蒙太奇训练视觉组织。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Kepes车间整合摄影电影字体版式与光空间线色等训练。",
+      "excluded_scope": "视觉能力实际提升、著作影响排名与完整课程史已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-505",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 645,
+        "end": 645
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——安妮亚伯斯通过编织车间训练工业生产设计，黑山学院的材料实验包含独立女性教育贡献。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确描述安妮负责纺织车间及面向工业生产设计的培养。",
+      "excluded_scope": "全部纺织品独自完成、包豪斯精神为固定标准或工业就业效果已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-506",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 651,
+        "end": 651
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——社区艺术中心把课程展览带到难以接触艺术机构的人群，黑人女性在纺织、服装和金属教学中有具体贡献。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述社区中心拓展艺术教育的目标及黑人女性的具体教学贡献。",
+      "excluded_scope": "所有边远人群均获服务、就业平等已经实现或全部职务年表已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-507",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 670,
+        "end": 670
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——福特展结合工业照片、生产流程与体验驾驶，展览将信息与娱乐组织为整体参观体验，销售效果尚未验证。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述福特展以工业照片、流程展示及体验驾驶组织信息娱乐。",
+      "excluded_scope": "19号路长度和展览年份已核实、设立新标准为正式规范或销售效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-508",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 678,
+        "end": 678
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——芝加哥博览会的普遍进步叙事伴随黑人参与机会限制，道森的社会图表展区是其中少数例子。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者批评博览会黑人参与机会限制，并描述道森的社会图表展区。",
+      "excluded_scope": "全国全体参与和就业情况已完整调查、图表数据准确或全部人物年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-509",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 686,
+        "end": 686
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——纽约世博通过扶梯、桥和螺旋坡道组织观看与离场，动线是展览体验的一部分，不能据此确认无障碍。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述扶梯桥与螺旋坡道组织参观离场。",
+      "excluded_scope": "坡度宽度等符合无障碍要求、所有观众都能使用或高度尺寸已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-510",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 693,
+        "end": 693
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Democracity结合模型、旋转舞台、灯光音乐和叙事表达未来城市，情感叙事不等于实际规划效果。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本段完整部分描述旋转舞台、灯光音乐叙事及未来城市表达。",
+      "excluded_scope": "仅此引文独立证明模型构造、情感说服效果或真实规划可行性已测试。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-511",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 749,
+        "end": 749
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——CCA广告将图像与少量单词整合以表达企业研究定位，隐喻不能替代研发能力证明。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述CCA广告以少量词和图像隐喻呈现研发定位。",
+      "excluded_scope": "广告证明实际研发能力、12张数量及委托归属已外核或受众反应已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-512",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 754,
+        "end": 754
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——White摄影学校以问题为起点，结合构成、灯光和印刷寻找方案，艺术训练可通向商业摄影。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述怀特学校以问题、构成灯光和印刷组织方案。",
+      "excluded_scope": "首广告摄影师优先权、广告照片普及时间或学习转就业效果已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-513",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 764,
+        "end": 764
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——户外广告牌与出版广告的信息量和图文角色不同，前者更依赖图像及简短文字，应按媒介条件组织内容。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分户外广告牌图像主导和简短文案的媒介安排。",
+      "excluded_scope": "所有出版广告皆同一形式、任何户外场景必然适合该规则或效果已实测。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-514",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 806,
+        "end": 806
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Life用照片组织专题，并以图表解释科学医疗概念，编辑设计参与信息解释；首美国照片杂志未核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述Life以照片专题及图表解释科学医疗概念的编辑工作。",
+      "excluded_scope": "首美国照片杂志、解释准确性或读者理解和健康效果已验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-515",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 817,
+        "end": 817
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Agha把留白、不对称、彩照和跨页序列结合，重视页面间视觉连续性，不只是单页排版。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Agha的留白不对称彩照和跨页顺序组织。",
+      "excluded_scope": "最大视觉延续性已有测量、全部影响链和任职年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-516",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 829,
+        "end": 829
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Brodovitch以有限字体、留白和电影般页面序列组织杂志，传统字体也可用于现代编辑方法。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "结合L827的角色上下文，本段描述Brodovitch有限字体留白和电影般页面序列。",
+      "excluded_scope": "效果精彩为客观测量、所有作品的启发来源和提携年表已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-517",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 854,
+        "end": 854
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Dwiggins将纸张、排版、装饰和插画统一到普通贸易书籍中，整体设计不只属于精装限量书。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述Dwiggins为普通书籍整合纸张排版装饰插画。",
+      "excluded_scope": "280本数量及第一本书的断句已校勘、整合就代表实际阅读更好。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-518",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 858,
+        "end": 858
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——自由书籍设计者将文本作为设计依据，但简约、实验和传统之间存在不同实践，不是统一风格。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者并列以文本为依据的书籍设计与简约实验等不同实践。",
+      "excluded_scope": "自由书籍设计职业首创和年产数量已核实、所有人有统一风格。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-519",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 864,
+        "end": 864
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——道格拉斯获得部分黑人或非洲主题书籍委托，有限机会不代表主流出版已消除种族隔离。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述道格拉斯得到部分相关主题委托而出版领域仍有种族隔离。",
+      "excluded_scope": "所有黑人仅能做同类书、全部版本署名已外核或有委托即意味着平等。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-520",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 939,
+        "end": 939
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Griffith团队针对报刊和电话目录开发字体，以可读性和版面密度为目标；实际识读表现本轮未测试。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将报刊及电话目录字体联系可读性目标和紧凑字形。",
+      "excluded_scope": "3000份报纸等采用统计、标准字体地位及识读密度表现已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-521",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 941,
+        "end": 941
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Dwiggins的Metro与后续书籍字体面向广告和正文不同用途，字体应用场景影响设计任务。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分Metro广告用途与后续书籍字体的任务。",
+      "excluded_scope": "精确字体谱系年表和市场采用程度已外核、某字体普遍更可读。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-522",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 965,
+        "end": 965
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——高中Art Squad通过学校活动和出版项目引入现代平面设计，实践教育不只发生于专业学院。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Art Squad在高中通过学校活动和出版项目开展设计实践。",
+      "excluded_scope": "全部学生成就由此导致、各届时间与欧洲影响链已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-523",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 969,
+        "end": 969
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Rand把铁丝网与礼品丝带并置用于杂志封面，使一个图形承载多重意义；非商业刊物提供实验空间。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将兰德封面中铁丝网充当礼品丝带解释为多义图形。",
+      "excluded_scope": "它是两个独立物件并置、读者解读一致或刊物无商业限制的绝对范围成立。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-524",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 979,
+        "end": 979
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——FAP海报用于文化健康安全和旅游，丝印的色彩与成本条件影响制作选择，并有多位女性设计者参与。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本段列举FAP海报的文化健康旅游用途、丝印条件及博克等参与者。",
+      "excluded_scope": "仅凭姓名判定性别、成本色彩优势适用于全部工艺情形或健康宣传已证明效果。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-525",
+      "target": "ku-publication-design-history-ch28-united-states",
+      "doc_id": "design-history-ch28-united-states",
+      "location": {
+        "start": 981,
+        "end": 981
+      },
+      "source_ref": "02-sources/design-history-ch28-united-states/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——REA用简化物象及照片传播农村电气化信息，政府也采用Modley推广的图形统计；宣传图像不独立证明项目成效。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述REA简化物象照片宣传和Modley推广图形统计。",
+      "excluded_scope": "1937美国全无电、宣传图证明电气化成效或首创谱系全部核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-us-20261127"
+}

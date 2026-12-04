@@ -1,0 +1,107 @@
+{
+  "review_id": "rev-20261125-design-history-ch05-asia-africa-americas",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-147",
+      "old_evidence_id": "ev-0f35ad34bb3512ec",
+      "location": {
+        "start": 19,
+        "end": 19
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "兵马俑生产被描述为监工管理小队、组合有限基本部件并手工补充细节，原文明确区分于装配线。"
+    },
+    {
+      "evidence_id": "ev-20261125-148",
+      "old_evidence_id": "ev-3455287c58369ee6",
+      "location": {
+        "start": 27,
+        "end": 27
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "章节用漆匠、轮金工、画家和抛光工说明漆器制作的工种分工，不采纳该行朝代标记。"
+    },
+    {
+      "evidence_id": "ev-20261125-149",
+      "old_evidence_id": "ev-797535a2c22b0bcb",
+      "location": {
+        "start": 55,
+        "end": 55
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者把阶梯叠置筒形窑具解释为增加单次烧制数量的方式。"
+    },
+    {
+      "evidence_id": "ev-20261125-150",
+      "old_evidence_id": "ev-be911c0c9ad32258",
+      "location": {
+        "start": 85,
+        "end": 85
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "毕昇活字叙述突出字模按文本排列和重复使用，与每部新书另雕木版的方式比较。"
+    },
+    {
+      "evidence_id": "ev-20261125-151",
+      "old_evidence_id": "ev-6207ce2f77f8ae95",
+      "location": {
+        "start": 116,
+        "end": 116
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "章节从女性书写和音节文字讨论假名使用，并描述汉字与假名组合的书面日语形式。"
+    },
+    {
+      "evidence_id": "ev-20261125-152",
+      "old_evidence_id": "ev-7473e0abb432bfc8",
+      "location": {
+        "start": 136,
+        "end": 136
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "寺庙、城镇和日常用户的订单被用于解释印度工匠群体的合作及生产分工。"
+    },
+    {
+      "evidence_id": "ev-20261125-153",
+      "old_evidence_id": "ev-48cac1f974610355",
+      "location": {
+        "start": 181,
+        "end": 181
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "特奥蒂瓦坎陶器作坊和陶土模具被用于说明城市需求与分工生产；原文数量未独立核对。"
+    },
+    {
+      "evidence_id": "ev-20261125-154",
+      "old_evidence_id": "ev-d53224a592860a4e",
+      "location": {
+        "start": 213,
+        "end": 213
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "北极器物叙述将冰屋、不同用途的鱼叉、海豹油灯和犬拉雪橇与环境适应联系。"
+    }
+  ]
+}

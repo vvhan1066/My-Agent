@@ -1,0 +1,26 @@
+{
+  "doc_id": "design-history-ch36-japan",
+  "original_path": "E:\\设计史论\\世界设计史II_章节切分\\第36章亚洲：日本.pdf",
+  "archived_pdf": "02-sources/design-history-ch36-japan/original-chapter-supplement-20261126.pdf",
+  "sha256": "8b44e93a6c3d5037716d006396240b82c6e306f894e7b26cd230c7a2d6bea2a4",
+  "independence": "same_chapter_not_new_independent_source",
+  "canonical_body_unchanged": true,
+  "review_scope": "only_the_listed_pages_not_the_whole_PDF",
+  "pages_visually_checked": [
+    {
+      "pdf_page_1based": 5,
+      "printed_page": "885",
+      "observation": "钛合金与1998—1954等也见纸面。"
+    },
+    {
+      "pdf_page_1based": 8,
+      "printed_page": "888",
+      "observation": "三岛由纪夫与Mizutani英文错配也见纸面。"
+    },
+    {
+      "pdf_page_1based": 39,
+      "printed_page": "919",
+      "observation": "18世纪后期电力、汽车、电报表述也见纸面；不据此填正年代。"
+    }
+  ]
+}

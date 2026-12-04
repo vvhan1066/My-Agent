@@ -1,0 +1,357 @@
+{
+  "existing_knowledge_units": [
+    {
+      "id": "ku-model-deepseek-r1",
+      "title": "DeepSeek-R1",
+      "path": "04-knowledge/units/models/deepseek-r1.md",
+      "aliases": [
+        "DeepSeek-R1",
+        "DeepSeek V3",
+        "R1"
+      ]
+    },
+    {
+      "id": "ku-person-feng-baifan",
+      "title": "冯白帆",
+      "path": "04-knowledge/units/persons/feng-baifan.md",
+      "aliases": [
+        "冯白帆"
+      ]
+    },
+    {
+      "id": "ku-person-hero-of-alexandria",
+      "title": "亚历山大的希罗（Hero）",
+      "path": "04-knowledge/units/persons/hero-of-alexandria.md",
+      "aliases": [
+        "Hero"
+      ]
+    },
+    {
+      "id": "ku-place-mohenjo-daro",
+      "title": "摩亨佐达罗",
+      "path": "04-knowledge/units/places/mohenjo-daro.md",
+      "aliases": [
+        "Mohenjo-Daro"
+      ]
+    },
+    {
+      "id": "ku-place-olduvai-gorge",
+      "title": "奥杜韦峡谷",
+      "path": "04-knowledge/units/places/olduvai-gorge.md",
+      "aliases": [
+        "Olduvai Gorge",
+        "Olduvai"
+      ]
+    },
+    {
+      "id": "ku-procedure-glassblowing",
+      "title": "玻璃吹制",
+      "path": "04-knowledge/units/procedures/glassblowing.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-procedure-levallois-technique",
+      "title": "勒瓦卢瓦技术",
+      "path": "04-knowledge/units/procedures/levallois-technique.md",
+      "aliases": [
+        "Levallois technique"
+      ]
+    },
+    {
+      "id": "ku-procedure-piece-mold-casting",
+      "title": "范铸法",
+      "path": "04-knowledge/units/procedures/piece-mold-casting.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-procedure-retrieval-augmented-generation",
+      "title": "RAG（检索增强生成）",
+      "path": "04-knowledge/units/procedures/retrieval-augmented-generation.md",
+      "aliases": [
+        "RAG",
+        "检索增强生成",
+        "Retrieval-Augmented Generation"
+      ]
+    },
+    {
+      "id": "ku-procedure-roman-inscription-lettering",
+      "title": "罗马碑文字母制作",
+      "path": "04-knowledge/units/procedures/roman-inscription-lettering.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-procedure-roman-mold-production",
+      "title": "罗马器物模具生产",
+      "path": "04-knowledge/units/procedures/roman-mold-production.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-publication-kaogongji",
+      "title": "考工记",
+      "path": "04-knowledge/units/publications/kaogongji.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-standard-model-context-protocol",
+      "title": "MCP（模型上下文协议）",
+      "path": "04-knowledge/units/standards/model-context-protocol.md",
+      "aliases": [
+        "MCP",
+        "Model Context Protocol",
+        "模型上下文协议"
+      ]
+    },
+    {
+      "id": "ku-term-acheulean",
+      "title": "阿舍利文化",
+      "path": "04-knowledge/units/terms/acheulean.md",
+      "aliases": [
+        "Acheulean",
+        "Mode 2"
+      ]
+    },
+    {
+      "id": "ku-term-banausoi",
+      "title": "手工匠人（banausoi）",
+      "path": "04-knowledge/units/terms/banausoi.md",
+      "aliases": [
+        "banausoi"
+      ]
+    },
+    {
+      "id": "ku-term-bireme",
+      "title": "双排桨快艇",
+      "path": "04-knowledge/units/terms/bireme.md",
+      "aliases": [
+        "biremes"
+      ]
+    },
+    {
+      "id": "ku-term-cuneiform",
+      "title": "楔形文字",
+      "path": "04-knowledge/units/terms/cuneiform.md",
+      "aliases": [
+        "cuneiform"
+      ]
+    },
+    {
+      "id": "ku-term-cylinder-seal",
+      "title": "圆柱印章",
+      "path": "04-knowledge/units/terms/cylinder-seal.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-term-ding-vessel",
+      "title": "鼎",
+      "path": "04-knowledge/units/terms/ding-vessel.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-term-erlitou-culture",
+      "title": "二里头文化",
+      "path": "04-knowledge/units/terms/erlitou-culture.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-term-hallstatt-culture",
+      "title": "哈尔斯塔特文化",
+      "path": "04-knowledge/units/terms/hallstatt-culture.md",
+      "aliases": [
+        "Hallstatt"
+      ]
+    },
+    {
+      "id": "ku-term-indus-seals",
+      "title": "印度河印章",
+      "path": "04-knowledge/units/terms/indus-seals.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-term-jomon-culture",
+      "title": "绳文文化",
+      "path": "04-knowledge/units/terms/jomon-culture.md",
+      "aliases": [
+        "Jomon",
+        "绳文时代"
+      ]
+    },
+    {
+      "id": "ku-term-kamares-ware",
+      "title": "卡马瑞斯陶器",
+      "path": "04-knowledge/units/terms/kamares-ware.md",
+      "aliases": [
+        "Kamares Ware"
+      ]
+    },
+    {
+      "id": "ku-term-klismos-chair",
+      "title": "克里斯莫斯椅",
+      "path": "04-knowledge/units/terms/klismos-chair.md",
+      "aliases": [
+        "kismos"
+      ]
+    },
+    {
+      "id": "ku-term-la-tene-culture",
+      "title": "拉坦诺文化",
+      "path": "04-knowledge/units/terms/la-tene-culture.md",
+      "aliases": [
+        "La Tène"
+      ]
+    },
+    {
+      "id": "ku-term-libelli",
+      "title": "罗马公告（libelli）",
+      "path": "04-knowledge/units/terms/libelli.md",
+      "aliases": [
+        "libelli"
+      ]
+    },
+    {
+      "id": "ku-term-llm",
+      "title": "LLM（大语言模型）",
+      "path": "04-knowledge/units/terms/llm.md",
+      "aliases": [
+        "LLM",
+        "大语言模型",
+        "大模型"
+      ]
+    },
+    {
+      "id": "ku-term-longshan-culture",
+      "title": "龙山文化",
+      "path": "04-knowledge/units/terms/longshan-culture.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-term-oldowan",
+      "title": "奥杜韦文化",
+      "path": "04-knowledge/units/terms/oldowan.md",
+      "aliases": [
+        "Oldowan",
+        "Mode 1"
+      ]
+    },
+    {
+      "id": "ku-term-oracle-bone-script",
+      "title": "甲骨文",
+      "path": "04-knowledge/units/terms/oracle-bone-script.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-term-papyrus",
+      "title": "纸莎草纸",
+      "path": "04-knowledge/units/terms/papyrus.md",
+      "aliases": [
+        "papyrus"
+      ]
+    },
+    {
+      "id": "ku-term-phoenician-alphabet",
+      "title": "腓尼基字母",
+      "path": "04-knowledge/units/terms/phoenician-alphabet.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-term-roman-alphabet",
+      "title": "罗马字母",
+      "path": "04-knowledge/units/terms/roman-alphabet.md",
+      "aliases": [
+        "库迈字母",
+        "Cumaean"
+      ]
+    },
+    {
+      "id": "ku-term-token",
+      "title": "Token（词元）",
+      "path": "04-knowledge/units/terms/token.md",
+      "aliases": [
+        "Token",
+        "词元"
+      ]
+    },
+    {
+      "id": "ku-term-trireme",
+      "title": "三排桨座战船",
+      "path": "04-knowledge/units/terms/trireme.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-term-ubaid-culture",
+      "title": "奥贝德文化",
+      "path": "04-knowledge/units/terms/ubaid-culture.md",
+      "aliases": [
+        "Ubaid"
+      ]
+    },
+    {
+      "id": "ku-term-uruk-culture",
+      "title": "乌鲁克文化",
+      "path": "04-knowledge/units/terms/uruk-culture.md",
+      "aliases": [
+        "Uruk"
+      ]
+    },
+    {
+      "id": "ku-term-yangshao-culture",
+      "title": "仰韶文化",
+      "path": "04-knowledge/units/terms/yangshao-culture.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-tool-aeolipile",
+      "title": "汽转球",
+      "path": "04-knowledge/units/tools/aeolipile.md",
+      "aliases": [
+        "aeolipile",
+        "希罗引擎"
+      ]
+    },
+    {
+      "id": "ku-tool-claude-code",
+      "title": "Claude Code",
+      "path": "04-knowledge/units/tools/claude-code.md",
+      "aliases": [
+        "Claude Code"
+      ]
+    },
+    {
+      "id": "ku-work-amasis-kylix",
+      "title": "雅典赤陶基里克斯（水杯，图3.01）",
+      "path": "04-knowledge/units/works/amasis-kylix.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-work-crosby-garret-helmet",
+      "title": "克罗斯比·加勒特头盔",
+      "path": "04-knowledge/units/works/crosby-garret-helmet.md",
+      "aliases": [
+        "Crosby Garret Helmet"
+      ]
+    },
+    {
+      "id": "ku-work-egyptian-folding-chair",
+      "title": "埃及折叠椅",
+      "path": "04-knowledge/units/works/egyptian-folding-chair.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-work-jomon-pottery",
+      "title": "绳文陶制炊具（图1.05）",
+      "path": "04-knowledge/units/works/jomon-pottery.md",
+      "aliases": []
+    },
+    {
+      "id": "ku-work-oldowan-chopper",
+      "title": "奥杜韦文化砍斫器（图1.01）",
+      "path": "04-knowledge/units/works/oldowan-chopper.md",
+      "aliases": []
+    }
+  ],
+  "existing_unit_count": 46,
+  "claims_reviewed": 3,
+  "relations_reviewed": 8,
+  "source_hash_collisions": 0,
+  "canonical_title_collisions": 0,
+  "decision": "Agent比较已登记来源、46个KU标题别名、3个claim及8个relation；本批15对象不匹配既有设计史或AI对象，按novel处理。"
+}

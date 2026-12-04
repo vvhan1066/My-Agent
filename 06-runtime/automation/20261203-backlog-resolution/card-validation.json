@@ -1,0 +1,1149 @@
+{
+  "all_passed": true,
+  "cards": {
+    "04-knowledge/units/persons/christian-thomsen.md": [
+      [
+        "frontmatter YAML 可解析",
+        true,
+        "dict"
+      ],
+      [
+        "13 必有键齐全",
+        true,
+        "缺: []"
+      ],
+      [
+        "type 属于 18 类",
+        true,
+        "person"
+      ],
+      [
+        "id = ku-<type>-<slug> 且 slug 与文件名一致",
+        true,
+        "ku-person-christian-thomsen vs ku-person-christian-thomsen"
+      ],
+      [
+        "person 专有必填存在: roles",
+        true,
+        ""
+      ],
+      [
+        "person 专有必填存在: affiliations",
+        true,
+        ""
+      ],
+      [
+        "person 专有必填存在: active_period",
+        true,
+        ""
+      ],
+      [
+        "title 非空",
+        true,
+        ""
+      ],
+      [
+        "summary 非空",
+        true,
+        ""
+      ],
+      [
+        "verification_status 合法",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "新建/未 apply 不写 confirmed/externally_verified",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "created 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "updated 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "source_refs 非空",
+        true,
+        "1"
+      ],
+      [
+        "source_count = 去重 doc_id 数",
+        true,
+        "1 vs 1 ['prehistory-ch01']"
+      ],
+      [
+        "frontmatter 不含 relation/claim/evidence",
+        true,
+        "[]"
+      ],
+      [
+        "aliases 不含类型名",
+        true,
+        "['克里斯蒂安斯泰恩森·托姆森', 'Jurgensen Thomsen', 'Thomsen']"
+      ],
+      [
+        "正文五节齐且顺序正确",
+        true,
+        "['概述', '要点', '关系', '来源', '未解决项']"
+      ],
+      [
+        "要点 ≥3 条",
+        true,
+        "3"
+      ],
+      [
+        "要点每条带 [S#, L#]",
+        true,
+        "[]"
+      ],
+      [
+        "全文标记 ≥3",
+        true,
+        "4"
+      ],
+      [
+        "标记记法可识别（[S#, L#] / [S#, L#-L#] / [S#, p.N]）",
+        true,
+        "不识别: []"
+      ],
+      [
+        "关系按宾语类型分组（≥1 个 ### 组）",
+        true,
+        "['未建立新关系']"
+      ],
+      [
+        "来源节 S# 覆盖正文用到的 S#",
+        true,
+        "used=['1'] listed=['1']"
+      ],
+      [
+        "frontmatter 无占位符字符串",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 对应字段存在且为 null",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 每项在 field_notes 有说明",
+        true,
+        "[]"
+      ]
+    ],
+    "04-knowledge/units/persons/daniel-wilson.md": [
+      [
+        "frontmatter YAML 可解析",
+        true,
+        "dict"
+      ],
+      [
+        "13 必有键齐全",
+        true,
+        "缺: []"
+      ],
+      [
+        "type 属于 18 类",
+        true,
+        "person"
+      ],
+      [
+        "id = ku-<type>-<slug> 且 slug 与文件名一致",
+        true,
+        "ku-person-daniel-wilson vs ku-person-daniel-wilson"
+      ],
+      [
+        "person 专有必填存在: roles",
+        true,
+        ""
+      ],
+      [
+        "person 专有必填存在: affiliations",
+        true,
+        ""
+      ],
+      [
+        "person 专有必填存在: active_period",
+        true,
+        ""
+      ],
+      [
+        "title 非空",
+        true,
+        ""
+      ],
+      [
+        "summary 非空",
+        true,
+        ""
+      ],
+      [
+        "verification_status 合法",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "新建/未 apply 不写 confirmed/externally_verified",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "created 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "updated 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "source_refs 非空",
+        true,
+        "1"
+      ],
+      [
+        "source_count = 去重 doc_id 数",
+        true,
+        "1 vs 1 ['prehistory-ch01']"
+      ],
+      [
+        "frontmatter 不含 relation/claim/evidence",
+        true,
+        "[]"
+      ],
+      [
+        "aliases 不含类型名",
+        true,
+        "['Daniel Wilson']"
+      ],
+      [
+        "正文五节齐且顺序正确",
+        true,
+        "['概述', '要点', '关系', '来源', '未解决项']"
+      ],
+      [
+        "要点 ≥3 条",
+        true,
+        "3"
+      ],
+      [
+        "要点每条带 [S#, L#]",
+        true,
+        "[]"
+      ],
+      [
+        "全文标记 ≥3",
+        true,
+        "4"
+      ],
+      [
+        "标记记法可识别（[S#, L#] / [S#, L#-L#] / [S#, p.N]）",
+        true,
+        "不识别: []"
+      ],
+      [
+        "关系按宾语类型分组（≥1 个 ### 组）",
+        true,
+        "['未建立新关系']"
+      ],
+      [
+        "来源节 S# 覆盖正文用到的 S#",
+        true,
+        "used=['1'] listed=['1']"
+      ],
+      [
+        "frontmatter 无占位符字符串",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 对应字段存在且为 null",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 每项在 field_notes 有说明",
+        true,
+        "[]"
+      ]
+    ],
+    "04-knowledge/units/works/portland-vase.md": [
+      [
+        "frontmatter YAML 可解析",
+        true,
+        "dict"
+      ],
+      [
+        "13 必有键齐全",
+        true,
+        "缺: []"
+      ],
+      [
+        "type 属于 18 类",
+        true,
+        "work"
+      ],
+      [
+        "id = ku-<type>-<slug> 且 slug 与文件名一致",
+        true,
+        "ku-work-portland-vase vs ku-work-portland-vase"
+      ],
+      [
+        "title 非空",
+        true,
+        ""
+      ],
+      [
+        "summary 非空",
+        true,
+        ""
+      ],
+      [
+        "verification_status 合法",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "新建/未 apply 不写 confirmed/externally_verified",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "created 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "updated 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "source_refs 非空",
+        true,
+        "2"
+      ],
+      [
+        "source_count = 去重 doc_id 数",
+        true,
+        "1 vs 1 ['classical-byzantine-ch03']"
+      ],
+      [
+        "frontmatter 不含 relation/claim/evidence",
+        true,
+        "[]"
+      ],
+      [
+        "aliases 不含类型名",
+        true,
+        "['Portland Vase']"
+      ],
+      [
+        "正文五节齐且顺序正确",
+        true,
+        "['概述', '要点', '关系', '来源', '未解决项']"
+      ],
+      [
+        "要点 ≥3 条",
+        true,
+        "4"
+      ],
+      [
+        "要点每条带 [S#, L#]",
+        true,
+        "[]"
+      ],
+      [
+        "全文标记 ≥3",
+        true,
+        "5"
+      ],
+      [
+        "标记记法可识别（[S#, L#] / [S#, L#-L#] / [S#, p.N]）",
+        true,
+        "不识别: []"
+      ],
+      [
+        "关系按宾语类型分组（≥1 个 ### 组）",
+        true,
+        "['未建立新关系']"
+      ],
+      [
+        "来源节 S# 覆盖正文用到的 S#",
+        true,
+        "used=['1'] listed=['1']"
+      ],
+      [
+        "frontmatter 无占位符字符串",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 对应字段存在且为 null",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 每项在 field_notes 有说明",
+        true,
+        "[]"
+      ]
+    ],
+    "04-knowledge/units/persons/philo-of-byzantium.md": [
+      [
+        "frontmatter YAML 可解析",
+        true,
+        "dict"
+      ],
+      [
+        "13 必有键齐全",
+        true,
+        "缺: []"
+      ],
+      [
+        "type 属于 18 类",
+        true,
+        "person"
+      ],
+      [
+        "id = ku-<type>-<slug> 且 slug 与文件名一致",
+        true,
+        "ku-person-philo-of-byzantium vs ku-person-philo-of-byzantium"
+      ],
+      [
+        "person 专有必填存在: roles",
+        true,
+        ""
+      ],
+      [
+        "person 专有必填存在: affiliations",
+        true,
+        ""
+      ],
+      [
+        "person 专有必填存在: active_period",
+        true,
+        ""
+      ],
+      [
+        "title 非空",
+        true,
+        ""
+      ],
+      [
+        "summary 非空",
+        true,
+        ""
+      ],
+      [
+        "verification_status 合法",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "新建/未 apply 不写 confirmed/externally_verified",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "created 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "updated 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "source_refs 非空",
+        true,
+        "2"
+      ],
+      [
+        "source_count = 去重 doc_id 数",
+        true,
+        "1 vs 1 ['classical-byzantine-ch03']"
+      ],
+      [
+        "frontmatter 不含 relation/claim/evidence",
+        true,
+        "[]"
+      ],
+      [
+        "aliases 不含类型名",
+        true,
+        "['Philon', 'Philo of Byzantium']"
+      ],
+      [
+        "正文五节齐且顺序正确",
+        true,
+        "['概述', '要点', '关系', '来源', '未解决项']"
+      ],
+      [
+        "要点 ≥3 条",
+        true,
+        "3"
+      ],
+      [
+        "要点每条带 [S#, L#]",
+        true,
+        "[]"
+      ],
+      [
+        "全文标记 ≥3",
+        true,
+        "4"
+      ],
+      [
+        "标记记法可识别（[S#, L#] / [S#, L#-L#] / [S#, p.N]）",
+        true,
+        "不识别: []"
+      ],
+      [
+        "关系按宾语类型分组（≥1 个 ### 组）",
+        true,
+        "['未建立新关系']"
+      ],
+      [
+        "来源节 S# 覆盖正文用到的 S#",
+        true,
+        "used=['1'] listed=['1']"
+      ],
+      [
+        "frontmatter 无占位符字符串",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 对应字段存在且为 null",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 每项在 field_notes 有说明",
+        true,
+        "[]"
+      ]
+    ],
+    "04-knowledge/units/works/gundestrup-cauldron.md": [
+      [
+        "frontmatter YAML 可解析",
+        true,
+        "dict"
+      ],
+      [
+        "13 必有键齐全",
+        true,
+        "缺: []"
+      ],
+      [
+        "type 属于 18 类",
+        true,
+        "work"
+      ],
+      [
+        "id = ku-<type>-<slug> 且 slug 与文件名一致",
+        true,
+        "ku-work-gundestrup-cauldron vs ku-work-gundestrup-cauldron"
+      ],
+      [
+        "title 非空",
+        true,
+        ""
+      ],
+      [
+        "summary 非空",
+        true,
+        ""
+      ],
+      [
+        "verification_status 合法",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "新建/未 apply 不写 confirmed/externally_verified",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "created 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "updated 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "source_refs 非空",
+        true,
+        "1"
+      ],
+      [
+        "source_count = 去重 doc_id 数",
+        true,
+        "1 vs 1 ['classical-byzantine-ch03']"
+      ],
+      [
+        "frontmatter 不含 relation/claim/evidence",
+        true,
+        "[]"
+      ],
+      [
+        "aliases 不含类型名",
+        true,
+        "['Gundestrup Cauldron', 'Gundestrip Cauldron']"
+      ],
+      [
+        "正文五节齐且顺序正确",
+        true,
+        "['概述', '要点', '关系', '来源', '未解决项']"
+      ],
+      [
+        "要点 ≥3 条",
+        true,
+        "4"
+      ],
+      [
+        "要点每条带 [S#, L#]",
+        true,
+        "[]"
+      ],
+      [
+        "全文标记 ≥3",
+        true,
+        "5"
+      ],
+      [
+        "标记记法可识别（[S#, L#] / [S#, L#-L#] / [S#, p.N]）",
+        true,
+        "不识别: []"
+      ],
+      [
+        "关系按宾语类型分组（≥1 个 ### 组）",
+        true,
+        "['未建立新关系']"
+      ],
+      [
+        "来源节 S# 覆盖正文用到的 S#",
+        true,
+        "used=['1'] listed=['1']"
+      ],
+      [
+        "frontmatter 无占位符字符串",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 对应字段存在且为 null",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 每项在 field_notes 有说明",
+        true,
+        "[]"
+      ]
+    ],
+    "04-knowledge/units/terms/prompt.md": [
+      [
+        "frontmatter YAML 可解析",
+        true,
+        "dict"
+      ],
+      [
+        "13 必有键齐全",
+        true,
+        "缺: []"
+      ],
+      [
+        "type 属于 18 类",
+        true,
+        "term"
+      ],
+      [
+        "id = ku-<type>-<slug> 且 slug 与文件名一致",
+        true,
+        "ku-term-prompt vs ku-term-prompt"
+      ],
+      [
+        "title 非空",
+        true,
+        ""
+      ],
+      [
+        "summary 非空",
+        true,
+        ""
+      ],
+      [
+        "verification_status 合法",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "新建/未 apply 不写 confirmed/externally_verified",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "created 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "updated 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "source_refs 非空",
+        true,
+        "1"
+      ],
+      [
+        "source_count = 去重 doc_id 数",
+        true,
+        "1 vs 1 ['design-history-lec01']"
+      ],
+      [
+        "frontmatter 不含 relation/claim/evidence",
+        true,
+        "[]"
+      ],
+      [
+        "aliases 不含类型名",
+        true,
+        "['Prompt', '提示词（Prompt）']"
+      ],
+      [
+        "正文五节齐且顺序正确",
+        true,
+        "['概述', '要点', '关系', '来源', '未解决项']"
+      ],
+      [
+        "要点 ≥3 条",
+        true,
+        "3"
+      ],
+      [
+        "要点每条带 [S#, L#]",
+        true,
+        "[]"
+      ],
+      [
+        "全文标记 ≥3",
+        true,
+        "4"
+      ],
+      [
+        "标记记法可识别（[S#, L#] / [S#, L#-L#] / [S#, p.N]）",
+        true,
+        "不识别: []"
+      ],
+      [
+        "关系按宾语类型分组（≥1 个 ### 组）",
+        true,
+        "['未建立新关系']"
+      ],
+      [
+        "来源节 S# 覆盖正文用到的 S#",
+        true,
+        "used=['1'] listed=['1']"
+      ],
+      [
+        "frontmatter 无占位符字符串",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 对应字段存在且为 null",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 每项在 field_notes 有说明",
+        true,
+        "[]"
+      ]
+    ],
+    "04-knowledge/units/terms/agent-skill.md": [
+      [
+        "frontmatter YAML 可解析",
+        true,
+        "dict"
+      ],
+      [
+        "13 必有键齐全",
+        true,
+        "缺: []"
+      ],
+      [
+        "type 属于 18 类",
+        true,
+        "term"
+      ],
+      [
+        "id = ku-<type>-<slug> 且 slug 与文件名一致",
+        true,
+        "ku-term-agent-skill vs ku-term-agent-skill"
+      ],
+      [
+        "title 非空",
+        true,
+        ""
+      ],
+      [
+        "summary 非空",
+        true,
+        ""
+      ],
+      [
+        "verification_status 合法",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "新建/未 apply 不写 confirmed/externally_verified",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "created 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "updated 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "source_refs 非空",
+        true,
+        "1"
+      ],
+      [
+        "source_count = 去重 doc_id 数",
+        true,
+        "1 vs 1 ['design-history-lec01']"
+      ],
+      [
+        "frontmatter 不含 relation/claim/evidence",
+        true,
+        "[]"
+      ],
+      [
+        "aliases 不含类型名",
+        true,
+        "['智能体技能说明', '技能手册']"
+      ],
+      [
+        "正文五节齐且顺序正确",
+        true,
+        "['概述', '要点', '关系', '来源', '未解决项']"
+      ],
+      [
+        "要点 ≥3 条",
+        true,
+        "3"
+      ],
+      [
+        "要点每条带 [S#, L#]",
+        true,
+        "[]"
+      ],
+      [
+        "全文标记 ≥3",
+        true,
+        "4"
+      ],
+      [
+        "标记记法可识别（[S#, L#] / [S#, L#-L#] / [S#, p.N]）",
+        true,
+        "不识别: []"
+      ],
+      [
+        "关系按宾语类型分组（≥1 个 ### 组）",
+        true,
+        "['未建立新关系']"
+      ],
+      [
+        "来源节 S# 覆盖正文用到的 S#",
+        true,
+        "used=['1'] listed=['1']"
+      ],
+      [
+        "frontmatter 无占位符字符串",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 对应字段存在且为 null",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 每项在 field_notes 有说明",
+        true,
+        "[]"
+      ]
+    ],
+    "04-knowledge/units/terms/agent-concept.md": [
+      [
+        "frontmatter YAML 可解析",
+        true,
+        "dict"
+      ],
+      [
+        "13 必有键齐全",
+        true,
+        "缺: []"
+      ],
+      [
+        "type 属于 18 类",
+        true,
+        "term"
+      ],
+      [
+        "id = ku-<type>-<slug> 且 slug 与文件名一致",
+        true,
+        "ku-term-agent-concept vs ku-term-agent-concept"
+      ],
+      [
+        "title 非空",
+        true,
+        ""
+      ],
+      [
+        "summary 非空",
+        true,
+        ""
+      ],
+      [
+        "verification_status 合法",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "新建/未 apply 不写 confirmed/externally_verified",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "created 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "updated 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "source_refs 非空",
+        true,
+        "1"
+      ],
+      [
+        "source_count = 去重 doc_id 数",
+        true,
+        "1 vs 1 ['design-history-lec01']"
+      ],
+      [
+        "frontmatter 不含 relation/claim/evidence",
+        true,
+        "[]"
+      ],
+      [
+        "aliases 不含类型名",
+        true,
+        "['Agent', 'Agent（智能体）', '智能体']"
+      ],
+      [
+        "正文五节齐且顺序正确",
+        true,
+        "['概述', '要点', '关系', '来源', '未解决项']"
+      ],
+      [
+        "要点 ≥3 条",
+        true,
+        "3"
+      ],
+      [
+        "要点每条带 [S#, L#]",
+        true,
+        "[]"
+      ],
+      [
+        "全文标记 ≥3",
+        true,
+        "4"
+      ],
+      [
+        "标记记法可识别（[S#, L#] / [S#, L#-L#] / [S#, p.N]）",
+        true,
+        "不识别: []"
+      ],
+      [
+        "关系按宾语类型分组（≥1 个 ### 组）",
+        true,
+        "['未建立新关系']"
+      ],
+      [
+        "来源节 S# 覆盖正文用到的 S#",
+        true,
+        "used=['1'] listed=['1']"
+      ],
+      [
+        "frontmatter 无占位符字符串",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 对应字段存在且为 null",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 每项在 field_notes 有说明",
+        true,
+        "[]"
+      ]
+    ],
+    "04-knowledge/units/terms/jomon-culture.md": [
+      [
+        "frontmatter YAML 可解析",
+        true,
+        "dict"
+      ],
+      [
+        "13 必有键齐全",
+        true,
+        "缺: []"
+      ],
+      [
+        "type 属于 18 类",
+        true,
+        "term"
+      ],
+      [
+        "id = ku-<type>-<slug> 且 slug 与文件名一致",
+        true,
+        "ku-term-jomon-culture vs ku-term-jomon-culture"
+      ],
+      [
+        "title 非空",
+        true,
+        ""
+      ],
+      [
+        "summary 非空",
+        true,
+        ""
+      ],
+      [
+        "verification_status 合法",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "新建/未 apply 不写 confirmed/externally_verified",
+        true,
+        "source_backed_only"
+      ],
+      [
+        "created 日期格式",
+        true,
+        "2026-11-17"
+      ],
+      [
+        "updated 日期格式",
+        true,
+        "2026-12-03"
+      ],
+      [
+        "source_refs 非空",
+        true,
+        "3"
+      ],
+      [
+        "source_count = 去重 doc_id 数",
+        true,
+        "2 vs 2 ['early-civilizations-ch02', 'prehistory-ch01']"
+      ],
+      [
+        "frontmatter 不含 relation/claim/evidence",
+        true,
+        "[]"
+      ],
+      [
+        "aliases 不含类型名",
+        true,
+        "['Jomon', '绳文时代']"
+      ],
+      [
+        "正文五节齐且顺序正确",
+        true,
+        "['概述', '要点', '关系', '来源', '未解决项']"
+      ],
+      [
+        "要点 ≥3 条",
+        true,
+        "4"
+      ],
+      [
+        "要点每条带 [S#, L#]",
+        true,
+        "[]"
+      ],
+      [
+        "全文标记 ≥3",
+        true,
+        "10"
+      ],
+      [
+        "标记记法可识别（[S#, L#] / [S#, L#-L#] / [S#, p.N]）",
+        true,
+        "不识别: []"
+      ],
+      [
+        "关系按宾语类型分组（≥1 个 ### 组）",
+        true,
+        "['未建立新关系']"
+      ],
+      [
+        "来源节 S# 覆盖正文用到的 S#",
+        true,
+        "used=['1', '2'] listed=['1', '2']"
+      ],
+      [
+        "frontmatter 无占位符字符串",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 对应字段存在且为 null",
+        true,
+        "[]"
+      ],
+      [
+        "missing_fields 每项在 field_notes 有说明",
+        true,
+        "[]"
+      ]
+    ]
+  },
+  "note": "格式复检修正关系小节分组与双来源标记，未新增关系或语义断言。"
+}

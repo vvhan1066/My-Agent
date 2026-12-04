@@ -1,0 +1,58 @@
+{
+  "doc_id": "2023-sun-context-vui-design",
+  "source": {
+    "path": "02-sources/2023-sun-context-vui-design/full.md",
+    "sha256": "ca724f74162d8703eb80f56afde4d72b03e17d0e7e9e2864d7fead32780a15a7",
+    "line_count": 258
+  },
+  "scope": {
+    "blocks_read": 14,
+    "images_read": 0
+  },
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 14,
+    "mentions": 2,
+    "candidates": 2,
+    "ku_applied": 1,
+    "evidence_collected": 5
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "19181e6e2fea957c8bd0e9c05724f192009436efaaf1bd41ce8ccf664b0e6b2a"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "dba2ba52769c457ac093d3252b9ed6fe345c1be487e32478d7f4155b1c6d789a"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "8edf3c340793b27eb43bb780f89b46b0adfc7d966854b3ad9297a6cf01b6c0bf"
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "e81c9c3624c8d59e010d94fef75570bb02dedf9b2c81589b4b8268b2173b4f37"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "b3acda18aaf614c40cb0e7307cf56e176fdad8ff3d6c70b7a08e986221920f72"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "7a91ea3910bd1640fd067944ea61b5b4fe113957f82b7401df23d32952a613b4"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "d34833843f07c2344244005c2994b2053db36c22b4a24982ed8a3af9356ad361"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "fc927a614bdb864fa80a293e7a35f200dc8c49b9a9f90f237954e570100d02e1"
+    }
+  ]
+}

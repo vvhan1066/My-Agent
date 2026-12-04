@@ -1,0 +1,140 @@
+{
+  "review_id": "rev-20261125-design-history-ch10-crafts-arts-movements",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-001",
+      "old_evidence_id": "ev-0b549385d9eead09",
+      "location": {
+        "start": 33,
+        "end": 33
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "本章明确认为手工艺运动内部并无统一审美，也没有对手艺优于机器的共同偏好。"
+    },
+    {
+      "evidence_id": "ev-20261125-002",
+      "old_evidence_id": "ev-3e50752b83f6fbc7",
+      "location": {
+        "start": 53,
+        "end": 53
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "莫里斯商行彩绘玻璃由窗面规划、细部、色彩和玻璃选择等分工协作完成。"
+    },
+    {
+      "evidence_id": "ev-20261125-003",
+      "old_evidence_id": "ev-6c492551ed5b3eb4",
+      "location": {
+        "start": 92,
+        "end": 92
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "萨塞克斯椅通过共用轴、横架和腿等部件适应小批量生产，价格仍难覆盖工人阶级。"
+    },
+    {
+      "evidence_id": "ev-20261125-004",
+      "old_evidence_id": "ev-aea39aa7cb0df500",
+      "location": {
+        "start": 94,
+        "end": 94
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "公司将定制室内、产品系列和部分外包结合，支持仍依赖手工的制作业务。"
+    },
+    {
+      "evidence_id": "ev-20261125-005",
+      "old_evidence_id": "ev-94d4bb8085bc33b7",
+      "location": {
+        "start": 104,
+        "end": 104
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者区分莫里斯对资本主义劳动关系的批评与对机器本身的态度，描述其主张人掌握适用机器。"
+    },
+    {
+      "evidence_id": "ev-20261125-006",
+      "old_evidence_id": "ev-6caff3b85343190e",
+      "location": {
+        "start": 120,
+        "end": 120
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "世纪行会将设计交由既有壁纸、纺织和家具制造商生产，显示设计与制造可以分开组织。"
+    },
+    {
+      "evidence_id": "ev-20261125-007",
+      "old_evidence_id": "ev-171fd134423881e9",
+      "location": {
+        "start": 193,
+        "end": 193
+      },
+      "decision": "accepted_with_narrowing",
+      "reason": "引文说正规课程呆板，没有直接说临摹课程。",
+      "point": "阿什比批评呆板的正规课程，其教学从设计创造入手，再让学生应对不同材料。"
+    },
+    {
+      "evidence_id": "ev-20261125-008",
+      "old_evidence_id": "ev-b0f779a41e502953",
+      "location": {
+        "start": 218,
+        "end": 218
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "希尔的机器观强调减少单调劳动与降低价格，以支持更广泛的消费者；这是其主张而非效果试验。"
+    },
+    {
+      "evidence_id": "ev-20261125-009",
+      "old_evidence_id": "ev-2bfe6fd8a95e037a",
+      "location": {
+        "start": 234,
+        "end": 234
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "利伯提以批量再生产和零售推广手工艺风格，未公开直接受雇设计师的名字。"
+    },
+    {
+      "evidence_id": "ev-20261125-010",
+      "old_evidence_id": "ev-e37dc15fc109c89f",
+      "location": {
+        "start": 272,
+        "end": 272
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "莫里斯与沃克倡导以跨页为书籍设计基本单位，同时考虑纸墨、留白、字体和插图。"
+    },
+    {
+      "evidence_id": "ev-20261125-011",
+      "old_evidence_id": "ev-8b34df0926cc1d1a",
+      "location": {
+        "start": 317,
+        "end": 317
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "莱斯比要求中央学校教师同时是从业设计师，并在课程中结合绘图、书法和书籍生产。"
+    }
+  ]
+}

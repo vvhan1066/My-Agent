@@ -1,0 +1,13 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-02",
+    "url": "https://www.cassina.com/ww/en/products/veliero.html.html",
+    "anchor": "Cassina / Veliero / original 1940 piece and 2011 production",
+    "checked_scope": "复看制造商对1940单件原型、2011生产版以及双面用途的区分，追查伸缩机构",
+    "hit": "制造商区分1940单件原型与2011生产版，并介绍双面书架、空间隔断及组件；这些范围可定位。",
+    "miss": "网页仍未提供伸缩机构。Domus作者回顾文章提供张拉结构的措辞线索，但属1991文章的2011重刊，尚非原书英文或早期设计图；不能据此认定误译，候选继续deferred。",
+    "conclusion": "partial",
+    "effect": "none",
+    "access_level": "manufacturer_page_text"
+  }
+]

@@ -5,19 +5,21 @@ type: place
 sub_type: archaeological_site
 summary: 坦桑尼亚的峡谷，奥杜韦文化以此得名，利基在 20 世纪 30 年代于此发现首批奥杜韦工具。
 aliases:
-  - Olduvai Gorge
-  - Olduvai
-topic_memberships: []
+- Olduvai Gorge
+- Olduvai
+topic_memberships:
+- topic: structure/topics/early-tools-objects-classification.md
+  role: primary
 source_refs:
-  - "02-sources/prehistory-ch01/full.md#L38-L40"
+- 02-sources/prehistory-ch01/full.md#L38-L40
 source_count: 1
 semantic_unit_refs:
-  - su-07
+- su-07
 verification_status: source_backed_only
 verification_flags:
-  - needs_evidence
+- needs_evidence
 created: 2026-11-17
-updated: 2026-11-17
+updated: '2026-12-04'
 missing_fields: []
 field_notes: {}
 place_type: 峡谷 / 考古遗址
@@ -47,4 +49,4 @@ region: 坦桑尼亚
 ## 未解决项
 
 - 来源只给出国别，未给出更精确的位置、地貌或遗址范围。
-- 「利基」在本来源中仅以姓氏出现（Louis Leakey），未建人物卡：单一来源不足以支撑人物卡的要点要求。
+- 来源给出Louis Leakey姓名，但人物经历与活动资料不足以满足建卡要点要求，本次不另建人物卡。

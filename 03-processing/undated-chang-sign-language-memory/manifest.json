@@ -1,0 +1,64 @@
+{
+  "doc_id": "undated-chang-sign-language-memory",
+  "source_sha256": "b78b40607ab55761a2d570e84f7bb89f93d79899b030cff0849e84bf6a08a3ce",
+  "line_count": 116,
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "blocks_read": 24,
+  "semantic_units": 24,
+  "ku_applied": 1,
+  "evidence_collected": 4,
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "a7bc86f127358a7c8eef2d7ee800b4e3a3e5580210755b377cf4be60b4bcd011"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "0ae5b54b6c817e09e0533222317e5691f084a440ddfb9d49c87337e15606994a"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "fb96afbc9abb8581b84037a5b82f938c39f0598d9020fea7e08fcbc87cf58fd0"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "cc5d2adaa94939408d148e27bde3e8a92d3800deee4964891b9d6f75596c6ed2"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "e062041383829116a62a10724e1e9b22389611721fc36a8284ece2ae6d061abd"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "a9c871a7911a9587920a4341610ab0f306e65ac35adc8a84ad8ee7f9f97eac0a"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "15793a13e271e602ccd4fd25ea5e6e0ce01ff96a7449a8cd5f05303241abfc87"
+    }
+  ],
+  "review_status": "routine_corrections_applied_pending_final_review",
+  "repair_work_package": "06-runtime/automation/20261122-repair-four",
+  "counts": {
+    "candidates": 3
+  },
+  "topic_classification_work_package": "06-runtime/automation/20261122-publication-topics",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 0,
+    "existing_collected_applied": 4,
+    "new_evidence_applied": 0,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 4
+  },
+  "remaining_review_counts": {
+    "no_delta": 1
+  }
+}

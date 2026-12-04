@@ -1,0 +1,78 @@
+{
+  "doc_id": "2025-wang-hearing-sensory-compensation",
+  "title": "面向听障用户的感官代偿交互设计研究",
+  "canonical_body": "full.md",
+  "body_sha256": "ef6067ed4dd2cf64cd892804de12c828369838d895ce15f744afee6b15a9417a",
+  "original_file": "original.md",
+  "original_sha256": "ef6067ed4dd2cf64cd892804de12c828369838d895ce15f744afee6b15a9417a",
+  "line_count": 190,
+  "source_file": "D:\\微信来的\\xwechat_files\\wxid_26vkrqn78ztt22_58b8\\msg\\file\\2026-11\\MinerU_markdown_202611222027662_3e6910e7(1).md",
+  "acquired": "2026-11-22",
+  "independence_group": "g-2025-wang-hearing-sensory-compensation",
+  "assets": [
+    {
+      "source_line": 19,
+      "reference": "images/980ce9cb188783991fd95eea968abb140ce9156b8754956b5b13efcbfc08a47e.jpg",
+      "archived": false,
+      "visual_read_status": "not_read",
+      "missing_reason": "引用为相对路径，但原文件相邻目录没有对应图片"
+    },
+    {
+      "source_line": 26,
+      "reference": "images/73d6708b2f9b4b342721cf0e45acd9a4350c6353015910d9d0d8d5040393130e.jpg",
+      "archived": false,
+      "visual_read_status": "not_read",
+      "missing_reason": "引用为相对路径，但原文件相邻目录没有对应图片"
+    },
+    {
+      "source_line": 57,
+      "reference": "images/07c404ba776956d711a3fdd3b62753df2f0276c316223021585f5c00d8b799d9.jpg",
+      "archived": false,
+      "visual_read_status": "not_read",
+      "missing_reason": "引用为相对路径，但原文件相邻目录没有对应图片"
+    },
+    {
+      "source_line": 72,
+      "reference": "images/5fe5044e5f3c36dfd3ef9973d69d69f44ba5575575598903ed120742ea7de697.jpg",
+      "archived": false,
+      "visual_read_status": "not_read",
+      "missing_reason": "引用为相对路径，但原文件相邻目录没有对应图片"
+    },
+    {
+      "source_line": 81,
+      "reference": "images/724e2dd93efae5cd0c3386fe04cac8e8c892b1b798b1b30f22b06c97e0ece186.jpg",
+      "archived": false,
+      "visual_read_status": "not_read",
+      "missing_reason": "引用为相对路径，但原文件相邻目录没有对应图片"
+    },
+    {
+      "source_line": 88,
+      "reference": "images/e421225c469676f5784c086be4015749523a0a84bd13c3e81bf6143abf03c6ee.jpg",
+      "archived": false,
+      "visual_read_status": "not_read",
+      "missing_reason": "引用为相对路径，但原文件相邻目录没有对应图片"
+    },
+    {
+      "source_line": 109,
+      "reference": "images/a5c20451d00210b5e1221f57de1c7dd1f3076fc5fb99856ec80b6d7430c94935.jpg",
+      "archived": false,
+      "visual_read_status": "not_read",
+      "missing_reason": "引用为相对路径，但原文件相邻目录没有对应图片"
+    },
+    {
+      "source_line": 130,
+      "reference": "images/eb65c1211599f9d3425e9bd6c3336e8cfbf9fe93a74b298c26b8bb3d1c5955fb.jpg",
+      "archived": false,
+      "visual_read_status": "not_read",
+      "missing_reason": "引用为相对路径，但原文件相邻目录没有对应图片"
+    },
+    {
+      "source_line": 133,
+      "reference": "images/b193177864b781f552805cec9e558402c4ce61f6f4689b337a95c0e29d241f63.jpg",
+      "archived": false,
+      "visual_read_status": "not_read",
+      "missing_reason": "引用为相对路径，但原文件相邻目录没有对应图片"
+    }
+  ],
+  "status": "registered_pending_reading"
+}

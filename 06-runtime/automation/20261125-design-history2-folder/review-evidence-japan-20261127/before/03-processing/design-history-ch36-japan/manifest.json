@@ -1,0 +1,85 @@
+{
+  "doc_id": "design-history-ch36-japan",
+  "source": {
+    "path": "02-sources/design-history-ch36-japan/full.md",
+    "sha256": "29a4f7d26ae80afc3eb5a055768b7b14122f23990c5f9b06efdd000051654ba8",
+    "line_count": 676
+  },
+  "scope": {
+    "blocks_total": 42,
+    "blocks_read": 42,
+    "read_status": "full_text",
+    "images_archived": 14,
+    "images_semantically_reviewed": 14,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 676,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 42,
+    "mentions": 0,
+    "candidates": 8,
+    "ku_applied": 1,
+    "evidence_collected": 65,
+    "candidates_rejected_after_review": 5,
+    "candidates_deferred_after_review": 1,
+    "candidates_no_delta_after_review": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "2ddb8fd351cdd00bf341d8444611d3e63d47d1b0ea24de26e3db441350e1432f"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "ba2b9ab64f18b341791d15b5a7c99e0abcc50afa7024cc6cd6de297829cffb09"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "cc29ce1be96531c72a564d1f2af975319707bf318b2a3252655cd65d1240ddd7"
+    },
+    {
+      "file": "candidate-review-pacific-visual-20261126.json",
+      "sha256": "a1a656631e03e7a5dc795eb53c198c282806f38a5c599826a415b8227270fe8d"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "dab9719b557a585564f23542a05f91d2245a4c053486ee8f1dce32c10642b309"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "16904662ede71712d06001a8cec47bb41b23ec53e3f8969347ad81712e350f67"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "1165cea79530f6d930b1b607934beb47cf76dba8d64daeb31142585aa21b50d6"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "fc6465c72e8065216125f92aeab9d36861f73cb87b8d0eb003ec2688e81b02bc"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "1865668a5430c9be3e030ba67da78c09048a59bf2dc94c0457b15cc0a02591a7"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "8b902dd050047c918bb1dbbc8fa6b7ea9f7ded9720063fb713ef804560455004"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-pacific-visual-20261126.json",
+    "result": "candidate_reviewed_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

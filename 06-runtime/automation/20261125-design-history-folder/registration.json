@@ -1,0 +1,189 @@
+[
+  {
+    "chapter": 3,
+    "doc_id": "classical-byzantine-ch03",
+    "title": "第3章 古典时期和早期拜占庭",
+    "kind": "same_text_version",
+    "source_path": "E:\\设计史论\\md 设计史1\\第3章 古典时期和早期拜占庭.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\classical-byzantine-ch03\\versions\\20261125-local-folder",
+    "lines": 182,
+    "assets": 7,
+    "status": "version_text_compared_images_archived_not_reviewed"
+  },
+  {
+    "chapter": 4,
+    "doc_id": "design-history-ch04-medieval-europe-islam",
+    "title": "第4章 中世纪欧洲和伊斯兰世界",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第4章 中世纪欧洲和伊斯兰世界.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch04-medieval-europe-islam",
+    "lines": 247,
+    "assets": 9,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 5,
+    "doc_id": "design-history-ch05-asia-africa-americas",
+    "title": "第5章亚洲、非洲和美洲",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第5章亚洲、非洲和美洲.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch05-asia-africa-americas",
+    "lines": 269,
+    "assets": 11,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 6,
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "title": "第6章 欧洲文艺复兴与奥斯曼帝国",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第6章 欧洲文艺复兴与奥斯曼帝国.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch06-renaissance-ottoman",
+    "lines": 723,
+    "assets": 37,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 7,
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "title": "第7章文化的交汇",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第7章文化的交汇.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch07-cultural-encounters",
+    "lines": 572,
+    "assets": 19,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 8,
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "title": "第8章 欧洲与美国的工业革命",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第8章 欧洲与美国的工业革命.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch08-industrial-revolution",
+    "lines": 802,
+    "assets": 20,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 9,
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "title": "第9章博览会时代：英国",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第9章博览会时代：英国.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch09-exhibitions-britain",
+    "lines": 333,
+    "assets": 11,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 10,
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "title": "第10章手工艺理想与艺术运动：英国及其他地区",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第10章手工艺理想与艺术运动：英国及其他地区.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch10-crafts-arts-movements",
+    "lines": 434,
+    "assets": 16,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 11,
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "title": "第11章 博览会时代：英国之外的欧洲",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第11章 博览会时代：英国之外的欧洲.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch11-exhibitions-europe",
+    "lines": 444,
+    "assets": 16,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 12,
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "title": "第12章 新艺术和装饰的冲动",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第12章 新艺术和装饰的冲动.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch12-art-nouveau-ornament",
+    "lines": 730,
+    "assets": 34,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 13,
+    "doc_id": "design-history-ch13-united-states",
+    "title": "第13章美国",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第13章美国.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch13-united-states",
+    "lines": 1059,
+    "assets": 40,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 14,
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "title": "第14章 加拿大、澳大利亚和新西兰",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第14章 加拿大、澳大利亚和新西兰.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch14-canada-australia-new-zealand",
+    "lines": 503,
+    "assets": 18,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 15,
+    "doc_id": "design-history-ch15-early-industrialization",
+    "title": "第15章其他各个地区的初步工业化",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第15章其他各个地区的初步工业化.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch15-early-industrialization",
+    "lines": 610,
+    "assets": 18,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 16,
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "title": "第16章亚非地区及前工业化国家",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第16章亚非地区及前工业化国家.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch16-asia-africa-preindustrial",
+    "lines": 326,
+    "assets": 14,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 17,
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "title": "第17章 欧美现代设计",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第17章 欧美现代设计.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch17-modern-design-europe-america",
+    "lines": 827,
+    "assets": 27,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 18,
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "title": "第18章 先锋派的艺术与文学",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第18章 先锋派的艺术与文学.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch18-avant-garde-art-literature",
+    "lines": 631,
+    "assets": 20,
+    "status": "registered_pending_reading"
+  },
+  {
+    "chapter": 19,
+    "doc_id": "design-history-ch19-first-world-war",
+    "title": "第19章第一次世界大战",
+    "kind": "new_source",
+    "source_path": "E:\\设计史论\\md 设计史1\\第19章第一次世界大战.md",
+    "archive_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\design-history-ch19-first-world-war",
+    "lines": 125,
+    "assets": 6,
+    "status": "registered_pending_reading"
+  }
+]

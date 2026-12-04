@@ -1,0 +1,156 @@
+{
+  "doc_id": "design-history-ch18-avant-garde-art-literature",
+  "title": "第18章 先锋派的艺术与文学",
+  "source_file": "E:\\设计史论\\md 设计史1\\第18章 先锋派的艺术与文学.md",
+  "original_file": "original.md",
+  "original_sha256": "904d517cf03b07d9ad3cec402137dcf6186df7aa565d3a03e55c26d217fd9281",
+  "line_count": 631,
+  "assets": [
+    {
+      "path": "images/第18章 先锋派的艺术与文学/92850eb5dd88d2b62608a89cbb75625802965eae24e974e4d3201897d6d8b074.jpg",
+      "bytes": 59813,
+      "sha256": "c5aa163722ef0cbe2d40e71844638a6b16bd2926bdedde47b72e3917e73a74f6",
+      "source_line": 17,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/937fab3b0c500386fcd9357e4eb13495dd306765f67d4b9c22134ec1f31d138d.jpg",
+      "bytes": 117514,
+      "sha256": "67689de9be0f0ba5212036e52b6e1da3437d77e3323778f961d8aed6130b0916",
+      "source_line": 29,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/3a31d6b64c07277ed89f1a2d8903ca239c854f829e19d8ce0a522ad0d23d603a.jpg",
+      "bytes": 145691,
+      "sha256": "1cefcd49f15ba0af65019030922c45ebba39bbbdc4d54b2224d17782d7d489bc",
+      "source_line": 35,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/6fdf4d2a7e003cee735331515b4c32f78a87f46f747e46c34ff13135a60fc1ba.jpg",
+      "bytes": 70834,
+      "sha256": "1542421492e1bcb80a6e0bed5fa31ac87fe8e3831410fb92e83335e5ce0530c2",
+      "source_line": 68,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/178affd17990829b068c1cf4a2069811b9f629e51331427e0e5aabf2cec18fd7.jpg",
+      "bytes": 131744,
+      "sha256": "de1101454ccc1fb7f2a658b4592db41b9a86b8ab76f44185b2201a105e4c3120",
+      "source_line": 77,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/75f0ecc999eb26318f2fd4373a31d7ad5dfdc2cd80194d094d00014048b3cc2f.jpg",
+      "bytes": 58465,
+      "sha256": "cfbf1796d21f0641caa405a2285d3e9615da5d0af17eb0df001ccbe9e425e4c3",
+      "source_line": 83,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/9197046fafe86cbb3e9f67ebca97a0dfe57da38f0f94bdf7cfb0c0c2326ee4cc.jpg",
+      "bytes": 47190,
+      "sha256": "d6217a21fdbd1a8c2f3634952fb075ff9da69f1462a00ad41a8a880e42b00799",
+      "source_line": 94,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/2a113dfb0bdb47c382427d69b3a28b9f6a352698fd6e1fefdcf257f87ff96ba7.jpg",
+      "bytes": 63929,
+      "sha256": "9bec4f6141e07b7220a49943b7ec86e9adc12c82cec1f46634b6988afcea3343",
+      "source_line": 367,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/746f4dcbd127a7add65501e0aff8b7747c057317e6fe9d78719025a524b16b11.jpg",
+      "bytes": 109021,
+      "sha256": "ccb958f23bdad20fa2f356f6ac009ecd396130bad59eb69609bd80d17e697bc7",
+      "source_line": 380,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/451dcb03b0583fce1e2b43886b24730a2aa166451d5b6ff8ba21651989218a24.jpg",
+      "bytes": 139666,
+      "sha256": "d0315e323f48f93cd226e32b64accb9d1c0b52eeed9343c5affd0721d69e0bc6",
+      "source_line": 386,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/f111523f61256e8b744ac51b05158c3dc693e46a7dcb0c75859f4963292455a8.jpg",
+      "bytes": 84640,
+      "sha256": "6393f7e1daf03afaf530e72ed37c636882994e594d7c7bcb9a17681de7aa0f3b",
+      "source_line": 397,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/c709b70aabe126c74dd0eaa807cd72616823979cd8bd8b6137c337135c2e86f2.jpg",
+      "bytes": 85850,
+      "sha256": "78f693567958aaacfe7cf91501e2b2a813fb2619f1939855bb5ce6fd9242b437",
+      "source_line": 405,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/894fd2223f05cdae59af5295d6d1ac172c092a4c7b2e331b911ba908ea9d5a38.jpg",
+      "bytes": 38673,
+      "sha256": "22aa5931a8748024e8be769741d3ce6dd38cf06c332d02860fe18ed8ae1751f0",
+      "source_line": 410,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/2b89084b233089b28b9984107cb9ba44c624c43a26e9344ea96427d0c86b2603.jpg",
+      "bytes": 53761,
+      "sha256": "0ac0395fea6ffc76f0119abf5d3bfe910a44d275462c2bd1aca16a177320eb9c",
+      "source_line": 418,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/1b5d98890e7e65feed9996da0ce3e79cdc0a946e45b3960a695b7c57a6a4b393.jpg",
+      "bytes": 110290,
+      "sha256": "492b02e18dbdaf52d6dbffaea3dd6b8548d9e86ebcac7a94f25407f1b19dfedb",
+      "source_line": 446,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/dbc609b64bed08e30524f3f2283bd5cd9966099721b55b30c6cbdd02ede37180.jpg",
+      "bytes": 52406,
+      "sha256": "db09ae93e512c00846af068b49883a90c1e03c20d83a6ec1db3037d38c41c355",
+      "source_line": 469,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/ff1fb2dfebee2a3b130eecde3ce8b31e8bdc0c942ea2dd96658ba3dd02f50c70.jpg",
+      "bytes": 75130,
+      "sha256": "dba627d163b5c5ab267878494eecca08fd5b353df78567e3b0436d74a51900a1",
+      "source_line": 476,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/ff47bc5e657f5e75e18242eccc49e64d43d967275a198e05177c7884c8d3a576.jpg",
+      "bytes": 71173,
+      "sha256": "885ff14d5a25f92185855d0380feb849b74279f3d6f5b19225360439cec06789",
+      "source_line": 494,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/d8919756bdac00abf57ebea5b4b674a9bab1c0740304d052c375f32783e38a1a.jpg",
+      "bytes": 69035,
+      "sha256": "fbce5b8e1d322e6bc3ae3f545d834ff8d29b63df1a5ea45ee89e850c604592d8",
+      "source_line": 515,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第18章 先锋派的艺术与文学/7f7fc002dfba9a4c60d9b8dfb7b6a2845c3635eb87fa67a5c4ec0ac0b24b9fc3.jpg",
+      "bytes": 72612,
+      "sha256": "e51d115e183bcccbaf76e1d87e4852b2c22782b3609e76fd4c38dedf61352563",
+      "source_line": 521,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "904d517cf03b07d9ad3cec402137dcf6186df7aa565d3a03e55c26d217fd9281"
+}

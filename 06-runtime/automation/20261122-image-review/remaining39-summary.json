@@ -1,0 +1,51 @@
+[
+  {
+    "doc_id": "2009-wang-accessible-information-platform",
+    "images_reviewed": 6,
+    "unreferenced_assets": 0,
+    "foreign_images": 1,
+    "cards_updated": 1
+  },
+  {
+    "doc_id": "2025-zhang-humanized-interaction-design",
+    "images_reviewed": 8,
+    "unreferenced_assets": 1,
+    "foreign_images": 0,
+    "cards_updated": 1
+  },
+  {
+    "doc_id": "2017-gu-accessible-living-room-furniture",
+    "images_reviewed": 12,
+    "unreferenced_assets": 2,
+    "foreign_images": 1,
+    "cards_updated": 1
+  },
+  {
+    "doc_id": "undated-liu-context-aware-vui-design",
+    "images_reviewed": 1,
+    "unreferenced_assets": 0,
+    "foreign_images": 0,
+    "cards_updated": 3
+  },
+  {
+    "doc_id": "undated-wang-digital-reading-networks",
+    "images_reviewed": 4,
+    "unreferenced_assets": 3,
+    "foreign_images": 0,
+    "cards_updated": 1
+  },
+  {
+    "doc_id": "undated-yang-materializing-morality-apps",
+    "images_reviewed": 2,
+    "unreferenced_assets": 2,
+    "foreign_images": 0,
+    "cards_updated": 1
+  },
+  {
+    "doc_id": "undated-wang-color-recognition-interaction",
+    "images_reviewed": 6,
+    "unreferenced_assets": 0,
+    "foreign_images": 0,
+    "cards_updated": 2
+  }
+]

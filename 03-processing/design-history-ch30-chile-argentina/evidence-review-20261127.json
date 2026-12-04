@@ -1,0 +1,847 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 44,
+  "evidence_applied": 44,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-562",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 27,
+        "end": 27
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工业促进协会通过培训学校、展览和技术人员引入推动生产，工业组织不只负责商品交易。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述SFF组织培训、展览及引入技术人员的活动。",
+      "excluded_scope": "战争促成组织的推测已确定、1883和全部机构活动效果已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-563",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 37,
+        "end": 37
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——本地机车生产依赖持续订单，缺乏稳定政府采购会限制装配线的建立；本段缺尾不补结局。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将本地装配线困难联系缺少持续政府订单。",
+      "excluded_scope": "单一因果已独立确认、所有机车企业均如此或可以补足原文结局。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-564",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 41,
+        "end": 41
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——进口部件、本地制造部分零件和面向本地市场的款式变体可以同时存在，装配地不等于全部设计来源。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述进口部件、本地零件制造和款式变体共同存在的组装路径。",
+      "excluded_scope": "所有美国欧洲企业均遵同一路径、品牌型号与期间已核实或可补末尾公司名。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-565",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 55,
+        "end": 55
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——国产识别标签构成经济动员的一种手段，但标签宣传不足以独立抵消经济危机。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述国产标签的经济动员，并认为其未抵消危机。",
+      "excluded_scope": "标签实际经济效果及总统辞职因果已独立核实、任何标签运动皆无作用。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-566",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 61,
+        "end": 61
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工业学校将技能训练、技师资格与印刷图形案例传播结合，知识流通也通过行业期刊发生。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者并列工业技能资格训练和行业刊物的图形案例传播。",
+      "excluded_scope": "资格等同现行证照、全部课程及日期已外核或刊物实际提高从业能力。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-567",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 73,
+        "end": 73
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——应用艺术课程从装饰训练转向职业目标，同时保留本土文化与产品身份问题，课程开放不等于所有工作室立即运行。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述课程趋向职业目标并保留本土身份议题，明确并非全部工作室已运行。",
+      "excluded_scope": "学校开放即所有课程执行、教育改善就业或全部任职年表已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-568",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 75,
+        "end": 75
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——从本土陶器提取的图案被用于地毯、彩玻和建筑细部等学生项目，图案资源可跨载体转译。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述从土著陶器提取图案，用于学生地毯彩玻建筑细部方案。",
+      "excluded_scope": "图案忠实代表全部土著文化、学生项目全部投产或跨媒介效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-569",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 84,
+        "end": 84
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——学校对审美形式、工匠地位与工业技术的侧重存在争论，开设应用艺术教育不等于已经促进工业发展。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述对审美技术、工匠地位与毕业生工业贡献的不同评价。",
+      "excluded_scope": "最强院校排名、工业贡献大小和全部教学成效已独立测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-570",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 112,
+        "end": 112
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——出版者把印刷设备、技术管理和艺术人员一起引入杂志生产，视觉质量依赖组织与技术配合。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述设备、技术经理和艺术人员共同参与杂志生产。",
+      "excluded_scope": "最先进和售价排名、角色被写为德国漫画家的身份正确或视觉质量因果已验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-571",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 124,
+        "end": 124
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——出版社的印刷发行能力与书籍视觉设计投入并不必然同步，不能用出版数量代替设计质量判断。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者转述出版社重印刷发行而少重视觉设计的评价。",
+      "excluded_scope": "所有出版社如此、数量和唯一例外已统计或设计品质有客观测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-572",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 132,
+        "end": 132
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——广告机构面临原创绘画、专业排版人员和字体供应不足，设计服务能力受技能及物料条件约束。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述原创绘画、专业排版人员与字体供应的服务限制。",
+      "excluded_scope": "首广告公司、全国技能短缺和公司合并史已外核或可补尾部名单。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-573",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 144,
+        "end": 144
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——杂志封面可放大为宣传海报，出版图像在不同传播尺度中复用；印量仅本章记载。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述封面放大为刊物宣传海报。",
+      "excluded_scope": "10万份数量及全国覆盖已核实、竞赛实际造成公众风格变化。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-574",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 156,
+        "end": 156
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Ana Cortés的海报课程强调基本构图，并将海报视为设计而非仅一幅插画，教学关注信息的整体组织。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述Cortés重基本构图、将海报作为设计而非仅插图的教学主张。",
+      "excluded_scope": "首女教师及完整年表已外核、方法普遍优于插画或实际教学效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-575",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 160,
+        "end": 160
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Mori在概念表达与客户需要的描述性图像之间寻找平衡，海报方法需要回应具体委托。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Mori在概念手法与客户描述性需求之间寻求平衡。",
+      "excluded_scope": "最活跃和客户范围无所不包的排名、法国影响或受众效果已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-576",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 166,
+        "end": 166
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——海报设计师联盟的年度沙龙和技术简报属于计划，1944年展览属于原文记载的实际活动，两者应区分。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确区分联盟未实现的计划和所述1944展览。",
+      "excluded_scope": "计划已落实、成立展览日期及政治背景已独立核实，或战后活动均属章题内。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-577",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 172,
+        "end": 172
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——应用艺术学院以白天和夜间课程接纳工人阶级学生，授课时间也是参与教育的条件。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述工人背景学生可选择白天或夜间课程。",
+      "excluded_scope": "全部工人都获平等入学机会、政治开放程度及学习就业效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-578",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 176,
+        "end": 176
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——同属左翼政治背景的设计者仍采用不同视觉方法，政治身份不决定唯一风格；廉价丝印也支持海报生产。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章在相同政治背景中描述不同视觉方式，并提及丝印工作室。",
+      "excluded_scope": "政治身份决定风格、所有丝印都更便宜或人员身份与年份已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-579",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 197,
+        "end": 197
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——进口汽车底盘被改作本地公共交通工具，产品再设计与城市交通需求相连；用户数量及抵制动机未独立核实。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述进口底盘改作本地公共交通并在城市使用。",
+      "excluded_scope": "目标用户和车辆数量、民众抵制动机及各国工业参与比较已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-580",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 205,
+        "end": 205
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——酒店家具把简化的欧洲历史样式、阿根廷家具元素和手工织物结合，本地化并非只替换单一装饰。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述酒店家具将简化历史样式、本地元素与手工织物结合。",
+      "excluded_scope": "木材名称、全部酒店归属及所有后续项目同样形式已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-581",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 211,
+        "end": 211
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——BKF椅由三名建筑师合作，钢铁框架上的皮革吊带后来出现帆布替代，设计传播伴随材料和成本变化。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将BKF归三名建筑师合作，描述铁框皮革吊带及后来的帆布替代。",
+      "excluded_scope": "铁框具体钢材等级、设计年代版本与成本因果已外核，或所有版本均以帆布替代。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-582",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 213,
+        "end": 213
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——低成本住房合作社把家具合理使用纳入理想家园展览，住房改善包含室内生活安排。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述住房合作社的理想家园展讨论家具合理使用。",
+      "excluded_scope": "廉价住房数量和实际可负担性、展览成效及成立年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-583",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 215,
+        "end": 215
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——住房合作社还组织合作零售网络，居住需求与日常消费服务可共同进入组织实践；与新法兰克福的规模比较不独立确认。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述住房合作社另组织合作零售网络。",
+      "excluded_scope": "超市全国覆盖和起始年代、与新法兰克福服务规模比较已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-584",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 230,
+        "end": 230
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——插画杂志的艺术总监选择作者并督导排版和字体，视觉编辑横跨内容委托与页面制作。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述艺术总监选择插画艺术家并督导排版字体。",
+      "excluded_scope": "选择插画艺术家即决定文学作者、第一漫画及全部署名年表已核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-585",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 241,
+        "end": 241
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——不同杂志可共享艺术家却面向不同阅读趣味，人员重叠不等于相同内容定位。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述两本杂志共享部分艺术家但定位不同阅读趣味。",
+      "excluded_scope": "读者偏好和数量已有调查、人员重叠即相同内容，或可补末尾刊名。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-586",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 259,
+        "end": 259
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——海报把色彩、客户专属手绘字体、情感意象和图文整合结合，并通过葡萄牙语版本跨市场传播。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述海报色彩手绘字和图文整合，并在巴西以葡语印制。",
+      "excluded_scope": "惊喜情感和客户效果已测试、全新与高超为客观测量或全部语种版本已查全。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-587",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 265,
+        "end": 265
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——印刷厂、装订和纸张供应集中，为出版活动提供配套条件，移民同时参与生产并形成读者群。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把出版活动联系印刷装订纸张供应与移民读者群。",
+      "excluded_scope": "1936世界最大排名、政治迁移时间及所有读者教育阶层已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-588",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 271,
+        "end": 271
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——平价书出版从外包印刷转为购置铸排机自行生产，技术设备变化影响出版社的设计与制作自主性。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述平价书出版社由外包转为购买铸排设备自行印制设计。",
+      "excluded_scope": "全部自主生产程度和生产成本已验证、确切译名和年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-589",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 291,
+        "end": 291
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——编织教育可能保留传统手工方法而非机械化，工业教育的发展不能简化为所有工艺都转向机器。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述部分帽业学校保留传统工艺及小型编织工作间。",
+      "excluded_scope": "机械化必然更高效、1600和半数统计及群体分工在所有地区成立。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-590",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 297,
+        "end": 297
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家庭小作坊生产定制家具和服装，设计制造也存在于小规模手工组织中。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述家庭成员组成的小车间手工制作定制家具服装。",
+      "excluded_scope": "全部车间不超过四五人、精致廉价及全国比例已有独立统计。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-591",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 323,
+        "end": 323
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——技术学校在传统工艺、现代行业技能与艺术手工艺之间调整课程，课程任务受当地工业条件影响。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述技术课程在传统工艺、现代技能和艺术手工艺间调整。",
+      "excluded_scope": "所有学校同样摇摆、工业条件单独决定课程或学习效果已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-592",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 341,
+        "end": 341
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——企业通过委任艺术家和设置内部美术部门组织广告，商业视觉生产不只依赖自由职业者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述企业委任艺术家与部分企业内部艺术部门并存。",
+      "excluded_scope": "所有企业都有内部部门、个人任职年表及广告成功已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-593",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 345,
+        "end": 345
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——体育海报将运动员形象与赛事及城市纪念字体整体组织，使同一系列同时承担两个传播任务。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述体育系列将运动员形象、赛事与城市纪念字体一体组织。",
+      "excluded_scope": "所有视觉来源影响链已核实、肌肉形象反映真实能力或传播效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-594",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 367,
+        "end": 367
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——委内瑞拉艺术学校将平面、技术绘图、纺织和陶瓷等工作室纳入应用艺术，教育改革以艺术联系社会为立场。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述艺术联系社会的教学主张和各类应用艺术工作室。",
+      "excluded_scope": "政治改革开放程度、艺术教育实际带动工业及最重要设计师排名已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-595",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 369,
+        "end": 369
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——国家展馆用现代技术与视觉形象展示经济繁荣，展示形式不能独立证明国内经济已实现多元化。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将现代展馆形象与所述国内经济条件区分。",
+      "excluded_scope": "玻璃屋顶技术先进排名、经济多元化成效及跨国政权比较已独立测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-596",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 393,
+        "end": 393
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——儿童杂志中的编辑、插画和设计可以由同一创作者承担，标题、首字母与文章排列共同构成视觉工作。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述同一创作者兼编辑插画设计，并处理标题首字母和文章排列。",
+      "excluded_scope": "所有期刊均由一人完成、各角色完整任期和儿童理解效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-597",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 395,
+        "end": 395
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——抽象或半抽象的书籍封面可表达文本中的社会冲突，不必采取描述性场景再现；首位平面设计师仅他人评价。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把抽象封面解读为文本冲突，并引述首位平面设计师的评价。",
+      "excluded_scope": "首位身份已确认、图像解读代表所有读者或1929即封面创作年。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-598",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 405,
+        "end": 405
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——广告插画工作室可能因缺少付费客户而关闭，创作能力不等于业务持续性。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将工作室关闭联系缺少付费插图客户。",
+      "excluded_scope": "倒闭唯一原因及年表已独立核实、艺术能力低或新公司首创地位由此成立。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-599",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 407,
+        "end": 407
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——广告公司按广播、电影、海报和新闻设置部门，以组织分工支持跨媒介活动。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述广告机构按广播电影海报新闻设置部门。",
+      "excluded_scope": "改名与成立完整年表、最重要机构排名或整合营销效果已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-600",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 427,
+        "end": 427
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——地域主义教育把本土图案与材料形式结合用于家具织物等产品，同时引发与科学进步取向的争议。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本段描述菲加里将本土图案形式和国家认同联系，并用于展览产品。",
+      "excluded_scope": "只凭本段确定争议双方及科学进步取向、本土符号代表全体文化或教学效果已验证。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-601",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 437,
+        "end": 437
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工业教育包括建筑、装饰及面向妇女的学校，也在城镇设置工人夜间课程，机会安排带有职业和性别分工。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述不同职业及面向妇女的学校，还有城镇工人夜校安排。",
+      "excluded_scope": "历史法律全文与执行范围已查证、平等教育已经实现或人物生卒任职无误。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-602",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 439,
+        "end": 439
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工业教育刊物展示学生设计，教学成果的传播成为学校与行业联系的一部分；就业和影响仅原文报告。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述教育刊物展示学生设计，并报告就业与传播影响。",
+      "excluded_scope": "实际就业率和传播因果已独立测量、官方目标就是结果或全部学生受益。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-603",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 451,
+        "end": 451
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家具企业从定制木工延伸到照明、地毯和商业室内，服务范围可覆盖整体环境。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述家具企业的木工定制、照明织物及商业空间服务范围。",
+      "excluded_scope": "完整建筑施工职责或全部服务归属已确认、欧洲工艺高标准是客观性能。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-604",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 465,
+        "end": 465
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——同一杂志借鉴不同国际封面形式并强调摄影，现代生活图像仍包含族群刻板表征，不能视为中性社会记录。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述杂志摄影及国际封面借鉴，同时指出漫画化黑人舞者形象。",
+      "excluded_scope": "图像是中性社会样本、种族刻板表征代表群体真实特征或全部风格影响链已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-605",
+      "target": "ku-publication-design-history-ch30-chile-argentina",
+      "doc_id": "design-history-ch30-chile-argentina",
+      "location": {
+        "start": 473,
+        "end": 473
+      },
+      "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Torres-García设计自己的理论书籍与文字形式，理论讲授、出版和工作室教育相互联系；1944活动超出章题。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Torres-García设计理论书籍文字并结合讲授出版和工作室。",
+      "excluded_scope": "建筑艺术协会译名即建筑机构、字形等同完整铸字或数字字体，及1944年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-chile-argentina-20261127"
+}

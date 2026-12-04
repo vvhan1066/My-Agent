@@ -1,0 +1,2022 @@
+[
+  {
+    "id": "ev-5cf6f3be9bb1b813",
+    "source": "02-sources/2009-wang-accessible-information-platform/full.md",
+    "start": 15,
+    "end": 15,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-6b9c7b9aac595b07",
+    "source": "02-sources/2009-wang-accessible-information-platform/full.md",
+    "start": 47,
+    "end": 47,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-cc95c642599d06f6",
+    "source": "02-sources/2009-wang-accessible-information-platform/full.md",
+    "start": 55,
+    "end": 55,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-b1c60eb8f5599173",
+    "source": "02-sources/2009-wang-accessible-information-platform/full.md",
+    "start": 59,
+    "end": 59,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-c3c7c6d939d54e22",
+    "source": "02-sources/2009-wang-accessible-information-platform/full.md",
+    "start": 75,
+    "end": 75,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-e2a9a4c5cb73e321",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 27,
+    "end": 27,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-5fd15ad863ad185b",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 58,
+    "end": 58,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-7f2e079153022efe",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 97,
+    "end": 97,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-5904ad7025f584bb",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 118,
+    "end": 118,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-40fa363126ebab2d",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 153,
+    "end": 153,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-69ae0fae54fe1bc9",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 170,
+    "end": 170,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-ac8a106e8c23421a",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 58,
+    "end": 58,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 7
+  },
+  {
+    "id": "ev-db023f64ce8873d4",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 97,
+    "end": 97,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 8
+  },
+  {
+    "id": "ev-f273b45a7d878c52",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 118,
+    "end": 118,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 9
+  },
+  {
+    "id": "ev-d636e44dcb0257a6",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 153,
+    "end": 153,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 10
+  },
+  {
+    "id": "ev-098ad839add25ab8",
+    "source": "02-sources/2011-li-eye-controlled-painting/full.md",
+    "start": 170,
+    "end": 170,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+    "line": 11
+  },
+  {
+    "id": "ev-880c1e15e6688d1c",
+    "source": "02-sources/2017-gu-accessible-living-room-furniture/full.md",
+    "start": 10,
+    "end": 10,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-cb868395fe867328",
+    "source": "02-sources/2017-gu-accessible-living-room-furniture/full.md",
+    "start": 57,
+    "end": 57,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-b1645d57d1dbce0f",
+    "source": "02-sources/2017-gu-accessible-living-room-furniture/full.md",
+    "start": 77,
+    "end": 77,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-0215e7d7c8ccaf47",
+    "source": "02-sources/2017-gu-accessible-living-room-furniture/full.md",
+    "start": 102,
+    "end": 102,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-182c285fda12f787",
+    "source": "02-sources/2017-gu-accessible-living-room-furniture/full.md",
+    "start": 108,
+    "end": 108,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-20261122-701",
+    "source": "02-sources/2023-sun-context-vui-design/full.md",
+    "start": 5,
+    "end": 15,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261122-702",
+    "source": "02-sources/2023-sun-context-vui-design/full.md",
+    "start": 75,
+    "end": 75,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261122-703",
+    "source": "02-sources/2023-sun-context-vui-design/full.md",
+    "start": 108,
+    "end": 108,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261122-704",
+    "source": "02-sources/2023-sun-context-vui-design/full.md",
+    "start": 149,
+    "end": 149,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-20261122-705",
+    "source": "02-sources/2023-sun-context-vui-design/full.md",
+    "start": 157,
+    "end": 157,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-499eca35d1aed2cf",
+    "source": "02-sources/2024-li-hearing-media-representation/full.md",
+    "start": 29,
+    "end": 29,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-d4a6975954e6db66",
+    "source": "02-sources/2024-li-hearing-media-representation/full.md",
+    "start": 395,
+    "end": 395,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-e4ac969271e264e5",
+    "source": "02-sources/2024-li-hearing-media-representation/full.md",
+    "start": 417,
+    "end": 417,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-c5217d1006cf2060",
+    "source": "02-sources/2024-li-hearing-media-representation/full.md",
+    "start": 465,
+    "end": 465,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-096fbfd7dc575bc2",
+    "source": "02-sources/2024-li-hearing-media-representation/full.md",
+    "start": 471,
+    "end": 471,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-91da142ad2139410",
+    "source": "02-sources/2024-li-hearing-media-representation/full.md",
+    "start": 547,
+    "end": 547,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-0096ade27409b94e",
+    "source": "02-sources/2024-li-hearing-media-representation/full.md",
+    "start": 31,
+    "end": 31,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "line": 7
+  },
+  {
+    "id": "ev-0d6201190a0fbbb9",
+    "source": "02-sources/2024-li-hearing-media-representation/full.md",
+    "start": 2920,
+    "end": 2920,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl",
+    "line": 8
+  },
+  {
+    "id": "ev-5d06705d4de1c106",
+    "source": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+    "start": 9,
+    "end": 9,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-d4c8e866f86bf739",
+    "source": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+    "start": 43,
+    "end": 43,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-3538c8c52a709674",
+    "source": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+    "start": 70,
+    "end": 70,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-7f4a740958992806",
+    "source": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+    "start": 77,
+    "end": 77,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-0131d01ff3804117",
+    "source": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+    "start": 116,
+    "end": 116,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-c4f03619a196dba8",
+    "source": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+    "start": 124,
+    "end": 124,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-59b93e07592db799",
+    "source": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+    "start": 150,
+    "end": 150,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl",
+    "line": 7
+  },
+  {
+    "id": "ev-28a07527e5113303",
+    "source": "02-sources/2025-zhang-humanized-interaction-design/full.md",
+    "start": 21,
+    "end": 21,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-8ad66cd2c2268169",
+    "source": "02-sources/2025-zhang-humanized-interaction-design/full.md",
+    "start": 70,
+    "end": 70,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-96b18df50cd94a20",
+    "source": "02-sources/2025-zhang-humanized-interaction-design/full.md",
+    "start": 87,
+    "end": 87,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-8acba2e1752842f3",
+    "source": "02-sources/2025-zhang-humanized-interaction-design/full.md",
+    "start": 89,
+    "end": 89,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-541b4f92a93c2220",
+    "source": "02-sources/2025-zhang-humanized-interaction-design/full.md",
+    "start": 111,
+    "end": 111,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-1a051f2659dd389c",
+    "source": "02-sources/2025-zhang-humanized-interaction-design/full.md",
+    "start": 123,
+    "end": 123,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-20261122-801",
+    "source": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+    "start": 54,
+    "end": 54,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261122-802",
+    "source": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+    "start": 56,
+    "end": 56,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261122-803",
+    "source": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+    "start": 66,
+    "end": 66,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261122-804",
+    "source": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+    "start": 90,
+    "end": 90,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-20261122-805",
+    "source": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+    "start": 147,
+    "end": 147,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-20261122-806",
+    "source": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+    "start": 217,
+    "end": 217,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-20261122-807",
+    "source": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+    "start": 244,
+    "end": 244,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl",
+    "line": 7
+  },
+  {
+    "id": "ev-39b318d9dd559421",
+    "source": "02-sources/2026-wang-accessible-visual-communication/full.md",
+    "start": 37,
+    "end": 37,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-01a3f4198ad38778",
+    "source": "02-sources/2026-wang-accessible-visual-communication/full.md",
+    "start": 43,
+    "end": 43,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-83f9170f2561ddb3",
+    "source": "02-sources/2026-wang-accessible-visual-communication/full.md",
+    "start": 57,
+    "end": 57,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-e1c51e972ece24bd",
+    "source": "02-sources/2026-wang-accessible-visual-communication/full.md",
+    "start": 69,
+    "end": 69,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-0bf71f99c7089deb",
+    "source": "02-sources/2026-wang-accessible-visual-communication/full.md",
+    "start": 81,
+    "end": 81,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-ab6e63bba90c7489",
+    "source": "02-sources/2026-wang-accessible-visual-communication/full.md",
+    "start": 85,
+    "end": 85,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-20261120-037",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 6,
+    "end": 6,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261120-038",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 10,
+    "end": 10,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261120-039",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 43,
+    "end": 43,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261120-040",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 45,
+    "end": 45,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-20261120-041",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 34,
+    "end": 34,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-20261120-042",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 59,
+    "end": 59,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-20261120-043",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 67,
+    "end": 67,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 7
+  },
+  {
+    "id": "ev-20261120-044",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 99,
+    "end": 99,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 8
+  },
+  {
+    "id": "ev-20261120-045",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 103,
+    "end": 103,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 9
+  },
+  {
+    "id": "ev-20261120-046",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 120,
+    "end": 120,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 10
+  },
+  {
+    "id": "ev-20261120-047",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 122,
+    "end": 122,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 11
+  },
+  {
+    "id": "ev-20261120-048",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 124,
+    "end": 124,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 12
+  },
+  {
+    "id": "ev-20261120-049",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 148,
+    "end": 148,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 13
+  },
+  {
+    "id": "ev-20261120-050",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 154,
+    "end": 154,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 14
+  },
+  {
+    "id": "ev-20261120-051",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 156,
+    "end": 156,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 15
+  },
+  {
+    "id": "ev-20261120-052",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 95,
+    "end": 95,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 16
+  },
+  {
+    "id": "ev-20261120-053",
+    "source": "02-sources/classical-byzantine-ch03/full.md",
+    "start": 59,
+    "end": 59,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl",
+    "line": 17
+  },
+  {
+    "id": "ev-20261120-001",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 13,
+    "end": 13,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261120-002",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 15,
+    "end": 15,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261120-003",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 25,
+    "end": 25,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261120-004",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 31,
+    "end": 31,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-20261120-005",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 37,
+    "end": 37,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-20261120-006",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 39,
+    "end": 39,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-20261120-007",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 41,
+    "end": 41,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 7
+  },
+  {
+    "id": "ev-20261120-008",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 51,
+    "end": 51,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 8
+  },
+  {
+    "id": "ev-20261120-009",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 59,
+    "end": 59,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 9
+  },
+  {
+    "id": "ev-20261120-010",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 71,
+    "end": 71,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 10
+  },
+  {
+    "id": "ev-20261120-011",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 124,
+    "end": 124,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 11
+  },
+  {
+    "id": "ev-20261120-012",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 102,
+    "end": 102,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 12
+  },
+  {
+    "id": "ev-20261120-013",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 104,
+    "end": 104,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 13
+  },
+  {
+    "id": "ev-20261120-014",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 104,
+    "end": 104,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 14
+  },
+  {
+    "id": "ev-20261120-015",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 111,
+    "end": 111,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 15
+  },
+  {
+    "id": "ev-20261120-016",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 136,
+    "end": 136,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 16
+  },
+  {
+    "id": "ev-20261120-017",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 150,
+    "end": 150,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 17
+  },
+  {
+    "id": "ev-20261120-018",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 152,
+    "end": 152,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 18
+  },
+  {
+    "id": "ev-20261120-019",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 162,
+    "end": 162,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 19
+  },
+  {
+    "id": "ev-20261120-020",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 171,
+    "end": 171,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 20
+  },
+  {
+    "id": "ev-20261120-021",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 183,
+    "end": 183,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 21
+  },
+  {
+    "id": "ev-20261120-022",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 191,
+    "end": 191,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 22
+  },
+  {
+    "id": "ev-20261120-023",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 206,
+    "end": 206,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 23
+  },
+  {
+    "id": "ev-20261120-024",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 185,
+    "end": 185,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 24
+  },
+  {
+    "id": "ev-20261120-025",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 198,
+    "end": 198,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 25
+  },
+  {
+    "id": "ev-20261120-026",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 214,
+    "end": 214,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 26
+  },
+  {
+    "id": "ev-20261120-027",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 216,
+    "end": 216,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 27
+  },
+  {
+    "id": "ev-20261120-028",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 218,
+    "end": 218,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 28
+  },
+  {
+    "id": "ev-20261120-029",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 222,
+    "end": 222,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 29
+  },
+  {
+    "id": "ev-20261120-030",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 224,
+    "end": 224,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 30
+  },
+  {
+    "id": "ev-20261120-031",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 224,
+    "end": 224,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 31
+  },
+  {
+    "id": "ev-20261120-032",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 230,
+    "end": 230,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 32
+  },
+  {
+    "id": "ev-20261120-033",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 238,
+    "end": 238,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 33
+  },
+  {
+    "id": "ev-20261120-034",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 252,
+    "end": 252,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 34
+  },
+  {
+    "id": "ev-20261120-035",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 254,
+    "end": 254,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 35
+  },
+  {
+    "id": "ev-20261120-036",
+    "source": "02-sources/early-civilizations-ch02/full.md",
+    "start": 248,
+    "end": 248,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/early-civilizations-ch02.jsonl",
+    "line": 36
+  },
+  {
+    "id": "ev-20261122-201",
+    "source": "02-sources/undated-chang-sign-language-memory/full.md",
+    "start": 19,
+    "end": 19,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-chang-sign-language-memory.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261122-202",
+    "source": "02-sources/undated-chang-sign-language-memory/full.md",
+    "start": 57,
+    "end": 57,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-chang-sign-language-memory.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261122-203",
+    "source": "02-sources/undated-chang-sign-language-memory/full.md",
+    "start": 65,
+    "end": 65,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-chang-sign-language-memory.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261122-204",
+    "source": "02-sources/undated-chang-sign-language-memory/full.md",
+    "start": 83,
+    "end": 83,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-chang-sign-language-memory.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-d7e55d14d467baf0",
+    "source": "02-sources/undated-chen-smart-interactive-packaging/full.md",
+    "start": 29,
+    "end": 29,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-7c6336c20b1aadcf",
+    "source": "02-sources/undated-chen-smart-interactive-packaging/full.md",
+    "start": 35,
+    "end": 35,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-5a5b4ab370e5306d",
+    "source": "02-sources/undated-chen-smart-interactive-packaging/full.md",
+    "start": 45,
+    "end": 45,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-d56152f289cd85c2",
+    "source": "02-sources/undated-chen-smart-interactive-packaging/full.md",
+    "start": 55,
+    "end": 55,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-c601e966f757a027",
+    "source": "02-sources/undated-chen-smart-interactive-packaging/full.md",
+    "start": 88,
+    "end": 88,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-1077378f9015d615",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 45,
+    "end": 45,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-45b3c7d39969751f",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 80,
+    "end": 80,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-d0c56df333e093c2",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 86,
+    "end": 86,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-0b40d1a1c1322dc8",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 107,
+    "end": 107,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-f4c17478c09ca5cc",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 111,
+    "end": 111,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-5ff9aee661d46f7f",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 115,
+    "end": 115,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-36c0d823d7da08cd",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 45,
+    "end": 45,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 7
+  },
+  {
+    "id": "ev-f682a31ad0264568",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 86,
+    "end": 86,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 8
+  },
+  {
+    "id": "ev-e63fd473c40e996f",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 99,
+    "end": 99,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 9
+  },
+  {
+    "id": "ev-72bc3b8cad6ed49e",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 107,
+    "end": 107,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 10
+  },
+  {
+    "id": "ev-b7d3cd7cc103bc4c",
+    "source": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "start": 111,
+    "end": 111,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+    "line": 11
+  },
+  {
+    "id": "ev-20261122-601",
+    "source": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+    "start": 29,
+    "end": 29,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261122-602",
+    "source": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+    "start": 39,
+    "end": 39,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261122-603",
+    "source": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+    "start": 53,
+    "end": 53,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261122-604",
+    "source": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+    "start": 73,
+    "end": 73,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-20261122-605",
+    "source": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+    "start": 137,
+    "end": 137,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-20261122-606",
+    "source": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+    "start": 163,
+    "end": 163,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-20261122-101",
+    "source": "02-sources/undated-li-smart-mobility-review/full.md",
+    "start": 43,
+    "end": 43,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-li-smart-mobility-review.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261122-102",
+    "source": "02-sources/undated-li-smart-mobility-review/full.md",
+    "start": 51,
+    "end": 51,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-li-smart-mobility-review.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261122-103",
+    "source": "02-sources/undated-li-smart-mobility-review/full.md",
+    "start": 65,
+    "end": 65,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-li-smart-mobility-review.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261122-104",
+    "source": "02-sources/undated-li-smart-mobility-review/full.md",
+    "start": 71,
+    "end": 71,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-li-smart-mobility-review.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-33243a2b8bba37d0",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 37,
+    "end": 37,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-d3c7db8d85a84c02",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 52,
+    "end": 52,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-b66694a006c40261",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 76,
+    "end": 76,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-b5fc3fd10181ef87",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 82,
+    "end": 82,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-478e710826c895ee",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 92,
+    "end": 92,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-cbc5c89a32520a9d",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 100,
+    "end": 100,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-0e53b972f387076d",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 37,
+    "end": 37,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 7
+  },
+  {
+    "id": "ev-ac62302a715e7816",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 37,
+    "end": 37,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 8
+  },
+  {
+    "id": "ev-31087b6cf15a1f6f",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 44,
+    "end": 44,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 9
+  },
+  {
+    "id": "ev-56fc8b0f30869c20",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 52,
+    "end": 52,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 10
+  },
+  {
+    "id": "ev-d169410ab59a77b2",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 76,
+    "end": 76,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 11
+  },
+  {
+    "id": "ev-c529665939ffc47e",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 82,
+    "end": 82,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 12
+  },
+  {
+    "id": "ev-013d2c6a4b684ff7",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 92,
+    "end": 92,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 13
+  },
+  {
+    "id": "ev-047411cf59bf0734",
+    "source": "02-sources/undated-liu-context-aware-vui-design/full.md",
+    "start": 100,
+    "end": 100,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+    "line": 14
+  },
+  {
+    "id": "ev-20261122-301",
+    "source": "02-sources/undated-liu-multimodal-job-app/full.md",
+    "start": 35,
+    "end": 35,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261122-302",
+    "source": "02-sources/undated-liu-multimodal-job-app/full.md",
+    "start": 63,
+    "end": 63,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261122-303",
+    "source": "02-sources/undated-liu-multimodal-job-app/full.md",
+    "start": 83,
+    "end": 83,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261122-304",
+    "source": "02-sources/undated-liu-multimodal-job-app/full.md",
+    "start": 98,
+    "end": 98,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-20261122-305",
+    "source": "02-sources/undated-liu-multimodal-job-app/full.md",
+    "start": 108,
+    "end": 108,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-20261122-1001",
+    "source": "02-sources/undated-su-accessible-campus-wayfinding/full.md",
+    "start": 15,
+    "end": 15,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261122-1002",
+    "source": "02-sources/undated-su-accessible-campus-wayfinding/full.md",
+    "start": 35,
+    "end": 35,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261122-1003",
+    "source": "02-sources/undated-su-accessible-campus-wayfinding/full.md",
+    "start": 39,
+    "end": 39,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261122-1004",
+    "source": "02-sources/undated-su-accessible-campus-wayfinding/full.md",
+    "start": 43,
+    "end": 43,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-20261122-1005",
+    "source": "02-sources/undated-su-accessible-campus-wayfinding/full.md",
+    "start": 100,
+    "end": 100,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-20261122-1006",
+    "source": "02-sources/undated-su-accessible-campus-wayfinding/full.md",
+    "start": 102,
+    "end": 102,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-su-accessible-campus-wayfinding.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-20261122-401",
+    "source": "02-sources/undated-wan-accessible-taxi-app/full.md",
+    "start": 27,
+    "end": 27,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-wan-accessible-taxi-app.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261122-402",
+    "source": "02-sources/undated-wan-accessible-taxi-app/full.md",
+    "start": 62,
+    "end": 62,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-wan-accessible-taxi-app.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261122-403",
+    "source": "02-sources/undated-wan-accessible-taxi-app/full.md",
+    "start": 74,
+    "end": 74,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-wan-accessible-taxi-app.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261122-404",
+    "source": "02-sources/undated-wan-accessible-taxi-app/full.md",
+    "start": 88,
+    "end": 88,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-wan-accessible-taxi-app.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-20261122-405",
+    "source": "02-sources/undated-wan-accessible-taxi-app/full.md",
+    "start": 92,
+    "end": 92,
+    "quote_matches": true,
+    "id_current_format": true,
+    "file": "04-knowledge/quality/evidence/undated-wan-accessible-taxi-app.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-0ad805f0a96dce5f",
+    "source": "02-sources/undated-wang-color-recognition-interaction/full.md",
+    "start": 50,
+    "end": 50,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-dd0c5df0c075be35",
+    "source": "02-sources/undated-wang-color-recognition-interaction/full.md",
+    "start": 56,
+    "end": 56,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-b692879f9db9091b",
+    "source": "02-sources/undated-wang-color-recognition-interaction/full.md",
+    "start": 62,
+    "end": 62,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-56e45b2a9efc90dd",
+    "source": "02-sources/undated-wang-color-recognition-interaction/full.md",
+    "start": 84,
+    "end": 84,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-13c309b70f87bed4",
+    "source": "02-sources/undated-wang-color-recognition-interaction/full.md",
+    "start": 99,
+    "end": 99,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-4643d492d83570e5",
+    "source": "02-sources/undated-wang-color-recognition-interaction/full.md",
+    "start": 50,
+    "end": 50,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-829359e370f2333e",
+    "source": "02-sources/undated-wang-color-recognition-interaction/full.md",
+    "start": 56,
+    "end": 56,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "line": 7
+  },
+  {
+    "id": "ev-4cfc21224e00e4df",
+    "source": "02-sources/undated-wang-color-recognition-interaction/full.md",
+    "start": 56,
+    "end": 56,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "line": 8
+  },
+  {
+    "id": "ev-2bf7b6191501c8cc",
+    "source": "02-sources/undated-wang-color-recognition-interaction/full.md",
+    "start": 72,
+    "end": 72,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+    "line": 9
+  },
+  {
+    "id": "ev-a86a827cf6fc4349",
+    "source": "02-sources/undated-wang-digital-reading-networks/full.md",
+    "start": 21,
+    "end": 21,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-86b85018ef03a1bd",
+    "source": "02-sources/undated-wang-digital-reading-networks/full.md",
+    "start": 35,
+    "end": 35,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-fb3a1065a850f162",
+    "source": "02-sources/undated-wang-digital-reading-networks/full.md",
+    "start": 61,
+    "end": 61,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-2335ec1dffdc0d73",
+    "source": "02-sources/undated-wang-digital-reading-networks/full.md",
+    "start": 97,
+    "end": 97,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-8ad1839a5003c55d",
+    "source": "02-sources/undated-wang-digital-reading-networks/full.md",
+    "start": 105,
+    "end": 105,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-14dce14c3728cdab",
+    "source": "02-sources/undated-wang-digital-reading-networks/full.md",
+    "start": 148,
+    "end": 148,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-75950cd4349d6d88",
+    "source": "02-sources/undated-yang-materializing-morality-apps/full.md",
+    "start": 43,
+    "end": 43,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-460d3287a3be8542",
+    "source": "02-sources/undated-yang-materializing-morality-apps/full.md",
+    "start": 65,
+    "end": 65,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-f5efa8d43fa79f43",
+    "source": "02-sources/undated-yang-materializing-morality-apps/full.md",
+    "start": 77,
+    "end": 77,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-e7114734bd2fe3ea",
+    "source": "02-sources/undated-yang-materializing-morality-apps/full.md",
+    "start": 97,
+    "end": 97,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-cac6831fb55860c6",
+    "source": "02-sources/undated-yang-materializing-morality-apps/full.md",
+    "start": 149,
+    "end": 149,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-3793580b9c0b2239",
+    "source": "02-sources/undated-yang-materializing-morality-apps/full.md",
+    "start": 159,
+    "end": 159,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-f7d4a61b3002127d",
+    "source": "02-sources/undated-yang-materializing-morality-apps/full.md",
+    "start": 169,
+    "end": 169,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+    "line": 7
+  },
+  {
+    "id": "ev-20261122-1101",
+    "source": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+    "start": 59,
+    "end": 59,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "line": 1
+  },
+  {
+    "id": "ev-20261122-1102",
+    "source": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+    "start": 605,
+    "end": 605,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "line": 2
+  },
+  {
+    "id": "ev-20261122-1103",
+    "source": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+    "start": 674,
+    "end": 674,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "line": 3
+  },
+  {
+    "id": "ev-20261122-1104",
+    "source": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+    "start": 808,
+    "end": 808,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "line": 4
+  },
+  {
+    "id": "ev-20261122-1105",
+    "source": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+    "start": 1061,
+    "end": 1061,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "line": 5
+  },
+  {
+    "id": "ev-20261122-1106",
+    "source": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+    "start": 1157,
+    "end": 1157,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "line": 6
+  },
+  {
+    "id": "ev-20261122-1107",
+    "source": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+    "start": 1285,
+    "end": 1285,
+    "quote_matches": true,
+    "id_current_format": false,
+    "file": "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl",
+    "line": 7
+  }
+]

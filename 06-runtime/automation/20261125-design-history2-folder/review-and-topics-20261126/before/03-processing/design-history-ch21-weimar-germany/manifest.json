@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch21-weimar-germany",
+  "source": {
+    "path": "02-sources/design-history-ch21-weimar-germany/full.md",
+    "sha256": "d5ac6708eb6f14c2b66536b93fff165c31d3f00a1d52fa3f35ae333469644c88",
+    "line_count": 594
+  },
+  "scope": {
+    "blocks_total": 37,
+    "blocks_read": 37,
+    "read_status": "full_text",
+    "images_archived": 29,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 594,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 37,
+    "mentions": 3,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 23
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "0a246bb2cf75d808eda289e7fbb6ad3718ca389aa63a8961552ecacb71f5dc98"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "5bc7a9f0bcb2aab7b23225d281dc5ccf78494d47645d38cb1e37e34fa115fc9c"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "48e043b59c9512f70bea0e4efdc192c45fa6615559ae5064a407543d7326b51b"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "1c6de6bb7b71bca0643b3e1055cb5341dfda0bbbb4f509248f0e9bf232a4b57f"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "4f2859bc183808fe850815fc789858729777fc2b7fb26ff035407b1649ea4117"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "9dbd40f2552e02bfde9a88adbd5eee120a7ef50de01661b3d522bad8bf1c3edf"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "ab082766c0427b299077e866a3b4575ce71cd6e5daeba50844dfeaafaaa6073f"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "135e450f0098731846dbc8ec05f6a8e1a968bd4f8bb0671f2d233f5d64fbbd4a"
+    }
+  ]
+}

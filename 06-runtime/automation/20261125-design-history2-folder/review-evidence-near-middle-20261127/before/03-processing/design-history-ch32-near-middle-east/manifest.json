@@ -1,0 +1,89 @@
+{
+  "doc_id": "design-history-ch32-near-middle-east",
+  "source": {
+    "path": "02-sources/design-history-ch32-near-middle-east/full.md",
+    "sha256": "61243a5d67721797bee8da24047760f17a334ae8a6c8c9859900c056d8f57ccc",
+    "line_count": 1175
+  },
+  "scope": {
+    "blocks_total": 74,
+    "blocks_read": 74,
+    "read_status": "full_text",
+    "images_archived": 49,
+    "images_semantically_reviewed": 49,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 1175,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 74,
+    "mentions": 0,
+    "candidates": 9,
+    "ku_applied": 1,
+    "evidence_collected": 78,
+    "candidates_rejected_after_review": 6,
+    "candidates_deferred_after_review": 1,
+    "candidates_no_delta_after_review": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "db9b97ef3ff94d488db2de54057434a1a56e515dd377f42ca5378a443c1ce951"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "40dac6fa9b4f22a55684ff6c27353f4fec2c7fff1a034ff0fe702d926595a835"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "96780a3f4d4eba1371eb3a3fb89df2af65302da180c24639fd8afc2ce864d775"
+    },
+    {
+      "file": "candidate-review-image-coverage-20261126.json",
+      "sha256": "72a6e45907739f1e91d93c28053b9d2e2befb89187a647e7999dc3d94d68dea4"
+    },
+    {
+      "file": "candidate-review-remaining-20261126.json",
+      "sha256": "f10922efa43ca065bb0aead723a3fbc8f45220cf9db8953876c076c2c3644ec9"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "49ade718bc9fba962ea49ccaad52ada6e58f290c4c9efe862e521e21305555ac"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "16a93c3760e91ea48824613764254cf43b91ff10307af925e93621c09c18bac7"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "7fc45da08cdd02d14e8c9f3c44d77cf509216a9b0d0282bd781c68def6ef94a5"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "00aa3955d7433eb1460aad60a32f0fe1ac6820729eb18fc0334d68ef4621edb0"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "7c6a70d28e6a2ecea47413ca2f3f9599e0de40ac291815d9447a47b5e2d29f48"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "bac885eee13a3eb1ea590b22f90875e34e56a290c3f2724ca8d3fa375cb529cf"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-image-coverage-20261126.json",
+    "result": "candidate_snapshot_and_image_review_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

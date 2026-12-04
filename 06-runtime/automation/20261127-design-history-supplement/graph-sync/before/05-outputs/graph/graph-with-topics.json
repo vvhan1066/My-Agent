@@ -1,0 +1,3070 @@
+{
+  "generated_at": "2026-11-26T08:36:11.902926+08:00",
+  "nodes": [
+    {
+      "id": "domain-design-research",
+      "title": "设计研究",
+      "type": "domain",
+      "path": "04-knowledge/structure/domains/design-research.md",
+      "status": "navigation",
+      "x": 900,
+      "y": 62
+    },
+    {
+      "id": "topic-accessibility-ethics-participation",
+      "title": "无障碍伦理与用户参与",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/accessibility-ethics-participation.md",
+      "status": "navigation",
+      "question": "如何处理应用障碍中的自主权、隐私和设计参与？",
+      "x": 180,
+      "y": 200
+    },
+    {
+      "id": "topic-accessible-creative-entertainment",
+      "title": "无障碍创作与娱乐",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/accessible-creative-entertainment.md",
+      "status": "navigation",
+      "question": "如何支持眼动绘画、游戏及直播参与？",
+      "x": 540,
+      "y": 200
+    },
+    {
+      "id": "topic-accessible-digital-reading",
+      "title": "数字阅读与协作网络",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/accessible-digital-reading.md",
+      "status": "navigation",
+      "question": "数字阅读界面的无障碍如何由用户、机构与企业共同形成？",
+      "x": 900,
+      "y": 200
+    },
+    {
+      "id": "topic-accessible-information-encoding",
+      "title": "信息导识与感知编码",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/accessible-information-encoding.md",
+      "status": "navigation",
+      "question": "如何通过信息转换、过程引导和非颜色线索支持感知与操作？",
+      "x": 1260,
+      "y": 200
+    },
+    {
+      "id": "topic-accessible-learning-employment",
+      "title": "无障碍学习与就业",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/accessible-learning-employment.md",
+      "status": "navigation",
+      "question": "如何支持手语学习和视障求职任务？",
+      "x": 1620,
+      "y": 200
+    },
+    {
+      "id": "topic-accessible-mobility",
+      "title": "无障碍出行",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/accessible-mobility.md",
+      "status": "navigation",
+      "question": "如何支持视障及听障用户助行、叫车和上车？",
+      "x": 180,
+      "y": 780
+    },
+    {
+      "id": "topic-accessible-packaging",
+      "title": "无障碍包装",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/accessible-packaging.md",
+      "status": "navigation",
+      "question": "包装识别、开启取用及状态确认如何支持不同障别用户？",
+      "x": 540,
+      "y": 780
+    },
+    {
+      "id": "topic-accessible-spaces-furniture",
+      "title": "空间导视与家具交互",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/accessible-spaces-furniture.md",
+      "status": "navigation",
+      "question": "如何降低校园寻路和客厅活动中的信息与动作障碍？",
+      "x": 900,
+      "y": 780
+    },
+    {
+      "id": "topic-contextual-voice-interfaces",
+      "title": "情境化语音交互",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/contextual-voice-interfaces.md",
+      "status": "navigation",
+      "question": "如何依据用户、时间、环境与任务设计语音交互？",
+      "x": 1260,
+      "y": 780
+    },
+    {
+      "id": "topic-design-education-knowledge-transfer",
+      "title": "设计教育与知识传播",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/design-education-knowledge-transfer.md",
+      "status": "navigation",
+      "question": "学校、工坊、职业组织和跨地区交流如何传递设计知识？",
+      "x": 1620,
+      "y": 780
+    },
+    {
+      "id": "topic-design-everyday-use-environments",
+      "title": "日常生活与使用情境设计",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/design-everyday-use-environments.md",
+      "status": "navigation",
+      "question": "家庭、工作、移动与操作情境如何改变设计需求？",
+      "x": 180,
+      "y": 1240
+    },
+    {
+      "id": "topic-design-history-craft",
+      "title": "设计史与工艺文献",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/design-history-craft.md",
+      "status": "navigation",
+      "question": "如何借助历史工艺文献理解工种组织和制造知识？",
+      "x": 540,
+      "y": 1240
+    },
+    {
+      "id": "topic-design-information-visual-culture",
+      "title": "信息设计与视觉传播史",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/design-information-visual-culture.md",
+      "status": "navigation",
+      "question": "文字、图像、媒介和展示如何组织信息并面向不同受众？",
+      "x": 900,
+      "y": 1240
+    },
+    {
+      "id": "topic-design-politics-cultural-identity",
+      "title": "设计政治与文化身份",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/design-politics-cultural-identity.md",
+      "status": "navigation",
+      "question": "国家、殖民、消费和社会群体如何影响设计表达与参与？",
+      "x": 1260,
+      "y": 1240
+    },
+    {
+      "id": "topic-design-production-organization",
+      "title": "设计生产与组织协作",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/design-production-organization.md",
+      "status": "navigation",
+      "question": "设计如何通过原型、标准化、制造、供应和服务组织实现？",
+      "x": 1620,
+      "y": 1240
+    },
+    {
+      "id": "topic-hearing-media-representation",
+      "title": "听障群体媒介形象与社会认同",
+      "type": "topic",
+      "path": "04-knowledge/structure/topics/hearing-media-representation.md",
+      "status": "navigation",
+      "question": "媒体如何呈现听障群体，其叙事框架与受访者自述的身份认同、社会参与有何联系？",
+      "x": 180,
+      "y": 2660
+    },
+    {
+      "id": "ku-model-deepseek-r1",
+      "title": "DeepSeek-R1",
+      "type": "model",
+      "sub_type": "reasoning_model",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "DeepSeek-R1",
+        "DeepSeek V3",
+        "R1"
+      ],
+      "path": "04-knowledge/units/models/deepseek-r1.md",
+      "degree": 1,
+      "topics": [],
+      "x": 90,
+      "y": 3070
+    },
+    {
+      "id": "ku-person-feng-baifan",
+      "title": "冯白帆",
+      "type": "person",
+      "sub_type": "scholar",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "冯白帆"
+      ],
+      "path": "04-knowledge/units/persons/feng-baifan.md",
+      "degree": 0,
+      "topics": [],
+      "x": 270,
+      "y": 3070
+    },
+    {
+      "id": "ku-person-hero-of-alexandria",
+      "title": "亚历山大的希罗（Hero）",
+      "type": "person",
+      "sub_type": "inventor",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Hero"
+      ],
+      "path": "04-knowledge/units/persons/hero-of-alexandria.md",
+      "degree": 0,
+      "topics": [],
+      "x": 450,
+      "y": 3070
+    },
+    {
+      "id": "ku-place-mohenjo-daro",
+      "title": "摩亨佐达罗",
+      "type": "place",
+      "sub_type": "city_site",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Mohenjo-Daro"
+      ],
+      "path": "04-knowledge/units/places/mohenjo-daro.md",
+      "degree": 0,
+      "topics": [],
+      "x": 630,
+      "y": 3070
+    },
+    {
+      "id": "ku-place-olduvai-gorge",
+      "title": "奥杜韦峡谷",
+      "type": "place",
+      "sub_type": "archaeological_site",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Olduvai Gorge",
+        "Olduvai"
+      ],
+      "path": "04-knowledge/units/places/olduvai-gorge.md",
+      "degree": 1,
+      "topics": [],
+      "x": 810,
+      "y": 3070
+    },
+    {
+      "id": "ku-procedure-color-universal-redundant-encoding",
+      "title": "色彩通用设计的冗余编码方法",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/procedures/color-universal-redundant-encoding.md",
+      "degree": 0,
+      "topics": [],
+      "x": 990,
+      "y": 3070
+    },
+    {
+      "id": "ku-procedure-context-analysis-accessible-vui",
+      "title": "基于四类情境的视障语音界面设计方法",
+      "type": "procedure",
+      "sub_type": "design_method",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/procedures/context-analysis-accessible-vui.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1170,
+      "y": 3070
+    },
+    {
+      "id": "ku-procedure-gaze-dwell-painting-workflow",
+      "title": "驻留判别与自适应平滑的眼动绘画流程",
+      "type": "procedure",
+      "sub_type": "interaction_workflow",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/procedures/gaze-dwell-painting-workflow.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1350,
+      "y": 3070
+    },
+    {
+      "id": "ku-procedure-glassblowing",
+      "title": "玻璃吹制",
+      "type": "procedure",
+      "sub_type": "forming_process",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/procedures/glassblowing.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1530,
+      "y": 3070
+    },
+    {
+      "id": "ku-procedure-levallois-technique",
+      "title": "勒瓦卢瓦技术",
+      "type": "procedure",
+      "sub_type": "stone_knapping",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Levallois technique"
+      ],
+      "path": "04-knowledge/units/procedures/levallois-technique.md",
+      "degree": 1,
+      "topics": [],
+      "x": 1710,
+      "y": 3070
+    },
+    {
+      "id": "ku-procedure-piece-mold-casting",
+      "title": "范铸法",
+      "type": "procedure",
+      "sub_type": "technique",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/procedures/piece-mold-casting.md",
+      "degree": 0,
+      "topics": [],
+      "x": 90,
+      "y": 3180
+    },
+    {
+      "id": "ku-procedure-retrieval-augmented-generation",
+      "title": "RAG（检索增强生成）",
+      "type": "procedure",
+      "sub_type": "research_method",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "RAG",
+        "检索增强生成",
+        "Retrieval-Augmented Generation"
+      ],
+      "path": "04-knowledge/units/procedures/retrieval-augmented-generation.md",
+      "degree": 0,
+      "topics": [],
+      "x": 270,
+      "y": 3180
+    },
+    {
+      "id": "ku-procedure-roman-inscription-lettering",
+      "title": "罗马碑文字母制作",
+      "type": "procedure",
+      "sub_type": "lettering_process",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/procedures/roman-inscription-lettering.md",
+      "degree": 0,
+      "topics": [],
+      "x": 450,
+      "y": 3180
+    },
+    {
+      "id": "ku-procedure-roman-mold-production",
+      "title": "罗马器物模具生产",
+      "type": "procedure",
+      "sub_type": "manufacturing",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/procedures/roman-mold-production.md",
+      "degree": 0,
+      "topics": [],
+      "x": 630,
+      "y": 3180
+    },
+    {
+      "id": "ku-procedure-tactile-first-multimodal-packaging",
+      "title": "触觉优先、多模态协同的包装设计策略",
+      "type": "procedure",
+      "sub_type": "conceptual_design_method",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/procedures/tactile-first-multimodal-packaging.md",
+      "degree": 0,
+      "topics": [],
+      "x": 810,
+      "y": 3180
+    },
+    {
+      "id": "ku-publication-2009-wang-accessible-information-platform",
+      "title": "视力残障人士信息交互平台",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/2009-wang-accessible-information-platform.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-information-encoding.md",
+          "role": "primary"
+        }
+      ],
+      "x": 1180,
+      "y": 305
+    },
+    {
+      "id": "ku-publication-2011-li-eye-controlled-painting",
+      "title": "面向残障人士的基于眼动交互的绘画系统",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/2011-li-eye-controlled-painting.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-creative-entertainment.md",
+          "role": "primary"
+        }
+      ],
+      "x": 460,
+      "y": 305
+    },
+    {
+      "id": "ku-publication-2017-gu-accessible-living-room-furniture",
+      "title": "残障人客厅家具交互设计研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/2017-gu-accessible-living-room-furniture.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-spaces-furniture.md",
+          "role": "primary"
+        }
+      ],
+      "x": 820,
+      "y": 885
+    },
+    {
+      "id": "ku-publication-2023-sun-context-vui-design",
+      "title": "基于情境分析的视障者语音用户界面设计方法研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/2023-sun-context-vui-design.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/contextual-voice-interfaces.md",
+          "role": "primary"
+        }
+      ],
+      "x": 1180,
+      "y": 885
+    },
+    {
+      "id": "ku-publication-2024-li-hearing-media-representation",
+      "title": "《中国青年报》媒体矩阵中的听障群体形象研究",
+      "type": "publication",
+      "sub_type": "thesis",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/2024-li-hearing-media-representation.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/hearing-media-representation.md",
+          "role": "primary"
+        }
+      ],
+      "x": 100,
+      "y": 2765
+    },
+    {
+      "id": "ku-publication-2025-wang-hearing-sensory-compensation",
+      "title": "面向听障用户的感官代偿交互设计研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/2025-wang-hearing-sensory-compensation.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-information-encoding.md",
+          "role": "primary"
+        }
+      ],
+      "x": 1340,
+      "y": 305
+    },
+    {
+      "id": "ku-publication-2025-zhang-humanized-interaction-design",
+      "title": "基于人性化设计理念的交互创新设计研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/2025-zhang-humanized-interaction-design.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-creative-entertainment.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/accessible-mobility.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 620,
+      "y": 305
+    },
+    {
+      "id": "ku-publication-2026-feng-inclusive-hearing-ride-hailing",
+      "title": "包容性设计视角下听障用户网约车APP界面设计研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/2026-feng-inclusive-hearing-ride-hailing.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-mobility.md",
+          "role": "primary"
+        }
+      ],
+      "x": 100,
+      "y": 885
+    },
+    {
+      "id": "ku-publication-2026-wang-accessible-visual-communication",
+      "title": "无障碍视觉传达设计的原则与实践面向特殊群体的信息传播优化策略",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/2026-wang-accessible-visual-communication.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-information-encoding.md",
+          "role": "primary"
+        }
+      ],
+      "x": 1180,
+      "y": 425
+    },
+    {
+      "id": "ku-publication-design-history-ch04-medieval-europe-islam",
+      "title": "第4章 中世纪欧洲和伊斯兰世界 (800—1200)",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch04-medieval-europe-islam.md",
+      "degree": 0,
+      "topics": [],
+      "x": 990,
+      "y": 3180
+    },
+    {
+      "id": "ku-publication-design-history-ch05-asia-africa-americas",
+      "title": "第5章 亚洲、非洲和美洲（公元前800—公元1200）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch05-asia-africa-americas.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1170,
+      "y": 3180
+    },
+    {
+      "id": "ku-publication-design-history-ch06-renaissance-ottoman",
+      "title": "第6章 欧洲文艺复兴与奥斯曼帝国（1200—1750）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch06-renaissance-ottoman.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1350,
+      "y": 3180
+    },
+    {
+      "id": "ku-publication-design-history-ch07-cultural-encounters",
+      "title": "第7章 文化的交汇（1200—1750）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch07-cultural-encounters.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1530,
+      "y": 3180
+    },
+    {
+      "id": "ku-publication-design-history-ch08-industrial-revolution",
+      "title": "第8章 欧洲与美国的工业革命（1750—1830）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch08-industrial-revolution.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1710,
+      "y": 3180
+    },
+    {
+      "id": "ku-publication-design-history-ch09-exhibitions-britain",
+      "title": "第9章 博览会时代：英国（1830—1900）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch09-exhibitions-britain.md",
+      "degree": 0,
+      "topics": [],
+      "x": 90,
+      "y": 3290
+    },
+    {
+      "id": "ku-publication-design-history-ch10-crafts-arts-movements",
+      "title": "第10章 手工艺理想与艺术运动：英国及其他地区（1861–1915）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch10-crafts-arts-movements.md",
+      "degree": 0,
+      "topics": [],
+      "x": 270,
+      "y": 3290
+    },
+    {
+      "id": "ku-publication-design-history-ch11-exhibitions-europe",
+      "title": "第11章 博览会时代：英国之外的欧洲（1830—1900）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch11-exhibitions-europe.md",
+      "degree": 0,
+      "topics": [],
+      "x": 450,
+      "y": 3290
+    },
+    {
+      "id": "ku-publication-design-history-ch12-art-nouveau-ornament",
+      "title": "第12章 新艺术和装饰的冲动（1890—1914）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch12-art-nouveau-ornament.md",
+      "degree": 0,
+      "topics": [],
+      "x": 630,
+      "y": 3290
+    },
+    {
+      "id": "ku-publication-design-history-ch13-united-states",
+      "title": "第13章 美国（1840—1900）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch13-united-states.md",
+      "degree": 0,
+      "topics": [],
+      "x": 810,
+      "y": 3290
+    },
+    {
+      "id": "ku-publication-design-history-ch14-canada-australia-new-zealand",
+      "title": "第14章 加拿大、澳大利亚和新西兰（1300—1900）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch14-canada-australia-new-zealand.md",
+      "degree": 0,
+      "topics": [],
+      "x": 990,
+      "y": 3290
+    },
+    {
+      "id": "ku-publication-design-history-ch15-early-industrialization",
+      "title": "第15章 其他各个地区的初步工业化（1750—1900）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch15-early-industrialization.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1170,
+      "y": 3290
+    },
+    {
+      "id": "ku-publication-design-history-ch16-asia-africa-preindustrial",
+      "title": "第16章 亚非地区及前工业化国家（1750—1900）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch16-asia-africa-preindustrial.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1350,
+      "y": 3290
+    },
+    {
+      "id": "ku-publication-design-history-ch17-modern-design-europe-america",
+      "title": "第17章 欧美现代设计（1900—1917）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch17-modern-design-europe-america.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1530,
+      "y": 3290
+    },
+    {
+      "id": "ku-publication-design-history-ch18-avant-garde-art-literature",
+      "title": "第18章 先锋派的艺术与文学（1897—1918）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch18-avant-garde-art-literature.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1710,
+      "y": 3290
+    },
+    {
+      "id": "ku-publication-design-history-ch19-first-world-war",
+      "title": "第19章 第一次世界大战（1914—1918）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch19-first-world-war.md",
+      "degree": 0,
+      "topics": [],
+      "x": 90,
+      "y": 3400
+    },
+    {
+      "id": "ku-publication-design-history-ch20-soviet-union",
+      "title": "第20章 苏联（1905—1928）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch20-soviet-union.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 460,
+      "y": 1345
+    },
+    {
+      "id": "ku-publication-design-history-ch21-weimar-germany",
+      "title": "第21章 魏玛德国（1918—1933）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch21-weimar-germany.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 620,
+      "y": 1345
+    },
+    {
+      "id": "ku-publication-design-history-ch22-france",
+      "title": "第22章 法国（1918—1939）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch22-france.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 460,
+      "y": 1465
+    },
+    {
+      "id": "ku-publication-design-history-ch23-britain",
+      "title": "第23章 英国（1918—1939）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch23-britain.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 620,
+      "y": 1465
+    },
+    {
+      "id": "ku-publication-design-history-ch24-western-southern-europe",
+      "title": "第24章 西欧与南欧（1900—1939）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch24-western-southern-europe.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 460,
+      "y": 1585
+    },
+    {
+      "id": "ku-publication-design-history-ch25-central-eastern-europe",
+      "title": "第25章 中欧和东欧（1900—1939）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch25-central-eastern-europe.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 620,
+      "y": 1585
+    },
+    {
+      "id": "ku-publication-design-history-ch26-scandinavia",
+      "title": "第26章 斯堪的纳维亚（1917—1945）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch26-scandinavia.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 460,
+      "y": 1705
+    },
+    {
+      "id": "ku-publication-design-history-ch27-italy-germany-ussr-portugal",
+      "title": "第27章 意大利、德国、苏联和葡萄牙（1922—1940）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch27-italy-germany-ussr-portugal.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 620,
+      "y": 1705
+    },
+    {
+      "id": "ku-publication-design-history-ch28-united-states",
+      "title": "第28章 美国（1917—1941）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch28-united-states.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 460,
+      "y": 1825
+    },
+    {
+      "id": "ku-publication-design-history-ch29-cuba-mexico-brazil",
+      "title": "第29章 拉丁美洲：古巴、墨西哥和巴西（1900—1939）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch29-cuba-mexico-brazil.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 620,
+      "y": 1825
+    },
+    {
+      "id": "ku-publication-design-history-ch30-chile-argentina",
+      "title": "第30章 拉丁美洲：智利、阿根廷、哥伦比亚、委内瑞拉和乌拉圭（1900—1939）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch30-chile-argentina.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 460,
+      "y": 1945
+    },
+    {
+      "id": "ku-publication-design-history-ch31-canada-australia-new-zealand",
+      "title": "第31章 英联邦国家：加拿大、澳大利亚和新西兰（1900—1939）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch31-canada-australia-new-zealand.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 620,
+      "y": 1945
+    },
+    {
+      "id": "ku-publication-design-history-ch32-near-middle-east",
+      "title": "第32章 近东及中东地区（1900—1939）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch32-near-middle-east.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 460,
+      "y": 2065
+    },
+    {
+      "id": "ku-publication-design-history-ch33-africa",
+      "title": "第33章 非洲（1900—1945）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch33-africa.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 620,
+      "y": 2065
+    },
+    {
+      "id": "ku-publication-design-history-ch34-india-burma-regions",
+      "title": "第34章 亚洲：印度、缅甸及其他地区（1900—1945）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch34-india-burma-regions.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 460,
+      "y": 2185
+    },
+    {
+      "id": "ku-publication-design-history-ch35-china-siam",
+      "title": "第35章 亚洲：中国和暹罗（1900—1939）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch35-china-siam.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 620,
+      "y": 2185
+    },
+    {
+      "id": "ku-publication-design-history-ch36-japan",
+      "title": "第36章 亚洲：日本（1900—1937）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch36-japan.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 460,
+      "y": 2305
+    },
+    {
+      "id": "ku-publication-design-history-ch37-second-world-war",
+      "title": "第37章 二战时期（1939—1945）",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-ch37-second-world-war.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-everyday-use-environments.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-information-visual-culture.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 620,
+      "y": 2305
+    },
+    {
+      "id": "ku-publication-design-history-vol2-introduction",
+      "title": "设计史第二文件夹：导论",
+      "type": "publication",
+      "sub_type": "book_chapter",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/design-history-vol2-introduction.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-politics-cultural-identity.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 460,
+      "y": 2425
+    },
+    {
+      "id": "ku-publication-kaogongji",
+      "title": "考工记",
+      "type": "publication",
+      "sub_type": "book",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/kaogongji.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        }
+      ],
+      "x": 620,
+      "y": 2425
+    },
+    {
+      "id": "ku-publication-undated-chang-sign-language-memory",
+      "title": "基于卡通动物形象的聋哑儿童手语记忆创新设计研究—以《心育》APP为实践案例",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-chang-sign-language-memory.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-learning-employment.md",
+          "role": "primary"
+        }
+      ],
+      "x": 1540,
+      "y": 305
+    },
+    {
+      "id": "ku-publication-undated-chen-smart-interactive-packaging",
+      "title": "针对残障人士的智能交互包装设计探索",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-chen-smart-interactive-packaging.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-packaging.md",
+          "role": "primary"
+        }
+      ],
+      "x": 460,
+      "y": 885
+    },
+    {
+      "id": "ku-publication-undated-fang-sensory-compensation-packaging",
+      "title": "感官代偿视域下视障群体包装多模态交互设计研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-fang-sensory-compensation-packaging.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-packaging.md",
+          "role": "primary"
+        }
+      ],
+      "x": 620,
+      "y": 885
+    },
+    {
+      "id": "ku-publication-undated-hu-low-vision-interactive-guidance",
+      "title": "低视力人群交互导识设计需求与策略研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-hu-low-vision-interactive-guidance.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-information-encoding.md",
+          "role": "primary"
+        }
+      ],
+      "x": 1340,
+      "y": 425
+    },
+    {
+      "id": "ku-publication-undated-li-smart-mobility-review",
+      "title": "视障人群智能出行产品设计现状及发展趋势",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-li-smart-mobility-review.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-mobility.md",
+          "role": "primary"
+        }
+      ],
+      "x": 260,
+      "y": 885
+    },
+    {
+      "id": "ku-publication-undated-liu-context-aware-vui-design",
+      "title": "基于情境分析的视障人群语音用户界面设计方法研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-liu-context-aware-vui-design.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/contextual-voice-interfaces.md",
+          "role": "primary"
+        }
+      ],
+      "x": 1340,
+      "y": 885
+    },
+    {
+      "id": "ku-publication-undated-liu-multimodal-job-app",
+      "title": "无障碍设计理念下视障用户求职APP多模态界面构建与实证研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-liu-multimodal-job-app.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-learning-employment.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/accessible-information-encoding.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 1700,
+      "y": 305
+    },
+    {
+      "id": "ku-publication-undated-su-accessible-campus-wayfinding",
+      "title": "江苏高校智慧校园导视系统中的信息无障碍设计研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-su-accessible-campus-wayfinding.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-spaces-furniture.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/accessible-information-encoding.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 980,
+      "y": 885
+    },
+    {
+      "id": "ku-publication-undated-wan-accessible-taxi-app",
+      "title": "针对视障人群的打车出行APP设计研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-wan-accessible-taxi-app.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-mobility.md",
+          "role": "primary"
+        }
+      ],
+      "x": 100,
+      "y": 1005
+    },
+    {
+      "id": "ku-publication-undated-wang-color-recognition-interaction",
+      "title": "面向视障者的交互设计色彩识别研究",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-wang-color-recognition-interaction.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-information-encoding.md",
+          "role": "primary"
+        }
+      ],
+      "x": 1180,
+      "y": 545
+    },
+    {
+      "id": "ku-publication-undated-wang-digital-reading-networks",
+      "title": "未见之见：视障者数字阅读界面的网络联结及秩序协商",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-wang-digital-reading-networks.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-digital-reading.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/accessibility-ethics-participation.md",
+          "role": "supporting"
+        }
+      ],
+      "x": 820,
+      "y": 305
+    },
+    {
+      "id": "ku-publication-undated-yang-materializing-morality-apps",
+      "title": "道德物化视阈下视障者智能手机应用程序的伦理困境审思",
+      "type": "publication",
+      "sub_type": "paper",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-yang-materializing-morality-apps.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessibility-ethics-participation.md",
+          "role": "primary"
+        }
+      ],
+      "x": 100,
+      "y": 305
+    },
+    {
+      "id": "ku-publication-undated-zhang-accessible-live-streaming",
+      "title": "人机融合智能视域下视障用户群体的无障碍直播平台的交互设计",
+      "type": "publication",
+      "sub_type": "thesis",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/publications/undated-zhang-accessible-live-streaming.md",
+      "degree": 0,
+      "topics": [
+        {
+          "topic": "structure/topics/accessible-creative-entertainment.md",
+          "role": "primary"
+        }
+      ],
+      "x": 460,
+      "y": 425
+    },
+    {
+      "id": "ku-standard-model-context-protocol",
+      "title": "MCP（模型上下文协议）",
+      "type": "standard",
+      "sub_type": "interface_protocol",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "MCP",
+        "Model Context Protocol",
+        "模型上下文协议"
+      ],
+      "path": "04-knowledge/units/standards/model-context-protocol.md",
+      "degree": 1,
+      "topics": [],
+      "x": 270,
+      "y": 3400
+    },
+    {
+      "id": "ku-term-acheulean",
+      "title": "阿舍利文化",
+      "type": "term",
+      "sub_type": "archaeological_culture",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Acheulean",
+        "Mode 2"
+      ],
+      "path": "04-knowledge/units/terms/acheulean.md",
+      "degree": 2,
+      "topics": [],
+      "x": 450,
+      "y": 3400
+    },
+    {
+      "id": "ku-term-banausoi",
+      "title": "手工匠人（banausoi）",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "banausoi"
+      ],
+      "path": "04-knowledge/units/terms/banausoi.md",
+      "degree": 0,
+      "topics": [],
+      "x": 630,
+      "y": 3400
+    },
+    {
+      "id": "ku-term-bireme",
+      "title": "双排桨快艇",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "biremes"
+      ],
+      "path": "04-knowledge/units/terms/bireme.md",
+      "degree": 0,
+      "topics": [],
+      "x": 810,
+      "y": 3400
+    },
+    {
+      "id": "ku-term-cuneiform",
+      "title": "楔形文字",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "cuneiform"
+      ],
+      "path": "04-knowledge/units/terms/cuneiform.md",
+      "degree": 0,
+      "topics": [],
+      "x": 990,
+      "y": 3400
+    },
+    {
+      "id": "ku-term-cylinder-seal",
+      "title": "圆柱印章",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/terms/cylinder-seal.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1170,
+      "y": 3400
+    },
+    {
+      "id": "ku-term-ding-vessel",
+      "title": "鼎",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/terms/ding-vessel.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1350,
+      "y": 3400
+    },
+    {
+      "id": "ku-term-erlitou-culture",
+      "title": "二里头文化",
+      "type": "term",
+      "sub_type": "archaeological_culture",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/terms/erlitou-culture.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1530,
+      "y": 3400
+    },
+    {
+      "id": "ku-term-hallstatt-culture",
+      "title": "哈尔斯塔特文化",
+      "type": "term",
+      "sub_type": "archaeological_culture",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Hallstatt"
+      ],
+      "path": "04-knowledge/units/terms/hallstatt-culture.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1710,
+      "y": 3400
+    },
+    {
+      "id": "ku-term-indus-seals",
+      "title": "印度河印章",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/terms/indus-seals.md",
+      "degree": 0,
+      "topics": [],
+      "x": 90,
+      "y": 3510
+    },
+    {
+      "id": "ku-term-jomon-culture",
+      "title": "绳文文化",
+      "type": "term",
+      "sub_type": "archaeological_culture",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Jomon",
+        "绳文时代"
+      ],
+      "path": "04-knowledge/units/terms/jomon-culture.md",
+      "degree": 1,
+      "topics": [],
+      "x": 270,
+      "y": 3510
+    },
+    {
+      "id": "ku-term-kamares-ware",
+      "title": "卡马瑞斯陶器",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Kamares Ware"
+      ],
+      "path": "04-knowledge/units/terms/kamares-ware.md",
+      "degree": 0,
+      "topics": [],
+      "x": 450,
+      "y": 3510
+    },
+    {
+      "id": "ku-term-klismos-chair",
+      "title": "克里斯莫斯椅",
+      "type": "term",
+      "sub_type": "furniture_type",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "kismos"
+      ],
+      "path": "04-knowledge/units/terms/klismos-chair.md",
+      "degree": 0,
+      "topics": [],
+      "x": 630,
+      "y": 3510
+    },
+    {
+      "id": "ku-term-la-tene-culture",
+      "title": "拉坦诺文化",
+      "type": "term",
+      "sub_type": "archaeological_culture",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "La Tène"
+      ],
+      "path": "04-knowledge/units/terms/la-tene-culture.md",
+      "degree": 0,
+      "topics": [],
+      "x": 810,
+      "y": 3510
+    },
+    {
+      "id": "ku-term-libelli",
+      "title": "罗马公告（libelli）",
+      "type": "term",
+      "sub_type": "communication_format",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "libelli"
+      ],
+      "path": "04-knowledge/units/terms/libelli.md",
+      "degree": 0,
+      "topics": [],
+      "x": 990,
+      "y": 3510
+    },
+    {
+      "id": "ku-term-llm",
+      "title": "LLM（大语言模型）",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "LLM",
+        "大语言模型",
+        "大模型"
+      ],
+      "path": "04-knowledge/units/terms/llm.md",
+      "degree": 2,
+      "topics": [],
+      "x": 1170,
+      "y": 3510
+    },
+    {
+      "id": "ku-term-longshan-culture",
+      "title": "龙山文化",
+      "type": "term",
+      "sub_type": "archaeological_culture",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/terms/longshan-culture.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1350,
+      "y": 3510
+    },
+    {
+      "id": "ku-term-oldowan",
+      "title": "奥杜韦文化",
+      "type": "term",
+      "sub_type": "archaeological_culture",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Oldowan",
+        "Mode 1"
+      ],
+      "path": "04-knowledge/units/terms/oldowan.md",
+      "degree": 3,
+      "topics": [],
+      "x": 1530,
+      "y": 3510
+    },
+    {
+      "id": "ku-term-oracle-bone-script",
+      "title": "甲骨文",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/terms/oracle-bone-script.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1710,
+      "y": 3510
+    },
+    {
+      "id": "ku-term-papyrus",
+      "title": "纸莎草纸",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "papyrus"
+      ],
+      "path": "04-knowledge/units/terms/papyrus.md",
+      "degree": 0,
+      "topics": [],
+      "x": 90,
+      "y": 3620
+    },
+    {
+      "id": "ku-term-phoenician-alphabet",
+      "title": "腓尼基字母",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/terms/phoenician-alphabet.md",
+      "degree": 0,
+      "topics": [],
+      "x": 270,
+      "y": 3620
+    },
+    {
+      "id": "ku-term-roman-alphabet",
+      "title": "罗马字母",
+      "type": "term",
+      "sub_type": "writing_system",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "库迈字母",
+        "Cumaean"
+      ],
+      "path": "04-knowledge/units/terms/roman-alphabet.md",
+      "degree": 0,
+      "topics": [],
+      "x": 450,
+      "y": 3620
+    },
+    {
+      "id": "ku-term-token",
+      "title": "Token（词元）",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Token",
+        "词元"
+      ],
+      "path": "04-knowledge/units/terms/token.md",
+      "degree": 1,
+      "topics": [],
+      "x": 630,
+      "y": 3620
+    },
+    {
+      "id": "ku-term-trireme",
+      "title": "三排桨座战船",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/terms/trireme.md",
+      "degree": 0,
+      "topics": [],
+      "x": 810,
+      "y": 3620
+    },
+    {
+      "id": "ku-term-ubaid-culture",
+      "title": "奥贝德文化",
+      "type": "term",
+      "sub_type": "archaeological_culture",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Ubaid"
+      ],
+      "path": "04-knowledge/units/terms/ubaid-culture.md",
+      "degree": 0,
+      "topics": [],
+      "x": 990,
+      "y": 3620
+    },
+    {
+      "id": "ku-term-uruk-culture",
+      "title": "乌鲁克文化",
+      "type": "term",
+      "sub_type": "archaeological_culture",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Uruk"
+      ],
+      "path": "04-knowledge/units/terms/uruk-culture.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1170,
+      "y": 3620
+    },
+    {
+      "id": "ku-term-voice-user-interface",
+      "title": "语音用户界面（VUI）",
+      "type": "term",
+      "sub_type": "interface_concept",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/terms/voice-user-interface.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1350,
+      "y": 3620
+    },
+    {
+      "id": "ku-term-yangshao-culture",
+      "title": "仰韶文化",
+      "type": "term",
+      "sub_type": "archaeological_culture",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/terms/yangshao-culture.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1530,
+      "y": 3620
+    },
+    {
+      "id": "ku-tool-aeolipile",
+      "title": "汽转球",
+      "type": "tool",
+      "sub_type": "steam_device",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "aeolipile",
+        "希罗引擎"
+      ],
+      "path": "04-knowledge/units/tools/aeolipile.md",
+      "degree": 0,
+      "topics": [],
+      "x": 1710,
+      "y": 3620
+    },
+    {
+      "id": "ku-tool-claude-code",
+      "title": "Claude Code",
+      "type": "tool",
+      "sub_type": "cli_agent",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Claude Code"
+      ],
+      "path": "04-knowledge/units/tools/claude-code.md",
+      "degree": 1,
+      "topics": [],
+      "x": 90,
+      "y": 3730
+    },
+    {
+      "id": "ku-work-amasis-kylix",
+      "title": "雅典赤陶基里克斯（水杯，图3.01）",
+      "type": "work",
+      "sub_type": "painted_vessel",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/works/amasis-kylix.md",
+      "degree": 0,
+      "topics": [],
+      "x": 270,
+      "y": 3730
+    },
+    {
+      "id": "ku-work-crosby-garret-helmet",
+      "title": "克罗斯比·加勒特头盔",
+      "type": "work",
+      "sub_type": "ceremonial_equipment",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [
+        "Crosby Garret Helmet"
+      ],
+      "path": "04-knowledge/units/works/crosby-garret-helmet.md",
+      "degree": 0,
+      "topics": [],
+      "x": 450,
+      "y": 3730
+    },
+    {
+      "id": "ku-work-egyptian-folding-chair",
+      "title": "埃及折叠椅",
+      "type": "work",
+      "sub_type": "furniture_design",
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/works/egyptian-folding-chair.md",
+      "degree": 0,
+      "topics": [],
+      "x": 630,
+      "y": 3730
+    },
+    {
+      "id": "ku-work-jomon-pottery",
+      "title": "绳文陶制炊具（图1.05）",
+      "type": "work",
+      "sub_type": null,
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/works/jomon-pottery.md",
+      "degree": 1,
+      "topics": [],
+      "x": 810,
+      "y": 3730
+    },
+    {
+      "id": "ku-work-oldowan-chopper",
+      "title": "奥杜韦文化砍斫器（图1.01）",
+      "type": "work",
+      "sub_type": null,
+      "status": "source_backed_only",
+      "source_count": 1,
+      "aliases": [],
+      "path": "04-knowledge/units/works/oldowan-chopper.md",
+      "degree": 1,
+      "topics": [],
+      "x": 990,
+      "y": 3730
+    }
+  ],
+  "edges": [
+    {
+      "id": "rel-20261117-001",
+      "subject": "ku-work-oldowan-chopper",
+      "predicate": "instantiates",
+      "predicate_zh": "是……的实例",
+      "object": "ku-term-oldowan",
+      "confidence": "source_backed_only",
+      "evidence_refs": [
+        "ev-20261117-003"
+      ],
+      "kind": "formal"
+    },
+    {
+      "id": "rel-20261117-002",
+      "subject": "ku-term-oldowan",
+      "predicate": "named_after",
+      "predicate_zh": "因……得名",
+      "object": "ku-place-olduvai-gorge",
+      "confidence": "source_backed_only",
+      "evidence_refs": [
+        "ev-20261117-001"
+      ],
+      "kind": "formal"
+    },
+    {
+      "id": "rel-20261117-003",
+      "subject": "ku-procedure-levallois-technique",
+      "predicate": "associated_with",
+      "predicate_zh": "与……相关",
+      "object": "ku-term-acheulean",
+      "confidence": "source_backed_only",
+      "evidence_refs": [
+        "ev-20261117-004"
+      ],
+      "kind": "formal"
+    },
+    {
+      "id": "rel-20261117-004",
+      "subject": "ku-term-acheulean",
+      "predicate": "successor_of",
+      "predicate_zh": "接续于",
+      "object": "ku-term-oldowan",
+      "confidence": "source_backed_only",
+      "evidence_refs": [
+        "ev-20261117-002"
+      ],
+      "kind": "formal"
+    },
+    {
+      "id": "rel-20261117-005",
+      "subject": "ku-work-jomon-pottery",
+      "predicate": "instantiates",
+      "predicate_zh": "是……的实例",
+      "object": "ku-term-jomon-culture",
+      "confidence": "source_backed_only",
+      "evidence_refs": [
+        "ev-20261117-005"
+      ],
+      "kind": "formal"
+    },
+    {
+      "id": "rel-20261117-006",
+      "subject": "ku-term-token",
+      "predicate": "associated_with",
+      "predicate_zh": "与……相关",
+      "object": "ku-term-llm",
+      "confidence": "source_backed_only",
+      "evidence_refs": [
+        "ev-20261117-006"
+      ],
+      "kind": "formal"
+    },
+    {
+      "id": "rel-20261117-007",
+      "subject": "ku-tool-claude-code",
+      "predicate": "depends_on",
+      "predicate_zh": "依赖",
+      "object": "ku-model-deepseek-r1",
+      "confidence": "source_backed_only",
+      "evidence_refs": [
+        "ev-20261117-008"
+      ],
+      "kind": "formal"
+    },
+    {
+      "id": "rel-20261117-008",
+      "subject": "ku-standard-model-context-protocol",
+      "predicate": "associated_with",
+      "predicate_zh": "与……相关",
+      "object": "ku-term-llm",
+      "confidence": "source_backed_only",
+      "evidence_refs": [
+        "ev-20261117-007"
+      ],
+      "kind": "formal"
+    },
+    {
+      "subject": "ku-publication-2009-wang-accessible-information-platform",
+      "object": "topic-accessible-information-encoding",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-2011-li-eye-controlled-painting",
+      "object": "topic-accessible-creative-entertainment",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-2017-gu-accessible-living-room-furniture",
+      "object": "topic-accessible-spaces-furniture",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-2023-sun-context-vui-design",
+      "object": "topic-contextual-voice-interfaces",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-2024-li-hearing-media-representation",
+      "object": "topic-hearing-media-representation",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-2025-wang-hearing-sensory-compensation",
+      "object": "topic-accessible-information-encoding",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-2025-zhang-humanized-interaction-design",
+      "object": "topic-accessible-creative-entertainment",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-2025-zhang-humanized-interaction-design",
+      "object": "topic-accessible-mobility",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-2026-feng-inclusive-hearing-ride-hailing",
+      "object": "topic-accessible-mobility",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-2026-wang-accessible-visual-communication",
+      "object": "topic-accessible-information-encoding",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch20-soviet-union",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch20-soviet-union",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch20-soviet-union",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch20-soviet-union",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch20-soviet-union",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch21-weimar-germany",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch21-weimar-germany",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch21-weimar-germany",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch21-weimar-germany",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch21-weimar-germany",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch22-france",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch22-france",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch22-france",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch22-france",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch23-britain",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch23-britain",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch23-britain",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch23-britain",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch24-western-southern-europe",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch24-western-southern-europe",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch24-western-southern-europe",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch24-western-southern-europe",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch25-central-eastern-europe",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch25-central-eastern-europe",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch25-central-eastern-europe",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch25-central-eastern-europe",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch26-scandinavia",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch26-scandinavia",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch26-scandinavia",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch26-scandinavia",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch27-italy-germany-ussr-portugal",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch27-italy-germany-ussr-portugal",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch27-italy-germany-ussr-portugal",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch27-italy-germany-ussr-portugal",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch28-united-states",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch28-united-states",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch28-united-states",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch28-united-states",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch28-united-states",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch29-cuba-mexico-brazil",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch29-cuba-mexico-brazil",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch29-cuba-mexico-brazil",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch29-cuba-mexico-brazil",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch29-cuba-mexico-brazil",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch30-chile-argentina",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch30-chile-argentina",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch30-chile-argentina",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch30-chile-argentina",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch31-canada-australia-new-zealand",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch31-canada-australia-new-zealand",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch31-canada-australia-new-zealand",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch31-canada-australia-new-zealand",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch32-near-middle-east",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch32-near-middle-east",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch32-near-middle-east",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch32-near-middle-east",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch33-africa",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch33-africa",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch33-africa",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch33-africa",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch34-india-burma-regions",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch34-india-burma-regions",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch34-india-burma-regions",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch34-india-burma-regions",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch35-china-siam",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch35-china-siam",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch35-china-siam",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch35-china-siam",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch36-japan",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch36-japan",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch36-japan",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch36-japan",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch37-second-world-war",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch37-second-world-war",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch37-second-world-war",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch37-second-world-war",
+      "object": "topic-design-information-visual-culture",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-ch37-second-world-war",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-vol2-introduction",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-design-history-vol2-introduction",
+      "object": "topic-design-production-organization",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-design-history-vol2-introduction",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-kaogongji",
+      "object": "topic-design-history-craft",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-chang-sign-language-memory",
+      "object": "topic-accessible-learning-employment",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-chen-smart-interactive-packaging",
+      "object": "topic-accessible-packaging",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-fang-sensory-compensation-packaging",
+      "object": "topic-accessible-packaging",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-hu-low-vision-interactive-guidance",
+      "object": "topic-accessible-information-encoding",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-li-smart-mobility-review",
+      "object": "topic-accessible-mobility",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-liu-context-aware-vui-design",
+      "object": "topic-contextual-voice-interfaces",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-liu-multimodal-job-app",
+      "object": "topic-accessible-learning-employment",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-liu-multimodal-job-app",
+      "object": "topic-accessible-information-encoding",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-undated-su-accessible-campus-wayfinding",
+      "object": "topic-accessible-spaces-furniture",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-su-accessible-campus-wayfinding",
+      "object": "topic-accessible-information-encoding",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-undated-wan-accessible-taxi-app",
+      "object": "topic-accessible-mobility",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-wang-color-recognition-interaction",
+      "object": "topic-accessible-information-encoding",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-wang-digital-reading-networks",
+      "object": "topic-accessible-digital-reading",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-wang-digital-reading-networks",
+      "object": "topic-accessibility-ethics-participation",
+      "kind": "supporting",
+      "predicate": "辅助归属"
+    },
+    {
+      "subject": "ku-publication-undated-yang-materializing-morality-apps",
+      "object": "topic-accessibility-ethics-participation",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "ku-publication-undated-zhang-accessible-live-streaming",
+      "object": "topic-accessible-creative-entertainment",
+      "kind": "primary",
+      "predicate": "主归属"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-accessibility-ethics-participation",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-accessible-creative-entertainment",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-accessible-digital-reading",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-accessible-information-encoding",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-accessible-learning-employment",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-accessible-mobility",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-accessible-packaging",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-accessible-spaces-furniture",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-contextual-voice-interfaces",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-design-education-knowledge-transfer",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-design-everyday-use-environments",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-design-history-craft",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-design-information-visual-culture",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-design-politics-cultural-identity",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-design-production-organization",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    },
+    {
+      "subject": "domain-design-research",
+      "object": "topic-hearing-media-representation",
+      "kind": "hierarchy",
+      "predicate": "主题导航"
+    }
+  ],
+  "counts": {
+    "formal": 8,
+    "primary": 42,
+    "supporting": 65,
+    "hierarchy": 16
+  },
+  "boundary": "主题归属与层级仅为导航，不属于relations.yml正式关系；验证等级不变。"
+}

@@ -1,0 +1,38 @@
+{
+  "work_package_id": "20261120-ingest-early-civilizations",
+  "status": "processed_pending_user_review",
+  "validation_date": "2026-11-20",
+  "checks": [
+    {
+      "check": "write_health",
+      "exit_code": 0,
+      "output": "快照: D:\\agent\\cangku\\MyAgent-vvhan\\06-runtime\\state\\current-health.json\n已登记来源: 3（目录总数 3，未登记/未校验 0）\n独立组: 2 ['g1-设计史-综述教材', 'g2-设计史-课程课件']\n知识（文件级计数）: 33 KU / 3 claim / 8 relation / 51 evidence\n来源数不等于独立证据数，同组多章节不构成独立佐证。\n[DIFF] 与现有快照不一致的顶层字段: ['independent_groups', 'knowledge', 'sources']\n[FIXED] 已写回 D:\\agent\\cangku\\MyAgent-vvhan\\06-runtime\\state\\current-health.json\n"
+    },
+    {
+      "check": "check_evidence_log",
+      "exit_code": 0,
+      "output": "== check_evidence_log @ D:\\agent\\cangku\\MyAgent-vvhan\n[PASS] evidence JSONL 可解析且字段齐全                \n[PASS] verification-log.md 可读取                \n[PASS] applied evidence 均有日志行（K11）            \n[PASS] 日志行 evidence_id 不重复                    \n[PASS] 日志行指向的 evidence 存在                     \n[PASS] 日志 outcome 与 evidence status 一致        \n[PASS] 日志 evidence_file 路径存在                  \n[PASS] relations.yml 的 evidence_refs 可解析      \n[PASS] claim-registry.yml 的 evidence_refs 可解析 \n[PASS] evidence.claim_id 指向的 claim 存在         \n   10/10 passed\n   证据 51 条 / 日志行 15 行\n   全绿只代表机械对应成立，不代表证据支持断言——语义仍由 Agent / 人审。\n"
+    },
+    {
+      "check": "audit_repo",
+      "exit_code": 0,
+      "output": "== audit_repo @ D:\\agent\\cangku\\MyAgent-vvhan\n[PASS] KU frontmatter 可解析                 \n[PASS] KU type 与目录一致                      \n[PASS] KU id 全库唯一                         \n[PASS] KU source_refs 指向的文件存在             \n[PASS] relation id 唯一                     \n[PASS] relation 两端可解析到 KU                 \n[PASS] relation predicate 已登记且 approved   \n[PASS] claim id 唯一                        \n[PASS] claim subject_refs 可解析到 KU         \n[PASS] SKILL.md 结构（18 个，期望 18）            \n[PASS] health 快照与磁盘事实一致                   \n[PASS] 原件存在（缺件＝warning，不阻断）               \n[PASS] 原件 SHA-256 与 manifest 一致（已提供原件的来源） \n   13/13 passed，0 warning\n   只读审计：通过项只代表结构事实成立，不代表知识正确。\n"
+    }
+  ],
+  "source_sha256": "8f7abc673582ede83ea5f8c5a177dc18b8e84ef2eada54f15b621f42c4fd35ec",
+  "text_lines_read": 368,
+  "source_blocks": 35,
+  "orphan_lines": 0,
+  "overlapping_lines": 0,
+  "new_ku_validated": 19,
+  "evidence_quotes_validated": 36,
+  "mention_quotes_validated": 71,
+  "images_acquired": 0,
+  "images_remote": 11,
+  "not_verified": [
+    "图片本体",
+    "书目原件",
+    "11个deferred候选",
+    "外部交叉验证"
+  ]
+}

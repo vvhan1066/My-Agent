@@ -1,0 +1,22 @@
+{
+  "checks": [
+    {
+      "doc_id": "undated-su-accessible-campus-wayfinding",
+      "lines": 128,
+      "coverage_ok": true,
+      "hash_ok": true,
+      "quotes_ok": true,
+      "html_image_refs": 0
+    },
+    {
+      "doc_id": "undated-zhang-accessible-live-streaming",
+      "lines": 1695,
+      "coverage_ok": true,
+      "hash_ok": true,
+      "quotes_ok": true,
+      "html_image_refs": 6
+    }
+  ],
+  "liu_version_review": "已有登记记录确认忽略空白与图片链接后正文一致；仅保留新解析版本，不另建论文卡。",
+  "status": "processed_pending_user_review"
+}

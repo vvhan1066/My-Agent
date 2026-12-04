@@ -5,23 +5,25 @@ type: work
 sub_type: null
 summary: 图1.01 所示、出土于埃塞俄比亚玛卡龚杜雷的奥杜韦文化砍斫器，是奥杜韦石器工艺的典型器物。
 aliases: []
-topic_memberships: []
+topic_memberships:
+- topic: structure/topics/early-tools-objects-classification.md
+  role: primary
 source_refs:
-  - "02-sources/prehistory-ch01/full.md#L40"
-  - "02-sources/prehistory-ch01/full.md#L52-L57"
+- 02-sources/prehistory-ch01/full.md#L40
+- 02-sources/prehistory-ch01/full.md#L52-L57
 source_count: 1
 semantic_unit_refs:
-  - su-07
+- su-07
 verification_status: source_backed_only
 verification_flags:
-  - needs_evidence
+- needs_evidence
 created: 2026-11-17
-updated: 2026-11-17
+updated: '2026-12-04'
 missing_fields:
-  - creator
-  - medium
-  - date
-  - collection
+- creator
+- medium
+- date
+- collection
 field_notes:
   creator: 图为考古器物，来源未署名制作者，也不应据图像推断
   medium: 图题未标介质；正文 L40 只泛称奥杜韦工具用溪流岩心，未专指本件
@@ -36,7 +38,7 @@ collection: null
 plate_no: 图1.01
 credit: Didier Descouens / Wikimedia Commons
 image_assets:
-  - "02-sources/prehistory-ch01/images/fig-1-01.jpg"
+- 02-sources/prehistory-ch01/images/fig-1-01.jpg
 ---
 
 ## 概述

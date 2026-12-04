@@ -1,0 +1,162 @@
+{
+  "review_id": "rev-20261125-design-history-ch16-asia-africa-preindustrial",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-076",
+      "old_evidence_id": "ev-a327cfddf89f7884",
+      "location": {
+        "start": 15,
+        "end": 15
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者批评只承认工业制造系统内生产为设计的定义，它会排除本地生活用品的创造。"
+    },
+    {
+      "evidence_id": "ev-20261125-077",
+      "old_evidence_id": "ev-17207fb403c476f7",
+      "location": {
+        "start": 37,
+        "end": 37
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "印度双层车厢以可打开侧面、遮阳篷和悬挂顶檐回应通风遮阳需求；具体年份存在图文差异。"
+    },
+    {
+      "evidence_id": "ev-20261125-078",
+      "old_evidence_id": "ev-c83abe9604e41a89",
+      "location": {
+        "start": 39,
+        "end": 39
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "本章描述以车厢外部颜色辅助不识字乘客辨认等级，同时也暴露交通空间的阶层划分。"
+    },
+    {
+      "evidence_id": "ev-20261125-079",
+      "old_evidence_id": "ev-b45adac1cf9e483b",
+      "location": {
+        "start": 61,
+        "end": 61
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "亨特的学校把手工艺生产、机器组装修复和工业教学相结合。"
+    },
+    {
+      "evidence_id": "ev-20261125-080",
+      "old_evidence_id": "ev-9292db39af41f966",
+      "location": {
+        "start": 65,
+        "end": 65
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "吉卜林以拉合尔博物馆亚洲展品替代西方模型供学生临摹，再把临摹转向新设计。"
+    },
+    {
+      "evidence_id": "ev-20261125-081",
+      "old_evidence_id": "ev-07f4dfc2999da27a",
+      "location": {
+        "start": 67,
+        "end": 67
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "工艺工作室把教学、当地市场和学生职业实践联系起来。"
+    },
+    {
+      "evidence_id": "ev-20261125-082",
+      "old_evidence_id": "ev-6cd903d101992eb7",
+      "location": {
+        "start": 84,
+        "end": 84
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "斋浦尔展览与博物馆被引述为当地经济文化主动性，而非单纯执行英国政策的案例。"
+    },
+    {
+      "evidence_id": "ev-20261125-083",
+      "old_evidence_id": "ev-1238cf4f4d199c85",
+      "location": {
+        "start": 101,
+        "end": 101
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "拉内德被转述为主张购买本地产品，同时利用外国技术直到具备本地能力；这是政治经济倡议。"
+    },
+    {
+      "evidence_id": "ev-20261125-084",
+      "old_evidence_id": "ev-ac3fe0f9ac794956",
+      "location": {
+        "start": 113,
+        "end": 113
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "孟加拉铸字由威尔肯和本地金工卡玛卡合作完成，本地工匠知识参与字体生产。"
+    },
+    {
+      "evidence_id": "ev-20261125-085",
+      "old_evidence_id": "ev-f3032f45f343e79e",
+      "location": {
+        "start": 117,
+        "end": 117
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "赛兰普出版社通过多文字铸字能力支持不同语言的出版。"
+    },
+    {
+      "evidence_id": "ev-20261125-086",
+      "old_evidence_id": "ev-92461780150fd0af",
+      "location": {
+        "start": 125,
+        "end": 125
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "印度讽刺出版物以幽默回应殖民杂志的侮辱性论调，图像传播包含本地反击。"
+    },
+    {
+      "evidence_id": "ev-20261125-087",
+      "old_evidence_id": "ev-b8e579ab55bd9ef2",
+      "location": {
+        "start": 171,
+        "end": 171
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "非洲家庭用品通过本地生产和学徒传承延续，不能用缺乏工厂生产推论缺乏设计。"
+    },
+    {
+      "evidence_id": "ev-20261125-088",
+      "old_evidence_id": "ev-a8e9cb51762f6b14",
+      "location": {
+        "start": 232,
+        "end": 232
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "暹罗出版将罗马字与本地文字、木刻和官方徽记结合，教材需求推动印刷扩大。"
+    }
+  ]
+}

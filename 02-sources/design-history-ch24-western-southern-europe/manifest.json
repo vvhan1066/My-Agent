@@ -1,0 +1,247 @@
+{
+  "doc_id": "design-history-ch24-western-southern-europe",
+  "title": "第24章西欧与南欧",
+  "source_file": "E:\\设计史论\\md 设计史2\\第24章西欧与南欧.md",
+  "original_file": "original.md",
+  "original_sha256": "1b49fbb09f8780b51185f9ddcef3c891bd9f6b5e5802eed7586fbc905f0fa284",
+  "canonical_body": "full.md",
+  "body_sha256": "1b49fbb09f8780b51185f9ddcef3c891bd9f6b5e5802eed7586fbc905f0fa284",
+  "line_count": 956,
+  "assets": [
+    {
+      "path": "images/第24章西欧与南欧/a47efb27938c6297b99b3dbebf79e552bbf0c79a1f6bd21b9e4f6c89caffacb2.jpg",
+      "bytes": 41276,
+      "sha256": "d1eae2c76f4642ddeec95c050a4dbb2153783e82b34f40ba6af0bc43b1e5404b",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/f7e1475709c2672763a41ffbe1686d07d53fc3bec2c51c7cb8a0c7259bdec368.jpg",
+      "bytes": 57273,
+      "sha256": "482135ef05eb586902a87ae15a2b52f9a3a9139a029dca91739f5682200d4dcd",
+      "source_line": 20,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/cb1d089f4b7f82c0de14aff7ad0b78df47e3e8070a9b1b07ca55cb22b0b2ff0f.jpg",
+      "bytes": 58112,
+      "sha256": "50d9a104c4a2b63e9f9438eb51940d14ec5f0f7fe89a7224c1f03dfcc067042f",
+      "source_line": 42,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/da56f667908baa7b9e8c7cabc68ec56ea0cefae19cff3e4752638426fd92d8b7.jpg",
+      "bytes": 24895,
+      "sha256": "15a61793e556efac74768293c6d8bfef5a8424f6df6df4016d3149e0979b1ec2",
+      "source_line": 52,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/700b570e9ae71501871aa8b8cb5f1ef641952e3cb43acd89ff3eb2bcaee8808a.jpg",
+      "bytes": 46940,
+      "sha256": "a6cdb180181ed16317dde382be268173c412ea6bd7aaa668a1f6913e7e91e32a",
+      "source_line": 85,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/56beef2a12c98afa2bafcd1d3b5f6f94845c7a9c228c22ed8e06fba67f33266f.jpg",
+      "bytes": 44144,
+      "sha256": "8ff6b3b87771661b9165c7216fb674e031fc30e6a5016b1d725e1e426e60952e",
+      "source_line": 106,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/540c8b5dc5f7c09ec5173df50741bc2b3e4f822f0c2493d9be05630b550fc6a1.jpg",
+      "bytes": 184185,
+      "sha256": "af64856383d1d3f1f6ccbf640cf3425c73a4ba076c18bd4ae821d3d819fd0d60",
+      "source_line": 135,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/c51bbd20acdb408269285f92cc71e0511df5f1436ad19d7ea313375522e838e7.jpg",
+      "bytes": 188285,
+      "sha256": "692260d08dc7722ae9e30faf1ed74967ce0d470bfacdb0908aa0dc7238120d4e",
+      "source_line": 165,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/64a14b4b985c571f00b0898d38aa533c955e289c88c52b2391a4c35fe2ee8f10.jpg",
+      "bytes": 168573,
+      "sha256": "81ce80fa633e4209fb5bd8051fce449f16daf838d9cddbbae7b26e864f76db88",
+      "source_line": 231,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/8b78a915ca922f9d6241b1dcfcded19565789ac984b8079e1ac1795e26cfe8fa.jpg",
+      "bytes": 39132,
+      "sha256": "a58e53d6008438f39166ad5db550578e28a8866050e9c6d470f480a1db8ac0d5",
+      "source_line": 249,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/398e079066e753bee7efea57fe269c0026d510d465a75c244d56c3944ba91038.jpg",
+      "bytes": 114523,
+      "sha256": "2d89e24436d92413f209eeaff9b2f3dbaeb2d97045522f2c493de060ec6c1162",
+      "source_line": 265,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/340f0852a72ca6a5c64da4e3c13e5832dfb7726c4158f14f28246dc6c3ca3e86.jpg",
+      "bytes": 379046,
+      "sha256": "91d99f0a7ef9029e8a48d8afbd117f78f77fb6aa75dbc096c68d53cab42d2b9b",
+      "source_line": 280,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/92a34a859f4df78333137818485c1f11b507d2fd394f707123839bf0d18070c7.jpg",
+      "bytes": 62013,
+      "sha256": "1c967dea7a52ca28eb2423c537111b5025fbbf6a209d36afe8613a85194433a8",
+      "source_line": 346,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/2ab0421f421eaa03fc23cf98c19c960da00d09c9505ea8f419097a687abf8d53.jpg",
+      "bytes": 44248,
+      "sha256": "73af4b5b25f6adaf5dc6d0fb16d0065ec510d6b9d0249f7a69a2191a516a1f6f",
+      "source_line": 377,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/f7f77385660d5f08aaa17ba8b73fe3532922987f7489b7e164c5891b6448f734.jpg",
+      "bytes": 110149,
+      "sha256": "0d6559940ed09ff5f4df89be4c153f4809f55bab95d70e8e31b277f414822748",
+      "source_line": 382,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/1b0c8351810222f9a7c59ec51a65c04544750db542aab2bfe071db2374e52068.jpg",
+      "bytes": 37006,
+      "sha256": "e7812673f13ce1f81a4010f47c784908a5a92cdf175235a283e01b1ff535f6c6",
+      "source_line": 404,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/97efc3436c502636cfe08ed353555a8177549be9d9ff449ae62b25bccb364a67.jpg",
+      "bytes": 31943,
+      "sha256": "c32bb57b6d7c82641a0f5036a8a4df5013a6d625e207d1c9d6f969f1e12e5b38",
+      "source_line": 417,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/f7eeceda3a707d1891306a890687b638b6f47ff732ce87e2f38bc5e4e69286a8.jpg",
+      "bytes": 41374,
+      "sha256": "55843f1722ffb863ce5033c23f21e5bf0e3449b427b74f45bafe0e0b16fd8f39",
+      "source_line": 435,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/c2c9fece89f143f23ae0ad0525716ffbee83db27ffc087ad82dce766275314d7.jpg",
+      "bytes": 41144,
+      "sha256": "204f87477aada21e21090c9f3388e52d5f31403f11dfbb56231fd7b1b5ebfcac",
+      "source_line": 441,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/5fbde1fe0f8f63fb530b1d6539c0ad49c6e4711715abf3cc2becbaee8af392d3.jpg",
+      "bytes": 60580,
+      "sha256": "5de9e0d90c90eddd700c227a6ed4b3c12ba6ffcfd18146828a5c379029d14694",
+      "source_line": 471,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/41b7f66cee6e26aad5d4d89b93f046c20c3b04a322efc709328cdd66e033a320.jpg",
+      "bytes": 114709,
+      "sha256": "e7f48946c44a389bd473b4457f947509bbdf88e1fd0670c1a1ad772ef4744f4b",
+      "source_line": 477,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/8a3a6ea34349e7afd0ef54407e2025b1bc8d5b26ce86206c71a30b44e944df4d.jpg",
+      "bytes": 392249,
+      "sha256": "d5fe7d8893de8421e20b8a6d58f034d796ce967ff1724c915d94227532d1adb9",
+      "source_line": 510,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/9dc901fccfb618b34e0519e0c0cfda46fe44c08523af2878adf8f09a96747a84.jpg",
+      "bytes": 107057,
+      "sha256": "8a7743f88d381aa9ed48555680d1f2a77375bf4591ddcb95b8d37bbdc75ebce7",
+      "source_line": 512,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/e1fa40e95a5135644a5cd3d3c5dcc90b8afc873ef4ca35f8b983dcddbe1cb888.jpg",
+      "bytes": 85455,
+      "sha256": "01971e588f58f4bdbe1eb71b04bee2aec4460dfd0890110267937469acd388ec",
+      "source_line": 534,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/00ddbfef5cfc137b4f2f91620d686db125423dd15ebaea337a3003bc51e75c9a.jpg",
+      "bytes": 76190,
+      "sha256": "0d84f39c35001268121c378013c8a260c24bf35e7ab90c1d2675fb9f6a4d97bb",
+      "source_line": 548,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/e2f47cbb52d307a25a225367e2fd388f13a05d2d0d321a3ad6a8b8e600b2a65b.jpg",
+      "bytes": 76683,
+      "sha256": "247048e756ae8a7f6440e548faa3c1017a005e8bffec3c00a125404acdd7d904",
+      "source_line": 564,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/89c19dd54159dada84661c89c87ab0cb73d16315ed236baf4b7b5703448ffab4.jpg",
+      "bytes": 68873,
+      "sha256": "7d30202d0540c33501ef174151ca3feac6c83d2d056b135e599de2bea9bfc5f4",
+      "source_line": 589,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/0269fa1cdc0020eb70be2216275573a49d484881ca1fc6486327c49364d08383.jpg",
+      "bytes": 74028,
+      "sha256": "99832d008ee0fe398d25b87d7780fbb387d43900dc8725d0b0f824b58913d756",
+      "source_line": 608,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/93c8d485fcbdde04b7b1ad5fe881a8e573fb2a256c2644df8e7ec2357ef88ab4.jpg",
+      "bytes": 48047,
+      "sha256": "6eb619573882c102b3c64686725d0860bd8c66c6c70a44adb62780f4f510bc66",
+      "source_line": 627,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/282db9fdb5d59d988dafa10856ffd5850f511587c4cbba7a209bf6243703661e.jpg",
+      "bytes": 101559,
+      "sha256": "76c4fb87723505e3757977ae8e23cfbbb6101de6a316f46c539229d1fbad596d",
+      "source_line": 675,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/d29cbd985a641bcf651f25911adbc839eb3747327a62b8c528e5fdb53b341ab9.jpg",
+      "bytes": 135743,
+      "sha256": "a4201a880b73bb35d7670b1382fd6e54ff82589f4164f2699d4f430a99019318",
+      "source_line": 703,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/8c7e8d2f8623de74dbf8e730aafc0452556c1ee8090c20d03caa4b5ac6081754.jpg",
+      "bytes": 68025,
+      "sha256": "0c92e73088321890ccd6919c582d8e1eed081eb4d69a9884f00a5a108d0b5211",
+      "source_line": 731,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第24章西欧与南欧/d57c7e0cb446d8dbe9d495ea3201ab83dee399cec87cd48429a93076fcb303bd.jpg",
+      "bytes": 326215,
+      "sha256": "097f9fdc1f353ed1b938e5a288bc894be94f65db2dbf34e78f947de3495479a3",
+      "source_line": 749,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

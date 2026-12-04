@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch09-exhibitions-britain",
+  "source": {
+    "path": "02-sources/design-history-ch09-exhibitions-britain/full.md",
+    "sha256": "2e8770e66f0a07f0dcd86288fa867369da4238044b02dc4aebb5d06b07f216d1",
+    "line_count": 333
+  },
+  "scope": {
+    "blocks_total": 21,
+    "blocks_read": 21,
+    "read_status": "full_text",
+    "images_archived": 11,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 333,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 21,
+    "mentions": 4,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 11
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "e9d1d67256088dbfe7cb5c79639ff20936cc13734de842c8f9fd5d75371251c4"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "888c139e7e162b18c277d578db59cdce84396e932e33b8ac454fa6029924663a"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "5cf10aa20159efe4809c8ee7f006b81e72e97ced464561ac7a161683c4b3e9aa"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "a0571a75a25310bc00e7a76c804ac0597b139438d82ed80a0c3a7bc5cdb2580f"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "deebaf7edce4f9715df6a4f606f9ffbbe94a41038fe572359481e0c9474fc588"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "b6880438088426a74387ee9bf7d2566d86cc1fdaddd8666cff718daddf008597"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "6c590b5cc3a96255d5c001d84c2d224f450d7e7d7f774f5f941719df8b8e2c0d"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "79506976d2b973c0c0c997fe612c631f0f66816d97dc0a348ded6d030b5b96ab"
+    }
+  ]
+}

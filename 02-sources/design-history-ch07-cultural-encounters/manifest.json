@@ -1,0 +1,149 @@
+{
+  "doc_id": "design-history-ch07-cultural-encounters",
+  "title": "第7章文化的交汇",
+  "source_file": "E:\\设计史论\\md 设计史1\\第7章文化的交汇.md",
+  "original_file": "original.md",
+  "original_sha256": "f4d5cbbbd37b7916716b05f2bdc2e16585e944421b52d7d616aebaa178776d02",
+  "line_count": 572,
+  "assets": [
+    {
+      "path": "images/第7章文化的交汇/099ad7c34d9cc73f672853079c891a3239fe200c9fd9cc6ddb1f7bf251b4f6f8.jpg",
+      "bytes": 41263,
+      "sha256": "7392d965eee6cafe9842bceee0d7d99221cb4fb6c055aa2f28b5e4a0ef2c365a",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/fd7d08a11608020d79599cf5742c8134382c2adcf0f8efa8893678e6c35175b5.jpg",
+      "bytes": 54969,
+      "sha256": "c066f6eb251606cc92a900763ea16085d4d89380f8627cba8b08d8758577a4f3",
+      "source_line": 24,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/963a9e2ccff2b8bacf8148de5fe99adc7194f4c6745a2687726d45dd77d75307.jpg",
+      "bytes": 94134,
+      "sha256": "ef42dd12f32f06f09fef82ea81bf6426b3cd59e211901ed1bd49b72e44f0717d",
+      "source_line": 34,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/dc527878478c15fb7d8232967b86b38aafc70e94c21c5493f4d5499111ba62cb.jpg",
+      "bytes": 108765,
+      "sha256": "ffcd6c0b99ab3416ce8589fb5f4a85ac85cbacd5d4d50b9d010764f342239f94",
+      "source_line": 58,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/21e80942f46d519e0ac8c92a89c60520d6cdaf19190a1245310f83d8a05580ae.jpg",
+      "bytes": 92129,
+      "sha256": "11f737377739480bc4f35cde0d257bff9ec89ea071ee8cc2e251538a845c3846",
+      "source_line": 68,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/58f0f59feed062a707bbe5b58641ef3e1bb6db144ed55b431c4c7bbb52a1e5fb.jpg",
+      "bytes": 204116,
+      "sha256": "037ae1d2b81e22f9aa9c68ad92734ed4899e0fd83612b2d2846061e44ba5e84a",
+      "source_line": 78,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/d873c574dac19a9b18662a29417c70807f029705df304baf3d4308b29b58604e.jpg",
+      "bytes": 4176,
+      "sha256": "08951b0fec03d41001f7a6181acc261459dc939631077839a7929f05fdf3c74e",
+      "source_line": 111,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/95be00cdfff77d4d3cb6355fa8897b016ef28b240413350209a8191df68bc728.jpg",
+      "bytes": 155972,
+      "sha256": "916549f82299dc401dbe896811e88ecb522967f7160cbbba71dd9f0cd7fdaa0f",
+      "source_line": 164,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/f969fe62a69e5712925237764192df0244327f215d2def612175a28295514765.jpg",
+      "bytes": 26429,
+      "sha256": "c6097407b5f1ed40a9e9db5a453de258594a564fc2c1d5e785c3bacc477aaece",
+      "source_line": 166,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/ff3aae3aa0f7cf5e6dd2a0c90a0632ffe2232904f4e5d7b47edd43d381913950.jpg",
+      "bytes": 157999,
+      "sha256": "76127e3be9866f4bf61bc5b7b5fd8bcde4a220dc6b43fe4d225ca9c1ecebdf55",
+      "source_line": 174,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/a136533de9a66b70543d1fabcb64571e577bfbd9af7f5f3c2bfab53f61e612e6.jpg",
+      "bytes": 40980,
+      "sha256": "bafd28f5e40b770b3727da78b9d277d7d07f0920fba454f7dfa9e7469855d82b",
+      "source_line": 205,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/bbfdf614b189e347a4cdc424603848647ec21169b68e5b46f10efa1759325195.jpg",
+      "bytes": 31304,
+      "sha256": "e00d148f01c611379ccccdd39c5f534143024c06c9cb645819f374ecd4f57a3b",
+      "source_line": 209,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/a42a5f71745b4b8b7c58e0be0a29784218ef65f4e5ad6e272c7da274503a21c9.jpg",
+      "bytes": 49701,
+      "sha256": "4d1ecb5e962a41b0bb69eb8d66cddbedacb489ff853e7d1bbafae16528a82f12",
+      "source_line": 342,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/f80bbe00c64b7236f5e72b9485f6d5f74aca1d952afaffa780bd4c8a2a916930.jpg",
+      "bytes": 69542,
+      "sha256": "edc3cb839102348581645a473f6295e43050df5ec4018e66eb42290d01c080df",
+      "source_line": 357,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/7b92f512c976d4f2a0f4cb6e3f544d8e9c26ad20864105025f853e1c9c7fb07b.jpg",
+      "bytes": 56590,
+      "sha256": "209b71a2ffe59b3787a9d3d32e51bd26f71606c3abb920172216c9cecd28f228",
+      "source_line": 365,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/814a3693998b763037df1f876d3b17f66b121622744d0a9b847bee94b1db4344.jpg",
+      "bytes": 32031,
+      "sha256": "19c0b92b863680303400eb702c8d224b1b91bb20bff7b73f574fd862730e3579",
+      "source_line": 389,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/dfc0843b6a2e8477ed3c35b29aec9583dd8717f692614500fb74139470138b84.jpg",
+      "bytes": 56139,
+      "sha256": "57dda4a2949dbcaca0b6a178ce0b992a9ed3305d30fe96ce06a20a24a39e27b7",
+      "source_line": 403,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/00d48d5ce1be8f9af0d05c0335a480d75ac4a780d03824cda324f3c47edf3d0b.jpg",
+      "bytes": 49515,
+      "sha256": "15f77e8a8a4f10aa712a9e088cfbde87b57ca64c9c71ba414b8a3a14c9ca0b1a",
+      "source_line": 443,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第7章文化的交汇/b85c72af0db3944647622c0f77f76f4d32985fc989f52aa132331ddbda7b35d3.jpg",
+      "bytes": 106319,
+      "sha256": "48012b19274cbbf1341e003c646043e3165a9fc4003bc73acca9c0c1d02bc4c3",
+      "source_line": 463,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "f4d5cbbbd37b7916716b05f2bdc2e16585e944421b52d7d616aebaa178776d02"
+}

@@ -1,0 +1,2267 @@
+[
+  {
+    "index": 1,
+    "candidate_id": "cand-20261121-004",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "reason_after": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2009-wang-accessible-information-platform/full.md#L1-L137",
+    "source_snapshot": {
+      "path": "02-sources/2009-wang-accessible-information-platform/full.md",
+      "scope": "全文概括候选，沿用既有全读覆盖和已应用证据；本轮不重新宣称全篇重读。"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 2,
+    "candidate_id": "cand-20261122-repair-ten-02-claim-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要实现、歧义测试集、准确率及基线；摘要已说明处于探索阶段。",
+    "reason_after": "本轮回读后仍保留暂缓。需要实现、歧义测试集、准确率及基线；摘要已说明处于探索阶段。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2009-wang-accessible-information-platform/full.md#L75",
+    "source_snapshot": {
+      "path": "02-sources/2009-wang-accessible-information-platform/full.md",
+      "start": 74,
+      "end": 76,
+      "text": "\n4<sub>)</sub> 建立汉字语义 语音动态识别规则知识库 当遇到多义词汇或多音词汇时 根据语境中的上下文关联 调用动态模糊逻辑[<sup>7</sup>]查询处理模块 识别规则并对信息进行转换\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 3,
+    "candidate_id": "cand-20261121-007",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "reason_after": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2011-li-eye-controlled-painting/full.md#L1-L225",
+    "source_snapshot": {
+      "path": "02-sources/2011-li-eye-controlled-painting/full.md",
+      "scope": "全文概括候选，沿用既有全读覆盖和已应用证据；本轮不重新宣称全篇重读。"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 4,
+    "candidate_id": "cand-20261122-repair-ten-03-claim-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要真实目标用户样本、完整人数、问卷和长期疲劳测量；模拟者不替代目标群体。",
+    "reason_after": "本轮回读后仍保留暂缓。需要真实目标用户样本、完整人数、问卷和长期疲劳测量；模拟者不替代目标群体。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2011-li-eye-controlled-painting/full.md#L170",
+    "source_snapshot": {
+      "path": "02-sources/2011-li-eye-controlled-painting/full.md",
+      "start": 169,
+      "end": 171,
+      "text": "\n为了评估系统可用性我们设计了如下调查问卷问卷中涉及用户的舒适性使用过程中疲劳程度绘画过程中的响应程度等方面的评价．我们选取了 名普通用户模拟肢障者仅用眼睛对该系统使用一段时间后填写问卷评价该系统\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 5,
+    "candidate_id": "cand-20261121-014",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "reason_after": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2017-gu-accessible-living-room-furniture/full.md#L1-L164",
+    "source_snapshot": {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/full.md",
+      "scope": "全文概括候选，沿用既有全读覆盖和已应用证据；本轮不重新宣称全篇重读。"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 6,
+    "candidate_id": "cand-20261122-repair-ten-06-claim-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要目标用户比较、承载与夹伤防护测试及长期评价。",
+    "reason_after": "本轮回读后仍保留暂缓。需要目标用户比较、承载与夹伤防护测试及长期评价。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2017-gu-accessible-living-room-furniture/full.md#L108",
+    "source_snapshot": {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/full.md",
+      "start": 107,
+      "end": 109,
+      "text": "\n该设计出发点为如何在客厅环境的限制下解决茶几台面过低而使使用者不得不做出弯腰等会加速疲劳的不必要动作的问题，以及使已坐在沙发上但不易行动的使用者方便置取茶几上的器物。设计的关键点在于茶几的结构中加入了可旋转电机，如图6(b)，通过电机的转动带动支撑茶几台面的支架的升降，从而实现茶几台面高度的调节，通过支架与茶几台面间的Z型连接结构(如图6(c))实现茶几台面与沙发之间横向距离调节以及纵向高度调节。置取茶几台面上的物品交互过程，如图7。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 7,
+    "candidate_id": "cand-20261122-new-02-defer-1",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "缺少实测安全结果，不转为已验证效果。",
+    "reason_after": "本轮回读后仍保留暂缓。缺少实测安全结果，不转为已验证效果。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2023-sun-context-vui-design/full.md#L151",
+    "source_snapshot": {
+      "path": "02-sources/2023-sun-context-vui-design/full.md",
+      "start": 150,
+      "end": 152,
+      "text": "\n2. 自适应功能。听觉感知是视障用户获取信息的重要途径，也是理解和反馈从而产生交互行为的前提，被视障者捕捉到声音不总是那么容易，这受到周围噪声和人机距离的影响。在语音交互设计时需要赋予产品根据环境自适应调整的能力，以保持稳定的自身性能和使用体验。例如烹饪时一般伴随较大噪音（如火焰声、沸腾声、抽油烟机声），导致视障者对产品提示的听觉感知受到影响。如果语音输出音量能够自动升高，以保证声音始终被听到，将大大降低厨房危险。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 8,
+    "candidate_id": "cand-20261122-hearing-media-visual-02-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要受众或就业纵向数据、比较组和因果识别；目前仅访谈解释。",
+    "reason_after": "本轮回读后仍保留暂缓。需要受众或就业纵向数据、比较组和因果识别；目前仅访谈解释。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2024-li-hearing-media-representation/full.md#L1524",
+    "source_snapshot": {
+      "path": "02-sources/2024-li-hearing-media-representation/full.md",
+      "start": 1523,
+      "end": 1525,
+      "text": "\n媒体在报道中呈现听障群体的就业创业形象，发起与社会各界共同探讨如何助力听障人士就业的活动，一方面能够激励听障群体积极就业创业，一方面通过对国家政策的解读和社会正能量的宣传，呼吁企业聘用听障人士。政府、社会、媒体和听障者个人的共同努力下，听障群体的就业难题将逐渐得到解决，为残疾人事业的发展添砖加瓦。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 9,
+    "candidate_id": "cand-20261122-hearing-media-visual-02-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要独立认同测量与前后比较，不能由选择性访谈推断普遍因果。",
+    "reason_after": "本轮回读后仍保留暂缓。需要独立认同测量与前后比较，不能由选择性访谈推断普遍因果。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2024-li-hearing-media-representation/full.md#L1592",
+    "source_snapshot": {
+      "path": "02-sources/2024-li-hearing-media-representation/full.md",
+      "start": 1591,
+      "end": 1593,
+      "text": "\n听力障碍会对他们的生理、心理上都造成一定的伤害，使得他们在很多时候没有办法正确地认识自己。但媒体在报道过程中，让听障群体认识到听力障碍也能做到很多事情，听力障碍也并不代表就是完完全全的弱势，使听障人士对自己的身份有更准确、客观的认知。媒体的报道为听障群体创造了一个更加包容、平等的社会环境，这不仅有助于他们个人成长和心理健康，实现对自我身份和群体身份的认同，更有利于他们更好地融入社会，共享社会发展的成果。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 10,
+    "candidate_id": "cand-20261122-hearing-media-visual-02-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需核主题表和原始编码，正文比例与前表频次不符。",
+    "reason_after": "本轮回读后仍保留暂缓。需核主题表和原始编码，正文比例与前表频次不符。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2024-li-hearing-media-representation/full.md#L1342",
+    "source_snapshot": {
+      "path": "02-sources/2024-li-hearing-media-representation/full.md",
+      "start": 1341,
+      "end": 1343,
+      "text": "\n《中国青年报》媒体矩阵中，报道主题丰富多样，其中以“就业创业”为报道主题的报道占总样本的21%。例如，2000年《聋人大学生就业更需人们关心》中呼吁各方关心听障大学生的就业，解决因为身体残疾而造成的就业难问题。2002年《残疾大学生盼团组织助就业》中，聋哑大学生就业问题成为团干部工作和服务的重点。2003年3月3日第4次“全国爱耳日”这天，一篇题为《无声世界里的呼唤》的报道以一个聋哑女孩失业的事件反映当下社会听障群体就业的不易，表达希望残疾人自食其力的决心能够得到全社会更广泛、更热烈的呼应的愿望。<sup>①</sup>2009年《长春三十名残疾大学生“抱团”创业》中，长春大学特殊教育学院开展职业技能培训，全校400多名聋哑生中，有超过四分之一的人参加了培训，为他们的创业就业提供帮助。在以“就业创业”为主题的报道中，不仅仅是对他们就业现状的简单报告，更多的是从对他们就业现状的描述反映该群体面临的现实困境。而且在这些报道中都会以新闻引语、细节描写等呈现方式，表现听障群体坚韧不拔、乐观向上的形象，旨在消除社会大众可能对听障群体存在的认知偏见，为听障群体积极就业提供帮助。对于听障群体就业创业形象的呈现，一方面是由于相关政策的发布使得媒体对该议题加大关注，另一方面也是由于这些政策的发布，使得越来越多的听障人士的就业环境发生了转变，其形象也发生了一定的转变。例如，《用微笑和努力先苦后甜》《“小笼包”：成就聋人网络设计师》《“无声”咖啡馆 静静传递爱》《为冬奥赛场奉献 在就业赛场奔跑》《危中有机 杭州小店的执着坚持》等报道中，呈现出了一个个积极求职创业实现自身价值的听障人士形象。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 11,
+    "candidate_id": "cand-20261122-hearing-media-visual-01-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需回到原始调查核对样本、题项及适用群体。",
+    "reason_after": "本轮回读后仍保留暂缓。需回到原始调查核对样本、题项及适用群体。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+    "source_snapshot": {
+      "path": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+      "start": 38,
+      "end": 40,
+      "text": "\n听障人群的需求体现在生理、心理和认知三个方面。生理上听觉缺失导致语言能力受限，依赖视觉获取信息，但又难以接收环境示警声等非视觉信号；心理上78%听障者因沟通障碍而回避社交<sup>[2]</sup>，社会偏见加重自卑敏感；认知上存在注意力分散、语言理解碎片化问题，手语词汇标准化不足影响抽象概念传播和知识接收<sup>[3]</sup>。针对这类需求，可从三方面入手：一是以震动反馈等多元互动模式提升信息获取效率；二是设计无特殊标识的通用交互装置，弱化身份标签以缓解心理压力；三是结合人工智能识别技术构建标准化手语词汇体系。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 12,
+    "candidate_id": "cand-20261122-hearing-media-visual-01-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需本文用户实验或原始比较研究；案例列举不能证明效果。",
+    "reason_after": "本轮回读后仍保留暂缓。需本文用户实验或原始比较研究；案例列举不能证明效果。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2025-wang-hearing-sensory-compensation/full.md#L128",
+    "source_snapshot": {
+      "path": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+      "start": 127,
+      "end": 129,
+      "text": "\n感官代偿原则是上述案例的基础与核心。研究表明，听障人群在视觉空间能力方面具有一定优势，基于这一生理特性，将声音信号转化为其他感官可感知的形式，可显著提升听障人群的信息获取效率与体验。视觉是人类获取信息的主要途径，因此视觉代偿成为听障人群最重要的补偿方式。同时，多感官通道的转化和协同运用，能让交互设计更有层次，使信息获取更加全面，是听障人群交互设计中常用且有效的手段。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 13,
+    "candidate_id": "cand-20261121-009",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "reason_after": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2025-zhang-humanized-interaction-design/full.md#L1-L168",
+    "source_snapshot": {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/full.md",
+      "scope": "全文概括候选，沿用既有全读覆盖和已应用证据；本轮不重新宣称全篇重读。"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 14,
+    "candidate_id": "cand-20261122-repair-ten-04-claim-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要设备性能、导航任务及长期健康结局数据；不由设计描述确认收益。",
+    "reason_after": "本轮回读后仍保留暂缓。需要设备性能、导航任务及长期健康结局数据；不由设计描述确认收益。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2025-zhang-humanized-interaction-design/full.md#L119",
+    "source_snapshot": {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/full.md",
+      "start": 118,
+      "end": 120,
+      "text": "\n为了进一步提升用户操作的便捷性，在设备的两侧设有快捷键和触摸板，用户即便在无法发声或手势操作受限的特殊情况下，也能轻松控制设备，与虚拟现实世界进行无缝交互 $^{[9]}$ 。通过前面的高清摄像头，可以发挥设备的增强现实功能，可用于导航、物品识别等功能，大大降低了视障者独立外出的难度，提升了他们的生活自主性，成为人他们外出时的坚强后盾，是为扩展虚拟世界与现实世界交互体验而做出的又一重要尝试。更可以用来随时记录下眼前的美景，或在不法分子对视障者实施偷窃等犯罪行为时，能够及时提醒视障者并记录下证据，自动向亲友发出求助并报警。设备还设有运动健身功能，用户可以创建属于自己的虚拟角色，跟随角色进行科学健康的运动，并给自己设定运动计划。由于视障人士往往伴随着其他并发症，而规律的运动能显著降低这些病症的发生概率，所以本设备鼓励视障人士参与运动，从而减少并发症的产生。在细节处理上，采用了隐藏式的充电口设计，保持了设备外观的整洁与美观，更避免了充电口外露可能带来的不便和安全隐患。而骨传导耳机技术的运用，则是在保证音质清晰的同时，有效避免了传统耳机对耳膜的压迫和损伤，从而保护了用户的听力健康 $^{[10]}$ （如图5）。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 15,
+    "candidate_id": "cand-20261122-repair-ten-04-claim-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要原始配色实验、视力分层和场景条件，不泛化为所有视障者偏好。",
+    "reason_after": "本轮回读后仍保留暂缓。需要原始配色实验、视力分层和场景条件，不泛化为所有视障者偏好。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2025-zhang-humanized-interaction-design/full.md#L123",
+    "source_snapshot": {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/full.md",
+      "start": 122,
+      "end": 124,
+      "text": "\n这款 VR 设备还配备了相应的 App，用户使用的便利性也因此得到了提升。通过手机 App，亲友可以与 VR 设备绑定，实时查看视障者的位置信息和健康数据，甚至可以看到视障者眼前的场景，以便及时提供必要的帮助。视障者还可以在 App 上获取各种相关信息，还可以认识附近的病友，沟通情况。App 界面同样简洁明了，功能分区清晰，可以自由调整字体大小、对比度等，特别设计了针对视障者和非视障者两种模式，用户可根据自身需求自由选择。据研究表明，淡蓝色对于视障者来说是最为舒适和友好的，所以界面采用淡蓝色的主色调。可在 App 中查看设备电量、查找设备等，方便用户管理设备状态（如图 7）。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 16,
+    "candidate_id": "cand-20261122-new-03-defer-1",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要图12数值、原始评分、比较设计及推断统计。",
+    "reason_after": "本轮回读后仍保留暂缓。需要图12数值、原始评分、比较设计及推断统计。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L244",
+    "source_snapshot": {
+      "path": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+      "start": 243,
+      "end": 245,
+      "text": "\n最后进行设计评价，选取 100 名听障用户对优化后的网约车APP界面与市面现有网约车APP界面进行对比打分，评分包含功能属性、情感属性、易用性、无障碍属性四个维度 [13]，采用五级李克特量表量化结果。对比数据可知，优化后的界面在上述四个维度的得分均高于现有界面，由此验证了本文提出的界面优化设计策略的有效性，如图12所示。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 17,
+    "candidate_id": "cand-20261122-new-03-defer-2",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "缺少驾驶分心与沟通效率实测。",
+    "reason_after": "本轮回读后仍保留暂缓。缺少驾驶分心与沟通效率实测。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L221",
+    "source_snapshot": {
+      "path": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+      "start": 220,
+      "end": 222,
+      "text": "\n录音翻译界面的视觉中心是对话区，采用气泡式交互布局，便于用户快速辨别信息来源；司机说话时可实时录音并转写为文字，用户对话框左侧有醒目的播放图标，可以点击播放文字内容。由此在不干扰司机驾驶的前提下，实现了双向即时沟通，也让驾驶场景下的信息传递更安全、更高效。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 18,
+    "candidate_id": "cand-20261122-hearing-media-visual-03-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需具体任务、群体分层和比较数据；本文属于策略论述。",
+    "reason_after": "本轮回读后仍保留暂缓。需具体任务、群体分层和比较数据；本文属于策略论述。",
+    "external_urls": [],
+    "origin_ref": "02-sources/2026-wang-accessible-visual-communication/full.md#L69",
+    "source_snapshot": {
+      "path": "02-sources/2026-wang-accessible-visual-communication/full.md",
+      "start": 68,
+      "end": 70,
+      "text": "\n视觉要素的优化需立足特殊群体的视觉接收特征，以可感知性、可理解性为核心，对色彩、字体、图形、版式四大核心要素进行系统性重构，摒弃传统设计中忽视特殊需求的弊端。色彩系统优化需优先选用高对比度搭配，规避易混淆的色彩组合，同时提供单色模式适配色弱群体，兼顾审美与实用性；字体系统需选用易读性强的字体，明确字号分级标准，合理设置行间距与字间距，适配老年、低视力群体的视觉需求 <sup>[4]</sup>。图形系统应简化造型、统一符号规范，确保语义清晰无歧义，降低认知障碍群体的解读难度；版式系统需注重留白合理、信息聚焦，避免杂乱排布，通过清晰的层级划分突出核心信息。这种全方位的视觉要素优化，既坚守了无障碍视觉传达设计的核心原则，又能精准破解特殊群体的信息接收障碍，为信息传播优化提供坚实的设计支撑。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 19,
+    "candidate_id": "cand-20261120-044",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "L81将希腊人和拉丁字母使用相连，需原PDF及独立文字史文献核对，暂不建立新文字系统卡。",
+    "reason_after": "本轮回读后仍保留暂缓。L81将希腊人和拉丁字母使用相连，需原PDF及独立文字史文献核对，暂不建立新文字系统卡。",
+    "external_urls": [],
+    "origin_ref": "02-sources/classical-byzantine-ch03/full.md#L79-L81",
+    "source_snapshot": {
+      "path": "02-sources/classical-byzantine-ch03/full.md",
+      "start": 78,
+      "end": 82,
+      "text": "\n尽管直到希腊社会后期才具备比较高的读写水平，但受教育阶层仍然存在，并在文本创作领域极其活跃。以高水平的哲学论述为特点的希腊文化依赖于音标字母，它包括同代表音节或单词结合起来的音标。大约在公元前1000年，早期希腊人采用了腓尼基字母并将它传播至周围的城邦。他们把一些腓尼基语辅音变成元音，并在公元前400年左右编制了字母表，这在整个希腊成为通用标准。\n\n较之罗马时代后期，虽然希腊墓穴或遗迹上的铭文较少，与陶艺画家、家具制造者及建筑师同属手工艺人阶层的希腊石刻家开发了结构对称的字母，以此与使用粗糙记号的腓尼基人相区别（图3.04）。到公元2世纪，希腊抄写员创造了更多被称为安色尔字体（uncials）的圆形文字。他们在莎草纸手稿上书写这些文字，这种形式成为记录希腊思想的一种主要方式，而这些字母也可见于木板、蜡板或泥板上。起初，希腊人像腓尼基人一样从右到左书写文字，但最后调换了书写顺序，并率先使用拉丁字母，与希腊或罗马起源关联的语言直至今日还被用于书写及阅读。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 20,
+    "candidate_id": "cand-20261120-049",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "“最先认识到铁的真正价值”属于难操作化的优先权及价值判断，缺比较范围和证据。",
+    "reason_after": "本轮回读后仍保留暂缓。“最先认识到铁的真正价值”属于难操作化的优先权及价值判断，缺比较范围和证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/classical-byzantine-ch03/full.md#L99-L99",
+    "source_snapshot": {
+      "path": "02-sources/classical-byzantine-ch03/full.md",
+      "start": 98,
+      "end": 100,
+      "text": "\n除了像攻城器械那样的军备武器及道路、桥梁和城市规划等大型市政项目，罗马人还致力于制作手工艺品，其日用手工艺品范围远超早期其他文明。罗马工匠常用金属作为制作材料，并注重使用黄铜、锡和铁这三种材料。事实上，罗马人是最先认识到铁的真正价值的，他们将铁原料广泛用于铸造战剑，而锡材料则被更多地用于家用器具。金属工匠的其中一项工作内容便是塑模，然后再制出模具。铸造后的金属器件还需经过车床反转及切割。无论是金属还是陶瓷器物，用模具制造器物成了批量生产小件器物的基本方式。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 21,
+    "candidate_id": "cand-20261120-050",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "来源仅表示历史推断，没有证明奴工阻碍发明的因果关系。",
+    "reason_after": "本轮回读后仍保留暂缓。来源仅表示历史推断，没有证明奴工阻碍发明的因果关系。",
+    "external_urls": [],
+    "origin_ref": "02-sources/classical-byzantine-ch03/full.md#L71-L71",
+    "source_snapshot": {
+      "path": "02-sources/classical-byzantine-ch03/full.md",
+      "start": 70,
+      "end": 72,
+      "text": "\n希腊古典时期的学者曾对大量奴工是否阻碍了省力机器发明的问题展开过讨论。据一些历史记载推断，若大量使用阿基米德和希罗发明的采用新型机械原理及新能源（如蒸汽、风能和水能）设备，能在很大程度上节约劳动力。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 22,
+    "candidate_id": "cand-20261120-051",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本章只给二手综述，未见行内文献定位；独立发明时间与地点仍缺证据。",
+    "reason_after": "本轮回读后仍保留暂缓。本章只给二手综述，未见行内文献定位；独立发明时间与地点仍缺证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/classical-byzantine-ch03/full.md#L103-L103",
+    "source_snapshot": {
+      "path": "02-sources/classical-byzantine-ch03/full.md",
+      "start": 102,
+      "end": 104,
+      "text": "\n然而，在罗马手工艺改革的过程中，玻璃制品再次兴起。公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。融化后的玻璃通过由内而外吹胀可以被塑造成容器或其他物品。人们有时也会将容器置于模具中塑成特殊形状。罗马人还精通玻璃切削，将玻璃表层制成浮雕图形。公元前1世纪的波特兰花瓶（Portland Vase）就是很好的例子，紫罗兰双耳瓶外层覆盖着一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面的几名裸体男性的画面（图3.05）。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 23,
+    "candidate_id": "cand-20261125-design-history-folder-01-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "L195与L197时间不相容，需要原书和史学来源核对。",
+    "reason_after": "本轮回读后仍保留暂缓。L195与L197时间不相容，需要原书和史学来源核对。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch04-medieval-europe-islam/full.md#L197",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch04-medieval-europe-islam/full.md",
+      "start": 196,
+      "end": 198,
+      "text": "\n艾尔·加扎利于1198年开始撰写此书，历时28年。其对后世的影响堪比阿基米德和巴努·穆萨兄弟。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 24,
+    "candidate_id": "cand-20261125-design-history-folder-01-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "单一教材的转引不满足世界优先权核验，需要原始工程史资料。",
+    "reason_after": "本轮回读后仍保留暂缓。单一教材的转引不满足世界优先权核验，需要原始工程史资料。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch04-medieval-europe-islam/full.md#L181",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch04-medieval-europe-islam/full.md",
+      "start": 180,
+      "end": 182,
+      "text": "\n不同于希腊前辈，他们对自动控制尤其感兴趣、其设计和发明的设备是后世控制工程领域的先驱。在书中，他们描绘了大量带有机关的装置，例如一种出水管可以先倒出酒，再倒出水，最后倒出酒水混合物。为了实现这一效果，他们需要精通空气静力学和液体静力压，以及应用人类历史上首次有记载的锥形阀作为控制装置。正如历史学家唐纳德·劳特利奇·希尔（Donald Routledge Hill）所写的那样，他们还设计了现今被称为故障保险系统的装置，如果有过多液体流出管道，设备即会自动停止运转。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 25,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch05-asia-africa-americas-defer-01",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "review_kind": "excluded_in_original_scope",
+    "reason_before": "与该段7世纪背景不协调，需原版或可靠史料核对，不用常识直接改源。",
+    "reason_after": "先知穆罕默德卒于632年；原文多出一千年，不能进入正式年代断言。",
+    "external_urls": [
+      "https://www.metmuseum.org/essays/the-birth-of-islam"
+    ],
+    "origin_ref": "02-sources/design-history-ch05-asia-africa-americas/full.md#L159",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch05-asia-africa-americas/full.md",
+      "start": 158,
+      "end": 160,
+      "text": "\n从7世纪初开始，伊斯兰教在非洲北部和西部迅速传播开来。1632年伊斯兰教的创始人穆罕默德去世后，四个哈里发接替他指挥阿拉伯的军队，并广泛传播新的信仰。成立于661年的倭马亚（Umayyad）王朝的统治者是其中的第二任，它是世界上最大的帝国之一。641年，穆斯林征服埃及之后，倭马亚王朝的军队负责将伊斯兰教引进北非。埃及托勒密（Ptolemaic）王朝在之前被罗马占领期间就已被改造，它的产业和商业活动十分活跃，在1和2世纪之间，其贸易额达到峰值。埃及早期跟随希腊人使用拉丁文，但没有得到普及。之后，阿拉伯语成为继托勒密象形文字之后埃及使用的第三种语言。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 26,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch05-asia-africa-americas-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "跨文化排他论断缺比较范围与充分资料，不据单章认定。",
+    "reason_after": "本轮回读后仍保留暂缓。跨文化排他论断缺比较范围与充分资料，不据单章认定。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch05-asia-africa-americas/full.md#L13",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch05-asia-africa-americas/full.md",
+      "start": 12,
+      "end": 14,
+      "text": "\n早在欧洲人到来之前，拉丁美洲也出现了精致复杂的文化。萨巴特克人（The Zapotec）扶持金匠和陶工，而特奥蒂瓦坎人（Teotihuacán）拥有用模具制造陶器和其他陶瓷的组装线生产方法。同样在秘鲁的莫切文化（Moche）创造了雕刻着人类和动物形状的精致陶瓷器皿。在北美，许多部落继续着半游牧的生活，而生活在北极苔原地区的人们建造了雪屋并创建出大量的发明，这使他们能够在严酷的气候中生存下来。虽然这些群体都发展出了自己的语言，但只有中国突破了语言的早期形式，把手工生产技术用文字记载下来。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 27,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch05-asia-africa-americas-defer-03",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "review_kind": "excluded_in_original_scope",
+    "reason_before": "需区分存世、有日期、印本与所有书籍，暂不晋级绝对优先权。",
+    "reason_after": "外核支持868年存世有纪年的印本；“最古老书籍”省略存世、纪年及印本范围，本候选按原表述不采纳。",
+    "external_urls": [
+      "https://idp.bl.uk/blog/the-diamond-sutra/"
+    ],
+    "origin_ref": "02-sources/design-history-ch05-asia-africa-americas/full.md#L73",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch05-asia-africa-americas/full.md",
+      "start": 72,
+      "end": 74,
+      "text": "\n据说大约在公元770年，凸版印刷已经非常发达。书画家或工匠先在宣纸上用毛笔和墨绘画作品和书法，然后将其雕镌在木板上，上墨后就可以印刷。这类似于欧洲几个世纪后产生的木版印刷方式。雕版印刷被用于印刷最古老的书籍——中国版的《金刚经》（Diamond Sutra）；这是一本早期手卷形式的佛教文本，在868年的唐朝（图5.04）时期出版。中国的日图 5.04:《金刚经》，中国，868 年。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 28,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch06-renaissance-ottoman-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "术语和纪年不协调，需要译文原版及武器史资料。",
+    "reason_after": "本轮回读后仍保留暂缓。术语和纪年不协调，需要译文原版及武器史资料。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch06-renaissance-ottoman/full.md#L608",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch06-renaissance-ottoman/full.md",
+      "start": 607,
+      "end": 609,
+      "text": "\n和日本人一样，奥斯曼人在武器制造上也很出众。在15和16世纪，他们制造了一种金属环环相扣而成的盔甲，在前身、腋下和后背装有长方形的钢板。在刀剑类别中，亚塔安弯刀具有一种轻弧线刀刃，其刀柄由骨骼或象牙制造（图6.15）。这种刀剑的经典外形在巴耶济德和苏莱曼一世统治时期形成，并且变得更短、更直。工匠们通常在刀刃上题字装饰，或者使用具有时代代表性的图案，这与“saz”风格的变迁类似。奥斯曼帝国军队在16世纪开始使用毛瑟枪，而最早的土耳其毛瑟枪出现在一个世纪之后。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 29,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch06-renaissance-ottoman-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "人物年代及第一的范围需核，不能据本章接受优先权。",
+    "reason_after": "本轮回读后仍保留暂缓。人物年代及第一的范围需核，不能据本章接受优先权。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch06-renaissance-ottoman/full.md#L418",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch06-renaissance-ottoman/full.md",
+      "start": 417,
+      "end": 419,
+      "text": "\n艾哈德·拉特多特是前往威尼斯的德国人之一，他对页边的装饰受到了汉斯·霍尔贝因的影响。拉特多特是一位来自奥格斯堡（Augsburg）的印刷大师，他为书籍设计的整体工作做出了重要贡献。据说他在1476年约翰内斯·雷格蒙塔努斯（Johanne Regionmontanus）的著作《天文法》（Calendrium）的设计中第一次加入了标题页，方便了人们辨认图书。拉特多特还在文字页面周围使用包含了自然元素的木刻画作为装饰。菲利普·梅格思提出了一种观点，他认为拉特多特可能不是有意设计出了这些边框，而仅仅是堆砌了这些设计元素。在其他成就中，据说特拉多特还设计并印制了第一份成功的科学图解，并加入到了欧几里得1482年的《几何原理》（Elementa Geometria）一书中（图6.09）。他还创作了第一份已知的字体样表，并于1486年回到奥格斯堡后公开发行。表中列举了圆形字体的十种字号、罗马字体的三种字号以及一种希腊字体。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 30,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch06-renaissance-ottoman-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "相邻图注L664为1591，保留两种日期待原件核验。",
+    "reason_after": "本轮回读后仍保留暂缓。相邻图注L664为1591，保留两种日期待原件核验。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch06-renaissance-ottoman/full.md#L667",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch06-renaissance-ottoman/full.md",
+      "start": 666,
+      "end": 668,
+      "text": "\n份阿拉伯字模的使用说明《阿拉伯语字母表》（Alphabetum Arabicum，图6.19）。到了1594年，在出版社成立十年之后被出售，大部分库存无从查找。其中一些字模和铸模保存在梵蒂冈的传信善会（Propaganda Fide）公共办公室，人们在那里进行阿拉伯语宗教书籍的印制。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 31,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch06-renaissance-ottoman-defer-04",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需区分穆斯林官方出版与帝国内其他语言宗教的印刷，现有概括不足。",
+    "reason_after": "本轮回读后仍保留暂缓。需区分穆斯林官方出版与帝国内其他语言宗教的印刷，现有概括不足。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch06-renaissance-ottoman/full.md#L650",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch06-renaissance-ottoman/full.md",
+      "start": 649,
+      "end": 651,
+      "text": "\n穆特菲卡的出版社是奥斯曼政界巨大变革的一部分，显而易见的是，原先被认为是蛮夷之地的欧洲，现在科技领域的水平已经远远高于奥斯曼帝国。实际上，欧洲对奥斯曼帝国生活的影响渗透了从军事事务到艺术领域的各个方面。威廉·J.沃森（William J Watson）写道，穆特菲卡希望自己的图书有功用，因此他把精力主要集中在历史、科学、政治和语言方面。到1743年，他已经出版了17种图书，其中一些图书包含了多卷书册，例如世界地图集、土耳其语的阿拉伯词典、土耳其人的海事历史以及美洲大陆的发现历史——伊斯兰的第一本插画图书（图6.18），还包括了穆特菲卡自己的一本书《国家的秩序》（Nizam al-Umam）。他在书中敦促苏丹和皇室借鉴欧洲的组织方式和方法改革奥斯曼军队。《世界之镜》（Haji Khalifa's Jihan-Numah）是伊斯兰世界出版的第一本讨论伽利略（Galileo）、哥白尼（Copernicus）和第谷·布拉赫（Tycho Brahe）观点的书籍。在穆特菲卡逝世后，出版社也停止了运营，帝国在相当长一段时期里没有印刷事务。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 32,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch07-cultural-encounters-defer-01",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "review_kind": "excluded_in_original_scope",
+    "reason_before": "需原始报刊及历史语境核对，不把该章解释当确定动机。",
+    "reason_after": "1754年版本呼吁殖民地联合对抗法国及其原住民盟友；反英是后来的再用语境，不应倒置创作动机。",
+    "external_urls": [
+      "https://guides.loc.gov/chronicling-america-join-or-die"
+    ],
+    "origin_ref": "02-sources/design-history-ch07-cultural-encounters/full.md#L336",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch07-cultural-encounters/full.md",
+      "start": 335,
+      "end": 337,
+      "text": "\n本杰明·富兰克林（Benjamin Franklin, 1706—1790年）除了发明家、科学家、外交家的身份之外，还是一位印刷商，他在1729年的费城成立了一家印刷厂。尽管他对约翰·巴斯克维尔（John Baskerville）使用的英国字体赞赏有加，但他绝大多数的印刷品还是选择了卡斯隆体，从而巩固了这种字体在美国印刷业中的主导地位。就在富兰克林成立印刷厂的同年，他收购了一家费城报纸，将其改名为《宾夕法尼亚公报》（Pennsylvania Gazette）。富兰克林为报纸的版式设计带来了重要革新：加大字号，更加注重油墨质量的改进，采用新行距，留出更多空间。他还以政治漫画《加入或灭亡》（Join or Die）而闻名。他在1754年创作了此漫画，并将其刊载于《宾夕法尼亚公报》上。这可能是美国的首份政治漫画，这张木刻图像中被切成碎块的蛇象征着各殖民地，作者意在告诫读者：殖民地的团结是反抗英国的关键（图7.13）。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 33,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch07-cultural-encounters-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需辨明装甲材质结构、实际造船记录及比较范围，单章不足证明。",
+    "reason_after": "本轮回读后仍保留暂缓。需辨明装甲材质结构、实际造船记录及比较范围，单章不足证明。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch07-cultural-encounters/full.md#L419",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch07-cultural-encounters/full.md",
+      "start": 418,
+      "end": 420,
+      "text": "\n在各方诸侯争夺霸权的战国时代，他们意识到了海战的重要性并开始组建近海海军。每一位将军都拥有几百艘船只，其中最大的船只叫作“安宅船”（Atakebune）。1576年，织田信长下令建造六艘铁甲安宅船，这是历史上的第一艘铁甲战船。装备上火炮和大口径步枪之后，织田信长的战船击败了敌方的木质船。由于它们巨大的吨位，这些船在日本被称作“tekkosen（大铁甲船）”，相比战船来说，它们更像是漂浮的堡垒。这样的庞然大物已经不能靠帆驱动，只能依靠划桨手提供动力。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 34,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch07-cultural-encounters-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需区分官方私人印刷、金属木活字与木版及地区，暂不认定整体断代。",
+    "reason_after": "本轮回读后仍保留暂缓。需区分官方私人印刷、金属木活字与木版及地区，暂不认定整体断代。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch07-cultural-encounters/full.md#L455",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch07-cultural-encounters/full.md",
+      "start": 454,
+      "end": 456,
+      "text": "\n到了17世纪50年代，活字印刷被废弃，而后在18世纪复兴。即便从欧洲和朝鲜舶来的印刷技术是基于铅字的，日本也因成本、制作刻板的技术等原因大多采用了木制活字。如此一来，木刻印刷回归了一段时间。《伊势物语》是活字印刷可以制作出高水平美学作品的例证，而根据不同的书法风格刻字确实不易。相比欧洲字形，日本每个字的字形都要制作出更多活字模板。因此，印刷商更愿意重复使用木刻雕版来印刷新书，而不用重新设置活字。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 35,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch08-industrial-revolution-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "原文结论需核铁路制式历史及适用范围，暂不写成确定胜负。",
+    "reason_after": "本轮回读后仍保留暂缓。原文结论需核铁路制式历史及适用范围，暂不写成确定胜负。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch08-industrial-revolution/full.md#L39",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch08-industrial-revolution/full.md",
+      "start": 38,
+      "end": 40,
+      "text": "\n除了发明家和机械师，训练有素的工程师也做出了贡献，例如伊桑巴德·金德姆·布鲁内尔（Isambard Kingdom Brunel, 1806—1859年）在英国铁路发展史中就是一位可以比肩史蒂芬孙的领军人物。作为工程师马克·伊桑巴德·布鲁内尔（Marc Isambard Brunel, 1769—1849年）之子，小伊桑巴德尽管在法国曾短暂进修过，但他是在父亲的指导下接受了大部分工程训练。在英国，他涉足的项目领域非常广泛。1833年，他作为英国大西部铁路线（the Great Britain Western Railway）项目首席工程师引入了宽轨铁道，与史蒂芬孙的窄轨铁道直接展开竞争。最终，布鲁内尔的创新设计胜出。宽轨设计使得火车运行速度得到进一步提高，对于铁路的发展产生了深远的影响。除了监造超过1,000英里长的铁路线以及众多隧道、车皮和其他铁路设施建设项目外，布鲁内尔对于海外的铁路发展也做出了贡献。他在意大利建成两条铁路线，并在澳大利亚维多利亚州铁路线项目和印度东孟加拉邦铁路线项目中任职顾问。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 36,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch08-industrial-revolution-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "混淆用途与历史优先权，需图表史原始资料，不作通用设计规则。",
+    "reason_after": "本轮回读后仍保留暂缓。混淆用途与历史优先权，需图表史原始资料，不作通用设计规则。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch08-industrial-revolution/full.md#L484",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch08-industrial-revolution/full.md",
+      "start": 483,
+      "end": 485,
+      "text": "\n如历史学家詹姆斯·R.贝尼格（James R Beniger）和多罗西·L.罗宾（Dorothy L. Robyn）所指出的那样，时间线方法深刻地影响了威廉·普莱费尔（William Playfair, 1759—1823年），使其成为数据统计图表发展的重要人物。普莱费尔从事过许多职业，他曾作为蒸汽机绘图员为詹姆斯·瓦特效力。大约从1790年开始，普莱费尔的主要职业是作家，发表了多部关于政治和经济的作品。他在1786年出版的里程碑式作品《商业与政治图解》（Commercialand Political Atlas）中应用了称之为“线性算法”（lineal arithmetic）的柱形统计图，用以表示一定年份中若干国家的进出口情况。由于缺乏苏格兰的数据，他将一年的进出口数据绘制成了34个柱形，呈现出苏格兰与17个贸易伙伴的互动情况（图8.13）。柱形图是第一种图形量化方法，它不能用于查找时间和空间数据，而是用来展现纯数据量化比较。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 37,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch08-industrial-revolution-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "与L609所载1725去世时间冲突，需核原文版本。",
+    "reason_after": "本轮回读后仍保留暂缓。与L609所载1725去世时间冲突，需核原文版本。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch08-industrial-revolution/full.md#L594",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch08-industrial-revolution/full.md",
+      "start": 593,
+      "end": 595,
+      "text": "\n为了供应军备，他集中力量发展冶金工业。到了18世纪中期彼得大帝退位后，俄罗斯已经在这一领域超越了欧洲。彼得大帝给士兵装备了燧发枪和刺刀，并想将老旧的火炮换装为俄罗斯专家设计的新式火炮。为了实现这个目标，彼得大帝建立了各式军工厂。为了招募足够的工人运营这些工厂并建立起俄罗斯的工业基础，他征召了俄罗斯贵族阶层以下的社会底层农民、农奴和一小部分商人。可能是由于其在造船业、军事工程方面的兴趣所致，他非常重视设计，他招募了一批外国专家并且训练满足军事需求的本国设计人才。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 38,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch09-exhibitions-britain-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "疑似技术翻译或OCR问题，需原版、广告图和机械结构资料。",
+    "reason_after": "本轮回读后仍保留暂缓。疑似技术翻译或OCR问题，需原版、广告图和机械结构资料。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch09-exhibitions-britain/full.md#L131",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch09-exhibitions-britain/full.md",
+      "start": 130,
+      "end": 132,
+      "text": "\n的标准，小型工坊中独立的机械师是不能算作设计师的，然而这并不能否定他们连续创作出杰出的新成果。理查德·特维辛克思（Richard Trevithiks）和乔治·史蒂芬孙发明出早期的蒸汽机后，同样影响到世界交通的又一个重大发明就是现代自行车的原型，由约翰·肯普·斯塔里（John Kemp Starley, 1854—1901 年）设计的“漫游者”（the Rover）。他的叔叔约翰·斯塔里（John Starley，生卒年不详）是一位纺织机械制造商，在 1876 年申请了第一辆三轮车的专利并投入生产。由于高轮车巨大的前轮和高座椅使得骑行非常不安全，所以他开始制造一种比高轮车更安全的两轮车，虽说新设计中前轮还是比后轮大，但前后轮的尺寸已经趋于一致。这就是人们所知的“便士法辛车”（penny farthing），顾名思义，它的轮子看起来就像是英国硬币“便士”（penny）和“法辛”（farthing）被放在一起；脚踏板被焊在车子的前轮上，这一点与之前包括高轮车在内的自行车如出一辙。第一辆连接前后轮的链传动自行车由另一位英国人 J. J. 拉尔森（J. J. Larson，生卒年不详）发明，但是并未得到普及。坐落在考文垂的斯塔里与萨顿公司（Starley & Sutton）在 1885 年推出“安全漫游者”自行车（the Rover Safety）取代了“便士法辛车”。新车的代表性特点主要有：前后相似的轮子、靠背座椅、车把以及一根连接了前后轮的铰链（图 9.05）。诺丁汉的一家竞争公司——现在的雷利公司（Raleigh Company），设计的宝石型车架一直沿用至今。后来的改进还包括轻质车架以及 1888 年贝尔法斯特（Belfast）的 J. B. 邓禄普（J. B. Dunlop, 1840—1921 年）发明的充气轮胎。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 39,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch09-exhibitions-britain-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "与本章L93/105的整体论存在用语张力，需要理论原著核对。",
+    "reason_after": "本轮回读后仍保留暂缓。与本章L93/105的整体论存在用语张力，需要理论原著核对。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch09-exhibitions-britain/full.md#L117",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch09-exhibitions-britain/full.md",
+      "start": 116,
+      "end": 118,
+      "text": "\n除了在设计领域的大量工作，德雷瑟还发表过与设计相关的书籍和文章，并尝试过几次批发零售生意。他的装饰观念与森佩尔和琼斯的思想相得益彰。与森佩尔一样，他也把装饰从产品的主体结构中剥离开来，但与森佩尔相比，德雷瑟肯定了装饰品为人们带来的正面价值。这种思想与欧文·琼斯《装饰法则》中的观点不谋而合。另外，和琼斯一样，他也认为每种文化都有其独特的价值。他反对普金甚至约翰·拉斯金的原教旨主义观念——认为特定时代装饰品（如哥特风格）具有不可超越的装饰价值。在1862年他出版的第一本装饰理论书籍《装饰艺术》（The Art of Decoration）中，他这样写道：“少数几种兴盛的装饰风格，如果确实存在的话，也缺乏某些美学特点。”毕其一生，德雷瑟始终保持着对装饰设计的兴趣，从未间断地在推动设计方面做出持续的努力。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 40,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch09-exhibitions-britain-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需明确地域、连续发行和图文形式范围，不能据教材作世界首例判断。",
+    "reason_after": "本轮回读后仍保留暂缓。需明确地域、连续发行和图文形式范围，不能据教材作世界首例判断。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch09-exhibitions-britain/full.md#L173",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch09-exhibitions-britain/full.md",
+      "start": 172,
+      "end": 174,
+      "text": "\n在所有报纸中，《泰晤士报》持续领跑整个行业，它采用最新的印刷技术，然而其排版方法仍然保守，拒绝在头版和广告中使用图片。《伦敦新闻画报》（The Illustrated London News）采用了一种更为激进的大规模发行方法，自1842年开始实现每周发行（图9.07）。虽然伦敦的第一份周刊出版物是发行于1832年至1846年的《便士杂志》（Penny Magazine），《伦敦新闻画报》却无疑是这座城市的第一份带插图周刊，并且还成为大西洋两岸和其他地区逐渐兴起的图片新闻业的标杆。这是人们第一次深入运用木刻印版和木刻活字技术来印制多幅图片和文字信息。发行初期，《画报》的主要内容是英国社会生活，但是最终演变成出版社把艺术家们送往世界各地采集的当地新闻。如此一来，《伦敦新闻画报》就成了研究19世纪伦敦人审视自己、观察世界的一份重要视觉档案。到了19世纪末期，已经出现了众多杂志，可以迎合各种阅读口味。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 41,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch10-crafts-arts-movements-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "与1851出生和1882世纪行会时间线不协调，需原版核对主语及年代。",
+    "reason_after": "本轮回读后仍保留暂缓。与1851出生和1882世纪行会时间线不协调，需原版核对主语及年代。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch10-crafts-arts-movements/full.md",
+      "start": 135,
+      "end": 137,
+      "text": "\n暗含着日本美学的马克穆多作品第一次正式在英格兰露面是在1862年的“伦敦国际博览会”（London's International Exhibition）上。该展览由亨利·科尔策划，为1851年水晶宫展览的后续。展览的一个特色是日本庭院，里面展示的是英国首任驻日公使阿礼国爵士（Sir Rutherford Alcock）收藏的手工艺品。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 42,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch10-crafts-arts-movements-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需核印刷厂建立时间与设备来源，不合并互不协调纪年。",
+    "reason_after": "本轮回读后仍保留暂缓。需核印刷厂建立时间与设备来源，不合并互不协调纪年。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch10-crafts-arts-movements/full.md#L303",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch10-crafts-arts-movements/full.md",
+      "start": 302,
+      "end": 304,
+      "text": "\n查尔斯·罗伯特·阿什比在他成立手工艺行会和学校的两年后在伦敦创办了艾塞克斯府印刷厂（Essex House Press）。他购买的两台莫里斯曾经在凯尔姆斯哥特用过的阿尔宾印刷机（Albion presses）和对莫里斯团队关键成员的雇佣使他在开业之初更为轻松。阿什比在首字母字母表的设计中起到了积极作用，这套字母自始至终被用于艾森克斯的书籍中。尽管他设计过几种字体，并与卡斯龙体一起使用过，但是他基本没有参照传统或者历史去创造这些字体，这些字体也没有得到高度重视。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 43,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch11-exhibitions-europe-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "时间不协调，需区别前期倡议与追述引文。",
+    "reason_after": "本轮回读后仍保留暂缓。时间不协调，需区别前期倡议与追述引文。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch11-exhibitions-europe/full.md#L185",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch11-exhibitions-europe/full.md",
+      "start": 184,
+      "end": 186,
+      "text": "\n在布达佩斯应用艺术博物馆的成立过程中，很有影响力的人物是著名作家和政治家约塞夫·巴郎·爱奥特沃斯·瓦萨罗斯纳莫尼（József Baron Eötvös de Vásárosnamény, 1813—1871年），他早在1865年就已经竭力主张匈牙利通过模仿欧洲如英国和法国先例，改革本国的艺术教育。1885年，在匈牙利应用艺术协会（Hungarian Applied Arts Society）的成立中，他主张只有工艺发展出美感的时候工业才能够繁荣。为达到这一目标，在协会成立当年创办协会杂志《工业中的艺术》（Müvészi Ipar），以此推动艺术在工业中的应用。杂志的一个战略目标是将应用艺术与匈牙利本土手工艺结合起来。在19世纪90年代时，杂志的编辑去英格兰待了一段时间，回国后他在布达佩斯组织了一次英国应用艺术学校的作品展览。杂志持续了9年，随后被另外一份出版物《匈牙利应用艺术》（Magyar Iparművészvet）取代，该杂志创办于1897年，一直延续到1944年。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 44,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch11-exhibitions-europe-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本章仅称通常被认为，需明确实验商业用途及其他先例。",
+    "reason_after": "本轮回读后仍保留暂缓。本章仅称通常被认为，需明确实验商业用途及其他先例。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch11-exhibitions-europe/full.md#L257",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch11-exhibitions-europe/full.md",
+      "start": 256,
+      "end": 258,
+      "text": "\n在哥本哈根及海外广受注意的丹麦产品是“写作球”（Skrivekugle），由一位名为马林·汉森的牧师（H. J. R. Malling-Hansen, 1835—1890年）开发，通常被认为是最早的打字机。该产品的最早版本始于1870年，之后出现了一些其他的样式（图11.13）。最初它是为了给失聪和失明的人用的，实际上则作为一件适用于所有人的办公室机器而广泛出口。它与精确测量工具相类似，是用黄铜制造的，包含一堆有着凸起式字体的机械式插入杆，在注入墨水并按压时能在纸上打印出文字。尽管在设计上多少有些不同的美国模型更便宜，且优于它，但写作球直到1910年时仍然在一些欧洲办公室中被使用。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 45,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch11-exhibitions-europe-defer-03",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "review_kind": "excluded_in_original_scope",
+    "reason_before": "与相邻章1453不同，需原版核对。",
+    "reason_after": "君士坦丁堡于1453年陷落；其他残余领地需另论，不以1492作为该章所指帝国没落的已核年份。",
+    "external_urls": [
+      "https://www.metmuseum.org/zh/toah/ht/08/eusb"
+    ],
+    "origin_ref": "02-sources/design-history-ch11-exhibitions-europe/full.md#L324",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch11-exhibitions-europe/full.md",
+      "start": 323,
+      "end": 325,
+      "text": "\n一个例外是希腊高超的造船技艺，这是一项追溯到上古时期的技艺。从1492年拜占庭帝国的没落到1821年的独立战争，希腊水手活跃在整个欧洲。虽然许多水手是在外国船舶上工作，但希腊的航运公司通过从其他国家船坞购买和自己建造的船舶变得强大起来。到19世纪开始时\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 46,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch12-art-nouveau-ornament-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "跨章已有更早命名字体，需明确首例范围和原文。",
+    "reason_after": "本轮回读后仍保留暂缓。跨章已有更早命名字体，需明确首例范围和原文。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch12-art-nouveau-ornament/full.md#L192",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch12-art-nouveau-ornament/full.md",
+      "start": 191,
+      "end": 193,
+      "text": "\n（Peignot et Cie），由乔治·培诺特（Georges Peignot, 1872—1915 年）领导的一家巴黎铸造厂，铸造了一种由艺术家设计的装饰字体以及装饰。他们将这种字体称作“格拉谢特”，这或许是第一个以设计师命名的字体，在法国出版界引起了相当大的轰动。朱尔斯·麦耶－格拉非把这种字体予以吸收后用在《现代之家》的出版物中，并在 1900 年的巴黎世界博览会上进行了广泛的展出。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 47,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch12-art-nouveau-ornament-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "影响方向和时间不协调，需原版和团体记录。",
+    "reason_after": "本轮回读后仍保留暂缓。影响方向和时间不协调，需原版和团体记录。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch12-art-nouveau-ornament/full.md#L397",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch12-art-nouveau-ornament/full.md",
+      "start": 396,
+      "end": 398,
+      "text": "\n1902年，霍夫曼和穆萨教过的10个学生，男女各半，组成了一个名为“家庭中的维也纳艺术”（Wiener Kunst im Hause）的小组，创造出在不同展览中展出的一体化室内设计。男性成员组织房间并设计家具，女性成员，如埃尔斯·昂格尔（Else Unger, 1873—卒年不详）、季思拉·付科·凡·利林斯顿（Gisela Falke von Lilienstein, 1871—卒年不详）、朱塔·斯卡（Jutta Sika, 1877—1944年）、特罗斯·苔森（Terese Trethan, 1879—1957年）和玛丽塔·裴福思（Marietta Peyfuss，生卒年不详），因为设计小毯子、亚麻制品、瓷器和银器受到了更多关注。维纳·昆斯特·艾姆·豪斯（Wiener Kunst im Hause）做的摆设良好的家庭样板间很有可能应该归功于“维也纳工作室”（Wiener Werkstätte）的想法，由霍夫曼和穆萨以及他们的富有顾客弗里茨·威尔恩多佛（Fritz Wärndorfer, 1868—1939年）于1903年创建。尽管“维也纳工作室”受到了慕尼黑的“工作室联合会”以及英国艺术与手工艺运动的影响，但它在某些方面不同于这两者。霍夫曼和穆萨并不反对机器本身，但他们试图保护工匠的范畴而没有像“工作室联合会”指导者所乐于做的那样全面接受机器。他们也比英国先行者更少谈及为大众生产美，转而专心于为他们的富有客户——不断进取的维也纳文化精英设计优雅的家居物品。在霍夫曼和穆萨1905年发表的工作室日程中，他们陈述道，他们成立工作室是为了提供“一个任何拉斯金和威廉莫里斯的信徒都将受到欢迎的安静的中心”。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 48,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch12-art-nouveau-ornament-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "括号内容与前图馆藏号相同，疑图注污染，暂不据此建立别名。",
+    "reason_after": "本轮回读后仍保留暂缓。括号内容与前图馆藏号相同，疑图注污染，暂不据此建立别名。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch12-art-nouveau-ornament/full.md#L489",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch12-art-nouveau-ornament/full.md",
+      "start": 488,
+      "end": 490,
+      "text": "\n1876年，萨瓦·马蒙托夫在他莫斯科附近的庄园中成立了一个木工工作室“阿布拉姆采沃”（Czas. II 721），他想在此训练附近的年轻农民。经过一段时间的试验，他让艺术家艾琳娜·泼勒诺娃（Elena Polenova, 1850—1898年）加入进来，成为工作室的负责人。她以俄罗斯民间艺术的例子为基础设计了一系列新家具。最初，泼勒诺娃成立了一个由女孩组成的工作室，以补充男孩的工作室。这种情况持续了大约一年，虽然泼勒诺娃自己进入了男性世界的家具设计，但女孩们还是转而学习农民手工艺中的编织、缝纫和刺绣。男孩们的木工工作室的成功是由于获得了给富有顾客制作家具和其他产品的支持。尽管它运营超过了30年，对历史上的农民设计保持了不变的忠诚，但是没能适应于新的需求和体验。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 49,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch13-united-states-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "与109—113段记载直接冲突，需展品目录核实，暂缓概括。",
+    "reason_after": "本轮回读后仍保留暂缓。与109—113段记载直接冲突，需展品目录核实，暂缓概括。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch13-united-states/full.md#L454",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch13-united-states/full.md",
+      "start": 453,
+      "end": 455,
+      "text": "\n追随费城百年博览会的脚步，芝加哥博览会也有一个妇女馆，其室内环境由坎迪斯·惠勒（Candace Wheeler）规划和设计。莫德·豪·埃利奥特（Maud Howe Elliott）编辑了名为《妇女馆的艺术与工艺》（Art and Handicraft in the Women's Building）的展品目录。当然，该目录上并没有妇女参与技术革新的痕迹，费城百年博览会也是如此。对于艺术与工艺的强调再次说明妇女在美国经济中处于边缘地位，这似乎与坎迪斯·惠勒的装饰艺术协会的理念相一致。移民妇女需要在新兴的制衣产业中找到工作，因而她们可能会去使用缝纫机。尽管如此，那些筹划和组织了怀特城妇女馆的中产和上层社会的妇女还是维护了宗法社会的社会秩序。妇女可以在她们的艺术和工艺的领地进行生产，甚至还可以像惠勒那样经营一个工艺企业，但她们在国家新兴产业的圆桌上却是不受欢迎的，而且她们也还得操持家务，相夫教子。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 50,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch13-united-states-defer-02",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "review_kind": "excluded_in_original_scope",
+    "reason_before": "与1854出生及该设备发展时序不协调，需原版和技术档案。",
+    "reason_after": "档案指南列1885年专利、1886年公司营销；1866不符合该发明发展的记录。不能把发明、专利和商业安装一概换成同一年。",
+    "external_urls": [
+      "https://sirismm.si.edu/EADpdfs/NMAH.AC.0666.pdf"
+    ],
+    "origin_ref": "02-sources/design-history-ch13-united-states/full.md#L466",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch13-united-states/full.md",
+      "start": 465,
+      "end": 467,
+      "text": "\n在大众文化之中的公民来说，吸取信息已逐渐成为其日常生活的一部分，无论这种信息是招贴上的一幅图画，还是报纸上的一段文字。而新的传播手段对于大众文化的产生至关重要。印刷技术的重大进步促进了图像和文字的散播。沃特玛·马金撒勒（Ottmar Mergenthaler, 1854—1899年）在1866年发明了整行铸排机，以机器排字取代了手工排字，从而使得印刷工序大幅提速。马金撒勒将铜制铸模与熔化了的快干金属合金贴合在一起，由此找到了生产金属字符的方法。他采用了打字机键盘的方法，这使得操作员可以通过从键盘上激活铸模来进行排字，并将字符分布于文章的各行之中。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 51,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch13-united-states-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "销量归因缺比较和控制，不将单例销售数字当因果。",
+    "reason_after": "本轮回读后仍保留暂缓。销量归因缺比较和控制，不将单例销售数字当因果。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch13-united-states/full.md#L875",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch13-united-states/full.md",
+      "start": 874,
+      "end": 876,
+      "text": "\n各公司也会选择一些平民人物作为商标，意在营建一种产品的人情味儿。时至19世纪末，广告代理商们已在创制着许多这类商标以及它们所代表的产品的名称了，如N.W.艾尔公司（N.W.Ayer）就想出了国家饼干公司新产品的名称，尤尼塔饼干，并创制了它的商标：一个披着雨衣的小男孩把一包饼干抱在胸脯上。在使用该商标的第二年，国家饼干公司售出了1亿盒尤尼塔饼干，这足以证明产品营销中图像的力量。创造于这一时期的类似的产品人物形象包括1877年首次出现的桂格麦片男子以及充当菲斯克轮胎商标的一个穿着睡衣的昏昏欲睡的男孩，这恰是疲惫（tire，也有轮胎的意思）一词和公司广告语的“该换轮胎了”（“It's time tore-tire.”，也可以理解为“该睡觉了”）之间的一种文字游戏。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 52,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch14-canada-australia-new-zealand-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "个人行动与死亡日期不协调，需要区别企业转移和个人传记。",
+    "reason_after": "本轮回读后仍保留暂缓。个人行动与死亡日期不协调，需要区别企业转移和个人传记。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch14-canada-australia-new-zealand/full.md#L151",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch14-canada-australia-new-zealand/full.md",
+      "start": 150,
+      "end": 152,
+      "text": "\n羊是19世纪澳大利亚经济的一种主要养殖产品，人们饲养它们，获取它们的毛和肉。剪羊毛工序是非常耗时的，但一个名叫弗里德里克·约克·沃尔斯利（Frederick York Wolseley, 1837—1889年）的爱尔兰移民和几名助手使其速度加快，他们发明了一种机械羊毛剪，使工人能够剪得更快，并且更加贴近羊皮，从而增加了可以剪的数量，减少了所需时间。沃尔斯利在1877年为其发明申请了专利，并在十年之后创业，在澳大利亚生产羊毛剪。1889年，他将企业迁往英国伯明翰，那里建立起沃尔斯利剪毛机有限公司。剪毛机一直是在墨尔本的车间里生产的，直到1893年，他将整个企业迁到英国。他最终认识到，在英国，他有机会批量生产羊毛剪，并从那里销往其他生产羊毛的国家。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 53,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch14-canada-australia-new-zealand-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需辨明照相制版、半色调和网屏等不同工序及先例，单章不足确认。",
+    "reason_after": "本轮回读后仍保留暂缓。需辨明照相制版、半色调和网屏等不同工序及先例，单章不足确认。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch14-canada-australia-new-zealand/full.md#L86",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch14-canada-australia-new-zealand/full.md",
+      "start": 85,
+      "end": 87,
+      "text": "\n总的来说，加拿大印刷和插图的发展源于其他地方革新的启示。当然，网版技术是加拿大人的发明，这是一种能够通过使用不同纯度的小点来模拟连续色调图像的新技术。乔治·爱德华·德巴拉茨（Georges-Édouard Desbarats, 1838—1893年）与刻版师威廉·莱戈（William Leggo, 1830—1915年）合作，于1869年将网版插图引入他的杂志《加拿大新闻画报》（Canadian Illustrated News）（图14.06）。杂志的总部设在蒙特利尔，其格局追随先前的《伦敦新闻画报》（Illustrated LondonNews），但它是第一个带有印刷照片的加拿大出版物。在1871年，德巴拉茨开始出版《加拿大新闻画报》的法国版本《民意》（L'Opinion Publique）杂志。直到那时，插图还主要是以平版印刷和线刻印刷来进行复制的。在网版印刷中，图像要透过丝网拍照，以将其转化为点状图案，而后再转到印版之上。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 54,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch15-early-industrialization-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "同段列1869—1945，时间矛盾需核原版。",
+    "reason_after": "本轮回读后仍保留暂缓。同段列1869—1945，时间矛盾需核原版。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch15-early-industrialization/full.md#L242",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch15-early-industrialization/full.md",
+      "start": 241,
+      "end": 243,
+      "text": "\n1900年，一场为宣传品牌为“巴黎”的阿根廷香烟的全国海报设计大赛成功举办之后，一位名叫曼努埃尔·马格瑞特（Manuel Malagrida, 1864—1946年）的西班牙移民组织了国际大赛，该比赛一共产生了500种招贴设计。一二三等奖归于欧洲设计师名下，包括意大利的莱奥波尔多·麦提尔科维奇（Leopoldo Metlicovitz）和西班牙的雷蒙德·卡萨斯（Raymond Casas），但第四名却是阿根廷人佩奥·科利瓦迪诺（Pio Collivadino, 1869—1945年），这是一位生在80年代的现代主义画家，他拒绝写实风格的学院派绘画。科利瓦迪诺的招贴表现了一群中产阶级人士津津有味地吸着香烟的场面。新艺术运动风格的字体叠加于这幅叙事性图像之上。这种字体是受到了赫克多·吉玛德（Hector Guimard）为巴黎地铁站设计的别致字体的启示。图像和文字周边的装饰图案是新艺术运动风格那种常见的曲线样式。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 55,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch15-early-industrialization-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "百货名称可能误译，不据此创建企业关系。",
+    "reason_after": "本轮回读后仍保留暂缓。百货名称可能误译，不据此创建企业关系。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch15-early-industrialization/full.md#L326",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch15-early-industrialization/full.md",
+      "start": 325,
+      "end": 327,
+      "text": "\n看板的主要功能是为商家在鳞次栉比的售卖同种货品的店铺中建立一种与众不同的形象。商家也可以把看板视作一种身份的表达，正如羽饰之于日本武士。家纹的图样有精雅的书法，也有诸如鞋子、梳子、假发之类的图形，它们与商店出售的产品是一致的。看板也可以标识多功能的干货店，而这些店铺正是三菱这样的大百货商场的前身。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 56,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch15-early-industrialization-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "人物与年代配对疑误，保留原句待核。",
+    "reason_after": "本轮回读后仍保留暂缓。人物与年代配对疑误，保留原句待核。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch15-early-industrialization/full.md#L417",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch15-early-industrialization/full.md",
+      "start": 416,
+      "end": 418,
+      "text": "\n奥斯曼帝国从穆罕默德二世时代开始了急剧的现代化过程，穆罕默德自1808年至1839年统治该国，他试图建立强有力的中央集权，尽管许多产业的成功创建都是个人创建的结果，例如丝绸织造厂、制毯厂以及棉纺厂。在穆罕默德二世治下，许多奥斯曼传统机构和风俗都被新的在与欧洲社会接触的过程中形成的机构和风俗所取代。在埃及，穆罕默德·阿里帕夏（Muhammad Ali Pasha, 1769—1849年）在1805年夺取了权力，他宣布脱离奥斯曼帝国正式独立，并领导了大规模的改革。他认识到教育是现代化的关键并极力提倡教育，尤其是一些实用科目，例如造船、工程、数学以及医学。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 57,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch16-asia-africa-preindustrial-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "同段列1880—1922，统治起点与主语不清，需核原版。",
+    "reason_after": "本轮回读后仍保留暂缓。同段列1880—1922，统治起点与主语不清，需核原版。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch16-asia-africa-preindustrial/full.md#L80",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch16-asia-africa-preindustrial/full.md",
+      "start": 79,
+      "end": 81,
+      "text": "\n斋浦尔是一个没有直接由英国统治的相对独立国家，一个截然不同的工艺发展方式在这里悄然开展。在这里，政策不是由英国行政人员强制的，而是由当地统治者沙哇依·玛德侯·辛格王公二世（Maharaja Sawai Madho Singh II，1880—1922年）建立的。1860年，孙成立了公共事业部，并且在六年后创办了斋浦尔艺术学校。目的是发展地方工业，为学生提供更多的就业机会，而这些学生最初来自当地的工匠种姓。学校教授的课程包括木工、装饰木雕以及从锻造工艺到精致手工在内多种形式的金工，其中较为特别的是柯夫塔加莉（koft gari）工艺，这是一种在钢铁上镶金的技术，主要用于装饰刀剑、盾牌和匕首。但是这些武器不能用于战争，而仅仅能用来做展示，因此最后它们成了旅游工艺品这一新兴市场中的主要商品。在斋浦尔学校教授的陶瓷课程中引入了库尔加的蓝陶装饰风格，库尔加是德里附近的一个镇，一直以来被认为是印度陶瓷工业的中心。此外，学校的课程还包括刺绣和钟表制造等，学校传授给学生的都是最为新潮和现代的工艺。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 58,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch16-asia-africa-preindustrial-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "国家名疑与利比里亚混淆，未外核不自动修正。",
+    "reason_after": "本轮回读后仍保留暂缓。国家名疑与利比里亚混淆，未外核不自动修正。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch16-asia-africa-preindustrial/full.md#L158",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch16-asia-africa-preindustrial/full.md",
+      "start": 157,
+      "end": 159,
+      "text": "\n英国，同法国、比利时、德国以及几个其他欧洲国家一样，都是活跃的非洲殖民统治者。在1870至1900年间，这些国家将非洲次大陆瓜分成20多个殖民地，埃塞俄比亚和利比亚是例外，它们在这一时期仍保持独立。至1870年，非洲奴隶交易大体消失，殖民大国将兴趣点转移至原材料的进口上，如木材、橡胶和棕榈油。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 59,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch16-asia-africa-preindustrial-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "称谓疑误，需核原文。",
+    "reason_after": "本轮回读后仍保留暂缓。称谓疑误，需核原文。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch16-asia-africa-preindustrial/full.md#L219",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch16-asia-africa-preindustrial/full.md",
+      "start": 218,
+      "end": 220,
+      "text": "\n尽管东印度群岛的殖民地人民并没有被纳入现代化项目之中，荷兰当局仍认为教授他们美好的品德是非常有价值的事情，这是1914年于爪哇岛三宝垄市举办的殖民地博览会的重要目的之一。历史学家乔斯特·科特（Joost Coté）称该博览会为“殖民地主题公园”，博览会的展馆、景观设计以及展品都在庆贺荷兰对于印度群岛成功的占领。展览会的海报由艾伯特·彼特·哈恩（Albert Pieter HahnSr.，1877—1918年）公爵设计。海报描绘了一个赤裸肩膀的当地女人，她处于装饰有蜡染印花的拱门下（图16.11）。对她的描绘既非采用漫画手法，亦非采用浪漫主义手法，而是把她描绘成一个永生的孩童，象征着荷属东印度群岛永恒的生命之灵气。正如此，她代表着当地传统和现代化的殖民项目毫不相关，并为荷兰对当地廉价劳动力和丰富自然资源的持续剥削开脱。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 60,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch17-modern-design-europe-america-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "师生时间线矛盾，需核原文姓名和生卒。",
+    "reason_after": "本轮回读后仍保留暂缓。师生时间线矛盾，需核原文姓名和生卒。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch17-modern-design-europe-america/full.md#L255",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch17-modern-design-europe-america/full.md",
+      "start": 254,
+      "end": 256,
+      "text": "\n德法克是位才华横溢的设计师，他被历史铭记的是对商标的设计，而他同时代的设计师O.W.H.哈丹克（O.W.H.Hadank）才被认为是在复杂的项目例如包装和大型公司企业标识的设计上的第一人。哈丹克在柏林应用艺术剧院学习商业艺术设计，他的导师是著名教授埃米尔·多普勒（Emil Doepler,1919—1945年），多普勒教授培养了哈丹克这一代许多年轻艺术家，如弗里茨·艾姆克（Fritz Ehmcke），乔治·贝尔维(George Belwe)和F.W.克莱肯斯(F.W.Kleukens)。哈丹克刻字的方式是十分优雅的，就像他在施普伦格尔（Sprengel）巧克力包装上，A.克莱纳(A.Kleine)的酒瓶标签上，卡络丹梦(Kaloderma)冰淇淋的包裹上，他甚至可以在这些或轻薄或空间狭小的包装上刻出重绘版本的历史字符。德法克和亨基尔斯在很多基础的事情上的观点都是统一的，哈丹克认为公司类似于徽章的标志应该融合现代的和传统的刻字方式，以及也许只是一个小图标。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 61,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch17-modern-design-europe-america-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "行程与交通叙述疑误，未外核不作人物事件。",
+    "reason_after": "本轮回读后仍保留暂缓。行程与交通叙述疑误，未外核不作人物事件。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch17-modern-design-europe-america/full.md#L291",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch17-modern-design-europe-america/full.md",
+      "start": 290,
+      "end": 292,
+      "text": "\n波烈推出了一款以直线为基础的更加古典的女装，而不是19世纪那种华丽的风格。他这款女裙的灵感来源于俄罗斯芭蕾舞，之后又融合了穆斯林头巾和自身对女性的理解。值得称赞的地方是，波烈比其他法国时尚设计师看得更远。他承认时尚是属于装饰艺术这个更大的领域范畴的，并且对约瑟夫·霍夫曼和科洛·莫泽（Kolo Moser）的维也纳工坊（Vienna Workshops）及慕尼黑的联合工坊（United Workshops）都十分感兴趣。1911年，在柏林他见完这几位他感兴趣的大咖后从德国飞往澳大利亚。回到巴黎后，他成立了马丁工作室（Atelier Martine），这是一个装饰艺术工作室，主要由工人家庭的年轻女孩组成。波烈在他建立的学校——Ecole Martine教这些年轻的女孩们刺绣、修花、编织，并且安排她们去工厂学习陶瓷绘画。波烈还是法国第一个创新出新系列香水的时尚设计师，这些香水的瓶子装饰都是由工作室的女孩手工绘制而成。工作室自1911年成立，一直运营到1929年，由工作室的女孩们负责商品销售。而在成立马丁工作室的6个月内，波烈在艺术家盖伊－皮尔·福孔内（Guy-Pierre Fauconnet, 1882—1920年）的指导下又开了一家名为马丁之家（la Maison Martine）的商店，里面的商品各式各样，特色的印刷织物有窗帘、墙纸、玻璃、风扇、陶瓷、刺绣、地毯等，一切室内装饰应有尽有。这些室内装饰的共同特点，不论是地毯，或是丝绸，都描绘着浓厚色彩的树状图案（彩图62）。波烈的创新之一就是减少裙子布料和女孩们设计的家具装饰之间的差异。事实上，他创作了宣传照片，这些照片展示了模特身穿他设计的服饰，并站在马丁设计的家居装饰前，通过相似的纹理形成了一种相辅相成的协调感，以此促进整体审美和谐\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 62,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch17-modern-design-europe-america-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "时序不成立，保留原文待核。",
+    "reason_after": "本轮回读后仍保留暂缓。时序不成立，保留原文待核。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch17-modern-design-europe-america/full.md#L513",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch17-modern-design-europe-america/full.md",
+      "start": 512,
+      "end": 514,
+      "text": "\n另外一项提高交易效率的发明是自动贩卖机，通过投币可以自动出售货物。第一部投币式的自动贩卖机是出售明信片的，是19世纪80年代早期由伦敦引进的。1888年，亚当斯托马斯口香糖公司在美国纽约的地铁站台上安装了自动贩卖机售卖口香糖。很快，其他公司使用自动贩卖机提供其他商品，如香烟、邮票、泡泡糖等。而后来在某种程度上，一些可以存储罐装和瓶装的冷饮热饮机器变得很受欢迎，像咖啡、茶饮等。1902年，霍恩与哈达特公司（Horn & Hardart）在费城开了第一家无人餐馆。公司的成立是受德国一家相似公司启发，德国的基兹扎纳公司（Quisisana Company）在1990年引进并命名自动贩卖机，霍恩与哈达特的无人餐馆由若干个由墙分割开的小隔间组成，在玻璃铰链门后面的每个隔间有煮好的食物。顾客投入适量的硬币，然后可以打开门并取出食物，这些食物是由墙后的厨师放置的（图17.28）。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 63,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch18-avant-garde-art-literature-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "作者生卒与版本责任不协调，需原版及版本史。",
+    "reason_after": "本轮回读后仍保留暂缓。作者生卒与版本责任不协调，需原版及版本史。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch18-avant-garde-art-literature/full.md#L13",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch18-avant-garde-art-literature/full.md",
+      "start": 12,
+      "end": 14,
+      "text": "\n发表在英国杂志《国际都市》（Cosmopolis）的诗《骰子一掷，不会改变偶然》（Un coup de dés jamais n'abolira le hasard, A throw of the dice will never abolish chance）中，马拉美拒绝像传统的诗文一样，用规矩的诗行堆砌文字。相反，他把文字拆分成固定的模式，像人掷骰子时的仪态一样。对于马拉美来说，页面上空白空间的作用远不止背景这么简单，它传递了一种静谧感，页面上的文字就像其中的声音。因此，他设定了词与空格（声音与视觉）间中等的空间大小，用直观感觉改变了文本的排版（图18.01）。马拉美信仰文本视觉的呈现改变了诗本身的内涵，这使他在他的诗《骰子一掷，不会改变偶然》中采用了别的字体（融合了不同大小的常规罗马字体的斜体形式）。在1914年版本的诗中，为了让字体样式更加朴素和清晰，强调文字的模式化而不是字体多样性的表达，马拉美减少了不同种类字体风格的使用。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 64,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch18-avant-garde-art-literature-defer-02",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "review_kind": "excluded_in_original_scope",
+    "reason_before": "与1906宣言矛盾，不能静默修订后当已核事实。",
+    "reason_after": "桥派博物馆记1905年6月7日在德累斯顿成立，排除原文1995年。",
+    "external_urls": [
+      "https://www.bruecke-museum.de/en/sammlung/kuenstler/775/erich-heckel"
+    ],
+    "origin_ref": "02-sources/design-history-ch18-avant-garde-art-literature/full.md#L33",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch18-avant-garde-art-literature/full.md",
+      "start": 32,
+      "end": 34,
+      "text": "\n学者通常并不认为高更是德国表现派画家的先驱。但他对原始生活和原始艺术形式的痴迷，使他成为一群来自德累斯顿（Dresden）的年轻艺术家心中的前辈，这些年轻艺术家包括厄恩斯特·路德维希·柯克纳（Ernst Ludwig Kirchner, 1880—1938年）、埃里希·黑克尔（Erich Heckel, 1883—1970年）和卡尔·施密特-劳特劳夫（Karl Schmidt-Rotluff, 1884—1976年）。1995年，他们组成了一个叫“桥”（Die Brücke）（The Bridge）的小组。这些艺术家以\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 65,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch18-avant-garde-art-literature-defer-03",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "review_kind": "excluded_in_original_scope",
+    "reason_before": "与81所列德劳内配偶身份冲突，合作不等于婚姻。",
+    "reason_after": "藏品说明把索尼娅与桑德拉尔列为合作作者，并明确索尼娅的丈夫是罗伯特；合作不构成婚姻关系。",
+    "external_urls": [
+      "https://museoreinasofia.es/en/collections/artwork/la-prose-du-transsiberien-et-de-la-petite-jehanne-de-france-prose-trans/"
+    ],
+    "origin_ref": "02-sources/design-history-ch18-avant-garde-art-literature/full.md#L88",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch18-avant-garde-art-literature/full.md",
+      "start": 87,
+      "end": 89,
+      "text": "\n1913年出版。这首诗讲述了火车之旅的故事，桑德拉尔和他的妻子试图用多种方式传达旅行的音韵。这首诗在桑德拉尔的一页平行诗行和他妻子的画中展开。这个色彩和文本的搭配是俄耳甫斯主义的一个典型例子。为了表达旅程中变化的心境，这首诗的印刷字体、字体颜色都是多变的。桑德拉尔的妻子用水彩围绕着文本的空白处画画，在文本章节的顶部有一幅地图，那是跨西伯利亚快车的路线。桑德拉尔决定要印刷150份诗歌复制品，他预计这首诗歌总长度会和埃菲尔铁塔一般高。马拉美的《骰子一掷，不会改变偶然》很显然是这本书的先例，但是桑德拉尔和他妻子是利用颜色自带的强烈情感色彩去述说他们这段火车之旅的故事。而马拉美则试图去创作纯抽象派的诗篇，马拉美的抽象是寓于静谧的空间里而不是视觉和听觉的愉悦感受中。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 66,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch18-avant-garde-art-literature-defer-04",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "与所述合作时期及人物年代不符，需核原版。",
+    "reason_after": "本轮回读后仍保留暂缓。与所述合作时期及人物年代不符，需核原版。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch18-avant-garde-art-literature/full.md#L444",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch18-avant-garde-art-literature/full.md",
+      "start": 443,
+      "end": 445,
+      "text": "\n克鲁乔内赫与艺术家合作的项目大部分发生在1912年和1913年，但是之后好几年他继续生产限量版书。1913年，他开始与艺术家奥尔加·罗赞诺伐（Olga Rozanova, 1886—1918年）合作，后来他们步入了婚姻殿堂。为了克鲁乔内赫1994年用跨国语言写成的诗《他们知道你》（Te li li），罗赞诺伐用了手写文字，并将这些文字以她无序的装饰结合在一起。1916年，她和克鲁乔内赫制作了一种不同的书，他们称之为《宇宙战争》（Universal War）。然而，与马里内蒂的《Zang Tumb Tumb》不同，这本书既不提倡也不批评战争，即使它发表在第一次世界大战肆虐欧洲之后。相反，该书由十二篇跨国语言诗组成，\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 67,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch19-first-world-war-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "武器名称与巴黎炮可能混写，需原版和可靠史料。",
+    "reason_after": "本轮回读后仍保留暂缓。武器名称与巴黎炮可能混写，需原版和可靠史料。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch19-first-world-war/full.md#L17",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch19-first-world-war/full.md",
+      "start": 16,
+      "end": 18,
+      "text": "\n德国不是第一个研制现代机枪的国家，但它在大炮生产方面表现出色，特别是克虏伯工程师设计的大炮，因此德国成为全球最大的军备供应国。该公司最强大的炮是“贝尔莎大炮”（Big Bertha），这是一种会移动的榴弹炮，可以发射重达一吨且超过9英里距离的炮弹。在战争的最初几天，由于“贝尔莎大炮”摧毁了比利时的一个关键堡垒，使德国军队途经比利时向法国前进的道路上畅通无阻。克虏伯还生产了名为“长马克斯”（Long Max）的大炮，这个大炮的炮管非常奇特，有112英尺长。它重达180吨，需要60位人员一起装载和发射（图19.01）。在战争的最后几个月，“长马克斯”使德国人能够从75英里之外的距离多次向巴黎进行炮击，致使超过1,000人死亡。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 68,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch19-first-world-war-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "与战前职业时间及常见资料可能不协调，未外核不修订。",
+    "reason_after": "本轮回读后仍保留暂缓。与战前职业时间及常见资料可能不协调，未外核不修订。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch19-first-world-war/full.md#L39",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch19-first-world-war/full.md",
+      "start": 38,
+      "end": 40,
+      "text": "\n版权信息：© The Art Archive/Alamy德国的安东尼·福克（Anthony Fokker, 1896—1939年）和雨果·容克斯。杰弗里·德·哈维兰在设计和建造蒸汽汽车和摩托车之前就对飞机很感兴趣。他设计的第三架BE2型飞机，在战争开始时成为英国陆军航空队的标准军用飞机。后来他不断地对飞机进行修改，在战争结束前制造了五个不同型号的飞机。他设计的DH4双翼飞机，是一个机身为长方形的双座轰炸机，是最能飞的战斗机（图19.03）。由于DH4双翼飞机设计得非常成功，因此美国选择生产和建造近5000台，在1917年将它投入到战争中。另一个成功的飞机设计是英国的“索普维斯骆驼”（Sopwith Camel）型飞机，比其他协约国的飞机摧毁了更多的敌机。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 69,
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch19-first-world-war-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "海报版本年份需核档案，不假定所有复制版同年。",
+    "reason_after": "本轮回读后仍保留暂缓。海报版本年份需核档案，不假定所有复制版同年。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch19-first-world-war/full.md#L69",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch19-first-world-war/full.md",
+      "start": 68,
+      "end": 70,
+      "text": "\n直到 1917 年，信息科或信息部都没有协调好海报的制作，英国海报设计往往是拿给打印店来制作的。士兵招募被提到宣传议程上，因为英国并没有像其他国家一样征召军队，不得不依靠志愿者。因此，招募委员会（Parliamentary Recruiting Committee）为达到此目的，通过许多征兵海报进行宣传。艾尔弗雷德·利特（Alfred Leete, 1882—1933年）1916年的海报描绘的是战争部长基奇纳勋爵（Lord Kitchener）用一根手指指向潜在的新兵，同时，加上一段阅读文字“你的国家需要你”。用这张海报来羞辱健全的男人没有参军，是一个典型的招募策略。还有一个典型的海报是E.V.凯利（E.V.Kealy，生卒年不详）设计的，在海报的标语中写道“英国女性的呼吁——向前进！”插画师萨维尔·卢姆利（Savile Lumley, 1876—1960年）最知名的海报是“爸爸，你在战争中做了什么？”描绘了一个忧郁的父亲坐在扶手椅上，他的女儿好奇地骑在他的大腿上，他的儿子在地毯上玩着玩具士兵和火炮（彩图70）。虽然这些英国战争海报是由一些有经验的艺术家创作的，但是有一个例外是弗兰克·布兰格温（Frank Brangwyn, 1867—1956年），他是一个强大的绘图员，通过绘制严酷战争暴行的图纸，使英国公众购买战争债券，为水手和士兵购买烟草提供资金。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 70,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch24-western-southern-europe-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本轮局部核对：制造商正文说明U形轮廓、焊接横梁、单独座壳及最多六张堆叠，比前轮镜像检索更完整。 未解部分：文字与已有静态图仍未演示折叠机构；不把stackable自动等同foldable，也不在缺少明确原作结构排除说明时断言所有版本绝不可能折叠。",
+    "reason_after": "本轮回读后仍保留暂缓。本轮局部核对：制造商正文说明U形轮廓、焊接横梁、单独座壳及最多六张堆叠，比前轮镜像检索更完整。 未解部分：文字与已有静态图仍未演示折叠机构；不把stackable自动等同foldable，也不在缺少明确原作结构排除说明时断言所有版本绝不可能折叠。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch24-western-southern-europe/full.md#L421",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch24-western-southern-europe/full.md",
+      "start": 420,
+      "end": 422,
+      "text": "\n这次展览会可以分为两个并列的部分，兼顾现代和传统。与1914年那场展览会一样，传统村落（又被称作“Dörfli”）是其主要的看点。而为了展现现代性，组织者委托设计了大量的建筑物和一款户外家具——由汉斯·科雷（Hans Coray, 1906—1991）设计的“兰迪”（Landi）椅，这款椅子成为此次展览会标志性的印记。这款椅子可以折叠堆放，具有弯曲的铝制框架，椅背和椅面上的小孔可以起到装饰作用（图24.18）。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 71,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch26-scandinavia-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本轮局部核对：制造商确认L-1于1937年开发及弹簧平衡臂脉络。 未解部分：厂史没有提供1940年代美欧全市场份额、竞争者或独家销售范围；开发年份、销量或许可不等于市场垄断，仍待量化及许可材料。",
+    "reason_after": "本轮回读后仍保留暂缓。本轮局部核对：制造商确认L-1于1937年开发及弹簧平衡臂脉络。 未解部分：厂史没有提供1940年代美欧全市场份额、竞争者或独家销售范围；开发年份、销量或许可不等于市场垄断，仍待量化及许可材料。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch26-scandinavia/full.md#L165",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch26-scandinavia/full.md",
+      "start": 164,
+      "end": 166,
+      "text": "\nLuxo灯是当时的工业出口产品，由工程师兼照明设计师雅各布·雅各布森（Jacob Jacobsen, 1901—1996）根据1934年乔治·卡沃丁（George Carwardine）设计的Anglepoise灯改造而成。同一年他设计了Anglepoise灯的变化类型，被他称为Luxo L-1（图26.11）。虽然采用相似的平衡系统，雅各布森设计的灯具使用了更加精致的灯罩和基座，并更加吸引人。该款灯于1937年进入市场。由于使用了卡沃迪恩（Carwardine）的弹性张力原理，雅各布森最终获得了其作品的美国生产权，并在20世纪40年代垄断了可调节工作灯在美国和欧洲的销售。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 72,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch26-scandinavia-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本轮只核清局部：海报博物馆人物页确认Brasch的广告与电影海报活动；原文L303也写Brasch，但这些不足以独立确认本张图26.19署名。 未解部分：未取得原作对象的博物馆馆藏署名。再版商目录虽把同名同图海报署Brasch，仅留检索线索，不把商业再版当决定性原作凭据。",
+    "reason_after": "本轮回读后仍保留暂缓。本轮只核清局部：海报博物馆人物页确认Brasch的广告与电影海报活动；原文L303也写Brasch，但这些不足以独立确认本张图26.19署名。 未解部分：未取得原作对象的博物馆馆藏署名。再版商目录虽把同名同图海报署Brasch，仅留检索线索，不把商业再版当决定性原作凭据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch26-scandinavia/full.md#L308",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch26-scandinavia/full.md",
+      "start": 307,
+      "end": 309,
+      "text": "![](images/第26章 斯堪的纳维亚/29257c8fe60c29ec6d932a061e0fd4aec80e83f161927e4a777cee4095ed92d0.jpg)  \n图 26.19：司福尔·比特森，《神秘女人》，海报，1929 年。丹麦设计博物馆 © DACS 2014。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 73,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本轮局部核对：制造商区分1940单件原型与2011生产版，并介绍双面书架、空间隔断及组件；这些范围可定位。 未解部分：网页仍未提供伸缩机构。Domus作者回顾文章提供张拉结构的措辞线索，但属1991文章的2011重刊，尚非原书英文或早期设计图；不能据此认定误译，候选继续deferred。",
+    "reason_after": "本轮回读后仍保留暂缓。本轮局部核对：制造商区分1940单件原型与2011生产版，并介绍双面书架、空间隔断及组件；这些范围可定位。 未解部分：网页仍未提供伸缩机构。Domus作者回顾文章提供张拉结构的措辞线索，但属1991文章的2011重刊，尚非原书英文或早期设计图；不能据此认定误译，候选继续deferred。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md#L190",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md",
+      "start": 189,
+      "end": 191,
+      "text": "\n20世纪30年代，阿比尼设计商店室内和展示设计，同时也制作一些家具，其中包括几件风格激进的原型家具。此外，他还与一支致力于低成本住宅的建筑师团队合作，按照理性主义的原则工作。“魏立艾洛”（Veliero）是他在1938年至1940年间设计的一款概念可伸缩书架，是对家具结构的创新实验（图27.10）。这件家具既作为书架，也作为空间隔断，它包括一些用坚固的安全玻璃制作的隔板，隔板悬在一根用钢索固定的V型木压杆框架中。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 74,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch29-cuba-mexico-brazil-defer-04",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本轮局部核对：馆藏对象是TGP出版的broadsheet，主题是发行宣传单页，材质为纸上印刷，支持原段版画和传单的媒介脉络。 未解部分：这件对象不足以断言茶盘二字的准确英文原词，也不能由单件纸张藏品排除工坊所有其他产品；具体误译继续待核。",
+    "reason_after": "本轮回读后仍保留暂缓。本轮局部核对：馆藏对象是TGP出版的broadsheet，主题是发行宣传单页，材质为纸上印刷，支持原段版画和传单的媒介脉络。 未解部分：这件对象不足以断言茶盘二字的准确英文原词，也不能由单件纸张藏品排除工坊所有其他产品；具体误译继续待核。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch29-cuba-mexico-brazil/full.md#L396",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch29-cuba-mexico-brazil/full.md",
+      "start": 395,
+      "end": 397,
+      "text": "\n从LEAR的灰烬中，大众图形工作室（Taller de Gráfica Popular，缩写为TGP）得以降生。创办工作室的想法来自莱奥波多·门迪兹，他与路易斯·阿雷纳尔（Luis Arenal，1908/1909—1985）和保罗·O.希金斯（Pablo O'Higgins, 1904—1983）一起，成立了这个工作室，在这里艺术家们不仅能够设计平面图形，还能制作自己的版画来宣传政治事件，促进社会事业。在其成立宣言中，TGP的成员们宣布了他们的承诺：为了服务墨西哥人民，而共同合作。除了单张的版画、成套的版画和偶尔的书籍插图，成员们还制作了许多用于政治示威、劳工集会和其他公共活动的小册子、单页材料、传单、海报、横幅以及背景幕布。最受欢迎的媒介是传单或茶盘，因为它可以结合各种媒体制作，且造价低廉。许多传单用亚麻油毡浮雕版制作插画，通常还与平版印刷及手绘字体结合，这成为当时最受欢迎的一种制作方式。早期活跃的艺术家包括阿尔贝托·贝尔川（Alberto Beltrán, 1923—2002）、安杰尔·布雷科（Angel Bracho, 1911—2005）、弗朗西斯科·杜萨门迪斯（Francisco Dosamentos, 1911—1986）、弗朗西斯科·莫拉（Francisco Mora, 1922—2002）、伊西多罗·奥坎普、乔斯·查韦斯·莫拉多（José Chavez Morado, 1909—2002）以及阿尔弗雷多·萨斯。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 75,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch30-chile-argentina-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本轮局部核对：法政学院史论引用1945年宪制条文，说明当时有年龄、识字条件且限市政选举，支持对本章表述加范围限制。 未解部分：未取得原始公报逐版核对，不在本轮裁定各文献不一致的具体通过日、实施日或全部主动被动选举权细节；不能称1945已普遍平等。",
+    "reason_after": "本轮回读后仍保留暂缓。本轮局部核对：法政学院史论引用1945年宪制条文，说明当时有年龄、识字条件且限市政选举，支持对本章表述加范围限制。 未解部分：未取得原始公报逐版核对，不在本轮裁定各文献不一致的具体通过日、实施日或全部主动被动选举权细节；不能称1945已普遍平等。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch30-chile-argentina/full.md#L371",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch30-chile-argentina/full.md",
+      "start": 370,
+      "end": 372,
+      "text": "\n1941年，另一位塔奇拉州的将军伊萨亚斯·梅迪亚纳·安加里塔（Isaias Mediana Angarita）接任了洛佩斯·孔特雷拉斯的职位，其掌权直至第二次世界大战结束。相比于各位前任总统，梅迪亚纳·安加里塔允许政党的自由活动，并推动了部分宪法改革，其中包括赋予妇女投票权。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 76,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch32-near-middle-east-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "同段替换方向及国家指称矛盾，需原版。",
+    "reason_after": "本轮回读后仍保留暂缓。同段替换方向及国家指称矛盾，需原版。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch32-near-middle-east/full.md#L49",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch32-near-middle-east/full.md",
+      "start": 48,
+      "end": 50,
+      "text": "\n也许是受到苏联政府俄文字母代替阿拉伯字母的激励，较为鼓舞人心的是在曾隶属于苏联的土耳其共和国领土内，将俄语的斯拉夫字母废除，替换为阿拉伯字母。1928年，阿塔图尔克宣布土耳其从此使用拉丁字母书写。对阿塔图尔克而言，这是最高效的现代化变革，同步实行了一套被新共和国所认同的土耳其语书写系统，同时逐步减少并最终割裂了与原奥斯曼帝国时期使用阿拉伯字母书写和印刷的文学的联系。而且，阿塔图尔克宣称，相比阿拉伯字母，拉丁字母在发音及书写方面都更为简单，会使不识字的人们更容易阅读和书写（图32.01）。不过，占土耳其人口总数仅一小部分的文化人，早已通过学习法语、意大利语、英语及德语等西方语言熟悉了拉丁字母，因此对受过教育的土耳其人而言，过渡至拉丁文字书写并非难事。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 77,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch33-africa-defer-05",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本轮局部核对：原始档案研究记多数展品可不用钉、螺钉或专门工具快速组装，并记卧室四件可装一箱；研究引用Domus150期1940年6月83页。 未解部分：无专门工具不等于一切无工具；文章提pressboard、masonite及轻木多种材料，尚不能据此把原文那套卧室确认为刨花板，更不等同实测性能。",
+    "reason_after": "本轮回读后仍保留暂缓。本轮局部核对：原始档案研究记多数展品可不用钉、螺钉或专门工具快速组装，并记卧室四件可装一箱；研究引用Domus150期1940年6月83页。 未解部分：无专门工具不等于一切无工具；文章提pressboard、masonite及轻木多种材料，尚不能据此把原文那套卧室确认为刨花板，更不等同实测性能。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch33-africa/full.md#L225",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch33-africa/full.md",
+      "start": 224,
+      "end": 226,
+      "text": "\n拉瓦将展品分类，包括家具、家居用品和旅行设备。这次展览包含几个方面的实验。首先是为殖民条件设计的新的用物系统。其中包括一张带蚊帐的露营床、带有轻型金属框架的吊床，以及小的皮革折叠座椅，所有这些均围绕“游牧”生活（nomadism）而展开设计，拉瓦认为这是殖民体验的特色所在。其次是对材料的关注。拉瓦想要在新的气候条件下测试的家具种类繁多，从柳条设计、办公室用的金属件，再到塑料实验件。这类家具的核心是一套卧室家具，可以拆卸、运输或储存在专门设计的容器中。它由刨花板制成，无需使用钉子、螺钉或工具即可组装。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 78,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "可能与Gadgil混名，且末阶段缺尾，需原版。",
+    "reason_after": "本轮回读后仍保留暂缓。可能与Gadgil混名，且末阶段缺尾，需原版。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch34-india-burma-regions/full.md",
+      "start": 32,
+      "end": 34,
+      "text": "\n甘地认为城市手工作坊的发展共经历4个步骤，由此形成的新型企业为工匠们提供了所需的资金和原料。在第一阶段，这些企业配备有必要的资源而非购买成品；在第二阶段，企业提供资源，然后购买成品并投放市场；接下来，商人们提供原材料并在完成生产的过程中以计件方式付工匠相应的报酬；最后，企业将工匠们集合在一\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 79,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "与同段缺基础设施矛盾，可能否定丢失。",
+    "reason_after": "本轮回读后仍保留暂缓。与同段缺基础设施矛盾，可能否定丢失。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch34-india-burma-regions/full.md#L137",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch34-india-burma-regions/full.md",
+      "start": 136,
+      "end": 138,
+      "text": "\n在 1910 年的年会中，印度国民大会党将本土手工业的衰弱归因于英国工业的入侵，这也是印度穷困景象的根源所在。尽管如此，当时大多数印度民族主义者已经认定印度需要建立自己的工业体系，但在面对为数众多的障碍时，说的总比做的简单。不同于那些工业化国家，这里没有任何用来发展工业的基础设施。这不仅是因为印度缺少如英美那样的技术发明文化，同时也在设计、生产以及管理方面缺乏资金与熟练的专业人才。事实上，锐减的劳动力也鼓励人们使用机械辅助工作，此外，在印度，无论是机器、电力，还是设备与零部件的维修，都与国外同样便利。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 80,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch35-china-siam-defer-03",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本轮局部核对：馆方文章的检索摘录把杨贵妃出浴对应郑曼陀，并另述周慕桥创作；提示原段的人物错配风险。 未解部分：全文访问超时，未定位原作藏品号；同题名可能多件，彩图75也未在本批图像中定位，不能据摘录坐实杭穉英受谁影响的因果链。",
+    "reason_after": "本轮回读后仍保留暂缓。本轮局部核对：馆方文章的检索摘录把杨贵妃出浴对应郑曼陀，并另述周慕桥创作；提示原段的人物错配风险。 未解部分：全文访问超时，未定位原作藏品号；同题名可能多件，彩图75也未在本批图像中定位，不能据摘录坐实杭穉英受谁影响的因果链。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch35-china-siam/full.md#L153",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch35-china-siam/full.md",
+      "start": 152,
+      "end": 154,
+      "text": "\n在上海中法大药房（the Great Eastern Dispensary Ltd）的一幅月份牌画中，一位坐在小船上的女郎胸衣滑脱了下来，显露出一侧乳房（彩图75），这正是杭穉英从周慕桥早年所绘贵妃出浴图中学到的技巧，如同周慕桥那样，杭穉英和他的团队也绘制了一批穿着西式服装及紧身旗袍的女郎肖像，杭穉英工作室常常通过描绘女性的户外活动，如乘船、射箭，或是置身于舞厅、客厅的形象来展现她们的现代性。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 81,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch35-china-siam-defer-05",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "地区语言错置，需原版确认。",
+    "reason_after": "本轮回读后仍保留暂缓。地区语言错置，需原版确认。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch35-china-siam/full.md#L318",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch35-china-siam/full.md",
+      "start": 317,
+      "end": 319,
+      "text": "\n作为最早引起暹罗人兴趣的一种西方文化类别，大量如亨利·莱特·哈葛德（H. Rider Haggard）和阿瑟·柯南·道尔（Arthur Conan Doyle）等作家撰写的西方流行小说都在20世纪初被翻译成了缅甸文。在20世纪20年代出现了大量本地作家的著作，其中主要是浪漫的言情故事和神话传说，为了吸引读者，这些彩色封面的平装本上描绘着充满戏剧性的人物形象，封面的绘制者在描绘男女形象时常配以西方的服饰、发型与面部特征。这些画家中最为重要的当属绘制了数千幅书刊插画的亨·维察孔（Hem Wetchakon, 1903—1969），1924年左右，他为国防部绘制了一些教科书，在20世纪20年代晚期，他成为了一位多产的小说封面插画家。在1932年建立君主立宪制后，阅读兴趣得到了广泛的传播，各种精装本非小说书籍和更为严肃的小说书被出版，虽然其中仍有一些封面保持了通俗小说中常用的情色图像，但另一些则以较为严肃的状态尝试展现内容图示。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 82,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch36-japan-defer-05",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "原文国籍表述不可靠，需独立人物资料，不据此建身份。",
+    "reason_after": "本轮回读后仍保留暂缓。原文国籍表述不可靠，需独立人物资料，不据此建身份。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch36-japan/full.md#L427",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch36-japan/full.md",
+      "start": 426,
+      "end": 428,
+      "text": "\n日本侵占台湾后，1908年在台湾当地建立了博物馆，开始将其收集的一系列民族艺术品进行分类。民间艺术引发了日本民艺运动的产生。民艺运动以柳宗悦为代表，提倡普通人制作的日常用品之美。实际上，1943年，柳宗悦曾在台湾停留一个月，学习台湾民间艺术，他回到日本之后，便参加了日本民俗艺术博物馆举行的原始纺织展览。在柳宗悦的影响下，台湾的民艺运动也开始兴起。台湾民艺运动是由台湾民俗与工艺期刊《台湾民俗》的创立者，药学专家金閔丈夫（Kanaseki Takeo, 1897—1983）所发起的，《台湾民俗》期刊在1941年至1945年一直都在出版，日本艺术家铁臣（Tetsuomi, 1905—1980）以及日本画家、设计师颜水龙（1903—1997）也是此运动的兴起人。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 83,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "本轮只核清局部：博物馆档案生平将Z1实验机完成记为1938年、Z3演示记为1941年5月12日，已核清原段存在机型与日期错接。 未解部分：复合候选还含自动编程、世界首次、领先两年及合作者贡献；这些尚未全核，不将整个复合问题当作已解决。",
+    "reason_after": "本轮回读后仍保留暂缓。本轮只核清局部：博物馆档案生平将Z1实验机完成记为1938年、Z3演示记为1941年5月12日，已核清原段存在机型与日期错接。 未解部分：复合候选还含自动编程、世界首次、领先两年及合作者贡献；这些尚未全核，不将整个复合问题当作已解决。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch37-second-world-war/full.md#L57",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch37-second-world-war/full.md",
+      "start": 56,
+      "end": 58,
+      "text": "\n德国官方的另一个失误是未能认真对待计算机技术，而德国的几个科学家正是该领域的先驱。其中最主要人物是康拉德·楚泽（Konrad Zuse, 1910—1995），他因发明了第一台可以自动编程做序列的计算机而被学术界公认。楚泽的第一台机器Z1于1941年问世，早于同类发明两年的时间。随后，作为项目的合作者，电气工程师赫尔穆特·施莱德（Helmut Schreyer, 1912—1984）发明的后继机型也成功了。赫尔穆特·施莱德的重要贡献在于提出程序设计时使用报废的35毫米胶片来代替极难获得的纸张。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 84,
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-08",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "跨段与洛克威尔四大自由错接，不能按最近人名直接归属。",
+    "reason_after": "本轮回读后仍保留暂缓。跨段与洛克威尔四大自由错接，不能按最近人名直接归属。",
+    "external_urls": [],
+    "origin_ref": "02-sources/design-history-ch37-second-world-war/full.md#L816",
+    "source_snapshot": {
+      "path": "02-sources/design-history-ch37-second-world-war/full.md",
+      "start": 815,
+      "end": 817,
+      "text": "\n幅作品就是这一类：一幅是警告美国人纳粹在法国占领区的残暴；另一幅是关于纳粹在捷克小镇利迪思对男人和儿童进行的大屠杀。作品中用一个被链子锁住，头被剑子手罩住的男子形象来象征被杀害的捷克公民，在他身后是一个防止逃跑的高砖墙，以及标语“这是纳粹的暴行”，下面使用电报文本对大屠杀的描述，表达了事件的紧迫性（彩图89）。沙恩的这幅海报中鲜明戏剧性可以与洛曼·洛克威尔（Norman Rockwell）针对罗斯福总统在1941年国情咨文中发表的“四大自由”的说明性绘画进行比较。本·沙恩（Ben Shahn）的这两个作品最初发表在《星期六晚邮报》上，后来大受欢迎，作战新闻处便把它们制作为海报，用来号召人们购买政府发行的战争债券。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 85,
+    "candidate_id": "cand-20261120-021",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "L119与L124分别为公元前10与11世纪；缺原PDF版面及可靠年代文献。",
+    "reason_after": "本轮回读后仍保留暂缓。L119与L124分别为公元前10与11世纪；缺原PDF版面及可靠年代文献。",
+    "external_urls": [],
+    "origin_ref": "02-sources/early-civilizations-ch02/full.md#L124",
+    "source_snapshot": {
+      "path": "02-sources/early-civilizations-ch02/full.md",
+      "start": 123,
+      "end": 125,
+      "text": "\n除了船的创造，腓尼基人还在叙利亚北闪米特（North Semitic）字母的基础上发明了一种被认为是首个字母文字系统的音标字母系统。现存最早的腓尼基字母雕刻在比布鲁斯（Byblos）国王阿希雷姆（Ahiram）的石棺上，它可以追溯到公元前11世纪（图2.06）。由于腓尼基商人将腓尼基字母传播至整个地中海地区，这成为该时期应用最广泛的文字系统。腓尼基字母是相当多形式不同的字母文字系统直接或间接的源头，它直接促进了希腊和罗马字母的形成，形式变化后形成了阿拉伯和希伯来字母以及可能的印度婆罗米（Brahmi）字母，而人们对于后者还存在相当大的争议。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 86,
+    "candidate_id": "cand-20261120-022",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "发条与动能表述需要技术史证据；本次不按字面建立机械原理断言。",
+    "reason_after": "本轮回读后仍保留暂缓。发条与动能表述需要技术史证据；本次不按字面建立机械原理断言。",
+    "external_urls": [],
+    "origin_ref": "02-sources/early-civilizations-ch02/full.md#L35",
+    "source_snapshot": {
+      "path": "02-sources/early-civilizations-ch02/full.md",
+      "start": 34,
+      "end": 36,
+      "text": "\n奥贝德和乌鲁克物质文化的主要区别在于是否引入了应用变速轮原理的制陶快轮。一个圆形装置上紧发条以储存旋转所引发的动能，继而由陶艺工人将其释放出来。从机械过程中产生能量的方法为机器的发展贡献良多，这也是它和工具之间的主要区别。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 87,
+    "candidate_id": "cand-20261120-023",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "来源将符号类比写为历史因果；需要跨时期证据，不直接建claim。",
+    "reason_after": "本轮回读后仍保留暂缓。来源将符号类比写为历史因果；需要跨时期证据，不直接建claim。",
+    "external_urls": [],
+    "origin_ref": "02-sources/early-civilizations-ch02/full.md#L61",
+    "source_snapshot": {
+      "path": "02-sources/early-civilizations-ch02/full.md",
+      "start": 60,
+      "end": 62,
+      "text": "\n苏美尔印章所导致的结果之一是公元前7世纪安纳托利亚西部的吕底亚人（Lydians）制造出的标准重量的硬币。硬币是价值的象征，可以用来交换货物和服务，它秉承于苏美尔印章的外形。就像语言成为将经历与其表达分割开来的符号体系一样，货币作为一个经济价值的符号系统，将财富与实际货物分离开来。因此，以货币形式积累财富成为可能，货币随之可以用于交换实际货物。作为一种符号系统，货币可以在更广范围内促进货物交换，相比之前的交易手段覆盖面更广，同时也在不需要储存过量货物的情况下促进财富的积累。钱币的使用开始在苏美尔以及之外的地区普及，并最终成为了希腊和罗马经济的一部分，并在那些能够发展包括作为价值抽象系统的钱币在内的交换体系和继续依靠以物易物甚至是掠夺的社会群体之间划分了明确的界限。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 88,
+    "candidate_id": "cand-20261120-024",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "review_kind": "excluded_in_original_scope",
+    "reason_before": "年代与罗马时期叙述需核对原版；不补改公元前后。",
+    "reason_after": "孟菲斯大学所示菲莱铭文记公元394年；原文公元前误置，排除该日期。仅确认已知末期铭文，不推断所有使用在同日消失。",
+    "external_urls": [
+      "https://www.memphis.edu/egypt/resources/colortour/philae2.php"
+    ],
+    "origin_ref": "02-sources/early-civilizations-ch02/full.md#L134",
+    "source_snapshot": {
+      "path": "02-sources/early-civilizations-ch02/full.md",
+      "start": 133,
+      "end": 135,
+      "text": "\n作为一种文字系统，埃及人并没有采用楔形文字发展成的抽象音标符号。相反，他们设计了一种象形文字系统，希腊人之后称其为“hieroglyphs”，来源于“hieros”（神圣的）和“glyphein”（雕刻）。最早的象形文字可以追溯至公元前3100年左右的第一王朝早期，而已知最晚的象形文字雕刻于公元前394年，远晚于埃及沦为罗马殖民地。埃及人对来世的重视可能也有助于解释他们为何会采取不太实际的方法来发展现世语言，并且利用象形文字来记录、通信、铭刻和进行文学表达，而不是将其发展为与口语对应的书写文字；即使某一些象形文字音形一致，但其他的都是用以描绘生物或物体的象形体。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 89,
+    "candidate_id": "cand-20261120-025",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "review_kind": "excluded_in_original_scope",
+    "reason_before": "需要区分不同文字系统的破译状态，原文概括不足以建断言。",
+    "reason_after": "剑桥项目明确线形文字B于1952年破译；不能把线形文字A的未解状态泛化到B。A的状态和各系统年代不在本条外核全部范围。",
+    "external_urls": [
+      "https://www.classics.cam.ac.uk/research/projects/mycep/decipherment"
+    ],
+    "origin_ref": "02-sources/early-civilizations-ch02/full.md#L177",
+    "source_snapshot": {
+      "path": "02-sources/early-civilizations-ch02/full.md",
+      "start": 176,
+      "end": 178,
+      "text": "\n爱琴海文明确曾拥有一个文字系统，即克里特线形文字（Cretan script），但是至今还没有被破译。最早的文字是象形的，并在公元前2100到公元前1700年间用于克里特岛地区。起初，它被用于印章上，并在之后被刻于泥板上。约公元前1700至公元前1550年，一种被称作“线形文字A”的连续音节文字投入使用，而其后来的版本，即“线形文字B”于公元前1450年左右出现。在克里特岛的克诺索斯附近发现有线形文字B的泥板，此后在其传播广泛的希腊大陆也陆续被发现。到公元前1200年，由于政治和经济的不稳定，爱琴海文明开始衰落。直到公元前900年左右，以自给自足方式生活的爱琴海地区人民开始发展一种新的政治秩序形式时，希腊才再次崛起。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 90,
+    "candidate_id": "cand-20261120-026",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "缺比较对象、测年与工艺阶段界定；只留待核查。",
+    "reason_after": "本轮回读后仍保留暂缓。缺比较对象、测年与工艺阶段界定；只留待核查。",
+    "external_urls": [],
+    "origin_ref": "02-sources/early-civilizations-ch02/full.md#L246",
+    "source_snapshot": {
+      "path": "02-sources/early-civilizations-ch02/full.md",
+      "start": 245,
+      "end": 247,
+      "text": "\n中国人自西周晚期就开始冶铁，并径直向铁器铸造发展，铸造方式和青铜一样，是倒入陶范中塑形的。中国出现铁器的时间大约比欧洲早2,000年。周朝用铁制农具代替了石制农具，比如马拉的焊铁犁，还开始制造铁制武器以代替那些先前青铜技术制造的武器。作为一种比青铜硬得多的金属，铁被用于制造武器。这令其使用者获得绝对优势，并对周朝战士军事力量的增强有所帮助。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 91,
+    "candidate_id": "cand-20261120-027",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "review_kind": "excluded_in_original_scope",
+    "reason_before": "缺原PDF和年代文献，保留原文，不写正式年代断言。",
+    "reason_after": "秦始皇生卒259—210 BCE，秦朝221—206 BCE，均不能支持前2世纪的个人行动。本次只排除错纪世纪；文字整齐化的具体过程不简化为221年一日完成。",
+    "external_urls": [
+      "https://www.metmuseum.org/essays/qin-dynasty-221-206-b-c"
+    ],
+    "origin_ref": "02-sources/early-civilizations-ch02/full.md#L266",
+    "source_snapshot": {
+      "path": "02-sources/early-civilizations-ch02/full.md",
+      "start": 265,
+      "end": 267,
+      "text": "\n中文作为一种语标文字系统得以发展，这意味着每个文字都代表一种不同的东西，不是代表一个物体就是代表一个语法要素。到公元前1400年，这一系统包含了大约2,500到3,000个文字。中国各地发展出不同的字体，直到公元前2世纪秦始皇统一文字。这一阶段的文字叫作“小篆”，比之前的字体更为抽象。最后一阶段字体被称为“真书”或“楷书”，即翻译为“规范”体。这种字体使用了近2,000年，比先前的字体更流畅一些，并在限定范围内赋予书法家更大的灵活性来发展个人风格。苏美尔文字使用尖笔书写而成，埃及记录员用羽毛笔书写，而历史上中国书法家用毛笔书写，并通过笔画变化创造了书法。在纸张发明之前，中国的史官在木条上记录较短的信息，而用皮绳或丝弦串连在一起的竹筒上记录较长的信息。后来，人们用丝织的帛来书写，但是花费较大。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent",
+    "additional_external": {
+      "url": "https://real.mtak.hu/46320/",
+      "scope": "Galambos 2004论文仓储摘要，仅核摘要；说明单人一次性统一叙事有争议，不把馆方简述扩展成过程证明。"
+    }
+  },
+  {
+    "index": 92,
+    "candidate_id": "cand-20261120-028",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "笼统劳动组织判断需要具体工程证据，不写通用断言。",
+    "reason_after": "本轮回读后仍保留暂缓。笼统劳动组织判断需要具体工程证据，不写通用断言。",
+    "external_urls": [],
+    "origin_ref": "02-sources/early-civilizations-ch02/full.md#L132",
+    "source_snapshot": {
+      "path": "02-sources/early-civilizations-ch02/full.md",
+      "start": 131,
+      "end": 133,
+      "text": "\n埃及人进行了大规模的建造活动，其建筑师和工程师设计了不朽的神庙、金字塔、陵墓和方尖碑，许多都有精心绘制的壁画或印刻的铭文。如果没有大量的奴隶完成繁重的建筑劳动，就无法建造出宏伟的建筑。同时，建筑一旦完工就给各式工匠创造了机会，例如画师以及在石头上铭刻图像、象形文字和埃及文字形式字符的雕刻师等。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 93,
+    "candidate_id": "cand-20261122-repair-four-02",
+    "before_state": "deferred",
+    "after_state": "no_delta",
+    "review_kind": "existing_boundary_already_recorded",
+    "reason_before": "缺少足够原始数据或独立验证；保留作者设计建议，不提升为效果事实。",
+    "reason_after": "现有出版物卡已记录角色分工、示范模仿反馈闭环，并保留95%识别率及教学疗效缺证限制。该候选本身是复核总结，不是待证的新效果断言，按无增量结案。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-chang-sign-language-memory/full.md#L79",
+    "source_snapshot": {
+      "path": "02-sources/undated-chang-sign-language-memory/full.md",
+      "start": 78,
+      "end": 80,
+      "text": "\n交互逻辑：采用“分步引导 +AI 实时纠错 + 重点巩 固”的闭环模式，小熊（笨笨）先以正常速度完整演示 标准手势，再拆解为“手型准备―动作执行―收尾定型”3 个步骤慢放讲解，每一步停留 3s 供儿童观察；儿童点击 “开始模仿”后，APP 自动触发设备摄像头，实时捕捉儿 童动作，通过 AI 手语识别技术（基于深度学习算法，识 别精度达 95% 以上）比对手型、位置、轨迹与标准手势 的契合度，同步生成“动作相似度评分”（0―100 分）。 小鹿（朵朵）同步实时反馈：评分≥ 90 分时，显示“正 确！”并点亮该手势的“掌握徽章”，解锁下一个手势；评 分 60%―89% 时，提示“接近啦，试试这样调整”并标 注 1―2 个核心修正点，同时播放修正后的局部特写；评 分＜ 60% 时，引导“再看一次示范吧”并自动跳转回演 示界面，支持儿童手动选择“重新拆解学习”。儿童可随 时点击“重新学习”“收藏重点”，收藏的手势会汇总至 “我的错题本”，系统每日推送 3―5 个错题手势进行针对 性巩固，巩固正确后自动移除错题本；学习过程中，每掌 握 5 个手势，触发“小熊鼓励动画”（如小熊举着“你太 厉害啦”的牌子跳舞），强化正向反馈。 \n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 94,
+    "candidate_id": "cand-20261121-002",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "reason_after": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-chen-smart-interactive-packaging/full.md#L1-L121",
+    "source_snapshot": {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/full.md",
+      "scope": "全文概括候选，沿用既有全读覆盖和已应用证据；本轮不重新宣称全篇重读。"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 95,
+    "candidate_id": "cand-20261122-repair-ten-01-claim-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要传感器与时长计算实现、误差测试和目标用户任务数据；原文仅为方案。",
+    "reason_after": "本轮回读后仍保留暂缓。需要传感器与时长计算实现、误差测试和目标用户任务数据；原文仅为方案。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-chen-smart-interactive-packaging/full.md#L55",
+    "source_snapshot": {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/full.md",
+      "start": 54,
+      "end": 56,
+      "text": "\n①散装稻米盒装包装设计。此包装用于商场自行购买形式的外带以及电子商城下单外送用途。包装盒配备智能语音称量提醒，取出一定量的产品，通过互联网运转计算出相应的蒸煮时长进行提醒互动。包装盒在消耗产品接近零时，为残障人群提供语音提醒，以得到及时的补给。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 96,
+    "candidate_id": "cand-20261121-012",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "reason_after": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-fang-sensory-compensation-packaging/full.md#L1-L147",
+    "source_snapshot": {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+      "scope": "全文概括候选，沿用既有全读覆盖和已应用证据；本轮不重新宣称全篇重读。"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 97,
+    "candidate_id": "cand-20261122-repair-ten-05-claim-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要制造实物、编码理解、取药错误及材料可靠性测试；参数本身不能证明安全。",
+    "reason_after": "本轮回读后仍保留暂缓。需要制造实物、编码理解、取药错误及材料可靠性测试；参数本身不能证明安全。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-fang-sensory-compensation-packaging/full.md#L115",
+    "source_snapshot": {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+      "start": 114,
+      "end": 116,
+      "text": "\n为验证上述设计策略的可行性，本文设计了一款面向老年视障人群的日常药盒（软硅胶，8cm×5cm×2cm）。该药盒集成多模态触觉特征：盒盖凸印一级盲文（如“降压药”，高1.2mm）；侧面压印二级盲文（“早1片/晚1片”，高0.8mm）；盒底设三级品牌标识。形态上，早间药盒设凸起三角形，晚间药盒设凸起圆形，无需盲文即可区分时段。开启引导采用磁吸结构，盒盖侧设连续凸起箭头及指槽凹陷。听觉层面，磁吸到位发出短促“嗒”声。盒底内嵌热敏盲文，可感知药丸形状（圆形压痕代表圆片，椭圆形代表胶囊）与用量（三道横线代表三粒）。该案例综合体现了前述“触觉优先、多模态协同”的设计策略(见图6)。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 98,
+    "candidate_id": "cand-20261122-repair-ten-05-claim-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要工艺、批量、材料、报价和完整成本核算依据。",
+    "reason_after": "本轮回读后仍保留暂缓。需要工艺、批量、材料、报价和完整成本核算依据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-fang-sensory-compensation-packaging/full.md#L119",
+    "source_snapshot": {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+      "start": 118,
+      "end": 120,
+      "text": "\n本文系统剖析了当前包装设计存在的视觉中心主义、盲文应用缺失、开启引导空白、统一编码缺乏及多模态通道忽视等五大问题，提出“触觉优先、多模态协同”的设计原则，并构建了包含盲文三级分层、形态语义、纹理地图、开启引导及听觉/嗅觉辅助的完整设计策略。工艺可行性分析表明，纯触觉特征（盲文、纹理、形态）的单件成本增量低于0.05元，具备大规模推广的经济基础。未来，包装设计教育、行业标准与法规政策应共同推动从“视觉中心”向“多模态包容”的范式转变。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 99,
+    "candidate_id": "cand-20261122-new-01-defer-1",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要任务次数分母、原始记录及前后顺序控制。",
+    "reason_after": "本轮回读后仍保留暂缓。需要任务次数分母、原始记录及前后顺序控制。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-hu-low-vision-interactive-guidance/full.md#L139",
+    "source_snapshot": {
+      "path": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+      "start": 138,
+      "end": 140,
+      "text": "\n表 3 显示，在本次样本和任务范围内，三类任务的完成率均有所提高，平均完成时间也出现不同程度的缩短。电子凭证调取任务的提升较为明显，查验任务成功率从 38% 上升至 100%，说明系统在短流程、多步骤、视觉集中度高的任务中极具优势。说明在步骤较短但视觉入口集中的任务中分步提示和状态确认具有直接作用。公交路线查询仍然是难度较高的任务，这也提示后续设计需要进一步优化多层级路径下的信息组织。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 100,
+    "candidate_id": "cand-20261122-new-01-defer-2",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要完整问卷、样本与统计过程，不以自陈推断因果。",
+    "reason_after": "本轮回读后仍保留暂缓。需要完整问卷、样本与统计过程，不以自陈推断因果。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-hu-low-vision-interactive-guidance/full.md#L153",
+    "source_snapshot": {
+      "path": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+      "start": 152,
+      "end": 154,
+      "text": "\n回访与问卷结果进一步说明，用户最在意的并不是功能数量，而是操作过程是否可控。在本次测试样本中，语音 + 震动反馈的好评率达 92%，用户普遍评价其为“明确、安心、便于确认”；超过 90% 的用户表示：“使用导识系统后，更愿意尝试复杂操作，不再第一时间寻求协助”；75% 的用户提出希望增加“操作步骤确认”“路径记忆训练”等进阶功能；68% 的用户表示“最担心操作失败无人协助”，希望导识系统加入“自动求助”功能或与家属联动。这些反馈强调了三点核心诉求：明确性、反馈性、陪伴性。低视力用户并不害怕操作本身，而是担心在操作中失去控制或没有提示；当导识系统能够提供明确的引导与行为确认时，用户心理上的恐惧与焦虑就会显著降低。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 101,
+    "candidate_id": "cand-20261122-repair-four-01",
+    "before_state": "deferred",
+    "after_state": "no_delta",
+    "review_kind": "existing_boundary_already_recorded",
+    "reason_before": "缺少足够原始数据或独立验证；保留作者设计建议，不提升为效果事实。",
+    "reason_after": "现有出版物卡L65已记录用户参与、降低难度与提高容错性的建议；总结性记录不再单列待证事实。未提供实测效果的限制继续保留。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-li-smart-mobility-review/full.md#L65",
+    "source_snapshot": {
+      "path": "02-sources/undated-li-smart-mobility-review/full.md",
+      "start": 64,
+      "end": 66,
+      "text": "\n要以用户为中心进行设计，不能完全以技术为中心， 要站在视障群体的角度上，了解其需求，可适当利用视 障群体参与到设计中，纳入用户重要的反馈意见，在他 们的帮助下评估解决方案，开发出更加灵活与适应性更 强的产品；在功能上，首先要考虑助行产品的安全问题， 需要通过测试与设计规避危险因素，防患于未然，满足 日常助行需求，但是功能过多过乱也会出现一定的安全 隐患，所以在设计产品上，应降低操作难度、提高容错性， 避免他们对功能误操作而发生危险，而且简单便利的功能 可以让视障群体更好上手，可利用目前的安全导航系统、 定位系统等技术运用到产品设计中，保障群体安全；对于 产品形式很多视障群体在行走时手持盲杖，另一只手持手 机导航，这也导致了他们出行极其不便，所以穿戴式助 行产品更适合视障群体的日常使用，通过触觉刺激的形 式告知用户所在区域的障碍物信息，引导用户在不发生 碰撞的情况下避开障碍物，帮助视障者做出准确的判断。 \n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 102,
+    "candidate_id": "cand-20261121-018",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "reason_after": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-liu-context-aware-vui-design/full.md#L1-L118",
+    "source_snapshot": {
+      "path": "02-sources/undated-liu-context-aware-vui-design/full.md",
+      "scope": "全文概括候选，沿用既有全读覆盖和已应用证据；本轮不重新宣称全篇重读。"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 103,
+    "candidate_id": "cand-20261122-repair-ten-07-claim-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要目标用户任务实验、基线、错误率与时长数据；当前为策略举例。",
+    "reason_after": "本轮回读后仍保留暂缓。需要目标用户任务实验、基线、错误率与时长数据；当前为策略举例。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-liu-context-aware-vui-design/full.md#L100",
+    "source_snapshot": {
+      "path": "02-sources/undated-liu-context-aware-vui-design/full.md",
+      "start": 99,
+      "end": 101,
+      "text": "\n任务导向的语音引导：根据用户的具体任务提供清晰的语音提示和反馈。例如，在导航任务中，系统通过实时语音指引和关键点提醒，帮助用户顺利完成路线规划；在阅读任务中，系统支持分段朗读和关键词提取，方便用户快速获取核心信息。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 104,
+    "candidate_id": "cand-20261122-repair-four-03",
+    "before_state": "deferred",
+    "after_state": "no_delta",
+    "review_kind": "existing_boundary_already_recorded",
+    "reason_before": "缺少足够原始数据或独立验证；保留作者设计建议，不提升为效果事实。",
+    "reason_after": "现有卡已记录10名用户及自陈评价局限，未解决项已排除显著提升或因素因果结论。候选为这项既有边界的总结，按无增量结案，不宣称显著作用获证。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-liu-multimodal-job-app/full.md#L98",
+    "source_snapshot": {
+      "path": "02-sources/undated-liu-multimodal-job-app/full.md",
+      "start": 97,
+      "end": 99,
+      "text": "\n本研究采用李克特五点量表对“助盲”APP 进行可 用性测试。选取 10 名视障用户，通过高保真交互原型模 拟真实使用场景，要求其在规定时间内完成反映简洁性、 导航便捷性、文字描述规范性、多模态反馈有效性的操 作任务。评价等级设定为“非常同意”至“非常不同意”， 对应分值 5 至 1，记录每项任务的完成或失败状态。全部 任务结束后，用户对整体易用性进行五点量表评分。测 试结果表明，“助盲”APP 能够有效满足视障用户的求职 需求，显著提升其求职过程的便捷性，见表1。 \n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 105,
+    "candidate_id": "cand-20261122-campus-live-01-defer-1",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "未给现场试验或评价数据，只保留案例转述。",
+    "reason_after": "本轮回读后仍保留暂缓。未给现场试验或评价数据，只保留案例转述。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-su-accessible-campus-wayfinding/full.md#L25",
+    "source_snapshot": {
+      "path": "02-sources/undated-su-accessible-campus-wayfinding/full.md",
+      "start": 24,
+      "end": 26,
+      "text": "\n江苏省的部分高校为了推动智慧校园导视系统的建设，在建设过程中对信息无障碍设计进行了实际应用，并积极推广和应用。南京特殊教育师范学院作为专门培养特殊教育人才的高校，具有较强的前瞻性和实践深度。该校较为全面地考虑到残障受众群体的需要，引入智慧校园导视系统无障碍设计的理念，把信息化、个性化等无障碍设计融入基础设施的方案规划中，在教学楼、图书馆以及宿舍等重要区域空间设置了多种语言的盲文和无障碍触觉导向标识（图1），给视障学生提供了准确的空间引导。校园内设置了先进的语音导航技术，在主要空间安装了智能语音播报终端，可准确传达建筑名称、功能区域、距离远近等环境特征信息，显著提升了视障、肢体障碍等残障学生的活动能力与学习效果。这既体现了高校人文关怀理念的深化与发展，也为信息技术与包容性教育资源的融合提供了重要参考案例。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 106,
+    "candidate_id": "cand-20261122-repair-four-04",
+    "before_state": "deferred",
+    "after_state": "no_delta",
+    "review_kind": "existing_boundary_already_recorded",
+    "reason_before": "缺少足够原始数据或独立验证；保留作者设计建议，不提升为效果事实。",
+    "reason_after": "现有卡已记录层级简化、反馈及视频协助建议；候选的“不宣称实测有效”是边界提醒而非新事实，按无增量结案。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-wan-accessible-taxi-app/full.md#L92",
+    "source_snapshot": {
+      "path": "02-sources/undated-wan-accessible-taxi-app/full.md",
+      "start": 91,
+      "end": 93,
+      "text": "\n从界面视觉设计、结构、交互层面能够解决视障用 户在打车前期（上车前）阶段所遇到的问题，当视障用 户在打到车或者在等待的过程中，上述层面不能够很好 地解决问题。因此打车的后期阶段，可以通过增加辅助 功能来帮助视障用户更好的等车和乘车。增加用户和司 机之间的视屏通话功能，当用户等待车辆过程中，能够 通过视频展示帮助司机更好地确定用户所处的位置，减 少用户等待时间和提升安全性。 \n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 107,
+    "candidate_id": "cand-20261121-025",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "reason_after": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-wang-color-recognition-interaction/full.md#L1-L120",
+    "source_snapshot": {
+      "path": "02-sources/undated-wang-color-recognition-interaction/full.md",
+      "scope": "全文概括候选，沿用既有全读覆盖和已应用证据；本轮不重新宣称全篇重读。"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 108,
+    "candidate_id": "cand-20261122-repair-ten-10-claim-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要回到被转述原始研究核对设备参数、样本、任务与识别结果。",
+    "reason_after": "本轮回读后仍保留暂缓。需要回到被转述原始研究核对设备参数、样本、任务与识别结果。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-wang-color-recognition-interaction/full.md#L99",
+    "source_snapshot": {
+      "path": "02-sources/undated-wang-color-recognition-interaction/full.md",
+      "start": 98,
+      "end": 100,
+      "text": "\nHaptiColor（图 6），一种手环辅助装置，有着较为广泛的应用场景，通过将离散的颜色信息编码成空间时间振动，帮助色盲用户识别和比较颜色。手环会产生不同位置、不同时长的振动帮助色盲患者识别 12 种不同颜色。除了可以将色触觉跨模态一致性原则应用于交互设计中，在视障人士辅助产品设计中的应用，可辅助视障人士识别不同的光效、色彩，起到提醒和辅助识别的作用。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 109,
+    "candidate_id": "cand-20261121-020",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "reason_after": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-wang-digital-reading-networks/full.md#L1-L202",
+    "source_snapshot": {
+      "path": "02-sources/undated-wang-digital-reading-networks/full.md",
+      "scope": "全文概括候选，沿用既有全读覆盖和已应用证据；本轮不重新宣称全篇重读。"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 110,
+    "candidate_id": "cand-20261122-repair-ten-08-claim-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要跨平台、跨场域比较及效果测量；当前是田野与访谈语境的机制解释。",
+    "reason_after": "本轮回读后仍保留暂缓。需要跨平台、跨场域比较及效果测量；当前是田野与访谈语境的机制解释。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-wang-digital-reading-networks/full.md#L97",
+    "source_snapshot": {
+      "path": "02-sources/undated-wang-digital-reading-networks/full.md",
+      "start": 96,
+      "end": 98,
+      "text": "\n在上述关系网络中，明眼员工与视障员工共同搭建起视障者数字阅读界面优化的工作子网络，为视障者接入健全人阅读界面“搭建接口”，由此扩展了在生产线端口以数字阅读界面为中心的网络联结。如上述访谈材料所述，互联网大厂无障碍项目组的工作流程一般如下：首先，明眼员工标注界面。也即，明眼员工在既有的软件架构中添加用于调用无障碍交互功能的代码，以此将 UI 中所呈现出的内容嵌入读屏软件能够直接识别的模块；其次，视障员工测试并反馈界面使用中的障碍；最后，交付明眼员工填补界面“漏洞”。这一流程具有明显的递归式特征 <sup>[13]</sup>，即在重复的工作流程中持续累计经验，实现自我增强，并直接增益于后续工作的推进与提升。之于此处而言，“递归”便体现在其能够逐一实现界面标注的优化升级，逐步增强界面对视障者的数字包容度，使视障者一步步穿越技术障壁，尽可能顺畅地接入健全人的数字阅读界面中。视障员工在数字阅读界面的递归式劳动中不断发挥主体性，以被明眼人搭建并完善的界面为工作对象，弥合视障者使用习惯与明眼人技术设计偏好间的细微缺口，试图为读屏软件等工具“无缝”嵌入健全人技术体系，创造更多的可能性。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 111,
+    "candidate_id": "cand-20261121-022",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "reason_after": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-yang-materializing-morality-apps/full.md#L1-L299",
+    "source_snapshot": {
+      "path": "02-sources/undated-yang-materializing-morality-apps/full.md",
+      "scope": "全文概括候选，沿用既有全读覆盖和已应用证据；本轮不重新宣称全篇重读。"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 112,
+    "candidate_id": "cand-20261122-repair-ten-09-claim-01",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要实现与比较评价、用户同意及隐私匿名保护机制；原文为建议。",
+    "reason_after": "本轮回读后仍保留暂缓。需要实现与比较评价、用户同意及隐私匿名保护机制；原文为建议。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-yang-materializing-morality-apps/full.md#L159",
+    "source_snapshot": {
+      "path": "02-sources/undated-yang-materializing-morality-apps/full.md",
+      "start": 158,
+      "end": 160,
+      "text": "\n另一方面，数字身份标注能够消除冗余信息、提高信息获取的效率，从而减少视障群体在数字环境中面临的访问障碍。视障群体在数字环境中通常需要面对各种信息形式，如广告弹窗、图像广告等，这些形式影响了他们的访问效率。通过数字身份标注，可使系统在识别出视障用户身份时，采取自动将广告转化为文字形式、避免弹窗广告的推送、将验证码方式固定为短信验证码等方式，消除冗余信息并提高信息获取的效率。但是，在数字身份系统的建立之中，也要关注对视障群体数字身份的隐私权、匿名权等权益的保护。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 113,
+    "candidate_id": "cand-20261122-repair-ten-09-claim-02",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要分层偏好研究和手势可用性比较；不以作者建议覆盖完整功能及用户自主选择。",
+    "reason_after": "本轮回读后仍保留暂缓。需要分层偏好研究和手势可用性比较；不以作者建议覆盖完整功能及用户自主选择。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-yang-materializing-morality-apps/full.md#L169",
+    "source_snapshot": {
+      "path": "02-sources/undated-yang-materializing-morality-apps/full.md",
+      "start": 168,
+      "end": 170,
+      "text": "\n三是加强技术评估。在技术的设计过程之中加入评估环节，评估技术对潜在的使用群体可能带来的效应。其中，重点关注视障群体的易用性。例如，视障群体对手机应用的主要诉求是功能简化，以便其实现核心功能的定位。因此，无障碍版本应该凸显每项手机 APP 的核心功能，将核心功能之外的其他功能进行可自定义化设置，提供简化或隐藏的选项。同时，手机 APP 可提供跨平台操作的统一设置，以此提高应用的可用性和便捷性。例如，将不同应用程序中的“双击”“滑动”“捏合”手势，统一设置为指代“关闭”“启动”“切换”的指令，这种一致性的设计有助于降低用户的认知负担，减少重复性配置的需求。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 114,
+    "candidate_id": "cand-20261122-campus-live-02-defer-1",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "arithmetic_reproduced_design_limits_remain",
+    "reason_before": "需核对附录错位、统计计算、顺序及样本适用范围。",
+    "reason_after": "附录8-3末列总耗时可重现两组均值与配对t：核心组t=-13.72248194，模拟组t=-49.23578310；核心实验组样本SD=30.3150，常规四舍五入应为30.32，正文30.31为小数处理差异。计算问题已局部核清，但表头重复、固定顺序、4名低视力样本及外推限制未解决；不认定普遍效率改善，继续deferred。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-zhang-accessible-live-streaming/full.md#L1261",
+    "source_snapshot": {
+      "path": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+      "start": 1260,
+      "end": 1262,
+      "text": "\n核心样本：视障用户组（4 人），实验平台总任务耗时均值 $\\textrm { M } _ { \\ast } { = } 1 7 4 . 5 0$ $\\mathrm { S D } { = } 3 0 . 3 1$ ；对照平台总耗时 $\\mathrm { ~ M ~ } _ { \\scriptscriptstyle \\mathrm { X } \\scriptscriptstyle \\mathrm { Y } } = 3 3 8 . 2 5 , \\mathrm { S D } = 2 9 . 3 6$ ，配对样本t检验： $_ { \\mathrm { t } } ( 3 ) { = } { \\_ } 1 3 . 7 2$ p<0.001。H1 初步被接受，无障碍水平增强。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 115,
+    "candidate_id": "cand-20261122-campus-live-02-defer-2",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需要实际源码、设备和辅助服务测试，不仅凭架构叙述。",
+    "reason_after": "本轮回读后仍保留暂缓。需要实际源码、设备和辅助服务测试，不仅凭架构叙述。",
+    "external_urls": [],
+    "origin_ref": "02-sources/undated-zhang-accessible-live-streaming/full.md#L1123",
+    "source_snapshot": {
+      "path": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+      "start": 1122,
+      "end": 1124,
+      "text": "\n在无障碍兼容性方面，本模块与系统级屏幕阅读器的触摸探索模式采用了协作机制。当用户开启 TalkBack 或 VoiceOver 时，系统通过 isAccessibilityEnabled()检测无障碍状态，并自动将自定义手势的响应优先级置于系统手势之后，避免冲突。具体而言，在双指轻触、三指滑动等手势被识别前，系统首先检查该触摸事件是否已被无障碍服务消费；若已消费，则自定义手势不再触发。同时，本模块为所有支持的手势提供了提示音反馈，在手势成功识别后，系统视用户设置播放对应的提示音。\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 116,
+    "candidate_id": "cand-20261122-compose-accessible-ui-h1",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需在同任务条件下分组比较并记录反馈理解和干扰。 仅作为研究方案，未写入正式claim或关系。",
+    "reason_after": "本轮回读后仍保留暂缓。需在同任务条件下分组比较并记录反馈理解和干扰。 仅作为研究方案，未写入正式claim或关系。",
+    "external_urls": [],
+    "origin_ref": "05-outputs/reports/accessibility-ui/2026-11-22-preliminary-literature-analysis-v1.md#L214",
+    "source_snapshot": {
+      "path": "05-outputs/reports/accessibility-ui/2026-11-22-preliminary-literature-analysis-v1.md",
+      "start": 213,
+      "end": 215,
+      "text": "|---|---|---|---|\n| H1 | 用户可配置的反馈组合，在相同任务中可能比固定组合更容易理解、干扰更少 | 互补确认、情境适配与振动区分问题。[S7, L73] [S3, L108] [S17, L111] | 分组用户测试、同任务比较及干扰记录 |\n| H2 | 明确的步骤状态、结果确认和恢复入口，可能提高复杂任务的独立完成情况 | 交互导识、深层导航与任务确认。[S7, L53] [S5, L74] [S4, L217] | 基线、顺序控制、错误与恢复数据 |"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 117,
+    "candidate_id": "cand-20261122-compose-accessible-ui-h2",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需有基线、顺序控制、任务成功分母及错误恢复记录。 仅作为研究方案，未写入正式claim或关系。",
+    "reason_after": "本轮回读后仍保留暂缓。需有基线、顺序控制、任务成功分母及错误恢复记录。 仅作为研究方案，未写入正式claim或关系。",
+    "external_urls": [],
+    "origin_ref": "05-outputs/reports/accessibility-ui/2026-11-22-preliminary-literature-analysis-v1.md#L215",
+    "source_snapshot": {
+      "path": "05-outputs/reports/accessibility-ui/2026-11-22-preliminary-literature-analysis-v1.md",
+      "start": 214,
+      "end": 216,
+      "text": "| H1 | 用户可配置的反馈组合，在相同任务中可能比固定组合更容易理解、干扰更少 | 互补确认、情境适配与振动区分问题。[S7, L73] [S3, L108] [S17, L111] | 分组用户测试、同任务比较及干扰记录 |\n| H2 | 明确的步骤状态、结果确认和恢复入口，可能提高复杂任务的独立完成情况 | 交互导识、深层导航与任务确认。[S7, L53] [S5, L74] [S4, L217] | 基线、顺序控制、错误与恢复数据 |\n| H3 | 保留完整功能并提供可选简化，可能比强制删减更有利于控制感与功能获取 | 完整功能诉求、自定义隐藏建议。[S13, L105] [S14, L169] | 功能需求分层、比较原型、控制感访谈和任务数据 |"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 118,
+    "candidate_id": "cand-20261122-compose-accessible-ui-h3",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需功能需求分层、对照原型、控制感访谈与任务数据。 仅作为研究方案，未写入正式claim或关系。",
+    "reason_after": "本轮回读后仍保留暂缓。需功能需求分层、对照原型、控制感访谈与任务数据。 仅作为研究方案，未写入正式claim或关系。",
+    "external_urls": [],
+    "origin_ref": "05-outputs/reports/accessibility-ui/2026-11-22-preliminary-literature-analysis-v1.md#L216",
+    "source_snapshot": {
+      "path": "05-outputs/reports/accessibility-ui/2026-11-22-preliminary-literature-analysis-v1.md",
+      "start": 215,
+      "end": 217,
+      "text": "| H2 | 明确的步骤状态、结果确认和恢复入口，可能提高复杂任务的独立完成情况 | 交互导识、深层导航与任务确认。[S7, L53] [S5, L74] [S4, L217] | 基线、顺序控制、错误与恢复数据 |\n| H3 | 保留完整功能并提供可选简化，可能比强制删减更有利于控制感与功能获取 | 完整功能诉求、自定义隐藏建议。[S13, L105] [S14, L169] | 功能需求分层、比较原型、控制感访谈和任务数据 |\n| H4 | 自动辅助的确认、纠错与退出入口，可能降低错误输出造成的任务中断 | 直播解说方案及数据不足。[S9, L1157] [ku-publication-undated-zhang-accessible-live-streaming，未解决项] | 含受控错误情境的任务测试、识别与恢复记录 |"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  },
+  {
+    "index": 119,
+    "candidate_id": "cand-20261122-compose-accessible-ui-h4",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "review_kind": "reviewed_still_needs_evidence",
+    "reason_before": "需受控错误情境和目标用户任务测试，测量错误发现与恢复。 仅作为研究方案，未写入正式claim或关系。",
+    "reason_after": "本轮回读后仍保留暂缓。需受控错误情境和目标用户任务测试，测量错误发现与恢复。 仅作为研究方案，未写入正式claim或关系。",
+    "external_urls": [],
+    "origin_ref": "05-outputs/reports/accessibility-ui/2026-11-22-preliminary-literature-analysis-v1.md#L217",
+    "source_snapshot": {
+      "path": "05-outputs/reports/accessibility-ui/2026-11-22-preliminary-literature-analysis-v1.md",
+      "start": 216,
+      "end": 218,
+      "text": "| H3 | 保留完整功能并提供可选简化，可能比强制删减更有利于控制感与功能获取 | 完整功能诉求、自定义隐藏建议。[S13, L105] [S14, L169] | 功能需求分层、比较原型、控制感访谈和任务数据 |\n| H4 | 自动辅助的确认、纠错与退出入口，可能降低错误输出造成的任务中断 | 直播解说方案及数据不足。[S9, L1157] [ku-publication-undated-zhang-accessible-live-streaming，未解决项] | 含受控错误情境的任务测试、识别与恢复记录 |\n"
+    },
+    "reviewed_at": "2026-12-04",
+    "reviewed_by": "agent"
+  }
+]

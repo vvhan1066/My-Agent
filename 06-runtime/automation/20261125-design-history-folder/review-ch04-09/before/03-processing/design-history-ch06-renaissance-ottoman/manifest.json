@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch06-renaissance-ottoman",
+  "source": {
+    "path": "02-sources/design-history-ch06-renaissance-ottoman/full.md",
+    "sha256": "02351bddf0b647a57a642c96581c27f0b9b0b763b20cd39e88ad687a550f485d",
+    "line_count": 723
+  },
+  "scope": {
+    "blocks_total": 46,
+    "blocks_read": 46,
+    "read_status": "full_text",
+    "images_archived": 37,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 723,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 46,
+    "mentions": 4,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 12
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "11020b820fbae1d7a45f2bd657f2f7843df68becfc4339b05558c99c07183fc5"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "ea5be60f79341cdf675c042045a205a60e36681bff4943ee77268e3d860c872b"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "77d41249dedea4cb392d44586d8361ac18000fe56029c9aec2a1dfb0e44f26d2"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "9c5b89cc2fdeed64badaca7c1ba766d1c97746206f6faf30b3d24df75fc4c059"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "e78f68cfa762479aaa279fa3118079f68e884d0046968e97e6c9031dbf969d58"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "47bbb139e489eff66e67d3d5180d14ede5ff324759a63969b31a69c176bfe80d"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "312da6f29da930cb92a6816ee90f2d1b779174aeab9d300bf43a45735ac128d9"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "c87f63714436bdb0e3b3b0e07ce83596ffaf78ef22a5b938ff02193d016d38f1"
+    }
+  ]
+}

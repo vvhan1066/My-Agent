@@ -1,0 +1,80 @@
+{
+  "doc_id": "design-history-vol2-introduction",
+  "source": {
+    "path": "02-sources/design-history-vol2-introduction/full.md",
+    "sha256": "97480a878e4ecef63909a30193f427280c0e792df194a1fb9307013a202cea0d",
+    "line_count": 27
+  },
+  "scope": {
+    "blocks_total": 5,
+    "blocks_read": 5,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 27,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 5,
+    "mentions": 0,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 4,
+    "candidates_rejected_after_review": 2,
+    "candidates_deferred_after_review": 0,
+    "candidates_no_delta_after_review": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "f774d994a4e173c49a32d96a6371fb7a5b108dde34e70fef5b78cf94e2370204"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "433b9d7908e6b4363c39d08953d2a0cf3744a183db926123c6b46dacef881161"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "b18266e5b8ff7d173e3524ee1fb9bb8d24f2dd9cfddc4ca86bd13bcdb22d2278"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "da44f27eef45b4917765270eed582771f8d14afccf6c39df3b290a4289c8f568"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "93ac719b54cf01a08eff0aa134ca37bdbcdff41d5c1a686aad50716253e422d5"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "464b4e29bc936ec395843abb7c5d4e0ba096e3a39505ba802e745c0620fd06d4"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "d78d8efde1626c62e265336ec6caf81d6d95c07b47737263d20efc6cdd763a40"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "060201e62367475c223f4a67b0458e8e89db99283fd95231b2af32014ecf789f"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "85229b861ec5dbb983353a1c8e237fef80d0d147dcebf05a37716cf32d7a2527"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-continued-20261126.json",
+    "result": "candidate_reviewed_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

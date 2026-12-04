@@ -1,0 +1,96 @@
+{
+  "doc_id": "design-history-ch21-weimar-germany",
+  "source": {
+    "path": "02-sources/design-history-ch21-weimar-germany/full.md",
+    "sha256": "d5ac6708eb6f14c2b66536b93fff165c31d3f00a1d52fa3f35ae333469644c88",
+    "line_count": 594
+  },
+  "scope": {
+    "blocks_total": 37,
+    "blocks_read": 37,
+    "read_status": "full_text",
+    "images_archived": 29,
+    "images_semantically_reviewed": 29,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 594,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 37,
+    "mentions": 3,
+    "candidates": 6,
+    "ku_applied": 1,
+    "evidence_collected": 0,
+    "candidates_rejected_after_review": 4,
+    "candidates_deferred_after_review": 0,
+    "candidates_no_delta_after_review": 0,
+    "evidence_total": 23,
+    "evidence_applied": 23
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "bc51e515641bc3a0ae3c49e3a456586208a73a090e979d0bd76c59c11704f563"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "e9ba8b826bb1d02450c68397c419607a303273b36553dd334128b4ec2dfc0aee"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "0375680687747393f1e62afacb2e2bdac1b52580cb233f89ffd203a1918e9ca8"
+    },
+    {
+      "file": "candidate-review-soviet-weimar-visual-20261126.json",
+      "sha256": "90126dbbf456c36fb92625aad10d8dc123c261d10858b59184f6e85a64d64c9d"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "5bc7a9f0bcb2aab7b23225d281dc5ccf78494d47645d38cb1e37e34fa115fc9c"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "4b38d20e0d515aed1355ffa8d4515e77b58a302e7363565bfce1c17ef3fe5547"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "1c6de6bb7b71bca0643b3e1055cb5341dfda0bbbb4f509248f0e9bf232a4b57f"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "4f2859bc183808fe850815fc789858729777fc2b7fb26ff035407b1649ea4117"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "9dbd40f2552e02bfde9a88adbd5eee120a7ef50de01661b3d522bad8bf1c3edf"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "ab082766c0427b299077e866a3b4575ce71cd6e5daeba50844dfeaafaaa6073f"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "95cd4c2894f16a434e80e83eecaedc39b579f7e27415f691764b7adba11792f7"
+    },
+    {
+      "file": "evidence-review-20261126.json",
+      "sha256": "55acc3f2d3f16b548547ccea793d7b8108e47e7a66b88b95ee01118274e8d00f"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-soviet-weimar-visual-20261126.json",
+    "result": "candidate_snapshot_and_image_review_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  },
+  "evidence_review": {
+    "file": "evidence-review-20261126.json",
+    "scope": "source_attributed_points_only",
+    "whole_card_status_changed": false
+  }
+}

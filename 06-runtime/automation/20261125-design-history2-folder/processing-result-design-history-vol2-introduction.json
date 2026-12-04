@@ -1,0 +1,26 @@
+[
+  {
+    "doc_id": "design-history-vol2-introduction",
+    "lines": 27,
+    "semantic_units": 5,
+    "evidence": 4,
+    "images_archived": 0,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch20-soviet-union",
+    "lines": 429,
+    "semantic_units": 27,
+    "evidence": 19,
+    "images_archived": 19,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch21-weimar-germany",
+    "lines": 594,
+    "semantic_units": 37,
+    "evidence": 23,
+    "images_archived": 29,
+    "status": "processed_pending_user_review"
+  }
+]

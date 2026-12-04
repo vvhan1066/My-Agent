@@ -1,0 +1,18 @@
+{
+  "status": "processed_pending_user_review",
+  "phase": "ingested_pending_evidence_and_topics_review",
+  "documents": 4,
+  "lines": 271,
+  "new_cards": 3,
+  "semantic_units": 18,
+  "evidence_collected": 29,
+  "images_archived": 20,
+  "images_visually_reviewed": 0,
+  "remaining": [
+    "29条证据待verify apply",
+    "20张目录伴随图片未逐图判读",
+    "3张新卡主题归属未应用",
+    "版权页及版本出版日期ISBN仍未知"
+  ],
+  "latest_review_ref": "06-runtime/automation/20261127-design-history-supplement/report.md"
+}

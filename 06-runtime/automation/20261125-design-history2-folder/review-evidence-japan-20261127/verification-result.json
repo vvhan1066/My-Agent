@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "changed_files": 11,
+  "immutable_files_hash_checked": 2025,
+  "cards_validated": 19,
+  "sources_full_reading_coverage_checked": 21,
+  "archived_image_hashes_checked": 412,
+  "same_id_collected_to_applied": 65,
+  "matching_new_log_rows": 65,
+  "narrowed_points": 5,
+  "batch_evidence_remaining_collected": 100,
+  "global_evidence_unique_ids": 1282,
+  "global_applied_evidence_log_pairs": 980,
+  "whole_card_status_changes": 0,
+  "source_files_changed": 0,
+  "formal_relations_added": 0,
+  "graph_nodes": 125,
+  "graph_connections": 131,
+  "scope": "机械一致性及逐条限定的作者叙述支持；不是整章史实或效果核验"
+}

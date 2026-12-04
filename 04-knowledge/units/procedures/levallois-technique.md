@@ -5,27 +5,29 @@ type: procedure
 sub_type: stone_knapping
 summary: 用于制作 Mode 3（莫斯特）石器的系统打制工序，先把石芯像龟甲一样通体加工，再剥取石片。
 aliases:
-  - Levallois technique
-topic_memberships: []
+- Levallois technique
+topic_memberships:
+- topic: structure/topics/early-tools-objects-classification.md
+  role: primary
 source_refs:
-  - "02-sources/prehistory-ch01/full.md#L75"
+- 02-sources/prehistory-ch01/full.md#L75
 source_count: 1
 semantic_unit_refs:
-  - su-10
+- su-10
 verification_status: source_backed_only
 verification_flags:
-  - needs_evidence
+- needs_evidence
 created: 2026-11-17
-updated: 2026-11-17
+updated: '2026-12-04'
 missing_fields:
-  - steps
-  - outputs
+- steps
+- outputs
 field_notes:
   steps: 来源只用一句话概括工序，未列出分步操作
   outputs: 来源未说明剥取所得石片的形态或用途
 purpose: 以预制石芯的方式获得形状可控的石片，服务于莫斯特类型工具的形制要求
 inputs:
-  - 鳞片石石芯
+- 鳞片石石芯
 steps: null
 outputs: null
 ---

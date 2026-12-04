@@ -1,0 +1,21 @@
+{
+  "objective": "摄入并完整阅读提炼 E:/设计史论/md 设计史2",
+  "status": "processed_pending_user_review",
+  "phase": "full_text_distillation_recorded",
+  "updated_at": "2026-11-26T01:45:05+08:00",
+  "sources_registered": 21,
+  "sources_read_and_processed": 21,
+  "publication_cards": 19,
+  "evidence_collected": 864,
+  "images_archived": 412,
+  "images_visually_reviewed": 0,
+  "pending_full_reading": [],
+  "remaining": [
+    "内容复核与史实外部核验",
+    "图片逐张视觉判读",
+    "原书作者版次出版年ISBN待用户补充",
+    "本批研究主题建议待复核后应用"
+  ],
+  "audit_ref": "coverage-audit.json",
+  "summary_ref": "processing-summary.md"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "issue_id": "visual-ch31-3105-body",
+    "result": "deferred",
+    "effect": "none",
+    "attempts": [
+      {
+        "url": "https://collections.slsa.sa.gov.au/resource/B+54446",
+        "access": "web_tool_unavailable_then_http_browser_verification_challenge",
+        "content_read": false
+      },
+      {
+        "url": "https://collections.slsa.sa.gov.au/resource/B%2054446",
+        "access": "web_tool_unavailable",
+        "content_read": false
+      },
+      {
+        "url": "https://collections.slsa.sa.gov.au/resource/B+54446/1",
+        "access": "web_tool_unavailable",
+        "content_read": false
+      }
+    ],
+    "reason": "原始馆藏B54446未取得可读正文，未确认同一照片。检索到其他1934 Ford Coupe Utility的政府收藏说明不能替代这张照片的身份核对。"
+  },
+  {
+    "issue_id": "visual-ch30-0303-date",
+    "result": "deferred",
+    "effect": "none",
+    "attempts": [
+      {
+        "query": "El Chile Ilustrado 1901 57; El Chile Ilustrado 1905 portada; Sucesos Germán Riesco 1901 1905 portada Chile",
+        "access": "search_results_only",
+        "content_read": false
+      }
+    ],
+    "reason": "检索结果涉及不同刊物与人物材料，未定位同一期封面的完整原件；不能用总统任期或相近刊名倒推出刊头年份。"
+  }
+]

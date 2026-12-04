@@ -1,0 +1,612 @@
+[
+  {
+    "old_id": "ev-84ad15e74d86a761",
+    "new_id": "ev-20261125-141",
+    "doc_id": "design-history-ch04-medieval-europe-islam",
+    "location": {
+      "start": 37,
+      "end": 37
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-574932c6f711bd00",
+    "new_id": "ev-20261125-142",
+    "doc_id": "design-history-ch04-medieval-europe-islam",
+    "location": {
+      "start": 92,
+      "end": 92
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-5ee6995acb8b9b7e",
+    "new_id": "ev-20261125-143",
+    "doc_id": "design-history-ch04-medieval-europe-islam",
+    "location": {
+      "start": 108,
+      "end": 108
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-06bf6fcd28888f45",
+    "new_id": "ev-20261125-144",
+    "doc_id": "design-history-ch04-medieval-europe-islam",
+    "location": {
+      "start": 129,
+      "end": 129
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-68130c80e95e8d53",
+    "new_id": "ev-20261125-145",
+    "doc_id": "design-history-ch04-medieval-europe-islam",
+    "location": {
+      "start": 147,
+      "end": 147
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-bb323d5ad6f43c2e",
+    "new_id": "ev-20261125-146",
+    "doc_id": "design-history-ch04-medieval-europe-islam",
+    "location": {
+      "start": 181,
+      "end": 181
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-0f35ad34bb3512ec",
+    "new_id": "ev-20261125-147",
+    "doc_id": "design-history-ch05-asia-africa-americas",
+    "location": {
+      "start": 19,
+      "end": 19
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-3455287c58369ee6",
+    "new_id": "ev-20261125-148",
+    "doc_id": "design-history-ch05-asia-africa-americas",
+    "location": {
+      "start": 27,
+      "end": 27
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-797535a2c22b0bcb",
+    "new_id": "ev-20261125-149",
+    "doc_id": "design-history-ch05-asia-africa-americas",
+    "location": {
+      "start": 55,
+      "end": 55
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-be911c0c9ad32258",
+    "new_id": "ev-20261125-150",
+    "doc_id": "design-history-ch05-asia-africa-americas",
+    "location": {
+      "start": 85,
+      "end": 85
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-6207ce2f77f8ae95",
+    "new_id": "ev-20261125-151",
+    "doc_id": "design-history-ch05-asia-africa-americas",
+    "location": {
+      "start": 116,
+      "end": 116
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-7473e0abb432bfc8",
+    "new_id": "ev-20261125-152",
+    "doc_id": "design-history-ch05-asia-africa-americas",
+    "location": {
+      "start": 136,
+      "end": 136
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-48cac1f974610355",
+    "new_id": "ev-20261125-153",
+    "doc_id": "design-history-ch05-asia-africa-americas",
+    "location": {
+      "start": 181,
+      "end": 181
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d53224a592860a4e",
+    "new_id": "ev-20261125-154",
+    "doc_id": "design-history-ch05-asia-africa-americas",
+    "location": {
+      "start": 213,
+      "end": 213
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-be86739f3ba68d93",
+    "new_id": "ev-20261125-155",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 29,
+      "end": 29
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-61e4e10250019c01",
+    "new_id": "ev-20261125-156",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 49,
+      "end": 49
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-8deec40e4c1a4344",
+    "new_id": "ev-20261125-157",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 80,
+      "end": 80
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-afaea0f642974e8e",
+    "new_id": "ev-20261125-158",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 156,
+      "end": 156
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-964354724f907f8a",
+    "new_id": "ev-20261125-159",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 176,
+      "end": 176
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-dc053e58ccb4bc50",
+    "new_id": "ev-20261125-160",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 204,
+      "end": 204
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-40ea0d466c7c386c",
+    "new_id": "ev-20261125-161",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 517,
+      "end": 517
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-6ad2d74304a9a85f",
+    "new_id": "ev-20261125-162",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 550,
+      "end": 550
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-f370b3ecf6b31b02",
+    "new_id": "ev-20261125-163",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 560,
+      "end": 560
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a7a45ef5d073785f",
+    "new_id": "ev-20261125-164",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 584,
+      "end": 584
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-b6ff07e814fc5030",
+    "new_id": "ev-20261125-165",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 588,
+      "end": 588
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-db8811146a3b47bd",
+    "new_id": "ev-20261125-166",
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "location": {
+      "start": 648,
+      "end": 648
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-10712890e5a70aa4",
+    "new_id": "ev-20261125-167",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 30,
+      "end": 30
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-2b41f61fa1bdeeea",
+    "new_id": "ev-20261125-168",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 56,
+      "end": 56
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-39f849bb95003d63",
+    "new_id": "ev-20261125-169",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 62,
+      "end": 62
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-c03049ddb612cf8f",
+    "new_id": "ev-20261125-170",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 158,
+      "end": 158
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-18d2589e76b25fd6",
+    "new_id": "ev-20261125-171",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 160,
+      "end": 160
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-88f6810fd0453338",
+    "new_id": "ev-20261125-172",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 338,
+      "end": 338
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-4b81e0a023d9ac75",
+    "new_id": "ev-20261125-173",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 393,
+      "end": 393
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-05053cf53118881f",
+    "new_id": "ev-20261125-174",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 407,
+      "end": 407
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-52547d0044070532",
+    "new_id": "ev-20261125-175",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 439,
+      "end": 439
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a878bb9e3aba9d89",
+    "new_id": "ev-20261125-176",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 455,
+      "end": 455
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-e2aa808483834542",
+    "new_id": "ev-20261125-177",
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "location": {
+      "start": 485,
+      "end": 485
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-76ccb1339d11144d",
+    "new_id": "ev-20261125-178",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 21,
+      "end": 21
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-0cdbe6feb24aa9a0",
+    "new_id": "ev-20261125-179",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 51,
+      "end": 51
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-def3d6cc73c87019",
+    "new_id": "ev-20261125-180",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 83,
+      "end": 83
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-a628674a6a0817f7",
+    "new_id": "ev-20261125-181",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 95,
+      "end": 95
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-c37eff19ebe5de40",
+    "new_id": "ev-20261125-182",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 101,
+      "end": 101
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-2f39cd3e9696c603",
+    "new_id": "ev-20261125-183",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 111,
+      "end": 111
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d2a04943ef998ac5",
+    "new_id": "ev-20261125-184",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 476,
+      "end": 476
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-4ec65b38eeae072b",
+    "new_id": "ev-20261125-185",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 503,
+      "end": 503
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-f07427e142513ed4",
+    "new_id": "ev-20261125-186",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 525,
+      "end": 525
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-e368f89b297da40f",
+    "new_id": "ev-20261125-187",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 553,
+      "end": 553
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-85151b87bade065a",
+    "new_id": "ev-20261125-188",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 563,
+      "end": 563
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-474883ed625f314b",
+    "new_id": "ev-20261125-189",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 639,
+      "end": 639
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d497c4a06dd674a1",
+    "new_id": "ev-20261125-190",
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "location": {
+      "start": 698,
+      "end": 698
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-fb8354a59466cfab",
+    "new_id": "ev-20261125-191",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 19,
+      "end": 19
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d4f06e0d1d0b07bb",
+    "new_id": "ev-20261125-192",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 39,
+      "end": 39
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-01585a70fe80d79f",
+    "new_id": "ev-20261125-193",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 57,
+      "end": 57
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-16fe5193f78fb7bc",
+    "new_id": "ev-20261125-194",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 71,
+      "end": 71
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d6469812e656d664",
+    "new_id": "ev-20261125-195",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 85,
+      "end": 85
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-b0376b0f6c037d9a",
+    "new_id": "ev-20261125-196",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 87,
+      "end": 87
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-4da45b45f47be1db",
+    "new_id": "ev-20261125-197",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 93,
+      "end": 93
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d66516b9e9dd41cd",
+    "new_id": "ev-20261125-198",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 123,
+      "end": 123
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-d46453a1a3448f9b",
+    "new_id": "ev-20261125-199",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 175,
+      "end": 175
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-246e7f32daa62983",
+    "new_id": "ev-20261125-200",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 177,
+      "end": 177
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  },
+  {
+    "old_id": "ev-9d846bf623967b6d",
+    "new_id": "ev-20261125-201",
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "location": {
+      "start": 245,
+      "end": 245
+    },
+    "kind": "identifier_migration_not_new_independent_evidence"
+  }
+]

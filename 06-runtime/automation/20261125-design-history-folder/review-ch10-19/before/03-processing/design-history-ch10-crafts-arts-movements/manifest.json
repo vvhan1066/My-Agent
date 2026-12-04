@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch10-crafts-arts-movements",
+  "source": {
+    "path": "02-sources/design-history-ch10-crafts-arts-movements/full.md",
+    "sha256": "7e302cfd3a062dff4fc4042c73f5326949a5f76b14fceab8fdee675588b32b41",
+    "line_count": 434
+  },
+  "scope": {
+    "blocks_total": 29,
+    "blocks_read": 29,
+    "read_status": "full_text",
+    "images_archived": 16,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 434,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 29,
+    "mentions": 3,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 11
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "8ec910f37a0292c24fa9af446b3a5555547372827fb4902df09d2329c5522615"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "e5ffb8d0e94822f745c79aed420fe14d7eacb6ec77b5868ccf113540b99e774a"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "ba8117ce7565a76240523856de82f185541242b36e63d7888e6b97c75b4752c9"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "900e2ee925e9af933b775529bcb7b67b984e543e69193536361e98f859237d47"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "0ead8715e73c8eed3c8a3b5ea3104b885186f66823190195d76068a8994ecc35"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "8045df158ea30c98327a51f392ffd9942232757dd56b9f7a5cdb7a80ba8e8c8a"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "a5feb124d0b3c56ad8df1f5c1946a5379eed286ce1fbfb184d98e423e2c77296"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "1232e9a2f00bf02615e727424eb8469fd42c30f993fd3e0141bb71caff816483"
+    }
+  ]
+}

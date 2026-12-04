@@ -1,0 +1,562 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 29,
+  "evidence_applied": 29,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-369",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 19,
+        "end": 19
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——蓝色百合餐具以工人阶级为设计对象，但本章记载购买者主要是进步知识分子，目标用户与实际市场须分开。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将蓝色百合的工人阶级目标与其所述主要由进步知识分子购买的情况区分。",
+      "excluded_scope": "实际消费者构成和售价已用数据核实、低价足以使工人普遍购买，或生产年表已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-370",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 21,
+        "end": 21
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家居展览要求设计者标明成本，并为小公寓组织样板间和配套器物，价格与空间同时纳入展示。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述展览要求设计者标明花费，并为小公寓组织样板间及配套器物。",
+      "excluded_scope": "花费一定是制造成本而非售价、23例和所有参展者执行情况已核实，或展览实际使产品可负担。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-371",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 23,
+        "end": 23
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——奥列佛的艺术家通过工匠帮助探索分层玻璃工艺，产品成果不能只归为绘画艺术家的个人形式。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者明确提及艺术家在工厂工匠帮助下探索分层玻璃等方法，保留制造协作。",
+      "excluded_scope": "工艺完整步骤与材料名称已核实、Graal首创归属和人物年代已校勘，或末尾残缺人物身份完整。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-372",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 36,
+        "end": 36
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——沃尔沃早期原型以适应北欧气候为目标，原型选择与后来改循美国汽车模型的方向应区分。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将沃尔沃初期原型联系适应北欧气候的目标，并叙述后来转而参考美国车型。",
+      "excluded_scope": "气候适应或安全性已测试、十种原型和上市年表已外核，或转向的具体原因已确定。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-373",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 52,
+        "end": 52
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——DHB1001由艺术家和工程师合作，将胶木外壳、底座拨号与手持话筒整合；不沿用原文手机和手摇的技术分类。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本段描述合作者共同设计DHB1001，并将外壳、带拨号机制的底座和上置话筒结合。",
+      "excluded_scope": "仅凭这条断句引文确认合作者职业身份、手机与手摇的技术分类正确，或全部材料型号和标准采用史已外核。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-374",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 56,
+        "end": 56
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Svenskt Tenn由埃里克森创建并与弗兰克的家具纺织合作，现代零售与设计者之间存在组织分工。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述埃里克森创立Svenskt Tenn并与弗兰克的家具纺织设计分工合作。",
+      "excluded_scope": "成立、迁居与任职年表已独立核实、所有作品完整归属，或该公司代表北欧统一风格。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-375",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 82,
+        "end": 82
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Praktika餐具以嵌套减少小空间存储需求，却没有因获赞而吸引大众市场；Eva椅也因制造商不接受而先在自有车间生产。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者比较Praktika与Eva椅的大众市场接受，并叙述Eva椅找不到现有制造商而在自有车间制作。",
+      "excluded_scope": "Praktika完全没有大众市场、制造商明确拒绝的动机或最舒适坐姿已证明，以及嵌套实际节省空间的量。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-376",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 88,
+        "end": 88
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——马克利乌斯与阿尔瓦·麦达尔的住宅设计将职业母亲的育儿洗衣做饭压力与日托等公共设施联系，支持服务也是设计目标的一部分。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章把马克利乌斯与麦达尔的住宅设计目标联系职业母亲的照顾家务压力及日托基础设施。",
+      "excluded_scope": "服务实际减轻负担或满足所有家庭需求、合作完整归属与设施运行效果已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-377",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 100,
+        "end": 100
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——克林特与学生收集人体相关数据以指导家具比例，不能据此确认其家具已经通过现代人体工学测试。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述克林特与学生收集人体相关数据用于家具设计。",
+      "excluded_scope": "人体工学起源和首创、测量样本代表性及完整方法已核实，或家具通过现代人体工学验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-378",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 104,
+        "end": 104
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——库奇1932旅行椅直到1960才投产，设计时间与商业生产时间不应合并。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分旅行椅的1932设计与所述1960投产，支持将设计和商业生产分开记录。",
+      "excluded_scope": "年份与版本史已外核、瑞典地理用词和过于激进的因果可靠，或设计等同使用成功。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-379",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 112,
+        "end": 112
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——PH灯通过反复调整多层金属罩片曲率处理眩光，并持续改进设计；最大过滤效果为作者叙述。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述PH灯多层金属罩片曲率调整与持续改进，并把它联系于处理眩光。",
+      "excluded_scope": "最大过滤和视觉舒适已实测、具体型号材料及年代已核实，或受欢迎程度和宣传影响已有数据。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-380",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 144,
+        "end": 144
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Den Permanente为设计者提供直接展示销售渠道，BO把家具、织物、陶瓷、玻璃与照明汇集为家居供给。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述Den Permanente提供作品展示销售渠道，BO汇集家具织物陶瓷玻璃照明。",
+      "excluded_scope": "所有设计师皆可绕过制造商、价格确实可负担，或零售活动对全国现代设计接受的因果已证实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-381",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 146,
+        "end": 146
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——零售商通过销售承诺和推广支持生产工作间，克雷布斯等材料设计者参与产品价值形成。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者叙述德绍销售推广其他工作间产品，并提及科雷布斯的釉色及Saxbo等产品。",
+      "excluded_scope": "本段明确记载预先销售承诺、销量价格质量已核实，或Strengell赴美方向和人物履历可靠。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-382",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 165,
+        "end": 165
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Luxo在Anglepoise相似平衡机制上调整灯罩和底座，机制采用、外观变化、上市和授权应分别记录。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述Luxo与Anglepoise采用相似平衡机制，同时改动灯罩和基座。",
+      "excluded_scope": "1934设计和1937上市、专利授权与生产权因果及垄断销售范围已核实，或外观更吸引人为实测结论。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-383",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 189,
+        "end": 189
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——艾诺的Bölgeblick玻璃器皿用阶状波纹组织日用杯瓶碗盘，设计归属应保留艾诺而不统称丈夫作品。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者明确把Bölgeblick器皿归艾诺，描述其杯瓶碗盘的阶状波纹表面。",
+      "excluded_scope": "唯一可批量生产的玻璃类别和首次影响的优先权、耐用性或为所有人适用已验证，或完整作品归属已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-384",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 191,
+        "end": 191
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——阿尔托夫妇1933获奖的可堆叠玻璃系列直到1953才投产，获奖并不等于当时已可制造和供应。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分阿尔托夫妇玻璃系列的获奖与后来投产，支持获奖不等于同期生产供应。",
+      "excluded_scope": "没有同期生产就意味着技术上不可制造、1933与1953已外核，或最小号极端及其他系列成功的因果已确定。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-385",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 201,
+        "end": 201
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——阿拉伯公司以生产计划、有限自动化和艺术工作室共同组织产品，工业效率与艺术探索并存。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者并列Arabia的生产计划、有限自动化和艺术工作室，叙述制造组织与艺术探索。",
+      "excluded_scope": "三万种产品及所有赛事金牌、人物履历和效率提升已独立核实，或简化餐具确实面向所有人可负担。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-386",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 203,
+        "end": 203
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——AR餐具通过堆叠节省存储空间，并有奥索尔参与配件与后续系列，产品演进不是单一艺术总监独作。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本段描述AR的堆叠设计，并明确提及奥索尔设计汤匙和盖子等配件。",
+      "excluded_scope": "原文1993年份正确、节省空间的效果已测量，或单凭本条末尾残句完整确认后续替代系列。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-387",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 215,
+        "end": 215
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Stockmann设计室在自有销售之外也服务公共与商业室内，约翰森佩普涉及家具、纺织、室内和照明。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Stockmann设计室既服务店内产品也服务公共商业室内，并提及约翰森-佩普跨家具纺织室内照明工作。",
+      "excluded_scope": "每项作品独立署名与任职年表已核实、设计室原型影响链成立，或优秀与简陋是客观性能结论。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-388",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 227,
+        "end": 227
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——艾诺为儿童空间设计床、嵌套桌、矮书柜与固定架，家庭和儿童用品是其独立设计贡献。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确把儿童床、嵌套桌、儿童椅、墙架及矮书柜等设计归于艾诺。",
+      "excluded_scope": "这些物件没有任何协作者、原始委托空间和全部署名已核实，或儿童使用安全与发展效果已测量。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-389",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 235,
+        "end": 235
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——可堆叠凳子的弯腿研究由阿尔瓦与工厂负责人柯霍勒协作，制造技术贡献不能仅归建筑师。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述阿尔瓦与工厂负责人柯霍勒协作研究弯曲凳腿，保留制造技术参与。",
+      "excluded_scope": "所有家具均由该厂制造、木材人性化为性能事实，或具体木材结构和凳子项目身份已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-390",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 245,
+        "end": 245
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——艾诺的疗养院家具涵盖病床、易移动床头柜和临时支撑食物托盘的床头桌，具体使用任务比风格评价更明确。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将艾诺的疗养院家具联系病床、移动床头柜和食物托盘临时支撑等任务。",
+      "excluded_scope": "廉价耐用、易移动和医疗使用安全已测试，或与当代医院类型相似就代表符合现行要求。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-391",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 251,
+        "end": 251
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——疗养院委托连接陶瓷及灯具厂商，并为定量灯具的工业化提供机会；规模化促进只是本章推测。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述疗养院委托涉及陶瓷与灯具厂商，并推测定量订单为工业化生产提供机会。",
+      "excluded_scope": "委托必然导致规模化转型、具体产量成本及照明效果已测量，或所有产品作者归属已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-392",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 255,
+        "end": 255
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Artek同时处理产品销售、现代艺术展览和室内委托，艾诺负责管理，海金海默参与室内与工作图绘制。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Artek兼及销售、艺术展览和室内委托，并明确提及艾诺管理及海金海默参与室内和工作图。",
+      "excluded_scope": "创始人名单中玻璃厂的语法身份、完整任职年表和作品署名已外核，或国外欢迎和国内拒绝的原因已确定。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-393",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 267,
+        "end": 267
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——1939芬兰展馆由阿尔瓦与艾诺合作室内展区，以木材和摄影表征国家文化，不等同对国家进步的独立衡量。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将1939芬兰馆室内归于阿尔瓦与艾诺合作，并描述木材摄影表征国家文化。",
+      "excluded_scope": "所有展品含奶酪皆为木材、芬兰脱离苏联的年代术语正确，或国家进步和民族特征已由展览独立衡量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-394",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 279,
+        "end": 279
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——斯德哥尔摩展把海报日期数字与发光展览标志纳入传播设计，平面与现场装置互相联系。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述斯德哥尔摩展日期数字海报和悬挂于广告柱的发光展览标志。",
+      "excluded_scope": "传播设计确实导致功能主义普及、作品归属和日期全部外核，或现场识读性和可访问性已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-395",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 287,
+        "end": 287
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——贝克曼学校使教学与教师专业实践相联系，设计教育也可通过小型机构参与创意行业。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述小型校址、学生与教师专业作品的联系，以及学校面向广告时尚行业的培养。",
+      "excluded_scope": "创办者名单及任职年表完整、教学质量和人才输送已量化，或小型学校普遍优于其他院校。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-396",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 294,
+        "end": 294
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——因格哈特的电话簿以粗体、比例和间距建立信息层级，其交通项目结合目的地标志、手册与车辆室内。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述电话簿以粗体比例间距组织信息，并将交通项目中的标志手册和车厢室内联系。",
+      "excluded_scope": "首次专业设计师排名、1910合作年表与人物生卒均正确，或层级清晰和道路识读效果已实测。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-397",
+      "target": "ku-publication-design-history-ch26-scandinavia",
+      "doc_id": "design-history-ch26-scandinavia",
+      "location": {
+        "start": 301,
+        "end": 301
+      },
+      "source_ref": "02-sources/design-history-ch26-scandinavia/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——阿斯穆森的展览目录以不对称图文、留白和较大页码组织内容，局部排版做法不等于阅读效果已验证。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述展览目录使用不对称图文、留白和大页码的布局。",
+      "excluded_scope": "开创性及确切影响链已外核、布局实际提高理解速度，或可以补全末尾未完的杂志重设计叙述。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-scandinavia-20261127"
+}

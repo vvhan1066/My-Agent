@@ -1,0 +1,107 @@
+{
+  "doc_id": "design-history-ch35-china-siam",
+  "title": "第35章亚洲：中国和暹罗",
+  "source_file": "E:\\设计史论\\md 设计史2\\第35章亚洲：中国和暹罗.md",
+  "original_file": "original.md",
+  "original_sha256": "95f7182ac7d84a9c974ea2e59308c2d4bf10d795441cbf9af3c1ccd00e0f0e28",
+  "canonical_body": "full.md",
+  "body_sha256": "95f7182ac7d84a9c974ea2e59308c2d4bf10d795441cbf9af3c1ccd00e0f0e28",
+  "line_count": 474,
+  "assets": [
+    {
+      "path": "images/第35章亚洲：中国和暹罗/90ccee099e2b6ad2d392b2777f95ce26a67f2db94d3692d998e4879c6ad62516.jpg",
+      "bytes": 42508,
+      "sha256": "984423878f39b30af710cb09f985f7e25aff59514cd7ddc139b23cf156afcaab",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/516f54ac70a53ca37572e30212b8b155b9830c10a4cde4d900f545c215cafb5e.jpg",
+      "bytes": 41401,
+      "sha256": "21180534ee472ead481b42d3ae27bd8a0f8542aa63a1071eb8ad1a996b0d9896",
+      "source_line": 54,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/1d3448f8a50e9a61b9092a1fecc28270b15837363537c332755e747bbffac1fb.jpg",
+      "bytes": 146419,
+      "sha256": "0ee421f11308f657f6602848f2b52b74c9d0770be617b2b38bbe7e6a7d0136db",
+      "source_line": 63,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/aa1b5b83f251d7ea8a5a93c81e47ee15c21d762d3d4ce838d8b9d1dd0d598ebf.jpg",
+      "bytes": 13646,
+      "sha256": "b880ec7321abb9fd936174f140de56e5cb55ba962aaca84a2c635f452f44129e",
+      "source_line": 82,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/8f4033766e40a851cdf03b06633c66f377a0d847cbf0c9a94fb5515150bf33cd.jpg",
+      "bytes": 74864,
+      "sha256": "51460983f660947d329ae21cdf392c2632e132da7a6420ca1c204c6308b7d868",
+      "source_line": 87,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/d7d4c6615233b7880bec40ae6e4f39f87f2816e97466018290b20de78ee417a6.jpg",
+      "bytes": 64315,
+      "sha256": "3012a3cc6d3dd1629826e06f254fd7248e7a157de3f33e0bb474b419d4cb1b74",
+      "source_line": 102,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/dd14f5fe9d62d2bf8f2b28988255f7e3e339dc40630d3f62ec0c1bce7ff9f893.jpg",
+      "bytes": 140161,
+      "sha256": "da37b5d0d4ee603c4cb690080e1db0a323c61767077f8a986368402c49f2c6cf",
+      "source_line": 137,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/bbfe7303281bebe7a8eb4796f8de67a3a7a434d0d2bb8f30d433917e889ca065.jpg",
+      "bytes": 99154,
+      "sha256": "62f30c2af394882642ce16f66d20a344cd6413f889d2bce6b71ab4280cc519c1",
+      "source_line": 148,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/82dc74a11b8db2f5344337d1806c4963262307210b63160cb3af8c86f08705fa.jpg",
+      "bytes": 106999,
+      "sha256": "2ddc8d4ac227b72e9328b16140b4aabf902a098374611e63db56f5d90bb61cfa",
+      "source_line": 155,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/0dffb0c5643095ad24a014984825e6d0ad88712c299c35c6e0259c6b6fd296d2.jpg",
+      "bytes": 69120,
+      "sha256": "854f24571df967179e295661c3015877a4d27bfcda6a5f2b3ea2cfce465a4614",
+      "source_line": 194,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/94466cfd9c9b67435647ad87c69f3836c9d56093f1394f588de81a4bca9e3fe7.jpg",
+      "bytes": 102995,
+      "sha256": "6b998a82f4c5a898f20c0f9a06577cb1d9097d511b90686fa05ce8375acd5920",
+      "source_line": 241,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/49427285fef4a22c3cab4b8a87fa1252d538ea303743a476f9b88cd05048893d.jpg",
+      "bytes": 106215,
+      "sha256": "e395b531f517af597ac4c738f8d1db0315714c11ca39ea3a6eea0398bbfb0527",
+      "source_line": 266,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第35章亚洲：中国和暹罗/bc5afeaa976be69e231fde3f54cb7634c6ffa1812703ac225a36b52c3db165b8.jpg",
+      "bytes": 445242,
+      "sha256": "e4a52287457854f1403233c291ec540ddfca4c8b2b59a2eccfeb4328778c0619",
+      "source_line": 293,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

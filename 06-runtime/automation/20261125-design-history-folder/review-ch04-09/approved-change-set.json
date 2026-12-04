@@ -1,0 +1,179 @@
+{
+  "changeset_id": "cs-20261125-history-source-review-04-09",
+  "approved": true,
+  "approved_by": "agent",
+  "approved_at": "2026-11-25",
+  "authorization": "用户要求开始复核；Agent按verify技能批准上述来源级精确变更，不晋级外部验证状态。",
+  "plan": [
+    {
+      "path": "04-knowledge/units/publications/design-history-ch04-medieval-europe-islam.md",
+      "before": "ba9bc8f9da07a2e657f92c519204818a79e5f43ea0ce645d4cff50ca9aeea867",
+      "after": "ba9bc8f9da07a2e657f92c519204818a79e5f43ea0ce645d4cff50ca9aeea867"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch04-medieval-europe-islam.jsonl",
+      "before": "25dd75739d5b384cc822e1461090ff14e3bfc80bf932678aded128a957acff04",
+      "after": "f0061121eeb2302c5117969812c3e27968a3c362ff7a43da164b6e5755015aee"
+    },
+    {
+      "path": "03-processing/design-history-ch04-medieval-europe-islam/candidate-ledger.jsonl",
+      "before": "65905d3239c7ede555dc82ae33cfe3213c1cbe031ddc4be8a7a25b7373f1201f",
+      "after": "cec9de541890c2343f8375d3e7808ce6cf178eac7d741b125b554090b2e5e31f"
+    },
+    {
+      "path": "03-processing/design-history-ch04-medieval-europe-islam/review-20261125.json",
+      "before": null,
+      "after": "a0377cbee27b576fa741d16298d38b776fbc71ff3e31e474b4b652f459e513c0"
+    },
+    {
+      "path": "03-processing/design-history-ch04-medieval-europe-islam/manifest.json",
+      "before": "19e3d54c9e594ddf24f1d5a5472d9c2a9c92638c930e0bbad0ae433c13503438",
+      "after": "71b272f5a4f3362fc62ec6d31fb413f170b86c0c8aa5116859b120c0b2233f01"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch05-asia-africa-americas.md",
+      "before": "4ac209b115d1568726d784e5f22f31e53738eb3a29d843c5768ffe2462365911",
+      "after": "4ac209b115d1568726d784e5f22f31e53738eb3a29d843c5768ffe2462365911"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch05-asia-africa-americas.jsonl",
+      "before": "2240b60bb9d098f510f7710fcc991bc57b62c1ed82d8d6c3b146e6cedb01e888",
+      "after": "71e0b2adc5dba26ece77991c4c143d06d0255fc38734d6d786177e80d6e55292"
+    },
+    {
+      "path": "03-processing/design-history-ch05-asia-africa-americas/candidate-ledger.jsonl",
+      "before": "3ce1fdf442c01a3532f8583dc0abee374580a0a6d51a23bd4b667b5ff87751ce",
+      "after": "cbea09f8c37bba2c74c0d615f51ee026fc8c8e82e47082e4d72c221a95be088a"
+    },
+    {
+      "path": "03-processing/design-history-ch05-asia-africa-americas/review-20261125.json",
+      "before": null,
+      "after": "b44b435f5fe0a9b16d1452c91d0648fbbfc1290297d284249a7ab39137df834a"
+    },
+    {
+      "path": "03-processing/design-history-ch05-asia-africa-americas/manifest.json",
+      "before": "62b1660fd31cfca593cfb72c1d0f2c87892150b975ca438b98188e60a71387f8",
+      "after": "f190b67d464e40b0bea1fbdcac1244ecac5fcc26656a0bad743635e1a908c862"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch06-renaissance-ottoman.md",
+      "before": "09514083898f250e391580abb25ed6299b10b4c9fbe683f7d45e885e24280bf6",
+      "after": "09514083898f250e391580abb25ed6299b10b4c9fbe683f7d45e885e24280bf6"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch06-renaissance-ottoman.jsonl",
+      "before": "2cf0fd63eeeb8bcd31d69e7a7aad35efd1ac0f0f32f217ac8eb107db510e8ec0",
+      "after": "9481a0449e1298527c15892b6073441095ea6cad11444782c104acb3c3800cf5"
+    },
+    {
+      "path": "03-processing/design-history-ch06-renaissance-ottoman/candidate-ledger.jsonl",
+      "before": "11020b820fbae1d7a45f2bd657f2f7843df68becfc4339b05558c99c07183fc5",
+      "after": "72b422332e0f9442d16a979cf5a6a3ebe01332ffee4189ab0f62bb58976fa2ff"
+    },
+    {
+      "path": "03-processing/design-history-ch06-renaissance-ottoman/review-20261125.json",
+      "before": null,
+      "after": "19975994978de93f7e7dd5cbf33ac6cd5461f75fd573ca5b25e7367543a6781d"
+    },
+    {
+      "path": "03-processing/design-history-ch06-renaissance-ottoman/manifest.json",
+      "before": "e0812667d9c561f8341afd0fd7834f671c4ff42e25ecf813a896c7a49fb48ca9",
+      "after": "6c4da59f4de46f09c03ebcf1cb14373cb506ca7f89c36c582b5adb7f8ad4377f"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch07-cultural-encounters.md",
+      "before": "71a699089e46eab651dd57b0d92502729db2dd386b8c9794e08c6630d82b569d",
+      "after": "71a699089e46eab651dd57b0d92502729db2dd386b8c9794e08c6630d82b569d"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch07-cultural-encounters.jsonl",
+      "before": "e76c77e8f558345482c3b90947014cb04515667f0b1e11203f571fc5329ddc7e",
+      "after": "4239e78388308261aab6b74f095df98d7af8d1a4c27ef197c33b7f1bcda4cdfe"
+    },
+    {
+      "path": "03-processing/design-history-ch07-cultural-encounters/candidate-ledger.jsonl",
+      "before": "ac32aba79ffbaf8b69e82f7b2de926e3e00a5f7ce89b31859416b440c3b3272d",
+      "after": "819117a266a13f7802a448d33fc3e309ec4b710115784ece392bdf0662fe0ae1"
+    },
+    {
+      "path": "03-processing/design-history-ch07-cultural-encounters/review-20261125.json",
+      "before": null,
+      "after": "02513af8f217f5d22cf4bc48bd91ad37467487dbfac510e4cc2cc92eca094d33"
+    },
+    {
+      "path": "03-processing/design-history-ch07-cultural-encounters/manifest.json",
+      "before": "76c9fdb7048ff5e2a3e0ef383d138f6a22745cb6811137292de6369a0ee4074d",
+      "after": "8d3633cdb02530d250892cb1c40d38481beb07de5651671a24f2bd8a7f934237"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch08-industrial-revolution.md",
+      "before": "b3797ee0c70a72080aca7c692114bd43e1e8f27da72f4b2b6e66799e69747d18",
+      "after": "b3797ee0c70a72080aca7c692114bd43e1e8f27da72f4b2b6e66799e69747d18"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch08-industrial-revolution.jsonl",
+      "before": "368c8a1face29593f312e61d18b2a1128705f491417cbd3c19cbd0923e5873ed",
+      "after": "3aaa4251b8e46a4e5014c99675b3fe4e19a3e27a8d997599fcae3dbbdf7dde22"
+    },
+    {
+      "path": "03-processing/design-history-ch08-industrial-revolution/candidate-ledger.jsonl",
+      "before": "99e3b9586b38366183fdd9251233e38cdd3cac5f37ccb947468aaee1da63aa38",
+      "after": "af4d1414d2fad655c2726478d3d296ec6b224d0c7c41ea4ea28ec463fdbcd61b"
+    },
+    {
+      "path": "03-processing/design-history-ch08-industrial-revolution/review-20261125.json",
+      "before": null,
+      "after": "acdcbe6827c303c2c2174b2a9c61e1be445a47d2ac0528a0789e3ad77a801cf3"
+    },
+    {
+      "path": "03-processing/design-history-ch08-industrial-revolution/manifest.json",
+      "before": "334c1d115e8b87c904e15efc5fb755c1036bcc6d2b600d9fa7dba7e5b4722e7d",
+      "after": "3dbd6b7620bb0556f9f087033411ec0b38826e59d30e1d4a48476b9e975c7a31"
+    },
+    {
+      "path": "04-knowledge/units/publications/design-history-ch09-exhibitions-britain.md",
+      "before": "a82ea547bee9430ebbe9fd6b4d42715e0e7e35f34c55300846807d2074cc6607",
+      "after": "6d3f91d65a77fc010524612405b0d77eb214178ad1abca6ba1c40e87304a9f4c"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/design-history-ch09-exhibitions-britain.jsonl",
+      "before": "fbbaf8467fd3647d832c633d0766c5626d43b252259da26d51d8271dc63864f1",
+      "after": "64df9b8fbf939620c2d29cfe2be55f26301ca70d84047823c319c66a7c086448"
+    },
+    {
+      "path": "03-processing/design-history-ch09-exhibitions-britain/candidate-ledger.jsonl",
+      "before": "e9d1d67256088dbfe7cb5c79639ff20936cc13734de842c8f9fd5d75371251c4",
+      "after": "5150477bd0cc1ed9f99231db8e2fc2289990642fb39fb53afc28f85a8dc42d43"
+    },
+    {
+      "path": "03-processing/design-history-ch09-exhibitions-britain/review-20261125.json",
+      "before": null,
+      "after": "5a2af4da07885d9f74e0eb6a49fe2348cc3e1794244be37ba398421f754b0c5f"
+    },
+    {
+      "path": "03-processing/design-history-ch09-exhibitions-britain/manifest.json",
+      "before": "450ca5a15ac723ee8eaac44f13d03c2e0fa5093120727aa3f4ed9fb13c8eeab1",
+      "after": "1d13b8ca02accc8b5fbae99c89b835ab7a1970d617ab0d1c7daa2f7cc2fd2a16"
+    },
+    {
+      "path": "04-knowledge/quality/verification-log.md",
+      "before": "a12ef1890140a792615bb7534d24a91a680ea5a30599a64fb15507061cf4c927",
+      "after": "11e7e70a65a6eccab8e0902532a02d70b067d6d24fb6b6d33d145b4c684e5082"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history-folder/review-ch04-09/identifier-migration.json",
+      "before": null,
+      "after": "f07be1a1a65b52f9464bb249390a4675093b8bb0bd5f3e34012fe7e3c33b4d4f"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history-folder/review-ch04-09/review-summary.json",
+      "before": null,
+      "after": "670c5e6fe4e2863b1c42f18933133f91bfa8d7e63ba1db9baffe51849c513a59"
+    },
+    {
+      "path": "06-runtime/automation/20261125-design-history-folder/review-ch04-09/report.md",
+      "before": null,
+      "after": "e2963610d8caaa241ca392d817fb6ed0f476e120e4292206d889a49599675b03"
+    }
+  ]
+}

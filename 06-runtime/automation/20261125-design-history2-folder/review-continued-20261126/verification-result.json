@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "changed_text_files_checked": 50,
+  "immutable_files_hash_checked": 717,
+  "cards_validated": 19,
+  "candidate_states": {
+    "rejected": 48,
+    "deferred": 37,
+    "no_delta": 1
+  },
+  "external_log_rows": 45,
+  "images_targeted_visually_reviewed": 21,
+  "images_remaining_without_visual_observation": 391,
+  "evidence_total": 1282,
+  "applied_evidence_and_matching_logs": 216,
+  "batch_collected_evidence_unchanged": 864,
+  "pdf_supplement_hashes": 4,
+  "graph_nodes_unchanged": 125,
+  "graph_connections_unchanged": 131,
+  "scope": "机械一致性和明确记录范围，不是全部事实或864证据整批语义复核"
+}

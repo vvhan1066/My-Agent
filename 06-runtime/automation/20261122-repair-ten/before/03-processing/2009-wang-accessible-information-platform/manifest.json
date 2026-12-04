@@ -1,0 +1,74 @@
+{
+  "doc_id": "2009-wang-accessible-information-platform",
+  "source": {
+    "path": "02-sources/2009-wang-accessible-information-platform/full.md",
+    "sha256": "236a3bb4821dacc6910265bbd7fccb9313231ab2eb8b248d55db51be10b3f47c",
+    "line_count": 137
+  },
+  "mapping_granularity": "line-block",
+  "scope": {
+    "blocks_total": 10,
+    "blocks_read": 10,
+    "read_status": "full_text",
+    "images_archived": 6,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 137,
+    "content_lines": 137,
+    "noise_lines": 0,
+    "noise_line_numbers": [],
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 10,
+    "candidates": 2,
+    "ku_applied": 1,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "evidence_collected": 5,
+    "evidence_applied": 0,
+    "deferred": 1,
+    "mentions": 2,
+    "structure_nodes_created": 0
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "6325529ec3c4fc10c059c8bae0457ddd7c10a4e190eae20dec8cc884dcfe9142"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "6e20d1b2ede63fd1f8bd0bb4aea66e49dd86f1c73cec562de2cf3096b59bff41"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "6f592c3cb59e66e4db3e02ad1a319479a5eaa2d80bc6f85142f67586a41a238a"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "59c6f98a04f0a9e3f02e719f62a120a6a38c914f54e1b8fbb40c6035793eb3df"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "a402b24f2b857cc24a83958f622f5641a0fbbe69baff6ca6ad4f49b4c639ff10"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "1ecd38268415b925caee82b672662947cf7b3d70770f5e214c9a215be723a52b"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "15eb75b987182238e03b5290ece1eddff50f5d48c535ee7caaa3e7182cc3021c"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-11-21",
+  "not_claimed": [
+    "外部交叉验证",
+    "图像语义阅读",
+    "目标用户效果验证",
+    "所有概念穷尽抽取"
+  ]
+}

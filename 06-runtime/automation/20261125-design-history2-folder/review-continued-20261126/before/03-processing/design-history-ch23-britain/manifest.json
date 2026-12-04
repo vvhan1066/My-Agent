@@ -1,0 +1,74 @@
+{
+  "doc_id": "design-history-ch23-britain",
+  "source": {
+    "path": "02-sources/design-history-ch23-britain/full.md",
+    "sha256": "87906284e98adfc1334d5eeaa16fde99916a6ba7c1eb2e379f12b364f1b7f7b8",
+    "line_count": 529
+  },
+  "scope": {
+    "blocks_total": 33,
+    "blocks_read": 33,
+    "read_status": "full_text",
+    "images_archived": 20,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 529,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 33,
+    "mentions": 3,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 25,
+    "candidates_rejected_after_review": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "7cb1fa459d3d55b6de7a6a59d71a6c557cad7ea35478ac716d9cc78406389e24"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "810b481d370aaee6823da58f74cb73c3a9d1422ffbc1d3c907a805785646e295"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "3577b372b4343c73316b42d0f7b48aaacee508391f43cf335c98c8feb1a48269"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "0e40969814f10b87375d4282a42e8374ca716ef9453bb82d05d30b15faf25c07"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "33e20c8e654c261ab50a3cac52d572bcad373e8876e282d64a55438dfe5d8f6a"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "697b383b3dd4a3cdec7bcf80d2d881f2394d909e4eb655838cde74dbbcba29e7"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "d57a68923da0c14445c008a9a88a32467c94e431682f2ed7d0937507696a7c65"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "f7f096ccd2bcc608b978f4d9129e9c21bf4c0060fde5852515a5081cb37df64b"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "abf5028ffc21c35449ff8487dd6dfb105d142b5370a8a4ad6fc7b46f455f89ee"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-20261126.json",
+    "result": "candidate_reviewed_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

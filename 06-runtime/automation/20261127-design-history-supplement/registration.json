@@ -1,0 +1,34 @@
+[
+  {
+    "doc_id": "design-history-supplement-contents",
+    "lines": 72,
+    "semantic_units": 3,
+    "new_card": false,
+    "evidence_collected": 0,
+    "images_archived": 20
+  },
+  {
+    "doc_id": "design-history-supplement-prefaces",
+    "lines": 53,
+    "semantic_units": 5,
+    "new_card": true,
+    "evidence_collected": 9,
+    "images_archived": 0
+  },
+  {
+    "doc_id": "design-history-supplement-general-introduction",
+    "lines": 71,
+    "semantic_units": 5,
+    "new_card": true,
+    "evidence_collected": 10,
+    "images_archived": 0
+  },
+  {
+    "doc_id": "design-history-supplement-personal-note",
+    "lines": 75,
+    "semantic_units": 5,
+    "new_card": true,
+    "evidence_collected": 10,
+    "images_archived": 0
+  }
+]

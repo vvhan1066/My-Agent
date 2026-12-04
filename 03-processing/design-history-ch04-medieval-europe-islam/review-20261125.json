@@ -1,0 +1,85 @@
+{
+  "review_id": "rev-20261125-design-history-ch04-medieval-europe-islam",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-141",
+      "old_evidence_id": "ev-84ad15e74d86a761",
+      "location": {
+        "start": 37,
+        "end": 37
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者把行会描述为组织城镇手工业、制定规则和提供社会身份的机制，同时指出其对创新的限制。"
+    },
+    {
+      "evidence_id": "ev-20261125-142",
+      "old_evidence_id": "ev-574932c6f711bd00",
+      "location": {
+        "start": 92,
+        "end": 92
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "教堂建造被描述为建筑师与多个工种协作，并由绘图室图样转为木模板用于石刻制作。"
+    },
+    {
+      "evidence_id": "ev-20261125-143",
+      "old_evidence_id": "ev-5ee6995acb8b9b7e",
+      "location": {
+        "start": 108,
+        "end": 108
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "手抄书制作分为抄写、装饰插图与兼编辑排版的制作管理等职责。"
+    },
+    {
+      "evidence_id": "ev-20261125-144",
+      "old_evidence_id": "ev-06bf6fcd28888f45",
+      "location": {
+        "start": 129,
+        "end": 129
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "公共标志用于辨识旅馆和工坊，纹章的使用从家族扩展至行会、教堂和学院等机构。"
+    },
+    {
+      "evidence_id": "ev-20261125-145",
+      "old_evidence_id": "ev-68130c80e95e8d53",
+      "location": {
+        "start": 147,
+        "end": 147
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "来源将伊本·穆格莱的贡献解释为以几何比例建立书写规则，不在本轮确认其历史首创性或当前适用范围。"
+    },
+    {
+      "evidence_id": "ev-20261125-146",
+      "old_evidence_id": "ev-bb323d5ad6f43c2e",
+      "location": {
+        "start": 181,
+        "end": 181
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "来源在巴努·穆萨的机械叙述中介绍液体控制及流出过量时自动停止的装置，不采纳其中世界首次的优先权判断。"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+[
+  {
+    "label": "S1",
+    "doc_id": "2009-wang-accessible-information-platform",
+    "ku_id": "ku-publication-2009-wang-accessible-information-platform",
+    "title": "视力残障人士信息交互平台",
+    "authors": [
+      "王浩",
+      "刘红梅"
+    ],
+    "published_date": "2009",
+    "identifier": "1009-3044(2009)30-8440-02",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\2009-wang-accessible-information-platform.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\2009-wang-accessible-information-platform\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S2",
+    "doc_id": "undated-liu-context-aware-vui-design",
+    "ku_id": "ku-publication-undated-liu-context-aware-vui-design",
+    "title": "基于情境分析的视障人群语音用户界面设计方法研究",
+    "authors": [
+      "刘晓芳",
+      "付强"
+    ],
+    "published_date": null,
+    "identifier": "10.3969/j.issn.2096-3793.2025-13-057",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-liu-context-aware-vui-design.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-liu-context-aware-vui-design\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S3",
+    "doc_id": "2023-sun-context-vui-design",
+    "ku_id": "ku-publication-2023-sun-context-vui-design",
+    "title": "基于情境分析的视障者语音用户界面设计方法研究",
+    "authors": [
+      "孙大力",
+      "杨柳"
+    ],
+    "published_date": "2023",
+    "identifier": "1003-0069(2023)09-0122-04",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\2023-sun-context-vui-design.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\2023-sun-context-vui-design\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S4",
+    "doc_id": "2026-feng-inclusive-hearing-ride-hailing",
+    "ku_id": "ku-publication-2026-feng-inclusive-hearing-ride-hailing",
+    "title": "包容性设计视角下听障用户网约车APP界面设计研究",
+    "authors": [
+      "冯淑华",
+      "曹田"
+    ],
+    "published_date": "2026",
+    "identifier": "1003-0069(2026)13-0138-06",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\2026-feng-inclusive-hearing-ride-hailing.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\2026-feng-inclusive-hearing-ride-hailing\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S5",
+    "doc_id": "undated-wan-accessible-taxi-app",
+    "ku_id": "ku-publication-undated-wan-accessible-taxi-app",
+    "title": "针对视障人群的打车出行APP设计研究",
+    "authors": [
+      "万金",
+      "祁娜"
+    ],
+    "published_date": null,
+    "identifier": "10.3969/j.issn.2096-3793.2023-06-053",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-wan-accessible-taxi-app.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-wan-accessible-taxi-app\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S6",
+    "doc_id": "undated-liu-multimodal-job-app",
+    "ku_id": "ku-publication-undated-liu-multimodal-job-app",
+    "title": "无障碍设计理念下视障用户求职APP多模态界面构建与实证研究",
+    "authors": [
+      "刘庆立",
+      "刘晓潞"
+    ],
+    "published_date": null,
+    "identifier": "10.3969/j.issn.2096-3793.2026-20-025",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-liu-multimodal-job-app.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-liu-multimodal-job-app\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S7",
+    "doc_id": "undated-hu-low-vision-interactive-guidance",
+    "ku_id": "ku-publication-undated-hu-low-vision-interactive-guidance",
+    "title": "低视力人群交互导识设计需求与策略研究",
+    "authors": [
+      "胡珊",
+      "罗亦鸣"
+    ],
+    "published_date": null,
+    "identifier": "10.3963/j.issn.2095-0705.2026.03.004",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-hu-low-vision-interactive-guidance.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-hu-low-vision-interactive-guidance\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S8",
+    "doc_id": "undated-wang-color-recognition-interaction",
+    "ku_id": "ku-publication-undated-wang-color-recognition-interaction",
+    "title": "面向视障者的交互设计色彩识别研究",
+    "authors": [
+      "王佳怡"
+    ],
+    "published_date": null,
+    "identifier": null,
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-wang-color-recognition-interaction.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-wang-color-recognition-interaction\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S9",
+    "doc_id": "undated-zhang-accessible-live-streaming",
+    "ku_id": "ku-publication-undated-zhang-accessible-live-streaming",
+    "title": "人机融合智能视域下视障用户群体的无障碍直播平台的交互设计",
+    "authors": [
+      "张灿"
+    ],
+    "published_date": null,
+    "identifier": null,
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-zhang-accessible-live-streaming.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-zhang-accessible-live-streaming\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S10",
+    "doc_id": "undated-chang-sign-language-memory",
+    "ku_id": "ku-publication-undated-chang-sign-language-memory",
+    "title": "基于卡通动物形象的聋哑儿童手语记忆创新设计研究—以《心育》APP为实践案例",
+    "authors": [
+      "常宝丹",
+      "赵雪玉"
+    ],
+    "published_date": null,
+    "identifier": "10.3969/j.issn.2096-3793.2026-09-006",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-chang-sign-language-memory.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-chang-sign-language-memory\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S11",
+    "doc_id": "2025-wang-hearing-sensory-compensation",
+    "ku_id": "ku-publication-2025-wang-hearing-sensory-compensation",
+    "title": "面向听障用户的感官代偿交互设计研究",
+    "authors": [
+      "王秀娟",
+      "耿玟菲"
+    ],
+    "published_date": "2025",
+    "identifier": "10.20084/j.cnki.1002-4867.2025.12.016",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\2025-wang-hearing-sensory-compensation.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\2025-wang-hearing-sensory-compensation\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S12",
+    "doc_id": "2026-wang-accessible-visual-communication",
+    "ku_id": "ku-publication-2026-wang-accessible-visual-communication",
+    "title": "无障碍视觉传达设计的原则与实践面向特殊群体的信息传播优化策略",
+    "authors": [
+      "王雪",
+      "沈公奇"
+    ],
+    "published_date": "2026",
+    "identifier": "10.3969/j.issn.1672-9137.2026.2.042",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\2026-wang-accessible-visual-communication.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\2026-wang-accessible-visual-communication\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S13",
+    "doc_id": "undated-wang-digital-reading-networks",
+    "ku_id": "ku-publication-undated-wang-digital-reading-networks",
+    "title": "未见之见：视障者数字阅读界面的网络联结及秩序协商",
+    "authors": [
+      "王亚莘",
+      "张诗奕",
+      "刘彦成",
+      "李娜"
+    ],
+    "published_date": null,
+    "identifier": "10.19393/j.cnki.cn11-1537/g2.2025.01.022",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-wang-digital-reading-networks.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-wang-digital-reading-networks\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S14",
+    "doc_id": "undated-yang-materializing-morality-apps",
+    "ku_id": "ku-publication-undated-yang-materializing-morality-apps",
+    "title": "道德物化视阈下视障者智能手机应用程序的伦理困境审思",
+    "authors": [
+      "杨先顺",
+      "薛凯丽"
+    ],
+    "published_date": null,
+    "identifier": "10.15897/j.cnki.cn51-1046/g2.20240426.001",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-yang-materializing-morality-apps.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-yang-materializing-morality-apps\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S15",
+    "doc_id": "2024-li-hearing-media-representation",
+    "ku_id": "ku-publication-2024-li-hearing-media-representation",
+    "title": "《中国青年报》媒体矩阵中的听障群体形象研究",
+    "authors": [
+      "李燕"
+    ],
+    "published_date": null,
+    "identifier": null,
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\2024-li-hearing-media-representation.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\2024-li-hearing-media-representation\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S16",
+    "doc_id": "undated-li-smart-mobility-review",
+    "ku_id": "ku-publication-undated-li-smart-mobility-review",
+    "title": "视障人群智能出行产品设计现状及发展趋势",
+    "authors": [
+      "李艳乔"
+    ],
+    "published_date": null,
+    "identifier": "10.3969/j.issn.2096-3793.2024-02-051",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-li-smart-mobility-review.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-li-smart-mobility-review\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S17",
+    "doc_id": "2025-zhang-humanized-interaction-design",
+    "ku_id": "ku-publication-2025-zhang-humanized-interaction-design",
+    "title": "基于人性化设计理念的交互创新设计研究",
+    "authors": [
+      "张夏楠",
+      "王海帆"
+    ],
+    "published_date": "2025",
+    "identifier": "10.20055/j.cnki.1003-0069.002807",
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\2025-zhang-humanized-interaction-design.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\2025-zhang-humanized-interaction-design\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S18",
+    "doc_id": "undated-su-accessible-campus-wayfinding",
+    "ku_id": "ku-publication-undated-su-accessible-campus-wayfinding",
+    "title": "江苏高校智慧校园导视系统中的信息无障碍设计研究",
+    "authors": [
+      "苏力健"
+    ],
+    "published_date": null,
+    "identifier": null,
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-su-accessible-campus-wayfinding.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-su-accessible-campus-wayfinding\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S19",
+    "doc_id": "undated-chen-smart-interactive-packaging",
+    "ku_id": "ku-publication-undated-chen-smart-interactive-packaging",
+    "title": "针对残障人士的智能交互包装设计探索",
+    "authors": [
+      "陈达强",
+      "黄丹",
+      "刘毅"
+    ],
+    "published_date": null,
+    "identifier": null,
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-chen-smart-interactive-packaging.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-chen-smart-interactive-packaging\\full.md",
+    "verification_status": "source_backed_only"
+  },
+  {
+    "label": "S20",
+    "doc_id": "undated-fang-sensory-compensation-packaging",
+    "ku_id": "ku-publication-undated-fang-sensory-compensation-packaging",
+    "title": "感官代偿视域下视障群体包装多模态交互设计研究",
+    "authors": [
+      "方棋",
+      "夏忠军"
+    ],
+    "published_date": null,
+    "identifier": null,
+    "ku_path": "D:\\agent\\cangku\\MyAgent-vvhan\\04-knowledge\\units\\publications\\undated-fang-sensory-compensation-packaging.md",
+    "body_path": "D:\\agent\\cangku\\MyAgent-vvhan\\02-sources\\undated-fang-sensory-compensation-packaging\\full.md",
+    "verification_status": "source_backed_only"
+  }
+]

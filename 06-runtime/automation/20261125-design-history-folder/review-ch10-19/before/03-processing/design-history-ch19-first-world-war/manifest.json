@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch19-first-world-war",
+  "source": {
+    "path": "02-sources/design-history-ch19-first-world-war/full.md",
+    "sha256": "b101e8b552cb5c98f1d4b73aa2dd7c087f11321c1d9693197ae4c44374ebf3a0",
+    "line_count": 125
+  },
+  "scope": {
+    "blocks_total": 12,
+    "blocks_read": 12,
+    "read_status": "full_text",
+    "images_archived": 6,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 125,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 12,
+    "mentions": 2,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 11
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "dea6284941abf6960808ad09256e4336b29214045e7b8090bef09fcf482cec11"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "940878c6b2fb1663bc9bf4845ed471219e70c5b11eb2f79e24cde121ee99e23d"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "475025b9e4d8ef8f97dae05a1f41270fb3cac5730da84d4acf04c2fb9547cc30"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e67a913e833de9be2865b6f4dde59af412b59eaecffef2014a14f4506736c405"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "5b15b1ea3a980008255565503870bdb392d3ec3b473a931c74d028de7ef81633"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "c2169c0393ba67df7f8ce98b43688f0e3bc68081308e9f1e8ae29c71c5a0646d"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "46873c7d4052972000fbfe9ba220fb80cba574c39e3d25d6524603d02a82ceb6"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "2321363380b3cdd4b4d3e14bd34cc7e357d27589c48969355df95134382b3631"
+    }
+  ]
+}

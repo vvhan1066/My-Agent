@@ -1,0 +1,15 @@
+{
+  "scope": "cumulative_candidate_snapshot_and_targeted_image_observation",
+  "reviewed_candidates": 5,
+  "rejected_candidates": 5,
+  "deferred_candidates": 0,
+  "no_delta_candidates": 0,
+  "external_candidates_checked": 3,
+  "knowledge_verification_status": "source_backed_only",
+  "full_card_864_evidence_review": "not_performed",
+  "images_targeted_visually_reviewed": 31,
+  "details": "06-runtime/automation/20261125-design-history2-folder/review-italy-americas-visual-20261126/candidate-decisions-cumulative.jsonl",
+  "previous_checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-europe-visual-20261126",
+  "original_candidate_decisions_changed_this_round": false,
+  "separately_tracked_image_doubts": 0
+}

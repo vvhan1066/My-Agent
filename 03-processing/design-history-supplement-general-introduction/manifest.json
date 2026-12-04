@@ -1,0 +1,75 @@
+{
+  "doc_id": "design-history-supplement-general-introduction",
+  "source": {
+    "path": "02-sources/design-history-supplement-general-introduction/full.md",
+    "sha256": "c3faf3a9997bc6ee8ab562b1e368d5313eb7708f046a3bab9ab44d3d69ae8400",
+    "line_count": 71
+  },
+  "scope": {
+    "blocks_total": 5,
+    "blocks_read": 5,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 71,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 5,
+    "mentions": 2,
+    "candidates": 2,
+    "ku_applied": 1,
+    "evidence_collected": 0,
+    "evidence_applied": 10
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "3dee989dd44d125fdb8c7f437538d4fff3777c9a11e50ca656034433d1f727b1"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "412f0d9bd5a02745054ee694d5d8194f624a109202108dd349b50ec38c4e9360"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "64733707ded281663f84e5ea019073003f956d3b8854ba204f16cab12377867c"
+    },
+    {
+      "file": "mention-admission-review.md",
+      "sha256": "5ccdb7d889d849b953afa099d2b0e598383b9e877b39373221a061ab25bf0112"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "e2228e6a4a1d69a14c52deaf2ed2bc226d8c6a6bf1a31b7a38f20ffa44285bf8"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "31d2a0feddfa574e8e871f7d6ef1e7df853062a7c5265e776156be425890f669"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "ae15a4c4f60b7e0662dfe5d2aad621841bad10295f331c8f825e11419a5a240b"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "0ce788efaea0007af8375c3172c0d682ed23a1c91640ac7a000754f974336271"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "fa01b993bf7a5b71c407f9e1271aff260320252cc32733e1495215db91e47181"
+    },
+    {
+      "file": "evidence-review-20261127.json",
+      "sha256": "dc288e5998213bfccf3a6a2269fd56e4d5b3afdf5cc343f0cacc5a186f188af6"
+    }
+  ],
+  "evidence_review": {
+    "file": "evidence-review-20261127.json",
+    "scope": "source_attributed_only"
+  }
+}

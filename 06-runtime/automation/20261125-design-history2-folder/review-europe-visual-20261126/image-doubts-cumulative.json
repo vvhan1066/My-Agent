@@ -1,0 +1,35 @@
+[
+  {
+    "issue_id": "visual-ch30-0303-date",
+    "doc_id": "design-history-ch30-chile-argentina",
+    "source_line": 109,
+    "caption_line": 110,
+    "status": "deferred",
+    "question": "图30.03封面刊头年份与图注1905是否一致？",
+    "observation": "低清图刊头看似1901，不能确认是否存在印刷、重刊、图注或字形辨读问题。",
+    "needed": "更高清封面、原版图注或该期出版物馆藏记录",
+    "effect": "none"
+  },
+  {
+    "issue_id": "visual-ch31-3105-body",
+    "doc_id": "design-history-ch31-canada-australia-new-zealand",
+    "source_line": 318,
+    "caption_line": 319,
+    "status": "deferred",
+    "question": "图31.05的双门跑车称呼是否准确？",
+    "observation": "照片可见驾驶室后方的开放式货厢；具体车型与称呼需核对。",
+    "needed": "图注所列南澳大利亚州立图书馆B54446原始记录及车型说明",
+    "effect": "none"
+  },
+  {
+    "issue_id": "visual-ch25-2525-date",
+    "doc_id": "design-history-ch25-central-eastern-europe",
+    "source_line": 676,
+    "caption_line": 677,
+    "status": "deferred",
+    "effect": "none",
+    "question": "图25.25所示封面年份与图注1924是否一致？",
+    "observation": "图内右上日期看似1925年，邻接图注写1924年；尚未定位完整刊号及原件。",
+    "needed": "该期完整封面的高清图像、准确刊号与馆藏或原版图注记录"
+  }
+]

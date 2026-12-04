@@ -1,0 +1,64 @@
+{
+  "doc_id": "undated-li-smart-mobility-review",
+  "source_sha256": "c0f37c4d82da84a07cd8c8f339bdc2e6f5c3659b9d01b9e6574dde041815176c",
+  "line_count": 162,
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "blocks_read": 17,
+  "semantic_units": 17,
+  "ku_applied": 1,
+  "evidence_collected": 4,
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "2ec187a42ccf8daff72116d7f449d025cba714e4daa8434c487fb4f5c8f390e8"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "9a456b0a616a040d10cae671e260cd010a0504b70d872db95b4179a9629c8cbc"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "fb96afbc9abb8581b84037a5b82f938c39f0598d9020fea7e08fcbc87cf58fd0"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "daa7bdd9716cb971c5f22a88677105c8758d08a89f0b55174866d750bb06d0b7"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "f164e1cac66ed411270442b5d8217146ef1f67033ac16c135d8e114b5a35789f"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "574c08f1d5ae06915a7377703f479cdc7d51496c010cf83c722fea0bc60dd668"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "b8cc168be322f170637b86e117a3c2002bb5feeb89dd76836a7fc6d07d742f8f"
+    }
+  ],
+  "review_status": "routine_corrections_applied_pending_final_review",
+  "repair_work_package": "06-runtime/automation/20261122-repair-four",
+  "counts": {
+    "candidates": 3
+  },
+  "topic_classification_work_package": "06-runtime/automation/20261122-publication-topics",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 0,
+    "existing_collected_applied": 4,
+    "new_evidence_applied": 0,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 4
+  },
+  "remaining_review_counts": {
+    "no_delta": 1
+  }
+}

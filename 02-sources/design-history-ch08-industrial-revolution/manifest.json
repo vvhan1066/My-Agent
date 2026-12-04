@@ -1,0 +1,156 @@
+{
+  "doc_id": "design-history-ch08-industrial-revolution",
+  "title": "第8章 欧洲与美国的工业革命",
+  "source_file": "E:\\设计史论\\md 设计史1\\第8章 欧洲与美国的工业革命.md",
+  "original_file": "original.md",
+  "original_sha256": "b29274b6c714726beea1dc80bc75e9d5d36dcbe9c2073a09568dbe47d6315f42",
+  "line_count": 802,
+  "assets": [
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/0fa0bfb4cc48c67e1fb9c87ebbc5723860546aa9a41aaacd44cf8496171e3856.jpg",
+      "bytes": 85310,
+      "sha256": "c5fde7946c6f4ce8942b0409bba46a7c685eae627c69801614f1054d88984f0e",
+      "source_line": 9,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/21f4f97d8326ed3f3975c4f85ce064856e7d71d5b1054d353af6cd01b9aae10b.jpg",
+      "bytes": 96040,
+      "sha256": "9b70b507949522deeaaf0c12fa58ce65557a600057763760ced9585234f8444c",
+      "source_line": 27,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/1213198e5caab4755275d4e496e05399cc1f680f217cb1f54151a85e9c6e8ee4.jpg",
+      "bytes": 133285,
+      "sha256": "10005ef1dba19c8e5555c87d166a2b3829d1eaeb5f5334b3b345b2835ed81bd2",
+      "source_line": 47,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/a551a6ef50ea0e9d9f3666e036902807c9cede259191c45fa574f36bffd6aa71.jpg",
+      "bytes": 87454,
+      "sha256": "2c0a7bab2e7536f5baa26cdcf5fdf4d2d53c3b242c8855efa9458206572a4253",
+      "source_line": 65,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/f6d34e763e42926c1878be014ec448548d2ca770e84b8f0f2e74c82aa5028d28.jpg",
+      "bytes": 103368,
+      "sha256": "6c6e0c7f065427cac0ae9c3dab795ff6483f123af004a46032c148d63569c838",
+      "source_line": 79,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/61db0f19cd318c03b4d46ebde4a7fa1f2a7af965ef79ac3184a316b1b26a2be1.jpg",
+      "bytes": 45534,
+      "sha256": "648ac691c4a3405f1739cbe973585a7983f175c82844fbbb711ebb4da757364d",
+      "source_line": 97,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/4ff638d986b20d6fc400f726d93f2a44bdaa819453773481127d9d0b9ad7f47d.jpg",
+      "bytes": 63052,
+      "sha256": "71a6086da24e86bec482985ac97fc9817a7efc28b6b050675626fc73abaf33a6",
+      "source_line": 386,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/910ba355a2bc3c5fef74ac55d64b7ac0c7ce08ac1a0a19c2dc8b6cda64f4f084.jpg",
+      "bytes": 26765,
+      "sha256": "ea5b92007c7ee98d124c089882e1edfcf2c117fa5f429ca15625c0e41216210f",
+      "source_line": 401,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/770919657dce278d87c724eb3653036d29d16a00e53c81f07fac9050be3baf34.jpg",
+      "bytes": 110163,
+      "sha256": "381ba671abdfd70e7c444c493e6e5a1bbea483e519c1e70b1b90189434fb2a01",
+      "source_line": 486,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/7ac24a22195fac454f2856981d5c78e1f25da0ff97c60ca8763828b137cc03d4.jpg",
+      "bytes": 88450,
+      "sha256": "aa48a10a98577b34228ab84fc6d56a135c98fd6f9d8795e9c97e4c1486daad05",
+      "source_line": 521,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/776b2baed77c9b1247ce333f94e86688b75bb4756f94223fa99ea12c7768fdf3.jpg",
+      "bytes": 308549,
+      "sha256": "301b006e42c4d9e9468b0fd34511cd86d31a943fc88742efc69d33f919e34bc0",
+      "source_line": 533,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/059c218015d85039d64c891f5bc3724e0ed91cd6a6f74b1e40d1f90a693498bc.jpg",
+      "bytes": 247394,
+      "sha256": "9efe71bcf4bdc46b0003a334fbb4c18458a64049f343252cca14111830ba1c97",
+      "source_line": 549,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/b90cd9c718a9c0389fb61bf1663e4d1fdb78e5a5e6983b59e8b0bbaab2ad73bf.jpg",
+      "bytes": 37875,
+      "sha256": "1fd3abc4771fa0e23b2c6f5c2548f201ee92176a49fb559995cc6e1a351cdf16",
+      "source_line": 557,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/65e1f4df83e1ec05fe1059378ffa5b9631d6d3b3148c3cd86b2e1c1f7db54001.jpg",
+      "bytes": 87093,
+      "sha256": "fdc81488c7043452f722c7b14773ffd127569673a8bb8bab8926a1c5f7767acc",
+      "source_line": 587,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/90f2f58ed2b80529a2605559386d47abca69b2792425a67dedfe523cc2dd8127.jpg",
+      "bytes": 81874,
+      "sha256": "d286d878cf739c57b9440d4814bec74190454ad5814a7ae3f87583222de6ac09",
+      "source_line": 602,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/bf14eb84c51723b2bae13856fd7acbba5b43bccb133f43a54ace76bc52b48eee.jpg",
+      "bytes": 110071,
+      "sha256": "84b57dcedf7db94815a5dbd2514522daa9585add65dbc02c13b74c9e6624b046",
+      "source_line": 621,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/5ce53fa6169ce89989fbd038cc7839e0279f2b2db0d5e54ef4795e5033f36f90.jpg",
+      "bytes": 23707,
+      "sha256": "5e08db524f1a8d52df730983689cd1634f34eacea2c85dde35f6372c4f3fff2a",
+      "source_line": 635,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/956a64bd8b484199406200ad09a2e5f36acc8fba3befa7f31cdba8e0b355dcf1.jpg",
+      "bytes": 67583,
+      "sha256": "510eaa17972c98c8afb208fc3ae3db329ef9da3609347137397c1769b90919c4",
+      "source_line": 655,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/caf3aa2cbdb0fe3b942c74c90cd4aeb5cfb9f86fb5672c0c3d6df3d5cf4b2a09.jpg",
+      "bytes": 124600,
+      "sha256": "96225059663d177736807adbd8b539aa85d6377357fd4ceab906829ec60cbaed",
+      "source_line": 665,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第8章 欧洲与美国的工业革命/6301ce2f20d767da35005cd10c3989a7540c806494fc590d804aa4a0717e5934.jpg",
+      "bytes": 129493,
+      "sha256": "55c0a49984103c897d68372452738432c3dd7b32d405168da6ce02ed7b3c69fb",
+      "source_line": 694,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "b29274b6c714726beea1dc80bc75e9d5d36dcbe9c2073a09568dbe47d6315f42"
+}

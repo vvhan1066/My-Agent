@@ -1,0 +1,74 @@
+{
+  "doc_id": "design-history-ch31-canada-australia-new-zealand",
+  "source": {
+    "path": "02-sources/design-history-ch31-canada-australia-new-zealand/full.md",
+    "sha256": "43333d92cc878cacad9eb810e0bec6824b3b99b6d95542f327f9ebc0dc5c9158",
+    "line_count": 896
+  },
+  "scope": {
+    "blocks_total": 57,
+    "blocks_read": 57,
+    "read_status": "full_text",
+    "images_archived": 14,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 896,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 57,
+    "mentions": 0,
+    "candidates": 7,
+    "ku_applied": 1,
+    "evidence_collected": 70,
+    "candidates_rejected_after_review": 3
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "8bbb551dcbc04a666d68ad22512e7d6ed74ff0eaac33e000c39c031453233a37"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "c519727a36f3e20ca3fd6163e304c7dcfc2d6a285176dc4f9f752ecbb40a821d"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "127f08991378789edcd696be7f6dea825cfc72243d1f2514182af43e4e544e46"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "9320f4efabccf729cdd5ef9932cf5e63a495e74bb097954f9334063dc390801b"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "95771ab210048f3b00ff4bd9afa08af2751609c9401187637517def1cfcd0972"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "5941e33a49d86fb87b21a5974d1e821ea67e4391293f237cc1323b06b7c131fb"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "2d3277fc5e44eccb964c3a6f88009ddb43615a0f58d485f8768265a0075203b6"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "0bcb072155d70ce2ed4b96cef9ece47cb2c525fe13ec45f86701d32e7dac101c"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-20261126.json",
+    "result": "candidate_reviewed_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

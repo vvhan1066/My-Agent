@@ -1,0 +1,81 @@
+{
+  "doc_id": "design-history-ch11-exhibitions-europe",
+  "source": {
+    "path": "02-sources/design-history-ch11-exhibitions-europe/full.md",
+    "sha256": "2916b0cc9d5f0bc7f9e9a62052f97fad8b78e2a4aafbc5e4ed8db38c2e3eb6b3",
+    "line_count": 444
+  },
+  "scope": {
+    "blocks_total": 33,
+    "blocks_read": 33,
+    "read_status": "full_text",
+    "images_archived": 16,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 444,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 33,
+    "mentions": 4,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 12,
+    "evidence_applied": 12
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "f1b7d7935e7d14017be0470b4fa1cf11ccce40e82204efc25b4139567b05b8ae"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "f0449d849b20afe49f6443922935bd427c81192bf1b5c54159aa4c3dc8f03243"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "5c07817dd723cde6f790226b8d5ea44781e6077f9e7c9b9453f42399edf2724f"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "5b32a71fd7f4998d2b863d256dc8db617eb463633f9a7e0b67a71223dfde8bb5"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "ed99548a100dcded9ebb97a1180e9a8b873c3d40b12069dbc530159071207ada"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "a4dceff62a4b49b5207ba927e3fc04da1f28618382d0a91e9b5d37aa4f5efc0e"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "ccf2daaeff3e421e965f45582e7f8ea7847d9b98bf78e17d152a719cbbd8a350"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "ccc933e9c5733b7ff555ae87028423e7cd4b6f3788b38e95f294dcb3d9ba366a"
+    },
+    {
+      "file": "review-20261125.json",
+      "sha256": "280b35dae15fec1ae7e56129b031f2b0f31a67ae03ba9bf8baff363bf1591a90"
+    }
+  ],
+  "review": {
+    "file": "review-20261125.json",
+    "result": "reviewed_at_source_level",
+    "reviewer": "agent",
+    "verification_status": "source_backed_only",
+    "external_pending": true,
+    "human_review_pending": true
+  },
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "remaining_review_counts": {
+    "deferred": 2,
+    "rejected": 1
+  }
+}

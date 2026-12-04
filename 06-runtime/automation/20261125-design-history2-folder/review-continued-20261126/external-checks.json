@@ -1,0 +1,155 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-vol2-introduction-defer-02",
+    "url": "https://www.regjeringen.no/en/the-government/previous-governments/regjeringer-siden-1814/historiske-regjeringer/ministries-1905---1940/christian-michelsens-government-1905---1/id507098/",
+    "anchor": "Norway / dissolution of the union 1905",
+    "hit": "挪威政府历史记1905年解散与瑞典的联合，足以排除各国一同于1917年独立的合并断言。",
+    "miss": "不由本条补齐芬兰、丹麦、瑞典的全部建国史；原句主语仍需原版。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch21-weimar-germany-defer-03",
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co15726/ernemann-ermanox-f-2-rigid-miniature-camera",
+    "anchor": "Ernemann Ermanox F.2 rigid / museum object",
+    "hit": "博物馆此款Ermanox藏品使用4.5×6厘米玻璃版或散页片，不支持把Ermanox概括为与莱卡同用35毫米电影胶卷。",
+    "miss": "只核明确型号及全称概括，不声称已核全部相机变体或上市日期。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch21-weimar-germany-defer-04",
+    "url": "https://www.klingspor-museum.de/KlingsporKuenstler/Schriftdesigner/Trump/GTrump.pdf",
+    "anchor": "Georg Trump / Signum / PDF第5页",
+    "hit": "博物馆字体资料表将Georg Trump的Signum列为1955年；原文L460接L470所指1920年代活动与此时点不符。",
+    "miss": "不猜测原文想写的另一字体名，不核全部书籍版本或City各字重。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch23-britain-defer-01",
+    "url": "https://artsandculture.google.com/story/vgVRnsVSRzTnXA",
+    "anchor": "RIBA exhibit / Broadcasting House / Raymond McGrath",
+    "hit": "RIBA展览说明区分大楼建筑师George Val Myer和1930年任装饰顾问的澳大利亚人Raymond McGrath，原段混同角色。",
+    "miss": "只核角色与身份，不代写整个室内团队及其全部分工。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch23-britain-defer-02",
+    "url": "https://dbmuseum.de/en/nuremberg/vehicles/fliegender-hamburger-vt-877",
+    "anchor": "DB Museum / Fliegender Hamburger VT 877",
+    "hit": "铁路博物馆说明它属于德国国家铁路，制造者为格尔利茨WUMAG，线路为柏林—汉堡，不是美国Burlington Zephyr。",
+    "miss": "不裁定世界首辆流线列车；页面不同位置生产年份不一，本轮不取其生产年份。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch23-britain-defer-03",
+    "url": "https://www.carrier.com/us/en/history/invention-of-air-conditioning/",
+    "anchor": "M.V. Victoria / June 1931 / Carrier",
+    "hit": "制造商历史明确1931年Victoria首航时装有Carrier空调，早于本章L243的1935年Orion，足以排除Orion为世界首艘的无条件概括。",
+    "miss": "不把Carrier品牌内首例替换为世界首例；1935年同期报道仅检索摘录也把Orion限定为澳洲航线的英国船。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch24-western-southern-europe-defer-03",
+    "url": "https://museoreinasofia.es/en/collections/artwork/portrait-ii/",
+    "anchor": "Reina Sofía / Miró / Catalan Peasant in Revolt",
+    "hit": "馆方1937西班牙馆说明将The Reaper（Catalan Peasant in Revolt）明确对应米罗的大幅壁画，不是雷诺的一组照片。",
+    "miss": "不否认雷诺制作过其他展馆摄影壁画，不核该展馆全部展品。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch25-central-eastern-europe-defer-03",
+    "url": "https://culture.pl/en/artist/mieczyslaw-szczuka",
+    "anchor": "Adam Mickiewicz Institute / Mieczysław Szczuka",
+    "hit": "机构人物页记1927年死于塔特拉山，排除由1929年再加两年推得的1931年。",
+    "miss": "只核死亡年份；英波页面出生年有差异，本轮不填写出生年或Europa各版日期。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch26-scandinavia-defer-03",
+    "url": "https://www.dengamleby.dk/mere-om/dansk-plakatmuseum/plakatkunstnere/danske-plakatkunstnere/sven-brasch/",
+    "anchor": "Dansk Plakatmuseum / Sven Brasch",
+    "hit": "海报博物馆人物页确认Brasch的广告与电影海报活动；原文L303也写Brasch，但这些不足以独立确认本张图26.19署名。",
+    "miss": "未取得原作对象的博物馆馆藏署名。再版商目录虽把同名同图海报署Brasch，仅留检索线索，不把商业再版当决定性原作凭据。",
+    "conclusion": "partial",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch28-united-states-defer-05",
+    "url": "https://collection.sciencemuseumgroup.org.uk/objects/co25852/pneumatic-cycle-tyre-tyre",
+    "anchor": "Science Museum Group / object 1910-65 / 1888 pneumatic cycle tyre",
+    "hit": "博物馆藏有1888年自行车充气轮胎，早于1934年Aerocycle，排除其为第一辆有充气轮胎自行车的无条件说法。",
+    "miss": "不裁定所有早期轮胎发明优先权，也不把宽胎或低压子类型的首例一并判定。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch30-chile-argentina-defer-04",
+    "url": "https://acervo.mnav.gub.uy/artistas.php",
+    "anchor": "Museo Nacional de Artes Visuales / artist 73 / Milo Beretta",
+    "hit": "国家视觉艺术博物馆艺术家记录73记1875年12月29日出生、1935年12月27日去世，馆藏作品页亦标1875—1935；支持候选中的1875。",
+    "miss": "只核生年；不核住宅全部设计归属、合作效果或Mira拼写来源。不新建人物卡或正式claim。",
+    "conclusion": "consistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch31-canada-australia-new-zealand-defer-04",
+    "url": "https://group.mercedes-benz.com/company/tradition/founders-pioneers/carl-benz.html",
+    "anchor": "Carl Benz / patent 37435 / 1886",
+    "hit": "企业历史记Benz汽车专利为1886年，与把德国首台内燃机汽车推迟到1896年来解释1897只晚一年不符。",
+    "miss": "不由本页证明澳洲1897车型的首例地位或其他四驱优先权。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch32-near-middle-east-defer-04",
+    "url": "https://collection.sciencemuseumgroup.org.uk/people/ap26972/egyptian-state-railways",
+    "anchor": "Egyptian State Railways / institutional history",
+    "hit": "博物馆记1851年合同及建设、1854年首段通行、1856年全线完成，排除1956年启动。",
+    "miss": "明确区分建设、部分通行及完工；不简单用1856替换启动年，不核全非洲优先权或后续车辆厂商。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch36-japan-defer-03",
+    "url": "https://sugiurakohei.musabi.ac.jp/",
+    "anchor": "武蔵野美術大学 美術館・図書館 / 杉浦康平档案",
+    "hit": "大学档案介绍明确杉浦康平生于1932年，不能由其本人于1926年创办摄影室。",
+    "miss": "不自动以杉浦非水替换；实际工作室创办者、名称及日本首例仍需准确资料。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch36-japan-defer-06",
+    "url": "https://english.seoul.go.kr/seoul-views/meaning-of-seoul/1-history/",
+    "anchor": "Seoul Metropolitan Government / streetcars 1899",
+    "hit": "市政府历史将首批电车记为1899年；结合本轮Benz汽车1886年专利资料，原文把电力汽车一并提前到18世纪末的组合不能采纳。",
+    "miss": "电车不是汽车；1899不当作所有电力、汽车、电报的共同首用年，也不确认东亚第一的全称。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-01",
+    "url": "https://www.deutsches-museum.de/assets/Forschung/Archiv/Download/Findbuecher_PDF/NL_207_Zuse.pdf",
+    "anchor": "Deutsches Museum Archiv / NL207 / PDF第9页",
+    "hit": "博物馆档案生平将Z1实验机完成记为1938年、Z3演示记为1941年5月12日，已核清原段存在机型与日期错接。",
+    "miss": "复合候选还含自动编程、世界首次、领先两年及合作者贡献；这些尚未全核，不将整个复合问题当作已解决。",
+    "conclusion": "partial",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-07",
+    "url": "https://www.clubofrome.org/about-us/timeline/",
+    "anchor": "Club of Rome / 1972 Limits to Growth",
+    "hit": "机构年表明确1972报告团队由Dennis Meadows监督并列四名作者；不能把Forrester早期模型贡献等同于报告团队全部署名。",
+    "miss": "未核旋风首次数字计算机的严格定义；Forrester的前期指导与Meadows团队并不排斥，本轮不据此断言Forrester完全未参与。",
+    "conclusion": "partial",
+    "effect": "none"
+  }
+]

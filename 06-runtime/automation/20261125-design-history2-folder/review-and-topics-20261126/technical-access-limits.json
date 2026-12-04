@@ -1,0 +1,16 @@
+{
+  "not_recorded_as_not_found": [
+    "Vitra德文商品页403",
+    "Vitra镜像PDF全文请求超时；仅检索摘录",
+    "Paris Musées中文链接cache miss；陈之佛改用南京艺术学院档案馆",
+    "FDR馆藏页需要JavaScript，洛克威尔改用National Archives正文"
+  ],
+  "extra_read_urls": [
+    "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section2/item1.html",
+    "https://www.iwm.org.uk/sites/default/files/files/2023-10/second_world_war_galleries_large_print.pdf"
+  ],
+  "extra_scope": [
+    "Toyota汽车部成立正文，1933年9月1日",
+    "IWM展厅文本仅检索摘录：1941年3月新提供Morrison"
+  ]
+}

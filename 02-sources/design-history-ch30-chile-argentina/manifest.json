@@ -1,0 +1,65 @@
+{
+  "doc_id": "design-history-ch30-chile-argentina",
+  "title": "第30章 拉丁美洲：智利、阿根廷",
+  "source_file": "E:\\设计史论\\md 设计史2\\第30章 拉丁美洲：智利、阿根廷.md",
+  "original_file": "original.md",
+  "original_sha256": "3f46e1b02b0e60362cd22ad113eb5b31aa59ff7e0babe9fb94034733755428a3",
+  "canonical_body": "full.md",
+  "body_sha256": "3f46e1b02b0e60362cd22ad113eb5b31aa59ff7e0babe9fb94034733755428a3",
+  "line_count": 563,
+  "assets": [
+    {
+      "path": "images/第30章 拉丁美洲：智利、阿根廷/8786389ce323a178c34e1194a31966f9a5f16fb444a14a766fb5d075c839ba79.jpg",
+      "bytes": 124739,
+      "sha256": "4992cb9f91b328808ffd5f440b2f1c3739c867779ef5660041474f427e9e56a4",
+      "source_line": 79,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第30章 拉丁美洲：智利、阿根廷/d3f6b7881c6f6e20289ffd0fea622ff8872297050402caf6a033c4dc1ddf90eb.jpg",
+      "bytes": 38884,
+      "sha256": "8dc2771b44ee8158fca2573199e528da412089a57665a176bc6b96eaa7bdf98f",
+      "source_line": 86,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第30章 拉丁美洲：智利、阿根廷/4691e47e6413640f8a9413fe3f560f5e6a2e89d888af61d84b5658416aff8685.jpg",
+      "bytes": 143143,
+      "sha256": "c0cdee1a6ce9f035dd0f60ea80d622f0ec0c7a3d611e78c26be04cea10b1282c",
+      "source_line": 109,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第30章 拉丁美洲：智利、阿根廷/cc83473f8e157f489fad3e7825278b2f2537f2dd51ddc1792b24a8ddd0e56e87.jpg",
+      "bytes": 82299,
+      "sha256": "b7f9189935c8d652c45d790f9f26001e34ec722c73b8299e8cedb6be65030616",
+      "source_line": 182,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第30章 拉丁美洲：智利、阿根廷/e9df1cc69440736f6a37b11f3ffd2079b888c4c32ef3fd84396283b656a3c73b.jpg",
+      "bytes": 43093,
+      "sha256": "8318945d8d564e76a114f975ad1bdd2997a8d69e9570a9a5d0b4a1114cbd7eae",
+      "source_line": 219,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第30章 拉丁美洲：智利、阿根廷/81a124a7a5bcd4c894f923056f768ba344a1e9451b65831780e7eba20c2cfab8.jpg",
+      "bytes": 124127,
+      "sha256": "85c0afea0a935f31710cc154171824380444e17961d93d0d4b9821c59240259c",
+      "source_line": 236,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第30章 拉丁美洲：智利、阿根廷/7ae9a0c70fcbd50a0e1e8ef4f1de66055afc43fedebe9b9118793a49338e8d5a.jpg",
+      "bytes": 83414,
+      "sha256": "f2ce76e0a3e38a7a847127b8bc8983451967755be63c48715c3c425d011b9d39",
+      "source_line": 293,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

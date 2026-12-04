@@ -1,0 +1,486 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 25,
+  "evidence_applied": 25,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-269",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 19,
+        "end": 19
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——格雷把调查消费者需求作为设计师资源，工作室服务涵盖包装、纺织、电器、商业室内与展示；不据此确认调查有效性。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述格雷把调查消费者需求看作设计师资源，并描述工作室跨包装、纺织、电器、室内及展示的服务。",
+      "excluded_scope": "调查方法具有代表性或有效、开创优先权及英美工作室唯一可比的排名成立。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-270",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 49,
+        "end": 49
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——伦敦交通的设计协调延伸到车站建筑、售票设施、钟表、垃圾桶和指引标志的安排，体现系统细节之间的联系。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把伦敦交通车站的建筑、售票设施、钟表、垃圾桶和指引标志安排一起讨论。",
+      "excluded_scope": "前所未有的优先权、系统覆盖程度和公共生活改善已独立核实，或站房风格评价等于使用效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-271",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 51,
+        "end": 51
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——本章把车辆照明、扶手、减噪及滑动双开门联系乘坐与上下车需求；舒适和便利未进行本轮实测。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述车辆照明、扶手、减噪设计及滑动双开门，并把它们联系于乘坐与上下车需求。",
+      "excluded_scope": "舒适便利和减噪成效已实测、1924全部换车或所有内饰作者均已核实；不补写尾部残缺生卒。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-272",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 55,
+        "end": 55
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——贝克以站点关系和水平垂直对角线组织地铁图，弱化地理距离；1938综合图因信息庞杂未发布的叙述显示覆盖与清晰之间的取舍。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述地铁图弱化地理距离、以水平垂直对角线组织路线，并叙述1938综合图因信息庞杂未发布。",
+      "excluded_scope": "发布史和年份已独立核实、地图可读性或覆盖清晰取舍已实验测量，或所有站名旧图都看不清。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-273",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 77,
+        "end": 77
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——广播大楼的家具、电话、信号灯、标志和麦克风支架形成协作范围，科茨的平衡悬置装置允许移动及定位。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章叙述广播大楼家具、电话、信号灯、标志和麦克风支架的协作范围，并描述平衡悬置装置移动麦克风。",
+      "excluded_scope": "可以在任意位置精确定位、标准化质量与控制系统性能已验证，或所有室内元素全由单人设计。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-274",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 83,
+        "end": 83
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——艺术与工业委员会通过报告、展览和设计教育推动设计，但需逐项目争取资金，不能把政府任命等同稳定年度资助。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将展览教育建议归于戈雷尔报告，并描述艺术与工业委员会需按项目争取资助且发布设计推广报告。",
+      "excluded_scope": "把报告建议都当成委员会已完成项目、首个政府设计机构的优先权，或年度资助及成立史已独立核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-275",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 85,
+        "end": 85
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——本章指出现代设计展的主张与消费者重视的传统和价格之间存在张力，不能把展览举办等同大众接受。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者认为现代设计展未充分重视英国消费者的传统与价格，提示展览主张不等于公众接受。",
+      "excluded_scope": "消费者偏好的全国代表性已调查、展览实际接受率已测量，或原文机构译名与因果顺序全部正确。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-276",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 95,
+        "end": 95
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——朗街公寓把标准化住宅单元与内嵌家具、收纳、厨房浴室设备整合，效率是设计目标。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述朗街公寓将标准化单元与内嵌家具、收纳及厨房浴室设备结合，并以有效工作为目标。",
+      "excluded_scope": "效率舒适已经提高、收纳独立支撑的技术语义及建筑年表全部核实，或设计等同既有国际标准。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-277",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 103,
+        "end": 103
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Isokon长椅经历铝制模型与后续胶合板软垫改进，作者的最佳作品评价及有限产量不构成市场统计。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Isokon躺椅先做铝制模型，后以胶合板框架和软垫改进，并给出成功与最佳评价。",
+      "excluded_scope": "最佳排名为客观事实、市场价格销量已核实，或设计影响关系及具体生产版本全获独立证实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-278",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 105,
+        "end": 105
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——Plan的销售组织将钢管家具、灯具和织物等不同厂家商品汇集为现代家居组合，创新不只来自单件造型。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述Plan汇集不同厂家的钢管、灯具和织物商品形成销售组合，并将其视为销售组织创新。",
+      "excluded_scope": "所有产品由Plan自行设计或生产、英国最大零售商排名，以及公司年代、关闭原因或销量已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-279",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 129,
+        "end": 129
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——克利夫的陶瓷实践同时涉及设计生产线、手绘团队和贸易展推广人员，产品传播不能归于个人造型。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述克利夫的陶瓷工作同时包含生产线设计、手绘团队及参与贸易展的推广人员。",
+      "excluded_scope": "团队准确岗位与人数、系列译名和年代已核实，或展会提升陶瓷品质及全部作品归个人的判断。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-280",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 147,
+        "end": 147
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——AD65圆形扬声器外壳利用模塑材料，本章将简化小部件造型与制造成本联系，实际成本未独立核验。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "结合L139的收音机上下文，本章描述AD65的圆形收音机外壳方案、可模塑材料，并把部件简化与成本联系。",
+      "excluded_scope": "把整机外壳缩写成仅扬声器外壳、精确材料品种及厂名年份已核实，或实际成本降低已有独立数据。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-281",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 151,
+        "end": 151
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——安格泡灯的弹簧机构用于移动并保持灯具位置，显示汽车悬挂背景与工作照明装置之间的技术迁移叙述。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者并置卡沃丹的汽车悬挂工程背景和安格泡灯的弹簧设计，并描述灯具可移动及保持位置。",
+      "excluded_scope": "汽车机构直接迁入灯具的技术路径已经证实、专利与首创年份已核实，或使用范围影响力和性能已测量。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-282",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 155,
+        "end": 155
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——女性在厨房合理化、用电产品评估、模型展览与影片传播中参与设计，本章不只按工程行业从业人数判断贡献。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章举例描述女性参与厨房合理化、电器使用评估、模型展览及影片传播等设计活动。",
+      "excluded_scope": "男女从业比例与群体固有能力、机构成立及人物身份全部准确，或这些活动实际提高家庭效率和市场规模。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-283",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 165,
+        "end": 165
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——批评著作、广播和委员会拓展优秀设计公共讨论，但作者明确区分话语传播与公众接受现代设计原则。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分优秀设计公共话语的扩展与大众接受现代设计原则，并将著作、广播和委员会纳入讨论。",
+      "excluded_scope": "大众全部未被说服已用调查证实、四位作者贡献可定量分配，或话语传播必然改变消费行为。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-284",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 190,
+        "end": 190
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——汽油泵加油数额显示被用于减少消费者对计费的疑虑，随后加油站也提供保养服务；信任效果为原文叙述。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章把汽油泵数额显示解释为减少计费疑虑的安排，并提及加油站同时提供保养服务。",
+      "excluded_scope": "实际信任效果、计量准确性或显示覆盖率已验证，以及所有服务的时间先后与公司身份已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-285",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 194,
+        "end": 194
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——本章转述壳牌广告从兜售汽油转向品牌忠诚度的解释，乡村旅游与环境责任是品牌表达，不是环境无害证明。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者转述休伊特关于壳牌广告转向品牌忠诚度的解释，并将旅游与责任意识视作品牌表达。",
+      "excluded_scope": "Shell-Mex与BP组织关系及1938年时点正确、广告有效提升忠诚度，或驾驶旅游对环境无害。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-286",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 223,
+        "end": 223
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——铁路宣传以系列海报连续场景和Gill Sans的标志、字符及公共宣传应用形成联系，字体参与跨载体识别。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述三张成组海报呈现相同或不同场景，并将Gill Sans用于铁路字符、图标及公共宣传。",
+      "excluded_scope": "三张必然形成连续叙事、浮世绘影响的因果或字体发布年已核实，或跨载体识别效果已测量。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-287",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 243,
+        "end": 243
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——俄里翁与奥卡德斯的现代室内委托包括家具地毯，以及招贴、邀请函、手册和行李标签，空间与传播物共同设计。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把俄里翁与奥卡德斯的室内家具地毯和招贴、邀请函、手册及行李标签放在同一委托叙述内。",
+      "excluded_scope": "所有物件均出于一人、材料归属与建造航线年份已独立核实，或空间风格带来实际乘坐效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-288",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 263,
+        "end": 263
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——帝国航空通过人物图解、机舱剖面和巡回展览呈现设施服务，图像说明与展览是不同的信息传播方式。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述帝国航空以人物图解、机舱剖面及巡回展览传播设施和服务形象。",
+      "excluded_scope": "宣传图忠实反映实际餐饮与空间服务、展览确实提升航空水平，或日期场地及代理排名已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-289",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 298,
+        "end": 298
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——吉尔以正文与符号的不同定位解释Gill Sans和约翰斯顿字体差异；这是设计者表述，不能替代阅读测试。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述吉尔以文本和符号的不同定位区分Gill Sans与约翰斯顿的设计。",
+      "excluded_scope": "正文识读性更优、字体必须只用于一种场景、商业使用规模及字重数量已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-290",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 316,
+        "end": 316
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——比阿特莉斯·沃德通过蒙纳杂志、外宣和文章传播印刷观念，出版编辑也是设计文化活动。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述沃德编辑蒙纳杂志、承担外宣并以文章传播印刷观念。",
+      "excluded_scope": "原文代词和人物任职年代、文章版本与首发日期全部正确，或无形印刷的主张就是阅读实验结论。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-291",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 332,
+        "end": 332
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——广告团队中桑斯特承担面向妇女和儿童商品的客户工作，不能把团队成果全部写成艺术总监个人创作。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "结合L322的团队上下文，本章描述桑斯特负责面向妇女儿童需求的客户工作，保留艺术主任以外的协作者。",
+      "excluded_scope": "把广告工作直接等同于实体商品设计、人物全名与亲属关系已独立核实，或全部团队作品的完整归属。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-292",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 334,
+        "end": 334
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——辛普森零售识别覆盖广告、包装、服装标签和邀请卡，字母层级与多种应用共同形成形象。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者叙述哈文登建议将辛普森形象扩展到广告包装标签邀请卡，并描述标志中字母层级的方案。",
+      "excluded_scope": "列出的每种应用都已落地、整段先后年份正确，或企业识别和销售效果已测量。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-293",
+      "target": "ku-publication-design-history-ch23-britain",
+      "doc_id": "design-history-ch23-britain",
+      "location": {
+        "start": 354,
+        "end": 354
+      },
+      "source_ref": "02-sources/design-history-ch23-britain/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——邮政海报以轨道信号而不直接画火车表现邮件传递，体现概念表达与物体写实之间的不同路径。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把深夜邮件海报描述为以轨道信号代替火车写实、抽象表达邮件传递的案例。",
+      "excluded_scope": "图像内实际全部细节已由该文字核实、人物任职年代与委托史已独立确认，或概念表达必然更易理解。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-france-britain-20261127"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "doc_id": "design-history-ch05-asia-africa-americas",
+    "lines": 269,
+    "semantic_units": 20,
+    "evidence": 8,
+    "images_archived": 11,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch06-renaissance-ottoman",
+    "lines": 723,
+    "semantic_units": 46,
+    "evidence": 12,
+    "images_archived": 37,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch07-cultural-encounters",
+    "lines": 572,
+    "semantic_units": 35,
+    "evidence": 11,
+    "images_archived": 19,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch08-industrial-revolution",
+    "lines": 802,
+    "semantic_units": 37,
+    "evidence": 13,
+    "images_archived": 20,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch09-exhibitions-britain",
+    "lines": 333,
+    "semantic_units": 21,
+    "evidence": 11,
+    "images_archived": 11,
+    "status": "processed_pending_user_review"
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch07-cultural-encounters",
+  "source": {
+    "path": "02-sources/design-history-ch07-cultural-encounters/full.md",
+    "sha256": "f4d5cbbbd37b7916716b05f2bdc2e16585e944421b52d7d616aebaa178776d02",
+    "line_count": 572
+  },
+  "scope": {
+    "blocks_total": 35,
+    "blocks_read": 35,
+    "read_status": "full_text",
+    "images_archived": 19,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 572,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 35,
+    "mentions": 4,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 11
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "ac32aba79ffbaf8b69e82f7b2de926e3e00a5f7ce89b31859416b440c3b3272d"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "7504a091da8ad6876198992bce7c00910565abb096731e8a0573ddd3c0dd0c2c"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "9c3f76b7d38604c321beeed3ea84f62f26cda7742d6d8f10f599861565040824"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "1ea65b748b11f77a6925771f86dbd3e6befcb001c4bb02570a49cae6fc41a3fd"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "05bce64cac4f6b8b840cfa5cfb3ecbed50857a812e49704bbf4e4f90f7438a83"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "bbf0e66008d0eec36e593ca4ed6a9c70d238cf7123827a245130d4279dc2990b"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "6d609f3193e45a0784001bcad0cba509838db6eaa4c888655ea1cd8e7b48d5b1"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "de5b8afdb2c2c25479ac2ac99dfb6b59ac37c8242da29a8a9dcca4a710f58e54"
+    }
+  ]
+}

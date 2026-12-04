@@ -1,0 +1,73 @@
+{
+  "doc_id": "undated-wang-digital-reading-networks",
+  "title": "未见之见：视障者数字阅读界面的网络联结及秩序协商",
+  "document_type": "research_article_ocr",
+  "language": "zh",
+  "acquired": "2026-11-21",
+  "source_file": "E:\\用户课程\\文献\\未见之见：视障者数字阅读界面的网络联结及秩序协商_王亚莘.pdf",
+  "original_file": "original.pdf",
+  "original_sha256": "c6a3556971e72b7971bac0bd3fca3ef5dcd61e6000c1066e9d01591d8b402602",
+  "original_bytes": 1461690,
+  "input_markdown": "E:\\用户课程\\文献\\未见之见：视障者数字阅读界面的网络联结及秩序协商_王亚莘.md",
+  "markdown_original_file": "original.md",
+  "canonical_body": "full.md",
+  "body_sha256": "1110d231500f77e16448fd2260925c1951f69d55afb5ea2fbe04f61d6049e885",
+  "body_bytes": 39359,
+  "line_count": 202,
+  "char_count": 16397,
+  "figure_count": 4,
+  "images_localized": true,
+  "assets": [
+    {
+      "path": "images/未见之见：视障者数字阅读界面的网络联结及秩序协商_王亚莘/26a1095f4c40266652b6e030538455ee41c97bf881b1c581ae3f85dc7690b197.jpg",
+      "bytes": 117654,
+      "sha256": "b53d1af5ddf1072b9f810ac74a13ad293ac26b4a60825630fe939c38c4abf101",
+      "source_lines": [],
+      "unreferenced": true,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "解析导出的附带图片，正文未直接引用；保留资产但不推断内容。"
+    },
+    {
+      "path": "images/未见之见：视障者数字阅读界面的网络联结及秩序协商_王亚莘/94fd02315a4a1f8da553a2a21698bb82e7c418f60eab2d6464510c616722601b.jpg",
+      "bytes": 73410,
+      "sha256": "1f055afea1436ab5f0697a4bd93319d8fa8f271780e05514aad28d4b8cdfafc4",
+      "source_lines": [],
+      "unreferenced": true,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "解析导出的附带图片，正文未直接引用；保留资产但不推断内容。"
+    },
+    {
+      "path": "images/未见之见：视障者数字阅读界面的网络联结及秩序协商_王亚莘/9c38d2c0b726c6dbfb711f5045c0b4f2ce011dd36af0af81d98ddb1ed8ef8115.jpg",
+      "bytes": 48251,
+      "sha256": "55606e4254d94c067111906fa0d9efcab43c43566909852823d6fe902f7e4f7b",
+      "source_lines": [
+        139
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/未见之见：视障者数字阅读界面的网络联结及秩序协商_王亚莘/e4fba8ba1e5a407dfae40ab4a3bb07a97605fb3df3ea371853b606a84a4be074.jpg",
+      "bytes": 26225,
+      "sha256": "246a7ffe741c2e1c81ee8b619676d6ad689e69a97c7492b2a8b7baca26477d42",
+      "source_lines": [],
+      "unreferenced": true,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "解析导出的附带图片，正文未直接引用；保留资产但不推断内容。"
+    }
+  ],
+  "independence_group": "g-undated-wang-digital-reading-networks",
+  "independence_note": "按不同论文底本分组仅供追溯；共享引用、同一调查资料和二次转述不能据此互证，不自动提升验证状态。",
+  "ocr_tool": "MinerU API v4 (model_version=vlm)",
+  "acquisition": "本对话中经用户同意将PDF上传mineru.net解析；读取已保存Markdown及图片，本次摄入没有再次外传。",
+  "body_preservation": "full.md与用户指定解析稿逐字节一致；为保留引用，images下的原始中文目录名原样留存，此为来源资产命名例外。"
+}

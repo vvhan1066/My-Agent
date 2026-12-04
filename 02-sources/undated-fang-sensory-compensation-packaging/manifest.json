@@ -1,0 +1,127 @@
+{
+  "doc_id": "undated-fang-sensory-compensation-packaging",
+  "title": "感官代偿视域下视障群体包装多模态交互设计研究",
+  "document_type": "research_article_ocr",
+  "language": "zh",
+  "acquired": "2026-11-21",
+  "source_file": "E:\\用户课程\\文献\\感官代偿视域下视障群体包装多模态交互设计研究_方棋.pdf",
+  "original_file": "original.pdf",
+  "original_sha256": "909b3c1fb3c6d75ce4390d9c679ceb462315805e546f154ac7b98c72116298e9",
+  "original_bytes": 1563133,
+  "input_markdown": "E:\\用户课程\\文献\\感官代偿视域下视障群体包装多模态交互设计研究_方棋.md",
+  "markdown_original_file": "original.md",
+  "canonical_body": "full.md",
+  "body_sha256": "6824e78aa2f4e5d09de3046b10203cca107e1fda9427511695708f26405f823d",
+  "body_bytes": 18632,
+  "line_count": 147,
+  "char_count": 7537,
+  "figure_count": 8,
+  "images_localized": true,
+  "assets": [
+    {
+      "path": "images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/158af455882f486257e5df0947902065cd4cd6da015c734ffe6e865a010c3cf8.jpg",
+      "bytes": 12360,
+      "sha256": "24d4c2a4141680cfe01da74375f4d3023972beffb822a6424c37977de1510b97",
+      "source_lines": [
+        127
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/27ee4bb535a63d94f2628e9a5944c9a0a4aeb88a5980960b71ce2afb25e9c05f.jpg",
+      "bytes": 15324,
+      "sha256": "541078e2696c40225dd327ccbd9f20c760273ce6877eee2c37742a0e1e3708c9",
+      "source_lines": [
+        124
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/2ff86fad2a1a6c1c506d3ab15a5fe151b02e221594fb255a6f27bb285f40ce1c.jpg",
+      "bytes": 37078,
+      "sha256": "6caaa11e41577eb88244bb4dd2cc8aac9c25bdaf80c567bcdb7e1d8bc7a4db0f",
+      "source_lines": [],
+      "unreferenced": true,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "解析导出的附带图片，正文未直接引用；保留资产但不推断内容。"
+    },
+    {
+      "path": "images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/3d92d24ebb500f3841534eeab22c3e1fc72145df971157fed3d7fe06100c5b39.jpg",
+      "bytes": 8079,
+      "sha256": "5d844c5a73725bfc1de4feafca80416e197130ef85c7a710971d5a7d6a44590a",
+      "source_lines": [
+        88
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/4b8b0d5a2af264b1beb4a5c0e626b65e612d0090f76608b74dc0a7e2fb950ab9.jpg",
+      "bytes": 9410,
+      "sha256": "b5fad9cbaaba8c8bacd6be89cf150be7d9d4d67cd65779b746c88fefd495d120",
+      "source_lines": [
+        78
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/550a10ff273bd1b4014f3d676d7b433111aaaf9bf9be4d5d8bb0e7a7d55ce18d.jpg",
+      "bytes": 17086,
+      "sha256": "442261010ac80a455fda175c0d07e50bf28b2945d8e50e5c169e2f7df52cc19f",
+      "source_lines": [
+        122
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/91ea5e42986726ab07641cadb685e52d68979aae4c4d258cbf6b9daa58883747.jpg",
+      "bytes": 10660,
+      "sha256": "0eb6b6b08a2e01cfce39016f17de739999fcfd9b2da0d9a3dbaf3d6767fe93a6",
+      "source_lines": [
+        130
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/fd3e048263cd0ddd786a9f1928547a831fc6aca8888fbaff46e58c380e1d7b06.jpg",
+      "bytes": 22621,
+      "sha256": "b5aefdd8fe9f9343dfee09174f5015f5132273c571d4c2b96f18d9ac508648f1",
+      "source_lines": [],
+      "unreferenced": true,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "解析导出的附带图片，正文未直接引用；保留资产但不推断内容。"
+    }
+  ],
+  "independence_group": "g-undated-fang-sensory-compensation-packaging",
+  "independence_note": "按不同论文底本分组仅供追溯；共享引用、同一调查资料和二次转述不能据此互证，不自动提升验证状态。",
+  "ocr_tool": "MinerU API v4 (model_version=vlm)",
+  "acquisition": "本对话中经用户同意将PDF上传mineru.net解析；读取已保存Markdown及图片，本次摄入没有再次外传。",
+  "body_preservation": "full.md与用户指定解析稿逐字节一致；为保留引用，images下的原始中文目录名原样留存，此为来源资产命名例外。"
+}

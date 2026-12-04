@@ -1,0 +1,68 @@
+{
+  "approved_by": "user",
+  "approved_at": "2026-11-27",
+  "card_changes": [
+    {
+      "doc_id": "design-history-supplement-prefaces",
+      "path": "04-knowledge/units/publications/design-history-supplement-prefaces.md",
+      "before": [],
+      "after": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "用户本轮选择应用具体三卡主题方案",
+      "rollback": "还原本checkpoint before/中的卡片、主题索引、ledger与manifest；不删除主题。"
+    },
+    {
+      "doc_id": "design-history-supplement-general-introduction",
+      "path": "04-knowledge/units/publications/design-history-supplement-general-introduction.md",
+      "before": [],
+      "after": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "用户本轮选择应用具体三卡主题方案",
+      "rollback": "还原本checkpoint before/中的卡片、主题索引、ledger与manifest；不删除主题。"
+    },
+    {
+      "doc_id": "design-history-supplement-personal-note",
+      "path": "04-knowledge/units/publications/design-history-supplement-personal-note.md",
+      "before": [],
+      "after": [
+        {
+          "topic": "structure/topics/design-history-craft.md",
+          "role": "primary"
+        },
+        {
+          "topic": "structure/topics/design-education-knowledge-transfer.md",
+          "role": "supporting"
+        },
+        {
+          "topic": "structure/topics/design-production-organization.md",
+          "role": "supporting"
+        }
+      ],
+      "reason": "用户本轮选择应用具体三卡主题方案",
+      "rollback": "还原本checkpoint before/中的卡片、主题索引、ledger与manifest；不删除主题。"
+    }
+  ],
+  "new_topics": 0,
+  "effect": "navigation_only",
+  "formal_relations_added": 0
+}

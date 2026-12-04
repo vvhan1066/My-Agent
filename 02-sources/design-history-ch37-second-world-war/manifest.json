@@ -1,0 +1,254 @@
+{
+  "doc_id": "design-history-ch37-second-world-war",
+  "title": "第37章二战时期",
+  "source_file": "E:\\设计史论\\md 设计史2\\第37章二战时期.md",
+  "original_file": "original.md",
+  "original_sha256": "ae2e7fe67db85a1480e21da4d816cfc259984057d82aa2e4117aad688e133c95",
+  "canonical_body": "full.md",
+  "body_sha256": "ae2e7fe67db85a1480e21da4d816cfc259984057d82aa2e4117aad688e133c95",
+  "line_count": 877,
+  "assets": [
+    {
+      "path": "images/第37章二战时期/faa9be4a44be1c754401eb275bc9eae2994565f84f2cb8ac50ba5c35a21b8f6c.jpg",
+      "bytes": 42120,
+      "sha256": "5181b04fec19f2232eedd896df49c90861fc68612c3c7ac0ad310dcc96b4bc4e",
+      "source_line": 1,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/ba86c67bc0581ed779328015832866e9cd02a6452403edeb1942639a9965d74c.jpg",
+      "bytes": 54136,
+      "sha256": "6ab2dfd7c72921567e2eee03ac01f51f9b851d24c8a84ff0ab9e21eb0a4c6aed",
+      "source_line": 35,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/aa4c2e9ba4d685cc78b78595cd8ea4b0a2c2a2967029f5a00159c1bced973dde.jpg",
+      "bytes": 172815,
+      "sha256": "70699181e858f72cf4f69efef5e1c2fdd3f3b29a7face229dc218b9d40addc84",
+      "source_line": 77,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/61eb870b2b03448a14235b969dd358cfacf5e2adca66bb36a262d602511f7e9a.jpg",
+      "bytes": 78158,
+      "sha256": "a0256b3e00e32a5c8aa8f271d6d7ef3baddde55c226f4d41854c49b65ce83102",
+      "source_line": 96,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/2e2332a4672ed6d9fad57a2c8ded1bcaa63afb72830a9f35429d347ea0a90548.jpg",
+      "bytes": 261259,
+      "sha256": "ca8a5abc9e75ed1a505586c4f85fdf8df7bb4e2442f0568452b82d5e889fb975",
+      "source_line": 119,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/4510df9092d64318ffd85ef54794bd6b77adde9b602e1941f6ea16fa792bd386.jpg",
+      "bytes": 101332,
+      "sha256": "a67c5669427992c1bd50a292bff52e4a740eefec164c7f4251be760363d3bf53",
+      "source_line": 128,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/37a2b4fe25489fc3f0ae045e0a3b1c2f7ec11f734ec6c6089626257c09da7f6f.jpg",
+      "bytes": 24150,
+      "sha256": "9f1319d892b44384ae7287ededac5a496a6d405f359099273d0adb40acb6bcbf",
+      "source_line": 142,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/6427afed23f65de3d3bad1803212cb1fe1782c981a63b24196fdd78be4007a6e.jpg",
+      "bytes": 213154,
+      "sha256": "1271bdc45fb3f1e807379634ebeeff6e9f349fdd90f06e7115fa588e2d18ffa1",
+      "source_line": 167,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/5cae6066f8983c3873e7ccbcb5da16d69a8bf2faef5eeda405059d5d7352c145.jpg",
+      "bytes": 179503,
+      "sha256": "9a96c892b99cf43f7ad7f31064031ba4c7f2d1e3481606437deb77ffdd23bb7d",
+      "source_line": 219,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/848f54f33cef03e03fe2a97f6171c5ed9d5e547ce770f4ec49a763f09fa3288b.jpg",
+      "bytes": 22649,
+      "sha256": "d67dd0b7eea289b158268de1b8713dfad9ffb8256f39900ea3cf6eb95ed31709",
+      "source_line": 308,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/ca3dd594e344aa878c48b828debfbbf5283aa1efc459b7792420cdd0d041b8e2.jpg",
+      "bytes": 196892,
+      "sha256": "f028830732d04feded4849579de2dac4176352682343d87a5fcc4d2ce22ef6e3",
+      "source_line": 340,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/c568412b3fb9a442b7098997b72c4d0f4d74879833a5a32c427ac54d594b3f07.jpg",
+      "bytes": 39907,
+      "sha256": "3b0c7826e5a37ed5f1a543d7850b720d6b5d99968bc067bc80fba078a13cc5d4",
+      "source_line": 356,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/212cf7950b9bfe8e67e7398aad827c9447310b71a94717b610fd048e61768395.jpg",
+      "bytes": 105016,
+      "sha256": "5b66a2783b6eb1eda2f3971e20ee29ed0cd449457a8696ea1b502f37bdf1d88d",
+      "source_line": 402,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/554a6ba2b9c2f2d26fe0826ac70a6fadf641c0b92849d58893be54cf5fc225d1.jpg",
+      "bytes": 253989,
+      "sha256": "5a682bbf020580d1deef0beac036f8fdc4fd11bf3e87a212bbceda5aa0d29a60",
+      "source_line": 421,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/6511105e4163638ca4cf96050b65db03189890780cdf1e9074c4f67ab107d8ea.jpg",
+      "bytes": 86100,
+      "sha256": "792b323dfa2863fac1302cd2dff28ec5ac2681f93e97e43ed7f9f0d900b344c3",
+      "source_line": 434,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/7715ee82f21a7e1f90b07554279452b97e36e739a4039cd3c1dbd11d8c4dd1da.jpg",
+      "bytes": 141941,
+      "sha256": "e907677edfa31812ae4f8ddd7e342a24fb06482c921a0213beb11c1b0f42fe69",
+      "source_line": 448,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/f2edf7bb1bc321ae2f31891f24f90f0e47dde0cb2645641dc8b505ffe34d25ab.jpg",
+      "bytes": 178004,
+      "sha256": "09d64030d3130855cb47003bc1d57ad95a162b83295de0db24c1fc94b1dc9d99",
+      "source_line": 451,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/b1be36e00aa9507563120b2c6322564da2af977472f7ae5e79282943acbd1033.jpg",
+      "bytes": 102430,
+      "sha256": "625a14955fc79ab8aa1a324db837469c07e048cb1759107d2cc0d040215f06bb",
+      "source_line": 465,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/d0c78eb8c0d58d10dcc2b9994a989ee6a0fd77777f43c4a04503bec0c4c578b8.jpg",
+      "bytes": 85588,
+      "sha256": "3da056b36170cc706974e3ea572d7c95855d255a38f30312101f8dd05c7e5ce8",
+      "source_line": 496,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/b17fdf1300b58123a19f751f6a41203141731527dd137b108afac1478fc7f148.jpg",
+      "bytes": 26465,
+      "sha256": "cf817b925df5a36331e1c0103ae7fe095d368a94518d779d4c76a574b0e4879e",
+      "source_line": 557,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/ea5501a2822eb8399080462ab276ca3dc45f677ba59734c85596aef88ad95c40.jpg",
+      "bytes": 72370,
+      "sha256": "ce10e54925f3d52125ddb4b6bc75cefbf45dcabcd5ce010c6611f43b5454c386",
+      "source_line": 592,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/3b7a7ddd2bbf54c1e81b5bb865b511f543f6caf8e0cf6c600c6f228ecb3fdfe0.jpg",
+      "bytes": 142528,
+      "sha256": "a159292451c2beed7f163de463590bdeebbd2522bab988fe3fa33bfc888c400c",
+      "source_line": 601,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/8926f3aec2b6db00878c330bab9bc6adecfc6a78d76aaa3e612b4bf935ff859a.jpg",
+      "bytes": 145669,
+      "sha256": "1eab28b2682cba209f3a039d1e313e293312e6747d53b3b1240d0a94ab996d8b",
+      "source_line": 623,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/7ad194a9ad0c2deb8afbec7b95c88c7f4c24e54c4f8bff30930e1780ad7a6a50.jpg",
+      "bytes": 132178,
+      "sha256": "ce74cdd97aef0a3996118c9671e07a0657581db33e1973bf147b8f7d64c60db0",
+      "source_line": 633,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/c00d7fc72a375eb89fe35aac527b87d56174ad6ca91bc824df8f63ad785a7f95.jpg",
+      "bytes": 158079,
+      "sha256": "e79afb66ba29dcdb8b1c88766c0bb845f0c45831445962861af10c25a4d97583",
+      "source_line": 679,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/a3a1555630ffa0c572a6b2748dfc40852292b7cf7cc4633173628f22681a76d6.jpg",
+      "bytes": 59779,
+      "sha256": "b60486f1b67593c8779d61f19be5d9449d35fcd387a3842ad2541fcfbd55c418",
+      "source_line": 692,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/e54aa702dd53761df9f603df348e2ae9d535f274f6b6bd7392d4686dc5d78256.jpg",
+      "bytes": 322651,
+      "sha256": "17cd1cd5a4e0ccb824a56bf3b036d406f9e391f827185bdf1c06a0f6e7cac6f4",
+      "source_line": 711,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/7db5b55e9ea4bb96b49f5869d8a745b19ee56a90407370cd144dd9e7d0e045e9.jpg",
+      "bytes": 103038,
+      "sha256": "496295b8870e68fdfeb5b9956340865617d0365be853bb8b338208f7701b626b",
+      "source_line": 790,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/aa8c3f8fe6847402b47bd66fb367f84ea77f3c8aa730f1d6610c937c84ee7822.jpg",
+      "bytes": 53181,
+      "sha256": "a4207b6eaa564960b1acda3b51ccfb39cee3a841078a5976915d02e0dde34351",
+      "source_line": 803,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/504caf7c19217c546161610e3978895a13ec91e2b8dd48bc8384732dded3c23a.jpg",
+      "bytes": 86454,
+      "sha256": "1570c2f38100502e1772e2c321f145816e11cb07aff8d1a02933034e8d5a1bf6",
+      "source_line": 813,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/2922a9d85ff437817a701010cdc987c5913291bc830f653b938337c14bbe764b.jpg",
+      "bytes": 159202,
+      "sha256": "e7d46cdaeb95086da9dbfedcc3480970002b9276241fb628355f9eb31b50b391",
+      "source_line": 824,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/94d591dcabf69933671b3d8fd86422e15c35cb7804f2ae8440cabaab6012cd36.jpg",
+      "bytes": 122872,
+      "sha256": "4633a4945fe66e0263924c53ac64b76047241008c42169ec8778ad400422a867",
+      "source_line": 836,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/0bcb6d281914535a0506f0f342f938370831caf89085d3bdf78609ce3466e2a0.jpg",
+      "bytes": 1389,
+      "sha256": "467cca2ca4026836534b0bd2e6ed42ba3314b21eea129d79aabc1e7493052f53",
+      "source_line": 872,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第37章二战时期/7eb69e84e3d7a91ef7639b7100176fcd57f37a91d39f9832b9e15fd908c48723.jpg",
+      "bytes": 108320,
+      "sha256": "e13066982a40b5a636f473376aa559c5ab1e25b02203dc34cbf2c786dfea93ff",
+      "source_line": 877,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

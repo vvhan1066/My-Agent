@@ -1,0 +1,47 @@
+[
+  {
+    "doc_id": "design-history-ch24-western-southern-europe",
+    "source_line": 417,
+    "image_path": "02-sources/design-history-ch24-western-southern-europe/images/第24章西欧与南欧/97efc3436c502636cfe08ed353555a8177549be9d9ff449ae62b25bccb364a67.jpg",
+    "sha256": "c32bb57b6d7c82641a0f5036a8a4df5013a6d625e207d1c9d6f969f1e12e5b38",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T08:31:50+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "单张照片可见穿孔椅面、椅背和框架；没有展示折叠或堆叠动作，不能判定隐藏机构或载荷。",
+    "not_verified": [
+      "作者身份或完整设计史归属",
+      "不可见结构及技术参数",
+      "无障碍可用性或因果效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 48,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/3ad576ff7a5c2e4d4e0da267ff5c6c83d7c202f569082e1ed4bd3f77ff0d6f2d.jpg",
+    "sha256": "29792ccf776b9adf527e63315735b53595d175589e4c69e77a9bd045373f0f06",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T08:31:50+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见有线话筒、拨号盘与桌面底座，支持排除现代移动电话的误读；不凭图证明具体型号全部技术参数。",
+    "not_verified": [
+      "作者身份或完整设计史归属",
+      "不可见结构及技术参数",
+      "无障碍可用性或因果效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 307,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/29257c8fe60c29ec6d932a061e0fd4aec80e83f161927e4a777cee4095ed92d0.jpg",
+    "sha256": "71e0855896fe566f9b9ff2c6b7dea12396932ae4e0830a69ee04c94e19122efb",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T08:31:50+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可读Greta Garbo及DEN MYSTISKE KVINDE等海报标题；未可靠辨识作者署名，图像不足以解决图注作者冲突。",
+    "not_verified": [
+      "作者身份或完整设计史归属",
+      "不可见结构及技术参数",
+      "无障碍可用性或因果效果"
+    ]
+  }
+]

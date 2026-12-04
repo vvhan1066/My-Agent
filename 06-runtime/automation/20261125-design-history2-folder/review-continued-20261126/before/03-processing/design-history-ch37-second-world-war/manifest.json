@@ -1,0 +1,74 @@
+{
+  "doc_id": "design-history-ch37-second-world-war",
+  "source": {
+    "path": "02-sources/design-history-ch37-second-world-war/full.md",
+    "sha256": "ae2e7fe67db85a1480e21da4d816cfc259984057d82aa2e4117aad688e133c95",
+    "line_count": 877
+  },
+  "scope": {
+    "blocks_total": 69,
+    "blocks_read": 69,
+    "read_status": "full_text",
+    "images_archived": 34,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 877,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 69,
+    "mentions": 0,
+    "candidates": 11,
+    "ku_applied": 1,
+    "evidence_collected": 100,
+    "candidates_rejected_after_review": 5
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "821c80669a06029c22db5156526f2a3f7b20ba1e5fccf1ab15db62914e4a0ac9"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "1f9df9c18dcf2830db35dc9c0119ef22fcee094d69d5f5aace5656bd1993ed17"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "96c3454136929030fe01b5a0487782750d6971d2bb87fa1a45b6ec0dfd9d3e74"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "840c253d3e1877f2bd95368893e5737d6be78a5c45dc0eeea7cc589227b6e3a3"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "2ffedf5e6baf535187bb60ef0efcae4c375aa24aab66fa9e9c4db6d125014bcb"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "968958c3cba9dde6e819128f0c5d1692e3e4e985a1c08b5c2c7ca225cb4f8e9f"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "03b6fb4f2e95dff3527226c40fa7a2c8e6b79c16e33e411141b7d4d23ce8f7b9"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "286f3d74240ede27ca6b355cd0852ad61c9ae0238fbe9a9a96d9f2208c048f1d"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-20261126.json",
+    "result": "candidate_reviewed_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

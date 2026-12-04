@@ -1,0 +1,179 @@
+{
+  "doc_id": "2017-gu-accessible-living-room-furniture",
+  "title": "残障人客厅家具交互设计研究",
+  "document_type": "research_article_ocr",
+  "language": "zh",
+  "acquired": "2026-11-21",
+  "source_file": "E:\\用户课程\\文献\\残障人客厅家具交互设计研究_辜俊丽.pdf",
+  "original_file": "original.pdf",
+  "original_sha256": "e77a875f7baf8b873592e9ff249e6e428ca7970b12d999ef29a5eab9ef8b38a7",
+  "original_bytes": 1474068,
+  "input_markdown": "E:\\用户课程\\文献\\残障人客厅家具交互设计研究_辜俊丽.md",
+  "markdown_original_file": "original.md",
+  "canonical_body": "full.md",
+  "body_sha256": "005c01bdaf6688dcb23d2f7a89cb4b7bf56336232bc378537e369a0b45ea3772",
+  "body_bytes": 21105,
+  "line_count": 164,
+  "char_count": 10180,
+  "figure_count": 12,
+  "images_localized": true,
+  "assets": [
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/20cef732aed05e600c4751c65a70555dd6f3d797943e6b1565333ea0eaf34043.jpg",
+      "bytes": 10658,
+      "sha256": "43b06e2a1b30a70e2da7fa09ef699a2d8b5a7464ac779f0b45952f43dc53ca5d",
+      "source_lines": [
+        119
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/34e53fe3316861cf20a91223960b75db4bc9be1802718c8f6662d3f5c934df89.jpg",
+      "bytes": 10323,
+      "sha256": "60b7ddc8a7c4b1f67de2e8d4bde94430988d75a2072788097b907fb988c3453b",
+      "source_lines": [
+        33
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/3635fef12f0a6e99f9baccd853f2057c0493021552c257bbeb73db60a61b10b9.jpg",
+      "bytes": 4018,
+      "sha256": "c3090dc65dfe964f076f67e3169f08b8d7863a90eb751e311984e53455df32b0",
+      "source_lines": [
+        112
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/654550109637783ada556661a7c61acdf557ff4853304cf7fec485d2154e9c75.jpg",
+      "bytes": 60538,
+      "sha256": "d74d6e9b43ed4a2a74b07a8055640d3b21a1918b4330553412a8f8c905a5ae6c",
+      "source_lines": [
+        73
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/68bb1240a3414f5e229978fec81c7c12799123704c770d0677d48133300a9aef.jpg",
+      "bytes": 21004,
+      "sha256": "99cfc287454f83e55c0dd0f5bd4564e3ab796e92c74aaf838a72457d79402a5a",
+      "source_lines": [
+        127
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "异文图片，不属于目标论文。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/7c97d1a96ad3ee1991027e3cef1e1363893cb2df790ab8c24312b7287950a9aa.jpg",
+      "bytes": 22768,
+      "sha256": "9ce5dc13fc55feab3045466d9bae6f2ecc20819bffec174de5c8b5d88952405c",
+      "source_lines": [
+        61
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/a2b09de3e127795c2ab6b1a0d37ffd76bfb5f80bb2c0bcee4c03fc69a11b00ba.jpg",
+      "bytes": 49884,
+      "sha256": "3b3cafd326c99da3428ba70315b5fad81f143699bb47f9e13d84ddb117cfe5e4",
+      "source_lines": [],
+      "unreferenced": true,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "解析导出的附带图片，正文未直接引用；保留资产但不推断内容。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/bd6e3ad9f5e0bdefa6335960543e631d6fd3dfe4dd4fff832fc09b7037719449.jpg",
+      "bytes": 11639,
+      "sha256": "8a9eb42c2385bf96738710b7cf13d842b35543271b17d0c3335ee2f8390cc251",
+      "source_lines": [
+        49
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/d043c7d922a34d6b5a197bf1aba3d2de3fd5f7bd07237ecff318adcfca01db50.jpg",
+      "bytes": 4401,
+      "sha256": "43e0f1b967c530f59080e03357ec305f010a4d98308b9270a16dd17484ad649a",
+      "source_lines": [
+        116
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/d5ac68268f0aaa52e780910ed5e2544c18a60a514735e3d18757ffb109d6df41.jpg",
+      "bytes": 4625,
+      "sha256": "f1351f731b5220312036d67c3617c8c8ec315f587d139caec098ec2b0cd559f8",
+      "source_lines": [
+        110
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/e57ed3819ed7199bde1ecb673793836173dd26ffff40f80b7a71b4871522542f.jpg",
+      "bytes": 122270,
+      "sha256": "79963a3bd3877a133f61ad6f92c044c20761de20192b927e21359b20be498364",
+      "source_lines": [
+        88
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    },
+    {
+      "path": "images/残障人客厅家具交互设计研究_辜俊丽/ee7dedd393fd9633a70e055d9142be9f3cd908500d0f33e176b8797bb340e2e3.jpg",
+      "bytes": 28800,
+      "sha256": "8c1193e10ff39c1369e941e58593c2e274c4f70f33f2f7d394348c16b607ea8f",
+      "source_lines": [],
+      "unreferenced": true,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "解析导出的附带图片，正文未直接引用；保留资产但不推断内容。"
+    }
+  ],
+  "independence_group": "g-2017-gu-accessible-living-room-furniture",
+  "independence_note": "按不同论文底本分组仅供追溯；共享引用、同一调查资料和二次转述不能据此互证，不自动提升验证状态。",
+  "ocr_tool": "MinerU API v4 (model_version=vlm)",
+  "acquisition": "本对话中经用户同意将PDF上传mineru.net解析；读取已保存Markdown及图片，本次摄入没有再次外传。",
+  "body_preservation": "full.md与用户指定解析稿逐字节一致；为保留引用，images下的原始中文目录名原样留存，此为来源资产命名例外。"
+}

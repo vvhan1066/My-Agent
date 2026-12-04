@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch14-canada-australia-new-zealand",
+  "source": {
+    "path": "02-sources/design-history-ch14-canada-australia-new-zealand/full.md",
+    "sha256": "01377ae2d3af41406330f91b3ddd8e2d8d68623a0f44dc3909b4d9a7f69f2189",
+    "line_count": 503
+  },
+  "scope": {
+    "blocks_total": 26,
+    "blocks_read": 26,
+    "read_status": "full_text",
+    "images_archived": 18,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 503,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 26,
+    "mentions": 3,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 12
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "9d2b0b04db17a9d32176c07f69305d4a795a8a43c24eb83fc9c589b23d69b7a9"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "2dbab7d0208be980cf716c3d389f707fcc4f29967823188d06ea47783603d59f"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "12ad7112ce0f693ef0e001ad6211ed23dfe55a4b1945928c5d7559b67c84f4ec"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "775538eedcc5c760cf386c1a95ba1113ae9178996c464bc4e9165a5b790f2b55"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "9abf76c7752f26a4e63329e253f74008e43e502259884d7038ea7b01c37b2593"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "927a9613bc4c062abf19d8f1b5f0cd8b0a013720934d23e106335c41e037a509"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "09fb95c227967c584d2a6ea91b8489b5b0d64cd25b06f9b4dfae7b04f6660129"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "2797b40bb2c72a05f9075c69a16421d79e0bd671791be8782eed551ac0bfc641"
+    }
+  ]
+}

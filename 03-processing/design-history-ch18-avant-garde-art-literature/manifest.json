@@ -1,0 +1,84 @@
+{
+  "doc_id": "design-history-ch18-avant-garde-art-literature",
+  "source": {
+    "path": "02-sources/design-history-ch18-avant-garde-art-literature/full.md",
+    "sha256": "904d517cf03b07d9ad3cec402137dcf6186df7aa565d3a03e55c26d217fd9281",
+    "line_count": 631
+  },
+  "scope": {
+    "blocks_total": 28,
+    "blocks_read": 28,
+    "read_status": "full_text",
+    "images_archived": 20,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 631,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 28,
+    "mentions": 2,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 18,
+    "evidence_applied": 18
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "6fad329d1d694f3cf4b01da95082f42c547d04eafbcf06dcd02ffd7e4f39bedb"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "f6c05833d6180c2aa83d749b7a7ab874ea3c1849deeb1bfd8598155bed2b9979"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "f08f23111f5c8140d72501cc60f895384899386ebc39837c696ca611e8471e49"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "b9edbcc66dfe4948fe7cec070a220e6f86e1f99f5f9dc33a1619cd59a307b38d"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "c901fd602a6d433fa8a6383169735180566c748a419ae5e3a1dd240a7fb87e39"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "f32dfb577211c1f042f1b22a766e9c133fa1edfc7f5ea1a2ddd9fdb67dc62f01"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "dcd0b4f63c79797fefa37a65f066f5ad0387660db69aa3b664453aad16df4304"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "495bfa558376b5cd6c7a6894ea8570fb3b239030ef3a462e0af9e607d94e0664"
+    },
+    {
+      "file": "review-20261125.json",
+      "sha256": "dc3d6545f18011c79d7a49b42d8198dd39f32557af838867edd63c3a1265e463"
+    }
+  ],
+  "review": {
+    "file": "review-20261125.json",
+    "result": "reviewed_at_source_level",
+    "reviewer": "agent",
+    "verification_status": "source_backed_only",
+    "external_pending": true,
+    "human_review_pending": true
+  },
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-history-review-round3",
+  "remaining_review_counts": {
+    "deferred": 2,
+    "rejected": 2
+  },
+  "round3_candidate_counts": {
+    "rejected": 2
+  }
+}

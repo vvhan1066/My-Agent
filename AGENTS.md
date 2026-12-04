@@ -138,6 +138,7 @@ domain -> dimension -> theme -> topic -> KU
 | 知识成长与层级 | `.agents/skills/06-growth/{enrich,build-hierarchy,evolve-hierarchy,synthesize}/SKILL.md`（Step 2） |
 | 检查与审查 | `.agents/skills/08-inspection/*/SKILL.md`（Step 2） |
 | 知识图谱展示 | `.agents/skills/09-display/knowledge-graph/SKILL.md`（Step 2） |
+| 知识图谱投影产物 | `scripts/build_knowledge_graph_data.py`（两段式）→ `05-outputs/graph/` |
 | 系统规则升级 | `.agents/skills/00-coordination/system-upgrade/SKILL.md`（Step 2） |
 | 类型体系 | `01-domain/taxonomy-registry.md` |
 | KU 字段契约（含 evidence JSONL 结构） | `01-domain/knowledge-unit-field-contract.md` |
@@ -195,5 +196,6 @@ docs/                     重建计划与设计记录；references/ 为外部参
 - 口径：计入「已登记来源」须同时满足 `_catalog.md` 登记行、`manifest.json` 存在、`full.md` 的 SHA-256 与 manifest 一致三条；同组多章节不构成独立佐证；知识数字是文件级计数，不代表已验证知识
 - 未完成（均为按需 / 挂账，各有触发条件，见 `docs/step4-plan.md` §3.2 与 §七）：其余 7 个按需执行器（含 `agent_guard.py`）、`no_delta` 的机器验证、`associated_with` 谓词门禁、语义判读三件套；pytest 未安装（测试用标准库 `unittest`）
 - Skill 正文：18/18 已建并结构校验（第一批 4 个、第二批 12 个、第三批 `system-upgrade` / `retrospect` 2 个，均 2026-11-17；第三批待用户复核）
+- 2026-11-20 增量：新增 `scripts/build_knowledge_graph_data.py`（只读图谱投影 + 自包含页面，两段式，加 `--fix` 才写），测试 54 → 62 个用例全绿；产物 `05-outputs/graph/graph.json`、`graph.html`，当前 46 节点 / 8 条边 / 34 个无关系对象，无边可补（不推断关系）。
 
 当前状态以本文件和 `docs/rebuild-plan.md` 为准；不声称健康分、验收或发布就绪。

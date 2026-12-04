@@ -1,0 +1,35 @@
+{
+  "status": "processed_pending_user_review",
+  "documents": [
+    {
+      "doc_id": "undated-li-smart-mobility-review",
+      "lines": 162,
+      "blocks": 17,
+      "evidence": 4,
+      "checks": 24
+    },
+    {
+      "doc_id": "undated-chang-sign-language-memory",
+      "lines": 116,
+      "blocks": 24,
+      "evidence": 4,
+      "checks": 24
+    },
+    {
+      "doc_id": "undated-liu-multimodal-job-app",
+      "lines": 145,
+      "blocks": 24,
+      "evidence": 5,
+      "checks": 24
+    },
+    {
+      "doc_id": "undated-wan-accessible-taxi-app",
+      "lines": 121,
+      "blocks": 18,
+      "evidence": 5,
+      "checks": 24
+    }
+  ],
+  "new_knowledge_units": 4,
+  "external_verification": false
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "group": "视障用户组",
+    "subjects": [
+      "A1",
+      "A2",
+      "A3",
+      "A4"
+    ],
+    "experimental_totals": [
+      136,
+      191,
+      205,
+      166
+    ],
+    "control_totals": [
+      310,
+      379,
+      337,
+      327
+    ],
+    "experimental_mean": 174.5,
+    "experimental_sample_sd": 30.315012782448235,
+    "control_mean": 338.25,
+    "control_sample_sd": 29.364093720052047,
+    "paired_t": -13.722481940493454,
+    "df": 3,
+    "p_value": "本次未独立重算p值，不由t机械推出研究设计有效。"
+  },
+  {
+    "group": "模拟体验组",
+    "subjects": [
+      "B1",
+      "B2",
+      "B3",
+      "B4",
+      "B5",
+      "B6"
+    ],
+    "experimental_totals": [
+      229,
+      191,
+      231,
+      203,
+      210,
+      236
+    ],
+    "control_totals": [
+      439,
+      401,
+      427,
+      391,
+      413,
+      451
+    ],
+    "experimental_mean": 216.66666666666666,
+    "experimental_sample_sd": 18.00740588387641,
+    "control_mean": 420.3333333333333,
+    "control_sample_sd": 22.896870237363594,
+    "paired_t": -49.23578310195073,
+    "df": 5,
+    "p_value": "本次未独立重算p值，不由t机械推出研究设计有效。"
+  }
+]

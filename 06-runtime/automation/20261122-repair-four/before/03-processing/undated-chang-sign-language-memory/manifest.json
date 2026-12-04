@@ -1,0 +1,40 @@
+{
+  "doc_id": "undated-chang-sign-language-memory",
+  "source_sha256": "b78b40607ab55761a2d570e84f7bb89f93d79899b030cff0849e84bf6a08a3ce",
+  "line_count": 116,
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "blocks_read": 24,
+  "semantic_units": 24,
+  "ku_applied": 1,
+  "evidence_collected": 4,
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "4cfb8420f3eba1a8bf4d43e224d01d6bc7fb53803dc817db09bd56d9c9aa3545"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "0ae5b54b6c817e09e0533222317e5691f084a440ddfb9d49c87337e15606994a"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "0ae109a685e42c46ea5d80678a1be3132ab35c81d810942994193e80f5597492"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "a9c871a7911a9587920a4341610ab0f306e65ac35adc8a84ad8ee7f9f97eac0a"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "d62dadbb7f49d0f5815429f043f8ff5141a639b6c545078d58d4f8c4fff404d3"
+    }
+  ]
+}

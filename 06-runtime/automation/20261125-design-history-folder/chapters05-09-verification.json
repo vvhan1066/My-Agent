@@ -1,0 +1,151 @@
+{
+  "verification": "passed",
+  "registered_documents_checked": 17,
+  "image_hashes_checked": 323,
+  "newly_processed": [
+    {
+      "chapter": 5,
+      "doc_id": "design-history-ch05-asia-africa-americas",
+      "lines": 269,
+      "semantic_units": 20,
+      "evidence": 8,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 6,
+      "doc_id": "design-history-ch06-renaissance-ottoman",
+      "lines": 723,
+      "semantic_units": 46,
+      "evidence": 12,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 7,
+      "doc_id": "design-history-ch07-cultural-encounters",
+      "lines": 572,
+      "semantic_units": 35,
+      "evidence": 11,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 8,
+      "doc_id": "design-history-ch08-industrial-revolution",
+      "lines": 802,
+      "semantic_units": 37,
+      "evidence": 13,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 9,
+      "doc_id": "design-history-ch09-exhibitions-britain",
+      "lines": 333,
+      "semantic_units": 21,
+      "evidence": 11,
+      "cards": 1,
+      "status": "processed_pending_user_review"
+    }
+  ],
+  "remaining_unread_chapters": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "status_by_chapter": [
+    {
+      "chapter": 3,
+      "doc_id": "classical-byzantine-ch03",
+      "status": "version_text_compared_images_archived_not_reviewed"
+    },
+    {
+      "chapter": 4,
+      "doc_id": "design-history-ch04-medieval-europe-islam",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 5,
+      "doc_id": "design-history-ch05-asia-africa-americas",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 6,
+      "doc_id": "design-history-ch06-renaissance-ottoman",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 7,
+      "doc_id": "design-history-ch07-cultural-encounters",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 8,
+      "doc_id": "design-history-ch08-industrial-revolution",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 9,
+      "doc_id": "design-history-ch09-exhibitions-britain",
+      "status": "processed_pending_user_review"
+    },
+    {
+      "chapter": 10,
+      "doc_id": "design-history-ch10-crafts-arts-movements",
+      "status": "registered_pending_reading"
+    },
+    {
+      "chapter": 11,
+      "doc_id": "design-history-ch11-exhibitions-europe",
+      "status": "registered_pending_reading"
+    },
+    {
+      "chapter": 12,
+      "doc_id": "design-history-ch12-art-nouveau-ornament",
+      "status": "registered_pending_reading"
+    },
+    {
+      "chapter": 13,
+      "doc_id": "design-history-ch13-united-states",
+      "status": "registered_pending_reading"
+    },
+    {
+      "chapter": 14,
+      "doc_id": "design-history-ch14-canada-australia-new-zealand",
+      "status": "registered_pending_reading"
+    },
+    {
+      "chapter": 15,
+      "doc_id": "design-history-ch15-early-industrialization",
+      "status": "registered_pending_reading"
+    },
+    {
+      "chapter": 16,
+      "doc_id": "design-history-ch16-asia-africa-preindustrial",
+      "status": "registered_pending_reading"
+    },
+    {
+      "chapter": 17,
+      "doc_id": "design-history-ch17-modern-design-europe-america",
+      "status": "registered_pending_reading"
+    },
+    {
+      "chapter": 18,
+      "doc_id": "design-history-ch18-avant-garde-art-literature",
+      "status": "registered_pending_reading"
+    },
+    {
+      "chapter": 19,
+      "doc_id": "design-history-ch19-first-world-war",
+      "status": "registered_pending_reading"
+    }
+  ]
+}

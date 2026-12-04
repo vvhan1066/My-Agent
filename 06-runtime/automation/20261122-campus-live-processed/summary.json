@@ -1,0 +1,24 @@
+{
+  "status": "processed_pending_user_review",
+  "sources": [
+    {
+      "doc_id": "undated-su-accessible-campus-wayfinding",
+      "lines": 128,
+      "semantic_units": 13,
+      "remote_images": 3,
+      "evidence": 6,
+      "cards": 1
+    },
+    {
+      "doc_id": "undated-zhang-accessible-live-streaming",
+      "lines": 1695,
+      "semantic_units": 41,
+      "remote_images": 48,
+      "evidence": 7,
+      "cards": 1
+    }
+  ],
+  "new_cards": 2,
+  "external_verification": false,
+  "image_semantic_review": false
+}

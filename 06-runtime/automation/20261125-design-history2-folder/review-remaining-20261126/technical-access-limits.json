@@ -1,0 +1,27 @@
+{
+  "not_recorded_as_not_found": [
+    "Topographie展览PDF全文请求超时，只使用机构检索摘录中的VE301 w说明；DPM另读正文但其对象是DKE，不混型号。",
+    "National Galleries of Scotland页两次cache miss，仅使用馆方检索摘录；Boijmans后期复制品材料名不同，不套用到1920年代原灯。",
+    "MFA馆藏表PDF文本可读，截图cache miss，未把它记作已视觉查看PDF页。",
+    "BDL原站展览页502，改读该馆在Google Arts & Culture的藏品说明；未采用其有争议的任期数字。",
+    "eMuseum人物页及Kunsthalle Bern展览页全文cache miss；署名策展人的展册全文由Academia提供，馆方展览检索记录和瑞士国家图书馆书目用于确认出版身份。"
+  ],
+  "extra_read_urls": [
+    {
+      "url": "https://daspanzermuseum.de/objekt-des-monats-11-2017/",
+      "scope": "DKE藏品正文区分可接收BBC与禁止收听；不冒充VE301型号资料。"
+    },
+    {
+      "url": "https://www.kunsthallebern.ch/en/exhibitions/2021-mit-maja-allenbach-alice-bailly-suzanne",
+      "scope": "仅馆方检索摘录确认2021档案展及策展人。"
+    },
+    {
+      "url": "https://ead.nb.admin.ch/web/sb-pdf/2022/sb202217.pdf",
+      "scope": "瑞士国家图书馆检索书目核对Hiltbrunner著、Kunsthalle Bern2021出版的展册，不将书目当竞赛结果证据。"
+    },
+    {
+      "url": "https://ngmaindia.gov.in/pdf/Press-release-of-M-V-dhurandhar-exhibition.pdf",
+      "scope": "NGMA原始展册仅辅助身份核对；任期与BDL不同，具体任期未采。"
+    }
+  ]
+}

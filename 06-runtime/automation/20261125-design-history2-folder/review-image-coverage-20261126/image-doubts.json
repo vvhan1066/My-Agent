@@ -1,0 +1,13 @@
+[
+  {
+    "issue_id": "visual-ch32-3238-date-scope",
+    "doc_id": "design-history-ch32-near-middle-east",
+    "source_line": 623,
+    "caption_line": 624,
+    "status": "deferred",
+    "effect": "none",
+    "question": "图32.38的1932年图注与图内1933年分别指什么日期？",
+    "observation": "海报图内出现1933及放映日期样信息，图注写1932；可能涉及影片、设计与放映等不同日期，尚不能视为同一字段直接矛盾。",
+    "needed": "海报原件或馆藏著录、影片与放映记录，分别核定影片制作、海报设计、具体放映日期"
+  }
+]

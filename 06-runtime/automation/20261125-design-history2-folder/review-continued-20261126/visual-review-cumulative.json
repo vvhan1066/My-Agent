@@ -1,0 +1,317 @@
+[
+  {
+    "doc_id": "design-history-ch24-western-southern-europe",
+    "source_line": 417,
+    "image_path": "02-sources/design-history-ch24-western-southern-europe/images/第24章西欧与南欧/97efc3436c502636cfe08ed353555a8177549be9d9ff449ae62b25bccb364a67.jpg",
+    "sha256": "c32bb57b6d7c82641a0f5036a8a4df5013a6d625e207d1c9d6f969f1e12e5b38",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T08:31:50+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "单张照片可见穿孔椅面、椅背和框架；没有展示折叠或堆叠动作，不能判定隐藏机构或载荷。",
+    "not_verified": [
+      "作者身份或完整设计史归属",
+      "不可见结构及技术参数",
+      "无障碍可用性或因果效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 48,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/3ad576ff7a5c2e4d4e0da267ff5c6c83d7c202f569082e1ed4bd3f77ff0d6f2d.jpg",
+    "sha256": "29792ccf776b9adf527e63315735b53595d175589e4c69e77a9bd045373f0f06",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T08:31:50+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见有线话筒、拨号盘与桌面底座，支持排除现代移动电话的误读；不凭图证明具体型号全部技术参数。",
+    "not_verified": [
+      "作者身份或完整设计史归属",
+      "不可见结构及技术参数",
+      "无障碍可用性或因果效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 307,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/29257c8fe60c29ec6d932a061e0fd4aec80e83f161927e4a777cee4095ed92d0.jpg",
+    "sha256": "71e0855896fe566f9b9ff2c6b7dea12396932ae4e0830a69ee04c94e19122efb",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T08:31:50+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可读Greta Garbo及DEN MYSTISKE KVINDE等海报标题；未可靠辨识作者署名，图像不足以解决图注作者冲突。",
+    "not_verified": [
+      "作者身份或完整设计史归属",
+      "不可见结构及技术参数",
+      "无障碍可用性或因果效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 25,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/b1b49334e019bfdd919fb7fde1117b9951458531d70715724c3d5fdf3a3c87e1.jpg",
+    "sha256": "b9340e2bc08f9b1c8de49ccccd4cb5d624825ee9002059a19d19be2b34ef2312",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见渐收口的高杯形器身，表面密集卷曲纹样及人物或动物形象；黑白低清图不能确认完整题材、材料参数或出处。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 38,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/2a17ed6a1586fe75e17f4d294dafd2a08122531fbd19128e906f334a499f28de.jpg",
+    "sha256": "b8c36c0dcadcef564d5e4f8b1d48a2190e462f08841070248e9deffe12d4c759",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见高靠背躺椅、织物状表面、扶手和圆形连接部位；静态图不展示调节动作，不能证明舒适度或机械行程。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 44,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/ebadc89db42291f7b915fbcc0adb69f52ce902dc8d5a31803d4db8b3df4e64e3.jpg",
+    "sha256": "ae18c1da5a5a69a6fd7df6593b751fd2e51b9d34d4c4b47e1ecc3dc7af033dfb",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见有顶车身、挡泥板和圆形前灯；暗部较多，不能可靠读出品牌、车牌、年代或技术规格。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 60,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/48788670ec2acebb7c202b8bfe28c2f2306ec0308eff2b4305b545a45b161a99.jpg",
+    "sha256": "25442017c7d31b64e031e74a1f29e90207000c926c9ecb57850b8293dfbb5a07",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见滑橇状底座上的筒状吸尘器、软管、长杆及附件展示；图内有型号年代字样，但不把图像文字直接作为逐字证据，不能证明吸力或实际生产区间。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 68,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/e669941e037134226caf8f000422b92834a802453e1b59861dbc4bc6ec2a2974.jpg",
+    "sha256": "909fdff2cf7c377d24da56f8bc5958a14b168fb7d4694c8ffd2215176f364eb0",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见展台上的摩托车、辐条车轮、车灯、发动机和车架；图暗，不能可靠读出型号、牌号或速度。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 84,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/d6d85ca9eaa4c9ce30f5e61c2a582ae658600a2384a544a5f42579935c67ace9.jpg",
+    "sha256": "10f984283bff83bf61c53344073072502aa97ece58c593728d98db6adf971444",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见倾斜靠背、软垫和前部卷曲扶手或支撑；静态照片不足以证明可调机构、内部构造及人体工学效果。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 106,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/0aec0943e242b9a3842bd94438542da54934052d1285af1230f453709f08200f.jpg",
+    "sha256": "918814140d545abb0cce4125e760d36c92520c15b5b347a14581c3dcd02975b6",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见编织面矩形靠背、坐面、腿托、扶手和后方弯曲支撑；没有展示折叠动作。原文图注1993年仅作为待核日期，不由画面改成年代。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 116,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/734c958d41307acba8976b9ce5a61f3682c2ecb94015ad5cb5b9f43fd80d40e4.jpg",
+    "sha256": "b85fc00e4b819cb3267a1cdf72f53e58d127a9c7f3cfac99599456224313e771",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见圆底座、细立杆和数层重叠灯罩轮廓，上部结构较淡；不能据照片确认防眩光性能及光学参数。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 130,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/72f3939fffa4bf9806e233543bd4f84153a388e2d9ab492f2dc37901fd619404.jpg",
+    "sha256": "bd979ffbec4c7cf9882b4ebcc72400d0a9a7b34d05f70e33d4819fdf23ccac02",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见收音机左侧竖向格栅、右侧大表盘或窗口、四个旋钮和电线；不能从外观判断壳体材料、内部电路或接收性能。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 160,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/6bf2f1bdcbd064436d0e28b946e025b185499b81f154df1916ead24e39b41ba4.jpg",
+    "sha256": "174316cfc48bccf5c7384beffc5af1bafe6b7cca66c4573d70fa873f91447b1d",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见台灯的两段连接臂、转轴、灯罩、底座和电线；不由照片证明力平衡参数、专利权或市场垄断。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 197,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/7f418681c351f79a3c9e6aa585355dc5b7be677a2de155202f3f55efa2e9ca99.jpg",
+    "sha256": "bed022c52ad11128cecaa514ad566c7ee4283b1476081330a6736cd1eb975921",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见单个杯体，圆口、渐收杯身和横向环形或波纹轮廓；画面没有展示多个杯子套叠，不由邻段陶瓷内容判断其材质。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 205,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/8d3954eec6a16b60dc6028e07c4c945924675060d698eb0ec078a06bf5a9fbc7.jpg",
+    "sha256": "64049ca14f2a9f54f188df37c34511fcd2d3907564412258ca1726de5bda4a6a",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见壶、杯、盘和带盖器物，具有共同的深色植物花纹与边线；不据黑白照片确认材料、作者或使用性能。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 231,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/29384a80b0ddd6c8c1085855894022ea918661993be4eac34d6687f743048039.jpg",
+    "sha256": "d985c2c4ff57a32f3263396fa2c656a1df485d09ece6e862218e3beae78fc20a",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见多个圆座凳实际上下叠放，弯曲凳腿相互错开；只支持图示的堆叠安排，不证明承重、稳定性或适用于所有型号。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 247,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/f004a0b5d526d29ccf8e96035c70a967489e4a652182cfd26dfaf021cb9f528a.jpg",
+    "sha256": "3a62b4399fd494cb5a48cf09b5fcf624641cd5ce51b07b937467969634950228",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见连续弯曲的宽坐面靠背及弯曲支撑或扶手，底部呈悬臂式轮廓；扫描暗，不能验证木种、胶合层强度或坐姿效果。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 259,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/19c2395e2077f92c2266ce4a67351c54aba2af7ee6504b2d00ca1b1c3bd38a77.jpg",
+    "sha256": "b34c320ef2a57d666ec6c9ed35c96c4f5a5465562328023898435a2f3e2c3354",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见展览室内的高曲面墙或木条结构、照片板及下方栏杆和行走区域；暗部细节不足，不由画面确认国家展馆年代、策展者或参观效果。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 291,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/c234094df1847085bb041e35b9883af65b271a33da97b22860b40fe66ba00d0c.jpg",
+    "sha256": "9b0bca79d32c65744dfc981acf06f798c50426ecae1a0086892bfcd741129040",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见飞机的斜向构图、大字号轮廓及实心文字、人物剪影和横线；部分文字可辨但不补全截字，不据图确认作者、日期或传播效果。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 296,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/3f2255e6177068118536606c3813a1604643a486c441d660198aba7d3bce1ecf.jpg",
+    "sha256": "097bea968c5197f1de5c681da420bcac582486b8e99389b729f5796d52448bce",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见两种Carlsberg商标图式、王冠、大型连写字和Pilsner等字样；描述字形组织，不由图像断定1904设计年或作者。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch26-scandinavia",
+    "source_line": 316,
+    "image_path": "02-sources/design-history-ch26-scandinavia/images/第26章 斯堪的纳维亚/e9874738af110d13c71ac13670e44a3bc4c60ef647e42b14ae2beb3a10b3d0c0.jpg",
+    "sha256": "9b27316f96fca7f7540ec0a47a48b8bbe3c93db46d47a1a915fa457f55a81bd1",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:00:27+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见黑色横竖带组成的网格、中央人形轮廓和疏排大写文字；标题作者部分难辨，不拼补完整书名，也不还原原作色彩。",
+    "not_verified": [
+      "不可见机构和技术性能",
+      "设计署名、完整年代及出处",
+      "人体工学或无障碍使用效果"
+    ]
+  }
+]

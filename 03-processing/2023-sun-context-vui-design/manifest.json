@@ -1,0 +1,71 @@
+{
+  "doc_id": "2023-sun-context-vui-design",
+  "source": {
+    "path": "02-sources/2023-sun-context-vui-design/full.md",
+    "sha256": "ca724f74162d8703eb80f56afde4d72b03e17d0e7e9e2864d7fead32780a15a7",
+    "line_count": 258
+  },
+  "scope": {
+    "blocks_read": 14,
+    "images_read": 0
+  },
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 14,
+    "mentions": 2,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 5
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "92034ecb6354353e7437fb648cf92f419e64f4d6b5a9fbbd6dcaf7b470530935"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "dba2ba52769c457ac093d3252b9ed6fe345c1be487e32478d7f4155b1c6d789a"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "8edf3c340793b27eb43bb780f89b46b0adfc7d966854b3ad9297a6cf01b6c0bf"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "b3acda18aaf614c40cb0e7307cf56e176fdad8ff3d6c70b7a08e986221920f72"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "7a91ea3910bd1640fd067944ea61b5b4fe113957f82b7401df23d32952a613b4"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "d34833843f07c2344244005c2994b2053db36c22b4a24982ed8a3af9356ad361"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "2a6d3244cfccfe959628f4badd7e8eade2c35b9a3563d24b7f2244e5b1061260"
+    }
+  ],
+  "review_status": "routine_reviewed_with_evidence_limits",
+  "review_work_package": "06-runtime/automation/20261122-review-five",
+  "topic_classification_work_package": "06-runtime/automation/20261122-publication-topics",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 0,
+    "existing_collected_applied": 5,
+    "new_evidence_applied": 0,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 5
+  },
+  "remaining_review_counts": {
+    "deferred": 1
+  }
+}

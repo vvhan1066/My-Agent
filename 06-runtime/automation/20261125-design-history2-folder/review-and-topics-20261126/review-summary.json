@@ -1,0 +1,18 @@
+{
+  "reviewed_candidates": 86,
+  "rejected_candidates": 35,
+  "deferred_candidates": 51,
+  "external_candidates_checked": 28,
+  "external_inconsistent": 20,
+  "external_partial": 8,
+  "images_targeted_visually_reviewed": 3,
+  "pdf_pages_visually_checked": 6,
+  "pdf_supplements_archived": 4,
+  "publication_cards_classified": 19,
+  "new_topics": 5,
+  "new_supporting_memberships": 61,
+  "formal_relations_added": 0,
+  "evidence_status_changes": 0,
+  "knowledge_verification_status_changes": 0,
+  "source_bodies_changed": 0
+}

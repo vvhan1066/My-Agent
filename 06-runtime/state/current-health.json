@@ -1,7 +1,7 @@
 {
   "schema": "current-health/v1",
   "generator": "scripts/write_health.py",
-  "generated_at": "2026-11-17T09:22:37+00:00",
+  "generated_at": "2026-12-04T07:42:36+00:00",
   "rule": {
     "counted_as_registered": [
       "_catalog.md 有该 doc-id 的登记行",
@@ -12,8 +12,360 @@
     "note": "来源数不等于独立证据数，同组多章节不构成独立佐证。"
   },
   "sources": {
-    "count": 2,
+    "count": 67,
     "registered": [
+      {
+        "doc_id": "2009-wang-accessible-information-platform",
+        "path": "02-sources/2009-wang-accessible-information-platform",
+        "body": "full.md",
+        "body_sha256": "236a3bb4821dacc6910265bbd7fccb9313231ab2eb8b248d55db51be10b3f47c",
+        "independence_group": "g-2009-wang-accessible-information-platform",
+        "registered": true
+      },
+      {
+        "doc_id": "2011-li-eye-controlled-painting",
+        "path": "02-sources/2011-li-eye-controlled-painting",
+        "body": "full.md",
+        "body_sha256": "fbce3954aeb6ad7805623d97a1e4b03d860f2ac52eb5d00a640dbd939782ad73",
+        "independence_group": "g-2011-li-eye-controlled-painting",
+        "registered": true
+      },
+      {
+        "doc_id": "2017-gu-accessible-living-room-furniture",
+        "path": "02-sources/2017-gu-accessible-living-room-furniture",
+        "body": "full.md",
+        "body_sha256": "005c01bdaf6688dcb23d2f7a89cb4b7bf56336232bc378537e369a0b45ea3772",
+        "independence_group": "g-2017-gu-accessible-living-room-furniture",
+        "registered": true
+      },
+      {
+        "doc_id": "2023-sun-context-vui-design",
+        "path": "02-sources/2023-sun-context-vui-design",
+        "body": "full.md",
+        "body_sha256": "ca724f74162d8703eb80f56afde4d72b03e17d0e7e9e2864d7fead32780a15a7",
+        "independence_group": "g-2023-sun-context-vui-design",
+        "registered": true
+      },
+      {
+        "doc_id": "2024-li-hearing-media-representation",
+        "path": "02-sources/2024-li-hearing-media-representation",
+        "body": "full.md",
+        "body_sha256": "613f03de1db6e2c1a3893a3ce04e9549e4198c73c769d63c228014a342da9c45",
+        "independence_group": "g-2024-li-hearing-media-representation",
+        "registered": true
+      },
+      {
+        "doc_id": "2025-wang-hearing-sensory-compensation",
+        "path": "02-sources/2025-wang-hearing-sensory-compensation",
+        "body": "full.md",
+        "body_sha256": "ef6067ed4dd2cf64cd892804de12c828369838d895ce15f744afee6b15a9417a",
+        "independence_group": "g-2025-wang-hearing-sensory-compensation",
+        "registered": true
+      },
+      {
+        "doc_id": "2025-zhang-humanized-interaction-design",
+        "path": "02-sources/2025-zhang-humanized-interaction-design",
+        "body": "full.md",
+        "body_sha256": "ac2b43616d8b6951cbb7c332abb5b613cc0b08030996d9401d6e6c7b9eb1abd6",
+        "independence_group": "g-2025-zhang-humanized-interaction-design",
+        "registered": true
+      },
+      {
+        "doc_id": "2026-feng-inclusive-hearing-ride-hailing",
+        "path": "02-sources/2026-feng-inclusive-hearing-ride-hailing",
+        "body": "full.md",
+        "body_sha256": "12da822af307a74c7d13620171ccd1025a5a1a6b46ec58cb2f35c542c3b8b0b5",
+        "independence_group": "g-2026-feng-inclusive-hearing-ride-hailing",
+        "registered": true
+      },
+      {
+        "doc_id": "2026-wang-accessible-visual-communication",
+        "path": "02-sources/2026-wang-accessible-visual-communication",
+        "body": "full.md",
+        "body_sha256": "0a95c7b5f1ba83a3156f8be40783bb26b491076d13fef0aca3b2b7d2810c7dc1",
+        "independence_group": "g-2026-wang-accessible-visual-communication",
+        "registered": true
+      },
+      {
+        "doc_id": "classical-byzantine-ch03",
+        "path": "02-sources/classical-byzantine-ch03",
+        "body": "full.md",
+        "body_sha256": "90953df09cf2ca6047f58025ad9178c6a5d77a336b414ddc742dc6a999938c07",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch04-medieval-europe-islam",
+        "path": "02-sources/design-history-ch04-medieval-europe-islam",
+        "body": "full.md",
+        "body_sha256": "dedc4e1ae3021c9b889defef29663faf480d7cbfb55123fe4fe91056b7b736bb",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch05-asia-africa-americas",
+        "path": "02-sources/design-history-ch05-asia-africa-americas",
+        "body": "full.md",
+        "body_sha256": "22eb18d257f57467b306035c7ed537cad05bd3336210f2995deffcae61a42d1f",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch06-renaissance-ottoman",
+        "path": "02-sources/design-history-ch06-renaissance-ottoman",
+        "body": "full.md",
+        "body_sha256": "02351bddf0b647a57a642c96581c27f0b9b0b763b20cd39e88ad687a550f485d",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch07-cultural-encounters",
+        "path": "02-sources/design-history-ch07-cultural-encounters",
+        "body": "full.md",
+        "body_sha256": "f4d5cbbbd37b7916716b05f2bdc2e16585e944421b52d7d616aebaa178776d02",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch08-industrial-revolution",
+        "path": "02-sources/design-history-ch08-industrial-revolution",
+        "body": "full.md",
+        "body_sha256": "b29274b6c714726beea1dc80bc75e9d5d36dcbe9c2073a09568dbe47d6315f42",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch09-exhibitions-britain",
+        "path": "02-sources/design-history-ch09-exhibitions-britain",
+        "body": "full.md",
+        "body_sha256": "2e8770e66f0a07f0dcd86288fa867369da4238044b02dc4aebb5d06b07f216d1",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch10-crafts-arts-movements",
+        "path": "02-sources/design-history-ch10-crafts-arts-movements",
+        "body": "full.md",
+        "body_sha256": "7e302cfd3a062dff4fc4042c73f5326949a5f76b14fceab8fdee675588b32b41",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch11-exhibitions-europe",
+        "path": "02-sources/design-history-ch11-exhibitions-europe",
+        "body": "full.md",
+        "body_sha256": "2916b0cc9d5f0bc7f9e9a62052f97fad8b78e2a4aafbc5e4ed8db38c2e3eb6b3",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch12-art-nouveau-ornament",
+        "path": "02-sources/design-history-ch12-art-nouveau-ornament",
+        "body": "full.md",
+        "body_sha256": "8d2b7e8adee99cc678c154b9d13100d77c99bf8fd8abbf14bdc3811ac572df9c",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch13-united-states",
+        "path": "02-sources/design-history-ch13-united-states",
+        "body": "full.md",
+        "body_sha256": "a4368d45357f7dd6e8fd6bf924e7eab1f5f99f07a9762057bc813da54e31cb22",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch14-canada-australia-new-zealand",
+        "path": "02-sources/design-history-ch14-canada-australia-new-zealand",
+        "body": "full.md",
+        "body_sha256": "01377ae2d3af41406330f91b3ddd8e2d8d68623a0f44dc3909b4d9a7f69f2189",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch15-early-industrialization",
+        "path": "02-sources/design-history-ch15-early-industrialization",
+        "body": "full.md",
+        "body_sha256": "963519a3d44f7068c1f2f911f0a08bd595d82311f8ec88b4a4fa9a6c44a6c286",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch16-asia-africa-preindustrial",
+        "path": "02-sources/design-history-ch16-asia-africa-preindustrial",
+        "body": "full.md",
+        "body_sha256": "e2e3718b7de5347d874cb5b87d843c3949994b24b645b167d9212ba51679e89a",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch17-modern-design-europe-america",
+        "path": "02-sources/design-history-ch17-modern-design-europe-america",
+        "body": "full.md",
+        "body_sha256": "2b877382d88ecc8b298c86a56c4fd602b9502e8e49b9501db45c86871fe402f3",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch18-avant-garde-art-literature",
+        "path": "02-sources/design-history-ch18-avant-garde-art-literature",
+        "body": "full.md",
+        "body_sha256": "904d517cf03b07d9ad3cec402137dcf6186df7aa565d3a03e55c26d217fd9281",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch19-first-world-war",
+        "path": "02-sources/design-history-ch19-first-world-war",
+        "body": "full.md",
+        "body_sha256": "b101e8b552cb5c98f1d4b73aa2dd7c087f11321c1d9693197ae4c44374ebf3a0",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch20-soviet-union",
+        "path": "02-sources/design-history-ch20-soviet-union",
+        "body": "full.md",
+        "body_sha256": "39d842b7479f1248c002372b6d28be6ad8ddcadefed52055e04f0b59da724e89",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch21-weimar-germany",
+        "path": "02-sources/design-history-ch21-weimar-germany",
+        "body": "full.md",
+        "body_sha256": "d5ac6708eb6f14c2b66536b93fff165c31d3f00a1d52fa3f35ae333469644c88",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch22-france",
+        "path": "02-sources/design-history-ch22-france",
+        "body": "full.md",
+        "body_sha256": "eb0042cbb5315a41970657ef36d7a1481b09ff5ba52668e0e277e580c8e9f2ac",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch23-britain",
+        "path": "02-sources/design-history-ch23-britain",
+        "body": "full.md",
+        "body_sha256": "87906284e98adfc1334d5eeaa16fde99916a6ba7c1eb2e379f12b364f1b7f7b8",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch24-western-southern-europe",
+        "path": "02-sources/design-history-ch24-western-southern-europe",
+        "body": "full.md",
+        "body_sha256": "1b49fbb09f8780b51185f9ddcef3c891bd9f6b5e5802eed7586fbc905f0fa284",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch25-central-eastern-europe",
+        "path": "02-sources/design-history-ch25-central-eastern-europe",
+        "body": "full.md",
+        "body_sha256": "c564c99d39d1af6df5ef716ee3b1c330d5a62a18edd2fbd947c544031bb1076a",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch26-scandinavia",
+        "path": "02-sources/design-history-ch26-scandinavia",
+        "body": "full.md",
+        "body_sha256": "2ab9f4c1516daf09560401b692c15f247e0291672a003eb397fb279919e49d95",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch27-italy-germany-ussr-portugal",
+        "path": "02-sources/design-history-ch27-italy-germany-ussr-portugal",
+        "body": "full.md",
+        "body_sha256": "00c78291d020edf4edc82051506cc04835855087e78f1629b210f69816a5759a",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch28-united-states",
+        "path": "02-sources/design-history-ch28-united-states",
+        "body": "full.md",
+        "body_sha256": "2321265ecccfdbd378bc58e2d5d1faaf5de30d1a7638ff90922c04be9662f960",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch29-cuba-mexico-brazil",
+        "path": "02-sources/design-history-ch29-cuba-mexico-brazil",
+        "body": "full.md",
+        "body_sha256": "bb34c539ba134dfd9a27c306b608e00a8efb0676cef8f4e110a870b1b1b63032",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch30-chile-argentina",
+        "path": "02-sources/design-history-ch30-chile-argentina",
+        "body": "full.md",
+        "body_sha256": "3f46e1b02b0e60362cd22ad113eb5b31aa59ff7e0babe9fb94034733755428a3",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch31-canada-australia-new-zealand",
+        "path": "02-sources/design-history-ch31-canada-australia-new-zealand",
+        "body": "full.md",
+        "body_sha256": "43333d92cc878cacad9eb810e0bec6824b3b99b6d95542f327f9ebc0dc5c9158",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch32-near-middle-east",
+        "path": "02-sources/design-history-ch32-near-middle-east",
+        "body": "full.md",
+        "body_sha256": "61243a5d67721797bee8da24047760f17a334ae8a6c8c9859900c056d8f57ccc",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch33-africa",
+        "path": "02-sources/design-history-ch33-africa",
+        "body": "full.md",
+        "body_sha256": "adeee141c13cb7b23975e5c946b8ee2cc987dd117e864631fc3d0261b032ffc2",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch34-india-burma-regions",
+        "path": "02-sources/design-history-ch34-india-burma-regions",
+        "body": "full.md",
+        "body_sha256": "bb58bf74bd8a6a632c31fa50a076819bc2ece2bbe47f85209851ea39c841c1eb",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch35-china-siam",
+        "path": "02-sources/design-history-ch35-china-siam",
+        "body": "full.md",
+        "body_sha256": "95f7182ac7d84a9c974ea2e59308c2d4bf10d795441cbf9af3c1ccd00e0f0e28",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch36-japan",
+        "path": "02-sources/design-history-ch36-japan",
+        "body": "full.md",
+        "body_sha256": "29a4f7d26ae80afc3eb5a055768b7b14122f23990c5f9b06efdd000051654ba8",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-ch37-second-world-war",
+        "path": "02-sources/design-history-ch37-second-world-war",
+        "body": "full.md",
+        "body_sha256": "ae2e7fe67db85a1480e21da4d816cfc259984057d82aa2e4117aad688e133c95",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
       {
         "doc_id": "design-history-lec01",
         "path": "02-sources/design-history-lec01",
@@ -23,24 +375,367 @@
         "registered": true
       },
       {
+        "doc_id": "design-history-supplement-contents",
+        "path": "02-sources/design-history-supplement-contents",
+        "body": "full.md",
+        "body_sha256": "28990f00b21ae605833d77e0636241569ba3a8903cc0f9e3d4974ba688c2482d",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-supplement-general-introduction",
+        "path": "02-sources/design-history-supplement-general-introduction",
+        "body": "full.md",
+        "body_sha256": "c3faf3a9997bc6ee8ab562b1e368d5313eb7708f046a3bab9ab44d3d69ae8400",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-supplement-personal-note",
+        "path": "02-sources/design-history-supplement-personal-note",
+        "body": "full.md",
+        "body_sha256": "790a2d79d3523cf43d3a46d302084021af920a04e89e77316ad494f3264d4e22",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-supplement-prefaces",
+        "path": "02-sources/design-history-supplement-prefaces",
+        "body": "full.md",
+        "body_sha256": "79ed03363ce4fe7dc0ef4255dfee16df16463b9e713811959189851cdf66bbcb",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-vol2-bibliography",
+        "path": "02-sources/design-history-vol2-bibliography",
+        "body": "full.md",
+        "body_sha256": "917c685d8fb267f284684c821dc8af35540f089c32136be4451018072d4d9bb8",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-vol2-contents",
+        "path": "02-sources/design-history-vol2-contents",
+        "body": "full.md",
+        "body_sha256": "997507f3219dd6ace53db99a1c9a68ed5f5551887b29126e9da093ca60b3eb8d",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "design-history-vol2-introduction",
+        "path": "02-sources/design-history-vol2-introduction",
+        "body": "full.md",
+        "body_sha256": "97480a878e4ecef63909a30193f427280c0e792df194a1fb9307013a202cea0d",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
+        "doc_id": "early-civilizations-ch02",
+        "path": "02-sources/early-civilizations-ch02",
+        "body": "full.md",
+        "body_sha256": "8f7abc673582ede83ea5f8c5a177dc18b8e84ef2eada54f15b621f42c4fd35ec",
+        "independence_group": "g1-设计史-综述教材",
+        "registered": true
+      },
+      {
         "doc_id": "prehistory-ch01",
         "path": "02-sources/prehistory-ch01",
         "body": "full.md",
         "body_sha256": "304c24d09b08ebe55a04fb280478bf81b158a2ae5812c4d2b165ce85360ee344",
         "independence_group": "g1-设计史-综述教材",
         "registered": true
+      },
+      {
+        "doc_id": "undated-chang-sign-language-memory",
+        "path": "02-sources/undated-chang-sign-language-memory",
+        "body": "full.md",
+        "body_sha256": "b78b40607ab55761a2d570e84f7bb89f93d79899b030cff0849e84bf6a08a3ce",
+        "independence_group": "g-undated-chang-sign-language-memory",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-chen-smart-interactive-packaging",
+        "path": "02-sources/undated-chen-smart-interactive-packaging",
+        "body": "full.md",
+        "body_sha256": "b4a3723d0d7aa867c9e6cdf89241bd119e61bbe2b1cfff88d575cb1c9582de41",
+        "independence_group": "g-undated-chen-smart-interactive-packaging",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-fang-sensory-compensation-packaging",
+        "path": "02-sources/undated-fang-sensory-compensation-packaging",
+        "body": "full.md",
+        "body_sha256": "6824e78aa2f4e5d09de3046b10203cca107e1fda9427511695708f26405f823d",
+        "independence_group": "g-undated-fang-sensory-compensation-packaging",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-hu-low-vision-interactive-guidance",
+        "path": "02-sources/undated-hu-low-vision-interactive-guidance",
+        "body": "full.md",
+        "body_sha256": "431735fef57d100fab2ab76c248224796023b7c8a0caeebddafce0325a7680e9",
+        "independence_group": "g-undated-hu-low-vision-interactive-guidance",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-li-smart-mobility-review",
+        "path": "02-sources/undated-li-smart-mobility-review",
+        "body": "full.md",
+        "body_sha256": "c0f37c4d82da84a07cd8c8f339bdc2e6f5c3659b9d01b9e6574dde041815176c",
+        "independence_group": "g-undated-li-smart-mobility-review",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-liu-context-aware-vui-design",
+        "path": "02-sources/undated-liu-context-aware-vui-design",
+        "body": "full.md",
+        "body_sha256": "f0b1ce68ca356a6c5981489595553b50b3e480aa4b33743675cda04b7aefc81d",
+        "independence_group": "g-undated-liu-context-aware-vui-design",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-liu-multimodal-job-app",
+        "path": "02-sources/undated-liu-multimodal-job-app",
+        "body": "full.md",
+        "body_sha256": "2ba84edaac29ae8d0d5608ca242441614cbb01564a82b4d5dac8c7cf31e474a3",
+        "independence_group": "g-undated-liu-multimodal-job-app",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-su-accessible-campus-wayfinding",
+        "path": "02-sources/undated-su-accessible-campus-wayfinding",
+        "body": "full.md",
+        "body_sha256": "00ae6b192fe844b4431be1496ad0a92ba583112df5801e9c416b0c9b5b4afd88",
+        "independence_group": "g-undated-su-accessible-campus-wayfinding",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-wan-accessible-taxi-app",
+        "path": "02-sources/undated-wan-accessible-taxi-app",
+        "body": "full.md",
+        "body_sha256": "fdde1f413dec79b2c13c87b3ceb85ee9bf7392456387811ed47792d072512dc2",
+        "independence_group": "g-undated-wan-accessible-taxi-app",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-wang-color-recognition-interaction",
+        "path": "02-sources/undated-wang-color-recognition-interaction",
+        "body": "full.md",
+        "body_sha256": "424a5e94d45891f9436e5f6cb655288911feed39f2f9c22347441a40a197bd91",
+        "independence_group": "g-undated-wang-color-recognition-interaction",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-wang-digital-reading-networks",
+        "path": "02-sources/undated-wang-digital-reading-networks",
+        "body": "full.md",
+        "body_sha256": "1110d231500f77e16448fd2260925c1951f69d55afb5ea2fbe04f61d6049e885",
+        "independence_group": "g-undated-wang-digital-reading-networks",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-yang-materializing-morality-apps",
+        "path": "02-sources/undated-yang-materializing-morality-apps",
+        "body": "full.md",
+        "body_sha256": "37c73a76326bc6aff2199e9ae7594d3b83741d72b03b2e1b91f9ca8ff3e6c0d6",
+        "independence_group": "g-undated-yang-materializing-morality-apps",
+        "registered": true
+      },
+      {
+        "doc_id": "undated-zhang-accessible-live-streaming",
+        "path": "02-sources/undated-zhang-accessible-live-streaming",
+        "body": "full.md",
+        "body_sha256": "fc86f455d432661479aa74acf7c54ce419f2fcee284429b8d71e9d02f149c900",
+        "independence_group": "g-undated-zhang-accessible-live-streaming",
+        "registered": true
       }
     ],
     "unregistered_dirs": [],
     "unregistered_count": 0,
-    "total_dirs": 2
+    "total_dirs": 67
   },
   "independent_groups": {
-    "count": 2,
+    "count": 24,
     "groups": [
+      {
+        "id": "g-2009-wang-accessible-information-platform",
+        "doc_ids": [
+          "2009-wang-accessible-information-platform"
+        ]
+      },
+      {
+        "id": "g-2011-li-eye-controlled-painting",
+        "doc_ids": [
+          "2011-li-eye-controlled-painting"
+        ]
+      },
+      {
+        "id": "g-2017-gu-accessible-living-room-furniture",
+        "doc_ids": [
+          "2017-gu-accessible-living-room-furniture"
+        ]
+      },
+      {
+        "id": "g-2023-sun-context-vui-design",
+        "doc_ids": [
+          "2023-sun-context-vui-design"
+        ]
+      },
+      {
+        "id": "g-2024-li-hearing-media-representation",
+        "doc_ids": [
+          "2024-li-hearing-media-representation"
+        ]
+      },
+      {
+        "id": "g-2025-wang-hearing-sensory-compensation",
+        "doc_ids": [
+          "2025-wang-hearing-sensory-compensation"
+        ]
+      },
+      {
+        "id": "g-2025-zhang-humanized-interaction-design",
+        "doc_ids": [
+          "2025-zhang-humanized-interaction-design"
+        ]
+      },
+      {
+        "id": "g-2026-feng-inclusive-hearing-ride-hailing",
+        "doc_ids": [
+          "2026-feng-inclusive-hearing-ride-hailing"
+        ]
+      },
+      {
+        "id": "g-2026-wang-accessible-visual-communication",
+        "doc_ids": [
+          "2026-wang-accessible-visual-communication"
+        ]
+      },
+      {
+        "id": "g-undated-chang-sign-language-memory",
+        "doc_ids": [
+          "undated-chang-sign-language-memory"
+        ]
+      },
+      {
+        "id": "g-undated-chen-smart-interactive-packaging",
+        "doc_ids": [
+          "undated-chen-smart-interactive-packaging"
+        ]
+      },
+      {
+        "id": "g-undated-fang-sensory-compensation-packaging",
+        "doc_ids": [
+          "undated-fang-sensory-compensation-packaging"
+        ]
+      },
+      {
+        "id": "g-undated-hu-low-vision-interactive-guidance",
+        "doc_ids": [
+          "undated-hu-low-vision-interactive-guidance"
+        ]
+      },
+      {
+        "id": "g-undated-li-smart-mobility-review",
+        "doc_ids": [
+          "undated-li-smart-mobility-review"
+        ]
+      },
+      {
+        "id": "g-undated-liu-context-aware-vui-design",
+        "doc_ids": [
+          "undated-liu-context-aware-vui-design"
+        ]
+      },
+      {
+        "id": "g-undated-liu-multimodal-job-app",
+        "doc_ids": [
+          "undated-liu-multimodal-job-app"
+        ]
+      },
+      {
+        "id": "g-undated-su-accessible-campus-wayfinding",
+        "doc_ids": [
+          "undated-su-accessible-campus-wayfinding"
+        ]
+      },
+      {
+        "id": "g-undated-wan-accessible-taxi-app",
+        "doc_ids": [
+          "undated-wan-accessible-taxi-app"
+        ]
+      },
+      {
+        "id": "g-undated-wang-color-recognition-interaction",
+        "doc_ids": [
+          "undated-wang-color-recognition-interaction"
+        ]
+      },
+      {
+        "id": "g-undated-wang-digital-reading-networks",
+        "doc_ids": [
+          "undated-wang-digital-reading-networks"
+        ]
+      },
+      {
+        "id": "g-undated-yang-materializing-morality-apps",
+        "doc_ids": [
+          "undated-yang-materializing-morality-apps"
+        ]
+      },
+      {
+        "id": "g-undated-zhang-accessible-live-streaming",
+        "doc_ids": [
+          "undated-zhang-accessible-live-streaming"
+        ]
+      },
       {
         "id": "g1-设计史-综述教材",
         "doc_ids": [
+          "classical-byzantine-ch03",
+          "design-history-ch04-medieval-europe-islam",
+          "design-history-ch05-asia-africa-americas",
+          "design-history-ch06-renaissance-ottoman",
+          "design-history-ch07-cultural-encounters",
+          "design-history-ch08-industrial-revolution",
+          "design-history-ch09-exhibitions-britain",
+          "design-history-ch10-crafts-arts-movements",
+          "design-history-ch11-exhibitions-europe",
+          "design-history-ch12-art-nouveau-ornament",
+          "design-history-ch13-united-states",
+          "design-history-ch14-canada-australia-new-zealand",
+          "design-history-ch15-early-industrialization",
+          "design-history-ch16-asia-africa-preindustrial",
+          "design-history-ch17-modern-design-europe-america",
+          "design-history-ch18-avant-garde-art-literature",
+          "design-history-ch19-first-world-war",
+          "design-history-ch20-soviet-union",
+          "design-history-ch21-weimar-germany",
+          "design-history-ch22-france",
+          "design-history-ch23-britain",
+          "design-history-ch24-western-southern-europe",
+          "design-history-ch25-central-eastern-europe",
+          "design-history-ch26-scandinavia",
+          "design-history-ch27-italy-germany-ussr-portugal",
+          "design-history-ch28-united-states",
+          "design-history-ch29-cuba-mexico-brazil",
+          "design-history-ch30-chile-argentina",
+          "design-history-ch31-canada-australia-new-zealand",
+          "design-history-ch32-near-middle-east",
+          "design-history-ch33-africa",
+          "design-history-ch34-india-burma-regions",
+          "design-history-ch35-china-siam",
+          "design-history-ch36-japan",
+          "design-history-ch37-second-world-war",
+          "design-history-supplement-contents",
+          "design-history-supplement-general-introduction",
+          "design-history-supplement-personal-note",
+          "design-history-supplement-prefaces",
+          "design-history-vol2-bibliography",
+          "design-history-vol2-contents",
+          "design-history-vol2-introduction",
+          "early-civilizations-ch02",
           "prehistory-ch01"
         ]
       },
@@ -55,9 +750,9 @@
   },
   "knowledge": {
     "note": "文件级计数，不代表已验证知识，不参与真伪判定。",
-    "units": 14,
+    "units": 120,
     "claims": 3,
     "relations": 8,
-    "evidence": 15
+    "evidence": 1324
   }
 }

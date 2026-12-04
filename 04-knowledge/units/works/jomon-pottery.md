@@ -5,21 +5,23 @@ type: work
 sub_type: null
 summary: 图1.05 所示、约公元前 5000 年的早期绳文文化陶制炊具。
 aliases: []
-topic_memberships: []
+topic_memberships:
+- topic: structure/topics/early-tools-objects-classification.md
+  role: primary
 source_refs:
-  - "02-sources/prehistory-ch01/full.md#L102-L107"
-  - "02-sources/prehistory-ch01/full.md#L110"
+- 02-sources/prehistory-ch01/full.md#L102-L107
+- 02-sources/prehistory-ch01/full.md#L110
 source_count: 1
 semantic_unit_refs:
-  - su-17
+- su-17
 verification_status: source_backed_only
 verification_flags:
-  - needs_evidence
+- needs_evidence
 created: 2026-11-17
-updated: 2026-11-17
+updated: '2026-12-04'
 missing_fields:
-  - creator
-  - collection
+- creator
+- collection
 field_notes:
   creator: 图题与版权行均未署名制作者，来源只说明为绳文时代陶器
   collection: 题注未标收藏单位；版权行只署名权利机构（The Trustees of the British Museum），不作收藏根据
@@ -32,12 +34,12 @@ collection: null
 plate_no: 图1.05
 credit: The Trustees of the British Museum
 image_assets:
-  - "02-sources/prehistory-ch01/images/fig-1-05.jpg"
+- 02-sources/prehistory-ch01/images/fig-1-05.jpg
 ---
 
 ## 概述
 
-图1.05 是一件陶制炊具，属早期绳文文化时期，年代约为公元前 5000 年。[S1, L106] 绳文陶罐与更早的陶器碎片一起，构成目前所知最古老的陶器传统之一。[S1, L110]
+图1.05 是一件陶制炊具，属早期绳文文化时期，年代约为公元前 5000 年。[S1, L106] 绳文陶罐与更早的陶器碎片一起，被本章列为最古老的陶器传统之一；这是来源记述，未作当前考古排序核验。[S1, L110]
 
 ## 要点
 

@@ -1,0 +1,156 @@
+{
+  "doc_id": "design-history-ch26-scandinavia",
+  "title": "第26章 斯堪的纳维亚",
+  "source_file": "E:\\设计史论\\md 设计史2\\第26章 斯堪的纳维亚.md",
+  "original_file": "original.md",
+  "original_sha256": "2ab9f4c1516daf09560401b692c15f247e0291672a003eb397fb279919e49d95",
+  "canonical_body": "full.md",
+  "body_sha256": "2ab9f4c1516daf09560401b692c15f247e0291672a003eb397fb279919e49d95",
+  "line_count": 415,
+  "assets": [
+    {
+      "path": "images/第26章 斯堪的纳维亚/b1b49334e019bfdd919fb7fde1117b9951458531d70715724c3d5fdf3a3c87e1.jpg",
+      "bytes": 74788,
+      "sha256": "b9340e2bc08f9b1c8de49ccccd4cb5d624825ee9002059a19d19be2b34ef2312",
+      "source_line": 25,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/2a17ed6a1586fe75e17f4d294dafd2a08122531fbd19128e906f334a499f28de.jpg",
+      "bytes": 20057,
+      "sha256": "b8c36c0dcadcef564d5e4f8b1d48a2190e462f08841070248e9deffe12d4c759",
+      "source_line": 38,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/ebadc89db42291f7b915fbcc0adb69f52ce902dc8d5a31803d4db8b3df4e64e3.jpg",
+      "bytes": 39232,
+      "sha256": "ae18c1da5a5a69a6fd7df6593b751fd2e51b9d34d4c4b47e1ecc3dc7af033dfb",
+      "source_line": 44,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/3ad576ff7a5c2e4d4e0da267ff5c6c83d7c202f569082e1ed4bd3f77ff0d6f2d.jpg",
+      "bytes": 18918,
+      "sha256": "29792ccf776b9adf527e63315735b53595d175589e4c69e77a9bd045373f0f06",
+      "source_line": 48,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/48788670ec2acebb7c202b8bfe28c2f2306ec0308eff2b4305b545a45b161a99.jpg",
+      "bytes": 71405,
+      "sha256": "25442017c7d31b64e031e74a1f29e90207000c926c9ecb57850b8293dfbb5a07",
+      "source_line": 60,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/e669941e037134226caf8f000422b92834a802453e1b59861dbc4bc6ec2a2974.jpg",
+      "bytes": 78370,
+      "sha256": "909fdff2cf7c377d24da56f8bc5958a14b168fb7d4694c8ffd2215176f364eb0",
+      "source_line": 68,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/d6d85ca9eaa4c9ce30f5e61c2a582ae658600a2384a544a5f42579935c67ace9.jpg",
+      "bytes": 23086,
+      "sha256": "10f984283bff83bf61c53344073072502aa97ece58c593728d98db6adf971444",
+      "source_line": 84,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/0aec0943e242b9a3842bd94438542da54934052d1285af1230f453709f08200f.jpg",
+      "bytes": 24182,
+      "sha256": "918814140d545abb0cce4125e760d36c92520c15b5b347a14581c3dcd02975b6",
+      "source_line": 106,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/734c958d41307acba8976b9ce5a61f3682c2ecb94015ad5cb5b9f43fd80d40e4.jpg",
+      "bytes": 68108,
+      "sha256": "b85fc00e4b819cb3267a1cdf72f53e58d127a9c7f3cfac99599456224313e771",
+      "source_line": 116,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/72f3939fffa4bf9806e233543bd4f84153a388e2d9ab492f2dc37901fd619404.jpg",
+      "bytes": 24497,
+      "sha256": "bd979ffbec4c7cf9882b4ebcc72400d0a9a7b34d05f70e33d4819fdf23ccac02",
+      "source_line": 130,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/6bf2f1bdcbd064436d0e28b946e025b185499b81f154df1916ead24e39b41ba4.jpg",
+      "bytes": 19673,
+      "sha256": "174316cfc48bccf5c7384beffc5af1bafe6b7cca66c4573d70fa873f91447b1d",
+      "source_line": 160,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/7f418681c351f79a3c9e6aa585355dc5b7be677a2de155202f3f55efa2e9ca99.jpg",
+      "bytes": 90639,
+      "sha256": "bed022c52ad11128cecaa514ad566c7ee4283b1476081330a6736cd1eb975921",
+      "source_line": 197,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/8d3954eec6a16b60dc6028e07c4c945924675060d698eb0ec078a06bf5a9fbc7.jpg",
+      "bytes": 65616,
+      "sha256": "64049ca14f2a9f54f188df37c34511fcd2d3907564412258ca1726de5bda4a6a",
+      "source_line": 205,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/29384a80b0ddd6c8c1085855894022ea918661993be4eac34d6687f743048039.jpg",
+      "bytes": 60110,
+      "sha256": "d985c2c4ff57a32f3263396fa2c656a1df485d09ece6e862218e3beae78fc20a",
+      "source_line": 231,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/f004a0b5d526d29ccf8e96035c70a967489e4a652182cfd26dfaf021cb9f528a.jpg",
+      "bytes": 33049,
+      "sha256": "3a62b4399fd494cb5a48cf09b5fcf624641cd5ce51b07b937467969634950228",
+      "source_line": 247,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/19c2395e2077f92c2266ce4a67351c54aba2af7ee6504b2d00ca1b1c3bd38a77.jpg",
+      "bytes": 98724,
+      "sha256": "b34c320ef2a57d666ec6c9ed35c96c4f5a5465562328023898435a2f3e2c3354",
+      "source_line": 259,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/c234094df1847085bb041e35b9883af65b271a33da97b22860b40fe66ba00d0c.jpg",
+      "bytes": 76682,
+      "sha256": "9b0bca79d32c65744dfc981acf06f798c50426ecae1a0086892bfcd741129040",
+      "source_line": 291,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/3f2255e6177068118536606c3813a1604643a486c441d660198aba7d3bce1ecf.jpg",
+      "bytes": 60843,
+      "sha256": "097bea968c5197f1de5c681da420bcac582486b8e99389b729f5796d52448bce",
+      "source_line": 296,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/29257c8fe60c29ec6d932a061e0fd4aec80e83f161927e4a777cee4095ed92d0.jpg",
+      "bytes": 100289,
+      "sha256": "71e0855896fe566f9b9ff2c6b7dea12396932ae4e0830a69ee04c94e19122efb",
+      "source_line": 307,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第26章 斯堪的纳维亚/e9874738af110d13c71ac13670e44a3bc4c60ef647e42b14ae2beb3a10b3d0c0.jpg",
+      "bytes": 51495,
+      "sha256": "9b27316f96fca7f7540ec0a47a48b8bbe3c93db46d47a1a915fa457f55a81bd1",
+      "source_line": 316,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

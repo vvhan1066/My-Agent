@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch24-western-southern-europe",
+  "source": {
+    "path": "02-sources/design-history-ch24-western-southern-europe/full.md",
+    "sha256": "1b49fbb09f8780b51185f9ddcef3c891bd9f6b5e5802eed7586fbc905f0fa284",
+    "line_count": 956
+  },
+  "scope": {
+    "blocks_total": 51,
+    "blocks_read": 51,
+    "read_status": "full_text",
+    "images_archived": 33,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 956,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 51,
+    "mentions": 3,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 38
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "b1ba92097baea0b03b98668d0c85c897bff48473a9a57cfdb9c2278503ff1cce"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "03f3a1aea284149b41059360319c072fb4acf67164d504a12336062d1de35d9d"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "858eca2478c885fa1f787375ec48cf48f8acdcbd9be67a388d164893e1a377c3"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "189bc3315ad5e511348a157eb0fb0e9d3921c44a455a900869a4b202d84424e7"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "d4b558ae46182017eed37b87fe0c80132088277cc3b1a969276047d32c78e071"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "69237829240319d5f79a12ba1c686ed2b1cecfc6b6a28620733e930f52eb02f1"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "02852ed28224072ba0191d93db11eedfe31a9e185274a2a0873734d47a69b604"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "b8c4c7aa6a74234dc49fdbe7c709192d4da69f3ebd9a248c77e456584f3818d3"
+    }
+  ]
+}

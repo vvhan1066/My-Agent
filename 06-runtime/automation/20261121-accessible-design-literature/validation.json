@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "errors": [],
+  "cards": 15,
+  "card_checks": 360,
+  "totals": {
+    "sources": 10,
+    "images": 67,
+    "lines": 1701,
+    "knowledge_units": 15,
+    "semantic_units": 128,
+    "evidence_collected": 79,
+    "mentions": 28,
+    "deferred_claim_candidates": 10,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  }
+}

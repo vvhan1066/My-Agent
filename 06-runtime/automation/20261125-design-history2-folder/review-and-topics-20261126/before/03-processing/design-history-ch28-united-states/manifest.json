@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch28-united-states",
+  "source": {
+    "path": "02-sources/design-history-ch28-united-states/full.md",
+    "sha256": "2321265ecccfdbd378bc58e2d5d1faaf5de30d1a7638ff90922c04be9662f960",
+    "line_count": 1373
+  },
+  "scope": {
+    "blocks_total": 67,
+    "blocks_read": 67,
+    "read_status": "full_text",
+    "images_archived": 31,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 1373,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 67,
+    "mentions": 3,
+    "candidates": 6,
+    "ku_applied": 1,
+    "evidence_collected": 82
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "e808014e7cb26b00b52ddc0a9131c71ab10e48c54040baceeb927784ec1e4f5c"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "41f2255832a090ac0b7a0239d5f82a4a0ece5a30bdf45faec4aacd14d9cfb744"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "b936ec7cb96bbf62b9b128a4df4dc5d6a31d09ed51c518acb997232002e0e49b"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e64abe46a783d66892c71e484494048bb998791234cbf1a27cfb58748964d9b1"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "bfb6189e2abca24e29dd2d7f4cb4fec4f55c6d35d358f096ce0e6342683fd625"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "d2f8b5af94b33db7f90cd097d7e0c4509d9be6e20b891a5df8bfe478a1fda95d"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "3966d6ab24ad81e1427661e95c4c075cb88d0220cfab371286d81da135f61b29"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "1f1ad10219d7b6bacb8a9f1050263843aece8d5c272a414c4af19d7ea9d4e4c0"
+    }
+  ]
+}

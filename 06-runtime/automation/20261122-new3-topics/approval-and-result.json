@@ -1,0 +1,59 @@
+{
+  "approved_by": "user",
+  "approval_message": "好的",
+  "approved_at": "2026-11-22",
+  "plan_sha256": "b894eccaa652b4d371ca871f889a7c36b0802b36b68897c1de5b25ac0327ea1a",
+  "status": "applied",
+  "operations": [
+    {
+      "target": "04-knowledge/units/publications/2025-wang-hearing-sensory-compensation.md",
+      "operation": "modify",
+      "before_sha256": "da45bfdf77b7aba6765090a616b08867b3507a336b72b8edc55905cfdb4e8a16",
+      "after_sha256": "7c187258be7ada47b71ae37600d4d677a38e3112dec79aaa10f8530e528fb6b5",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\新增三篇主题归属方案\\staged\\04-knowledge\\units\\publications\\2025-wang-hearing-sensory-compensation.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/2024-li-hearing-media-representation.md",
+      "operation": "modify",
+      "before_sha256": "ed696690862788bce74d52100c9664bc4052e097e4060c898e65fe46eefe2008",
+      "after_sha256": "5cdf58780f5c15f26a9de756440be0e44d8b5bead524503bd23b2686cf76724d",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\新增三篇主题归属方案\\staged\\04-knowledge\\units\\publications\\2024-li-hearing-media-representation.md"
+    },
+    {
+      "target": "04-knowledge/units/publications/2026-wang-accessible-visual-communication.md",
+      "operation": "modify",
+      "before_sha256": "da7e8ad5ca5741cc2da7eba577ac5ea4f8fa1e0007e904db135a629106fbd2cf",
+      "after_sha256": "b716250a6c6bc7d640f79b675fd86bb956e33df98f5a3a6659bc3e67bc20c27e",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\新增三篇主题归属方案\\staged\\04-knowledge\\units\\publications\\2026-wang-accessible-visual-communication.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/accessible-information-encoding.md",
+      "operation": "modify",
+      "before_sha256": "0d8633eda238d17f30fa2327b9facd40ab7e75b43bd39a240c5f905f112d7228",
+      "after_sha256": "eabdf8a9bf019ac78ad5a0fd641fb12f90b04e473d093b52db51575c7edd3cf5",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\新增三篇主题归属方案\\staged\\04-knowledge\\structure\\topics\\accessible-information-encoding.md"
+    },
+    {
+      "target": "04-knowledge/structure/topics/hearing-media-representation.md",
+      "operation": "create",
+      "before_sha256": null,
+      "after_sha256": "e7a6f9b618c9ff7ec7feba38d44cb551719cb153d8e83c60a5a03506670ad546",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\新增三篇主题归属方案\\staged\\04-knowledge\\structure\\topics\\hearing-media-representation.md"
+    },
+    {
+      "target": "04-knowledge/structure/domains/design-research.md",
+      "operation": "modify",
+      "before_sha256": "2810218c0a13abfc194c7fec1399a736f3876392e00a11cd8fe256c13aeee2a1",
+      "after_sha256": "46e08bdf785db3af36f556d274b5a53d4ceeec2ff7a2038779cea8e2580cd0d3",
+      "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\新增三篇主题归属方案\\staged\\04-knowledge\\structure\\domains\\design-research.md"
+    }
+  ],
+  "counts": {
+    "publications_classified": 23,
+    "topics": 11,
+    "primary_memberships": 23,
+    "supporting_memberships": 4,
+    "formal_relations": 8
+  },
+  "rollback": "恢复3张卡、原主题及领域范围和索引；新主题留迁移记录后退出导航，不删除来源。"
+}

@@ -1,0 +1,44 @@
+# 图片归档登记
+
+- L1 `images/第13章美国/408a8d01d35b45b6b313ce4f7be3ae457cd876aca13a0956dd027d8bc7f39e8c.jpg`：已按原相对路径归档；图片本体未判读。
+- L38 `images/第13章美国/7e373f864f2ce4615f5d56d1c02d9ae9911ab36ab405b224a2da3c7fb30f80bf.jpg`：已按原相对路径归档；图片本体未判读。
+- L74 `images/第13章美国/e1ffbba42362f199ef619c55e5ee35a511f2720783d4014bc9d0a28bc2c90dc2.jpg`：已按原相对路径归档；图片本体未判读。
+- L84 `images/第13章美国/ba531c0bfd7775d8a06ce9761bdf6a744d982141f0e9ebffe7c938d0c2843e89.jpg`：已按原相对路径归档；图片本体未判读。
+- L92 `images/第13章美国/0ed5d1c3d0a9626a23dfada90af33cb1e25b339270e25c9577d09543ba6cc720.jpg`：已按原相对路径归档；图片本体未判读。
+- L102 `images/第13章美国/ed763d268a22f90b40da0a5def8c4e1757beb3149fc84e8ff575796b790e57c0.jpg`：已按原相对路径归档；图片本体未判读。
+- L160 `images/第13章美国/7cec9b8187154b229501ad4aaae300b57a9cc357b0a6051a0a4653b465e3a1ec.jpg`：已按原相对路径归档；图片本体未判读。
+- L167 `images/第13章美国/9b13dcaba46c455b809c99b24ba085c231d80cd40667b703ee3e6625aa1898f0.jpg`：已按原相对路径归档；图片本体未判读。
+- L169 `images/第13章美国/f5cad1af7854db1f21fa65bd69de46927a893bb3d5690fbcc63c5ebfe95a8dd7.jpg`：已按原相对路径归档；图片本体未判读。
+- L239 `images/第13章美国/429c911435ee4450af532632799ccd22b7dec2a6df880284c4a1849cf0a5759d.jpg`：已按原相对路径归档；图片本体未判读。
+- L241 `images/第13章美国/f43daf11354d7665c778ae87cd4260fe7b387a61d000a0300ae157f5a5faa357.jpg`：已按原相对路径归档；图片本体未判读。
+- L273 `images/第13章美国/03b14f663e36f52fc95bc6ef902a51e874d4270de5c1921c2606de653a1d4e11.jpg`：已按原相对路径归档；图片本体未判读。
+- L324 `images/第13章美国/3c2c94125b57be671286453a7ee001e224d72e5b64fbb78122a37849f7502c6a.jpg`：已按原相对路径归档；图片本体未判读。
+- L337 `images/第13章美国/140adf51de095414f91707b94d2b9d4a6b9d005d2709fc832005fb6eadfa01a6.jpg`：已按原相对路径归档；图片本体未判读。
+- L375 `images/第13章美国/d274cdd54bfe83d80dfb16d67b9f8a9d084ebac6899fa3dad83118623b12f2d0.jpg`：已按原相对路径归档；图片本体未判读。
+- L403 `images/第13章美国/b91856b523529ce36e2175d6460728d94ce9a46b768a898858b0dd25e16204be.jpg`：已按原相对路径归档；图片本体未判读。
+- L415 `images/第13章美国/b649201642f1b706c0ce6d20b0fbd7fb10c79a99623a167a6c80875a415c05af.jpg`：已按原相对路径归档；图片本体未判读。
+- L440 `images/第13章美国/7ccb40ed29220869f875aa84075c15be8ce07b3227f1c6e05bd04cd383fc48af.jpg`：已按原相对路径归档；图片本体未判读。
+- L450 `images/第13章美国/8d78097048cf20733a95a51dc142f8a19df5798d12ce01b20eebc7141f0de50e.jpg`：已按原相对路径归档；图片本体未判读。
+- L481 `images/第13章美国/20ba86b587ecd1df0d8de583478bb73a8d6013469ce244d09087345ad3e82225.jpg`：已按原相对路径归档；图片本体未判读。
+- L491 `images/第13章美国/2aacd9835e4c2f0c78cfeca2f77d282e36d52e9c923932d4a6a755217bb20081.jpg`：已按原相对路径归档；图片本体未判读。
+- L507 `images/第13章美国/47ec202892faed0742db1ea2360f6d19eaf41ec1de2a062315318537df6cce90.jpg`：已按原相对路径归档；图片本体未判读。
+- L522 `images/第13章美国/bccf87a693d6894ade0aaa00e9d68fe6dae759ef239452025c092d224e7b3370.jpg`：已按原相对路径归档；图片本体未判读。
+- L525 `images/第13章美国/4354a1f3aba3a31d56e22dedee57b086e2562f8753a9ec51ced7ff9b4f5cac93.jpg`：已按原相对路径归档；图片本体未判读。
+- L528 `images/第13章美国/827523b9129c0b20a8016246fea477a6b36257de54f45f1b394c34ce853ed218.jpg`：已按原相对路径归档；图片本体未判读。
+- L530 `images/第13章美国/8aa9b3c2442900d0741c72e38bafcbfc6775b196dd2ae7aed9e66d4e66199154.jpg`：已按原相对路径归档；图片本体未判读。
+- L532 `images/第13章美国/dd66f91f833e8634d69906ed493f8fc40b19743c79e037df2c512b59f72684c8.jpg`：已按原相对路径归档；图片本体未判读。
+- L535 `images/第13章美国/e0ee36e3bc664a93947a9c4edf9125cbfc2160a212ad92182ac302308515221b.jpg`：已按原相对路径归档；图片本体未判读。
+- L566 `images/第13章美国/7863340857c2607604f29b5d63030a4338823b891f3d4437686b8215677580e0.jpg`：已按原相对路径归档；图片本体未判读。
+- L645 `images/第13章美国/d257f7191d4985999188db70ef9149a88a9767ee457356c8215c4e6296f811ee.jpg`：已按原相对路径归档；图片本体未判读。
+- L654 `images/第13章美国/f45cf897f4df35946856483f9d49c41e6136b11ba7be1c2a3c0556f57092be05.jpg`：已按原相对路径归档；图片本体未判读。
+- L752 `images/第13章美国/9df92be624759767e7f87afafb8cd213ca210eeb9120f72b1379ee8ed160ff5c.jpg`：已按原相对路径归档；图片本体未判读。
+- L755 `images/第13章美国/ed1f8ebe367bccac06bc3398dde175c5d2bfc9e4fab3e675dc01ccfa79a332ca.jpg`：已按原相对路径归档；图片本体未判读。
+- L774 `images/第13章美国/54ce731441166ee805b580da31ef03bfc89503477e446c87f6ffbbd2cbea6bd8.jpg`：已按原相对路径归档；图片本体未判读。
+- L810 `images/第13章美国/788e19331bb557d66191adec0883fadaf87c7a489b94da4edc0c3e0d3465e48d.jpg`：已按原相对路径归档；图片本体未判读。
+- L824 `images/第13章美国/d2dc1dd48ae8060895a22a7f96659c3071e20768729f348b0f93c7798718c1b9.jpg`：已按原相对路径归档；图片本体未判读。
+- L836 `images/第13章美国/5ff0e61eb39666fd178aa87d00e9d04735b064548031533d06f3f9ca2659f27a.jpg`：已按原相对路径归档；图片本体未判读。
+- L861 `images/第13章美国/1068868ff3025aa95ea271145439a517002933282b4e4c07e4f4b5d7de49f245.jpg`：已按原相对路径归档；图片本体未判读。
+- L871 `images/第13章美国/ec2cce3c28d6f3d4136472bfa43973d0869df962b605037148fd70ae1c95fccb.jpg`：已按原相对路径归档；图片本体未判读。
+- L885 `images/第13章美国/594c3f558fa1ce827c8f8e54b439f0da7d28c55f8c9c88a18ccdec0a14c009d1.jpg`：已按原相对路径归档；图片本体未判读。
+
+原文相对路径保持不变。图片哈希见来源manifest；视觉复核尚未开展。

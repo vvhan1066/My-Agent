@@ -1,0 +1,74 @@
+{
+  "doc_id": "2017-gu-accessible-living-room-furniture",
+  "source": {
+    "path": "02-sources/2017-gu-accessible-living-room-furniture/full.md",
+    "sha256": "005c01bdaf6688dcb23d2f7a89cb4b7bf56336232bc378537e369a0b45ea3772",
+    "line_count": 164
+  },
+  "mapping_granularity": "line-block",
+  "scope": {
+    "blocks_total": 14,
+    "blocks_read": 14,
+    "read_status": "full_text",
+    "images_archived": 12,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 164,
+    "content_lines": 164,
+    "noise_lines": 0,
+    "noise_line_numbers": [],
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 14,
+    "candidates": 2,
+    "ku_applied": 1,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "evidence_collected": 5,
+    "evidence_applied": 0,
+    "deferred": 1,
+    "mentions": 2,
+    "structure_nodes_created": 0
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "1ac879572ef50f6aea0fee39f8520e50655f43eb5ed9ee19e764b3806be4e48f"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "85a169f1700d6b8db9cca731c162dd7657d0129e045d2ba870a0ba7ce82e564e"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "5c551698af426000bece417f0801798a26acae5f048df855298d882944a17d39"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "ba639ebd5b94c42241f549354394aa33cc0d4b117d1b31f99a6ddf4fd3a8f688"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "d0d144e03fac39e20acaf3fd0aa68cd42bfa33b556c7477515e0b336a870c118"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "4106b264a82ed434b4aa7bbda2dce0d3cc6589f5b137ef4c833c2d9f3b1592bf"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "adf8ee2e6adf2662edd88f6ddb4b4efc0e5ef346f53f9cd84bb7c4d5b28fc13d"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-11-21",
+  "not_claimed": [
+    "外部交叉验证",
+    "图像语义阅读",
+    "目标用户效果验证",
+    "所有概念穷尽抽取"
+  ]
+}

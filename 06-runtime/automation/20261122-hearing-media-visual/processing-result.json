@@ -1,0 +1,26 @@
+[
+  {
+    "doc_id": "2025-wang-hearing-sensory-compensation",
+    "lines": 190,
+    "semantic_units": 12,
+    "evidence": 7,
+    "missing_images": 9,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "2024-li-hearing-media-representation",
+    "lines": 2998,
+    "semantic_units": 57,
+    "evidence": 8,
+    "missing_images": 8,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "2026-wang-accessible-visual-communication",
+    "lines": 111,
+    "semantic_units": 11,
+    "evidence": 6,
+    "missing_images": 0,
+    "status": "processed_pending_user_review"
+  }
+]

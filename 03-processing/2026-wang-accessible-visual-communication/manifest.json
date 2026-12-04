@@ -1,0 +1,77 @@
+{
+  "doc_id": "2026-wang-accessible-visual-communication",
+  "source": {
+    "path": "02-sources/2026-wang-accessible-visual-communication/full.md",
+    "sha256": "0a95c7b5f1ba83a3156f8be40783bb26b491076d13fef0aca3b2b7d2810c7dc1",
+    "line_count": 111
+  },
+  "scope": {
+    "blocks_total": 11,
+    "blocks_read": 11,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 111,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 11,
+    "mentions": 2,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 6
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "ef34ca05c8c2fc3605402ad9e133e186d4fde4c1e63a44eef1445ec940694555"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "f55767ccdc0e3ed8ca52bd2440416b1314b41812b33cd734b98c4d8abdfe7ec5"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "8364c770eb44f78e6370d4f2d6219eb794872482ac659d5ab02007468c3a9f1a"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "cf217da978bc86b03f1d3caafa34646e16665cbaa7eabf15a83206799cc29326"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "72919c132d1c911462e334f42f834aa9d25626775e4a9faf26ad5b8360d54ebe"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "22b7f0e11272d51907a22344145bad672666baa1c215721d8e7c368d214ba7c7"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "ed24592e3ef2c9ddef69bf0002aa84518b7efa81dc50a15ee867d16a70b251b9"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "6fd4646bf776eb0a4b8d22bbdd89823c33137f3e87956f5e71548b7dd86692a1"
+    }
+  ],
+  "topic_classification_work_package": "06-runtime/automation/20261122-new3-topics",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 0,
+    "existing_collected_applied": 6,
+    "new_evidence_applied": 0,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 6
+  },
+  "remaining_review_counts": {
+    "deferred": 1
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "review_id": "rev-20261125-design-history-ch08-industrial-revolution",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-178",
+      "old_evidence_id": "ev-76ccb1339d11144d",
+      "location": {
+        "start": 21,
+        "end": 21
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "本章将工业设计参与者区分为发明家、受训工程师、技工、建筑师和艺术家，强调多技能合作而非单一个人。"
+    },
+    {
+      "evidence_id": "ev-20261125-179",
+      "old_evidence_id": "ev-0cdbe6feb24aa9a0",
+      "location": {
+        "start": 51,
+        "end": 51
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "家具制作和销售被描述为小工匠、批零销售及可承接成套定制的大型工坊等不同组织形态。"
+    },
+    {
+      "evidence_id": "ev-20261125-180",
+      "old_evidence_id": "ev-def3d6cc73c87019",
+      "location": {
+        "start": 83,
+        "end": 83
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "博尔顿在基础器物中匹配不同部件和装饰以形成更多产品种类，显示生产与品种规划的联系。"
+    },
+    {
+      "evidence_id": "ev-20261125-181",
+      "old_evidence_id": "ev-a628674a6a0817f7",
+      "location": {
+        "start": 95,
+        "end": 95
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "弗拉克斯曼为威治伍德提供的浮雕模型被描述为可用于单售挂饰、镶板、瓶身或火炉面板。"
+    },
+    {
+      "evidence_id": "ev-20261125-182",
+      "old_evidence_id": "ev-c37eff19ebe5de40",
+      "location": {
+        "start": 101,
+        "end": 101
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "威治伍德通过目录和陈列室收订单，再由工厂装配配送；本章以此联系设计、营销与分销。"
+    },
+    {
+      "evidence_id": "ev-20261125-183",
+      "old_evidence_id": "ev-2f39cd3e9696c603",
+      "location": {
+        "start": 111,
+        "end": 111
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "巴斯克维尔书籍设计被描述为同时关注纸墨质量、中轴排版、行距与字母周围留白。"
+    },
+    {
+      "evidence_id": "ev-20261125-184",
+      "old_evidence_id": "ev-d2a04943ef998ac5",
+      "location": {
+        "start": 476,
+        "end": 476
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "早期海报以不同字号突出内容的重要程度，大字吸引注意、小字承载句子。"
+    },
+    {
+      "evidence_id": "ev-20261125-185",
+      "old_evidence_id": "ev-4ec65b38eeae072b",
+      "location": {
+        "start": 503,
+        "end": 503
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "本章通过印版表面和墨的承载位置区分平版、凸版与凹版的印刷方式。"
+    },
+    {
+      "evidence_id": "ev-20261125-186",
+      "old_evidence_id": "ev-f07427e142513ed4",
+      "location": {
+        "start": 525,
+        "end": 525
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "法国家具生产的例子展示框架、饰面、雕刻和装饰设计等工种与行会协作。"
+    },
+    {
+      "evidence_id": "ev-20261125-187",
+      "old_evidence_id": "ev-e368f89b297da40f",
+      "location": {
+        "start": 553,
+        "end": 553
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "迪多对点制计量的改良被用于说明字号从大小名称向统一数值单位转变；不确认其全球采用的时间。"
+    },
+    {
+      "evidence_id": "ev-20261125-188",
+      "old_evidence_id": "ev-85151b87bade065a",
+      "location": {
+        "start": 563,
+        "end": 563
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "布莱叶文字被描述为凸点组合构成字符并通过手指触读；其数量和历史日期仅为教材报告。"
+    },
+    {
+      "evidence_id": "ev-20261125-189",
+      "old_evidence_id": "ev-474883ed625f314b",
+      "location": {
+        "start": 639,
+        "end": 639
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "惠特尼的部件互换在本章中被明确限定为数量和精度有限，并非标准化部件的最早应用。"
+    },
+    {
+      "evidence_id": "ev-20261125-190",
+      "old_evidence_id": "ev-d497c4a06dd674a1",
+      "location": {
+        "start": 698,
+        "end": 698
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "木制活字的批量生产被描述为铣刻与比例画图仪结合以制作统一规格字母，而非木字本身首次出现。"
+    }
+  ]
+}

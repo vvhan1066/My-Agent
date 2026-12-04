@@ -1,0 +1,62 @@
+{
+  "doc_id": "2024-li-hearing-media-representation",
+  "source": {
+    "path": "02-sources/2024-li-hearing-media-representation/full.md",
+    "sha256": "613f03de1db6e2c1a3893a3ce04e9549e4198c73c769d63c228014a342da9c45",
+    "line_count": 2998
+  },
+  "scope": {
+    "blocks_total": 57,
+    "blocks_read": 57,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 2998,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 57,
+    "mentions": 3,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 8
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "87a6282fb2714298c20082d729277a2a7c0923bd25b2a7a0d988b0b9c1a3851e"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "6a6764a0f91c7c938521b0c1735d0f76fc2f90361c9f513836732609263f505e"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "79fb5e70e93e0fdbbbe44943746d5540506265371758a4e81136e52d56b53309"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "f0e3307e4f86c0732cdef2296bddf7afaf47b520c8a794b9ca233f334dbe17c1"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "760b5495792d656a30473472585d70736ef56bbe91fb1f4b60467510a95c0844"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "380940bfea5a02439cebf780f8e1804242a1c5751f20664f638189bb16513a97"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "71deecfd49c6f1ede0d3e4460a8f3afbe294fc6e3d0255df5847fe890117b8bb"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "706d2259137f283b3d621e061daa1518473a8f52f46329c15d0751c8d1552c8b"
+    }
+  ]
+}

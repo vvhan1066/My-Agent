@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch23-britain",
+  "source": {
+    "path": "02-sources/design-history-ch23-britain/full.md",
+    "sha256": "87906284e98adfc1334d5eeaa16fde99916a6ba7c1eb2e379f12b364f1b7f7b8",
+    "line_count": 529
+  },
+  "scope": {
+    "blocks_total": 33,
+    "blocks_read": 33,
+    "read_status": "full_text",
+    "images_archived": 20,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 529,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 33,
+    "mentions": 3,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 25
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "1bc918b5260f73e6a69bfd174e69dfcdac1b4c1229bcbefcde8ad2f4d85ad007"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "3577b372b4343c73316b42d0f7b48aaacee508391f43cf335c98c8feb1a48269"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "0e40969814f10b87375d4282a42e8374ca716ef9453bb82d05d30b15faf25c07"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "33e20c8e654c261ab50a3cac52d572bcad373e8876e282d64a55438dfe5d8f6a"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "697b383b3dd4a3cdec7bcf80d2d881f2394d909e4eb655838cde74dbbcba29e7"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "d57a68923da0c14445c008a9a88a32467c94e431682f2ed7d0937507696a7c65"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "f7f096ccd2bcc608b978f4d9129e9c21bf4c0060fde5852515a5081cb37df64b"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "f8b2ba4c009fd0fd51639fb72166c787033f0ba3f80ac97a34b2d328d005af2c"
+    }
+  ]
+}

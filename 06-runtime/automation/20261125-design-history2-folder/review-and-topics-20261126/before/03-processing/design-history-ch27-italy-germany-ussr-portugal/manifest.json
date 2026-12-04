@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch27-italy-germany-ussr-portugal",
+  "source": {
+    "path": "02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md",
+    "sha256": "00c78291d020edf4edc82051506cc04835855087e78f1629b210f69816a5759a",
+    "line_count": 923
+  },
+  "scope": {
+    "blocks_total": 43,
+    "blocks_read": 43,
+    "read_status": "full_text",
+    "images_archived": 42,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 923,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 43,
+    "mentions": 3,
+    "candidates": 5,
+    "ku_applied": 1,
+    "evidence_collected": 46
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "97280977767e9892b46d96375b3dd6845270302792cb8f46359ec04ac653828d"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "938ec479cf758bce471db5690deb3227e0213f87efbe256f85119124d1c0f443"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "bdd450940e06a3a3e97d4add8ff1ba9269d34348b90df8daaad73c66faac09f5"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "100fbf713e6a84fd7ab1d01d243feb4a9b4eb73dca5ff08007e211f8e0a114b6"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "88ccdeb43037f1da9080d5f16e8261b7dc952cea229fbe2305df9fb64f38fc4c"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "8ac892750853359429e924d80b984db2a0e1e730d9ca3486bdda1e4efaa9b166"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "763b0bd1314f240f086eee99e23fdae5717bcd425e1b39983fcb960ecc460188"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "3f2b2f02e5a8b94ce3f0d358ea4d5a3ddf9e85ae22dbc1ffeaa2c76be4d3c192"
+    }
+  ]
+}

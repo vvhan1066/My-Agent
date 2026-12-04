@@ -1,0 +1,217 @@
+{
+  "review_id": "rev-20261125-design-history-ch18-avant-garde-art-literature",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-112",
+      "old_evidence_id": "ev-1e2469812f107129",
+      "location": {
+        "start": 13,
+        "end": 13
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "马拉美把空白、字体大小和页面排布视为诗意的一部分，让视觉形式参与文本意义；1914版本责任另待核。"
+    },
+    {
+      "evidence_id": "ev-20261125-113",
+      "old_evidence_id": "ev-c4457bc2f9321bb2",
+      "location": {
+        "start": 21,
+        "end": 21
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者指出激进先锋创作仍可能依赖赞助、委托和继承财产，不能把艺术创新与经济条件分离。"
+    },
+    {
+      "evidence_id": "ev-20261125-114",
+      "old_evidence_id": "ev-4b77f7d84123457b",
+      "location": {
+        "start": 40,
+        "end": 40
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "桥派把粗线木刻及棱角字体用于宣言、书籍、广告和目录，媒介材料参与个人表达。"
+    },
+    {
+      "evidence_id": "ev-20261125-115",
+      "old_evidence_id": "ev-9e036546c67a3534",
+      "location": {
+        "start": 64,
+        "end": 64
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "立体主义用物体片段和视觉线索暗示整体，扩展了不依赖单一自然主义视角的叙事。"
+    },
+    {
+      "evidence_id": "ev-20261125-116",
+      "old_evidence_id": "ev-c21c3bc98b682513",
+      "location": {
+        "start": 73,
+        "end": 73
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "莱热与桑德拉尔的插图合作把日期和语言片段纳入视觉构图，使文字同时作为图形要素。"
+    },
+    {
+      "evidence_id": "ev-20261125-117",
+      "old_evidence_id": "ev-fc97ffa22a9f18be",
+      "location": {
+        "start": 81,
+        "end": 81
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "索尼娅将色彩理论用于衣服纺织和书籍装订，与绘画和诗歌协作跨越媒介；首位说未核。"
+    },
+    {
+      "evidence_id": "ev-20261125-118",
+      "old_evidence_id": "ev-8d718fd7344c7d28",
+      "location": {
+        "start": 90,
+        "end": 90
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "视觉诗以字号、字体、位置和多个文本片段组织阅读，作者转引德拉克将其理解为非预定单一顺序的拼贴。"
+    },
+    {
+      "evidence_id": "ev-20261125-119",
+      "old_evidence_id": "ev-1fb1a62583653fe2",
+      "location": {
+        "start": 99,
+        "end": 99
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "SIC把不同作者视觉诗、线描木刻和混合字体排布纳入同一刊物，创新来自编辑组合。"
+    },
+    {
+      "evidence_id": "ev-20261125-120",
+      "old_evidence_id": "ev-7b3797640521c612",
+      "location": {
+        "start": 181,
+        "end": 181
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "布拉格工作室将切面用于家具、照明和小物，体现艺术理念向日用品转用，未必具量产或功能优势。"
+    },
+    {
+      "evidence_id": "ev-20261125-121",
+      "old_evidence_id": "ev-b2701580159914c1",
+      "location": {
+        "start": 393,
+        "end": 393
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "Zang Tumb Tumb通过混合字号、重复字母、粗体和空格模拟声音与战斗经验，是形式意图的报告。"
+    },
+    {
+      "evidence_id": "ev-20261125-122",
+      "old_evidence_id": "ev-dd7bcfeb4941e8fd",
+      "location": {
+        "start": 438,
+        "end": 438
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "俄国未来主义手工书保留手写、故意错误及插画粗糙外观，挑战精致书籍的惯例。"
+    },
+    {
+      "evidence_id": "ev-20261125-123",
+      "old_evidence_id": "ev-cea2d38c7c8d67b7",
+      "location": {
+        "start": 440,
+        "end": 440
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "不同纸张、印章、模板和手写被组合于同一本书，书籍材料与复制方法成为设计变量。"
+    },
+    {
+      "evidence_id": "ev-20261125-124",
+      "old_evidence_id": "ev-ec3d06dfc205fe51",
+      "location": {
+        "start": 453,
+        "end": 453
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "卡门斯基用框线分割页面并安排文字，将房间和城市经验转成空间阅读结构。"
+    },
+    {
+      "evidence_id": "ev-20261125-125",
+      "old_evidence_id": "ev-9208657540ebb675",
+      "location": {
+        "start": 472,
+        "end": 472
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "爆炸以单一字体的不同大小、大小写和不对称组合强调修辞，视觉冲击不必依赖很多字体。"
+    },
+    {
+      "evidence_id": "ev-20261125-126",
+      "old_evidence_id": "ev-01573e93f58dcf21",
+      "location": {
+        "start": 488,
+        "end": 488
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "同时诗将三位诗人的独立声音安排成类似乐谱的版面，跨越文字、声音和表演。"
+    },
+    {
+      "evidence_id": "ev-20261125-127",
+      "old_evidence_id": "ev-18ba693a4f5e4bb9",
+      "location": {
+        "start": 505,
+        "end": 505
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "简科以倾斜木刻字及重复dada边框形成不规则感，字本身承担视觉表达。"
+    },
+    {
+      "evidence_id": "ev-20261125-128",
+      "old_evidence_id": "ev-54df1d94d33c46ad",
+      "location": {
+        "start": 513,
+        "end": 513
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "杜尚的案例被作者用来说明对象或图像可因语境变化及局部改写而改变意义，具体性隐喻是作者解释。"
+    },
+    {
+      "evidence_id": "ev-20261125-129",
+      "old_evidence_id": "ev-806ff8a357545f17",
+      "location": {
+        "start": 530,
+        "end": 530
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者对把1918年前纽约活动统称纽约达达提出命名限制，同时承认概念图像的后续影响。"
+    }
+  ]
+}

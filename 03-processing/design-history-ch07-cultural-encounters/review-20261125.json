@@ -1,0 +1,140 @@
+{
+  "review_id": "rev-20261125-design-history-ch07-cultural-encounters",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-167",
+      "old_evidence_id": "ev-10712890e5a70aa4",
+      "location": {
+        "start": 30,
+        "end": 30
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "阿桑特黄铜砝码被描述为兼有贸易计量功能与图形、谚语和身份表达。"
+    },
+    {
+      "evidence_id": "ev-20261125-168",
+      "old_evidence_id": "ev-2b41f61fa1bdeeea",
+      "location": {
+        "start": 56,
+        "end": 56
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "结绳工具Quipu被描述为由专家编解的数值记录媒介；颜色与语义的解释在原文仍为可能性。"
+    },
+    {
+      "evidence_id": "ev-20261125-169",
+      "old_evidence_id": "ev-39f849bb95003d63",
+      "location": {
+        "start": 62,
+        "end": 62
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "殖民工坊中跨族群技艺培训与行会成员的身份晋升限制同时存在。"
+    },
+    {
+      "evidence_id": "ev-20261125-170",
+      "old_evidence_id": "ev-c03049ddb612cf8f",
+      "location": {
+        "start": 158,
+        "end": 158
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "桦树皮独木舟的叙述突出柔韧防水材料、木骨架、根须缝合及树脂封缝。"
+    },
+    {
+      "evidence_id": "ev-20261125-171",
+      "old_evidence_id": "ev-18d2589e76b25fd6",
+      "location": {
+        "start": 160,
+        "end": 160
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "圆锥帐篷把杆架、兽皮、顶部排烟口和内衬结合，并适应拆卸和迁移运输。"
+    },
+    {
+      "evidence_id": "ev-20261125-172",
+      "old_evidence_id": "ev-88f6810fd0453338",
+      "location": {
+        "start": 338,
+        "end": 338
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "富兰克林广告版式叙述突出栏目之间留白、分隔线、图像广告及更大版面。"
+    },
+    {
+      "evidence_id": "ev-20261125-173",
+      "old_evidence_id": "ev-4b81e0a023d9ac75",
+      "location": {
+        "start": 393,
+        "end": 393
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "瓷器装饰以主题模块组合，并由海外商人提供图样，也有素瓷运往欧洲后装饰的分工。"
+    },
+    {
+      "evidence_id": "ev-20261125-174",
+      "old_evidence_id": "ev-05053cf53118881f",
+      "location": {
+        "start": 407,
+        "end": 407
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "李渔暖椅在教材中被描述为桌椅、保暖、床铺和轿等用途的组合设想；不据此证明实际安全或普及。"
+    },
+    {
+      "evidence_id": "ev-20261125-175",
+      "old_evidence_id": "ev-52547d0044070532",
+      "location": {
+        "start": 439,
+        "end": 439
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "家纹被描述为以单色图形辨认家族和组织，并有特定纹样的使用授权限制。"
+    },
+    {
+      "evidence_id": "ev-20261125-176",
+      "old_evidence_id": "ev-a878bb9e3aba9d89",
+      "location": {
+        "start": 455,
+        "end": 455
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "木版与活字的取舍在作者叙述中受字形变化、制作成本和复用需求影响，不等同技术线性升级。"
+    },
+    {
+      "evidence_id": "ev-20261125-177",
+      "old_evidence_id": "ev-e2aa808483834542",
+      "location": {
+        "start": 485,
+        "end": 485
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "朝鲜字母系统被描述为以字块组合形成音节，而非按线性字母序列呈现。"
+    }
+  ]
+}

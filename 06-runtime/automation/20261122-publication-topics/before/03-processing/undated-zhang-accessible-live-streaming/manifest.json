@@ -1,0 +1,64 @@
+{
+  "doc_id": "undated-zhang-accessible-live-streaming",
+  "source": {
+    "path": "02-sources/undated-zhang-accessible-live-streaming/full.md",
+    "sha256": "fc86f455d432661479aa74acf7c54ce419f2fcee284429b8d71e9d02f149c900",
+    "line_count": 1695
+  },
+  "scope": {
+    "blocks_read": 41,
+    "images_read": 0
+  },
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 41,
+    "mentions": 3,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 7
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "9f3e387e43791725030dc44e438e598456b12dd99d6f7321a3abe637b32b5825"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "327ee5b227174bb5f8eb244903f424f809daa649fe73142d174413a6b8590f50"
+    },
+    {
+      "file": "figures-inline-supplement.jsonl",
+      "sha256": "cb39c9418be76697bcb176b092ab940ca404f908aa981b5a08d8934ed8a6963b"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "1ff5f86516a5d39dfe7e3210c08f8e67660675b6f18a2c07044a249405341adc"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "4c0c672f07834292718f3d06720a43af52692a28cce64803ec5edd4cce7bfbe0"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "b17d23020c381565bab78cd171d080c0a640dbdd67ab8fcde95ef79eb870a2f5"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "fe20f276d56f818a8347b7f0491de52a4c78e3eaa4abde791dae5ec33f0e6a3e"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "3534922037f35df8364b84ddf0c99c879fe6e41fe5515d2ca09808c6cf715695"
+    },
+    {
+      "file": "supplement-manifest.json",
+      "sha256": "b1f478207fb4e4c868b8bcbe0c49cbf3de8b042e02cfbb2ff43efa54f1b03fb4"
+    }
+  ],
+  "review_status": "routine_reviewed_with_evidence_limits",
+  "review_work_package": "06-runtime/automation/20261122-review-five"
+}

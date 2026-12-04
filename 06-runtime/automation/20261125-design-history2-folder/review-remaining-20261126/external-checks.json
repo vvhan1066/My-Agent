@@ -1,0 +1,156 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch20-soviet-union-defer-02",
+    "url": "https://www.tretyakovgallerymagazine.com/articles/2-2020-67/work-shaping-life-moscow-state-stroganov-academy-design-and-applied-arts-195th",
+    "anchor": "SVOMAS / post-revolutionary reform / 1918",
+    "checked_scope": "仅核SVOMAS改组成立的政治与制度时序",
+    "hit": "文章明确1918年革命后改革、十月选举和十二月开办，与沙皇统治下成立不合。",
+    "miss": "不以工作室成立时间替代两所前身学校创办史，不核所有Vkhutemas任职。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch22-france-defer-02",
+    "url": "https://www.media.stellantis.com/em-en/citroen/press/citroen-celebrates-90-years-of-the-traction-avant-an-iconic-model-with-100-patents",
+    "anchor": "Citroën Traction Avant / 1934",
+    "checked_scope": "仅查无仪表盘与无独立底盘是否混词",
+    "hit": "品牌史明确钢制承载车身省去独立底盘，提供了技术误译的线索。",
+    "miss": "本次网页没有直接定位7型仪表盘；不能仅由无底盘推断原译词的来源，仍待原版或明确7型内部图。",
+    "conclusion": "partial",
+    "effect": "none",
+    "access_level": "page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch24-western-southern-europe-defer-01",
+    "url": "https://www.nationalgalleries.org/art-and-artists/113623/untitled-after-rietveld",
+    "anchor": "National Galleries of Scotland / Boyce after Rietveld",
+    "checked_scope": "仅核对Rietveld早期悬灯灯泡的技术类别",
+    "hit": "馆方检索摘录明确Rietveld使用标准Philips管状白炽灯及配件，不是把管状外形等同荧光灯。",
+    "miss": "全文cache miss；部分博物馆1981复制品条目写fluorescent tube。这里只排除将1920年代原作直接写为荧光灯，不核所有复制版本。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "institutional_search_excerpt_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch24-western-southern-europe-defer-02",
+    "url": "https://www.vitra.com/en-fi/product/landi-chair",
+    "anchor": "Vitra / Landi Chair / welded frame",
+    "checked_scope": "仅核Landi结构和堆叠功能是否足以证明折叠",
+    "hit": "制造商正文说明U形轮廓、焊接横梁、单独座壳及最多六张堆叠，比前轮镜像检索更完整。",
+    "miss": "文字与已有静态图仍未演示折叠机构；不把stackable自动等同foldable，也不在缺少明确原作结构排除说明时断言所有版本绝不可能折叠。",
+    "conclusion": "partial",
+    "effect": "none",
+    "access_level": "page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch24-western-southern-europe-defer-04",
+    "url": "https://www.academia.edu/99132590/Women_Artists_in_the_Kunsthalle_Bern_An_Archival_Investigation",
+    "anchor": "Michael Hiltbrunner / Kunsthalle Bern 2021 archival exhibition brochure / Maja Allenbach",
+    "checked_scope": "仅核邮局外观竞赛日期与获胜身份",
+    "hit": "策展人的原始档案调查展册正文记1932年参赛、未获胜，后受托修订获胜项目；不是1993年获胜。",
+    "miss": "馆方展览页检索信息核对该展及策展人，瑞士国家图书馆书目核对展册署名；不把1939邮政册的可能署名改成确定作者。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "authored_archival_research_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-01",
+    "url": "https://www.topographie.de/fileadmin/Redaktion/PDFs/Pressematerialien/2026-03-24_STdT_PM_Ausstellung_Der-Holocaust-Was-wussten-die-Deutschen_end_mitBildnachweisen.pdf",
+    "anchor": "Stiftung Topographie des Terrors / Volksempfänger VE 301 w / 展览说明第5页",
+    "checked_scope": "仅核VE301能否物理接收外国电台",
+    "hit": "馆方展览资料的检索摘录在VE301 w对象下明确可接收外国电台；DPM对象页亦区分接收与1939年禁听。",
+    "miss": "PDF全文抓取超时，仅记录机构摘录；DPM所藏是DKE而非VE301，本轮没有将其型号混为同一个对象，不核BBC各时段接收质量。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "institutional_search_excerpt_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-02",
+    "url": "https://www.cassina.com/ww/en/products/veliero.html.html",
+    "anchor": "Cassina / Veliero",
+    "checked_scope": "仅核书架说明是否给出伸缩机构",
+    "hit": "制造商说明其作为双面书架和空间隔断的用途、组件材料及2011再版。",
+    "miss": "该页没有可定位的伸缩操作或机构说明。现代再版不等于早期原型全部结构，继续待核，不把用途中双面一词解释为伸缩。",
+    "conclusion": "partial",
+    "effect": "none",
+    "access_level": "page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-03",
+    "url": "https://www.regione.liguria.it/homepage-attivita-istituzionale/archivi-biblioteche/archivio-storico/archivio-mostra/crociera-anni-30/nastro-azzurro.html",
+    "anchor": "Regione Liguria historical archive exhibit / Rex and Conte di Savoia",
+    "checked_scope": "仅核两船蓝带奖获奖归属",
+    "hit": "地区档案说明Conte di Savoia于1933年尝试但未赢，随后Rex赢得奖项；与原文获奖船混接不合。",
+    "miss": "不核全部航程、总吨位或不同计时口径，未将法西斯宣传当中立成效判断。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch28-united-states-defer-01",
+    "url": "https://www.mfa.org/annual-report-2015/downloads/2015_Acquisitions_AoA.pdf",
+    "anchor": "MFA Boston / acquisition 2014.1283 / PDF第9页第67项",
+    "checked_scope": "仅核Van Doren与Rideout的1933 Air King材料",
+    "hit": "馆藏表把两设计者、1933设计日期和白色Plaskon外壳放在同一项，排除原候选的尼龙材料名。",
+    "miss": "已读PDF提取文字及行列对象号；截图请求cache miss，未声称视觉检查PDF。只核本对象，不推广所有Air King历史款。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "pdf_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch29-cuba-mexico-brazil-defer-05",
+    "url": "https://dami.museuimperial.museus.gov.br/dami/handle/acervo/7128",
+    "anchor": "Museu Imperial / Exposição Nacional de 1908 / Rio de Janeiro Brasil",
+    "checked_scope": "仅核纪念开港百年的1908全国展国别",
+    "hit": "馆方藏品说明明确巴西里约、开港百周年及巴西各州展馆，与墨西哥不合。",
+    "miss": "不核原文企业数量、工业产量及所有展馆归属。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch32-near-middle-east-defer-07",
+    "url": "https://www.myfonts.com/pages/fontscom-learning-fontology-glossary-s",
+    "anchor": "Monotype / Fonts.com glossary / sans serif",
+    "checked_scope": "仅核中文衬线与括注san serif的术语对应，不核Krausz全部作品",
+    "hit": "专业字体机构术语说明sans serif的特征是没有serif；原句的中英对应不能按衬线一边无疑采纳。",
+    "miss": "不把修正术语对应当作所有Krausz希伯来字体经实物分类。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch33-africa-defer-04",
+    "url": "https://unicode.org/versions/Unicode16.0.0/core-spec/chapter-19/",
+    "anchor": "Unicode 16.0 core spec 19.2.1 / Cismaan Yuusuf Keenadiid",
+    "checked_scope": "仅核Osmanya创制者身份与所述时段",
+    "hit": "规范历史说明列Cismaan Yuusuf Keenadiid于1920—1922年创制，原文列Yaasiin是另一人名。",
+    "miss": "只用规范所述历史，不把其编码权威扩大为全部语言政治史的独立定论，不补未知生卒。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-04",
+    "url": "https://artsandculture.google.com/asset/court-scene-detail-rao-bahadur-m-v-dhurandhar/pgHAzAj7XVYK0A?hl=en",
+    "anchor": "Dr. Bhau Daji Lad Mumbai City Museum / Court Scene / M.V. Dhurandhar",
+    "checked_scope": "仅核director指艺校管理职务还是电影导演",
+    "hit": "馆方藏品文字明确first Indian director of the School of Art，支持学校任职语境，不支持印度首位电影导演。",
+    "miss": "该页任期与NGMA展册等其他资料不一致，本轮完全不取具体任期；不以此证明一生从未参与电影。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-05",
+    "url": "https://www.cma.org.hk/tc/menu/54",
+    "anchor": "Chinese Manufacturers Association / second Chinese Products Exhibition 1939",
+    "checked_scope": "仅核1939第二届展览与主办者名称",
+    "hit": "会方历史明确1939年起独家主办、第二届在九龙华南中学举行；是厂商会，不是另一个工业设计协会。",
+    "miss": "同时核清前轮待定的展次年份；现代理念广泛接受的评价及全部参展成效未核。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "page_text"
+  }
+]

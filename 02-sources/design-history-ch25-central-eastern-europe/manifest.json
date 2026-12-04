@@ -1,0 +1,205 @@
+{
+  "doc_id": "design-history-ch25-central-eastern-europe",
+  "title": "第25章中欧和东欧",
+  "source_file": "E:\\设计史论\\md 设计史2\\第25章中欧和东欧.md",
+  "original_file": "original.md",
+  "original_sha256": "c564c99d39d1af6df5ef716ee3b1c330d5a62a18edd2fbd947c544031bb1076a",
+  "canonical_body": "full.md",
+  "body_sha256": "c564c99d39d1af6df5ef716ee3b1c330d5a62a18edd2fbd947c544031bb1076a",
+  "line_count": 911,
+  "assets": [
+    {
+      "path": "images/第25章中欧和东欧/f38e5eeccc54c1193be4de884f812e8b53f4f836e43043f2cbbd35a32e5f146f.jpg",
+      "bytes": 41193,
+      "sha256": "97538199155d02e9eeb6cc34f76850a6371bdd49f5a0703e1499c4244f30429d",
+      "source_line": 40,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/8bc2077d23bb0a67148086c4dc2d7099f564999dccb1632c657d5163abc16650.jpg",
+      "bytes": 109666,
+      "sha256": "a0c9fe6c900a91abf151d6dfc53bd53d2508f5eb37c797e3ec27bed2213ce14e",
+      "source_line": 74,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/06976008817d245ad16e484c7aed4d276ab842feca1735f9cc9f99304313d6bf.jpg",
+      "bytes": 33256,
+      "sha256": "65e7e55ea7864c0b0d51b975254f113bf2363b878fdc54e49c051f08b93083a3",
+      "source_line": 81,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/18f5b089783c2e9f233284d47ad81db687ceea487033f94c4eda022e97357e7f.jpg",
+      "bytes": 60427,
+      "sha256": "629a5952b0809ab889216ebe0f747a691717aae04fe9dd77c0a988aa3b0d4de6",
+      "source_line": 86,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/207354be5399d328678b91aacf6c3ee62830620a51cb0afcc7be7125ad9f5eb8.jpg",
+      "bytes": 97850,
+      "sha256": "5b575169e4a798ba7cd55bb84c2a6097d2b09614ad1539dae157d8376ce93530",
+      "source_line": 107,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/038c5459404a81f74fbd31d8bd80c5a625c16792d25b8153483407020125c7fc.jpg",
+      "bytes": 145274,
+      "sha256": "c18154965b22a029ef37809496eb407fc071a24c33767e7ae564ba4c51b36bb5",
+      "source_line": 128,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/9998f3c4fdaed08e01f978b2fd64bca5b3b8e4645a9dc1f9e4a3b3b17bf6bbdd.jpg",
+      "bytes": 86392,
+      "sha256": "9d6bbc4e53103f77870378b641d087af0ca309a63597d270cf07589933896800",
+      "source_line": 141,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/fa204c7d284ef1735b7df1e7d2d18a89dbb877b22235ac0a6b2e1891536ed67a.jpg",
+      "bytes": 57980,
+      "sha256": "c4fa27f64e998278ca4b78dc454b477459b5c98f5ec4db15a54ce649c6900186",
+      "source_line": 198,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/e11c8f531539322146912c102fed3fadade0e5257aeec9b505f48a86d2227098.jpg",
+      "bytes": 59963,
+      "sha256": "9dd8f650575d8ac7e540875a40780fad123b74025e3e7f8f3d09a1607d9f2dd7",
+      "source_line": 233,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/c3458ec63a66c25ecc8296af01b1d1c2c6ffffc4c7d6f19109bd86089516996f.jpg",
+      "bytes": 41307,
+      "sha256": "bbc173d2aa658a3baf705d798a60e7e6b7732ecfb127015c3c5d2390f89a69b7",
+      "source_line": 242,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/4aaed6e223b063d9cba37625381f66b83ec84d972917990486680afb478934ee.jpg",
+      "bytes": 119357,
+      "sha256": "6abc601d19b2485281567864549899d5af654cfef37d659031b86c61c425ec86",
+      "source_line": 308,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/9c1df977f3d0100999ab6a218b4da315dcc9c75f07e478f86bb0754216462688.jpg",
+      "bytes": 146011,
+      "sha256": "3ccc91938c2d4b5c12ecca0fb671b85b9295b3d511de5049b11a19603bf3858f",
+      "source_line": 361,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/fcfd91666b171540fd5e8bfc55f889577fe617424f9a76030cb230d8f1603603.jpg",
+      "bytes": 158028,
+      "sha256": "269396953a6a8c9045ca39c2190188d09dd469714aea350043c8cfb4a4afbc93",
+      "source_line": 373,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/9cb8d60ded0f88186371a2198d6da2446876587154705c4b2cf783b4f9dc8eb8.jpg",
+      "bytes": 136395,
+      "sha256": "e2290d28f072540dd8326419510ca67867bb2623ee84c146a10af3cbff5476ac",
+      "source_line": 385,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/0db5355326449fb1d5a679a2143be95240e454af642a01262cfad31550536f0c.jpg",
+      "bytes": 126878,
+      "sha256": "4b28c08859b9af28592af55140a05d612e22fe8ab1506c56ae10838398e9c35f",
+      "source_line": 399,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/3a5ce0fc00cf12061a7cc42816352cb5dc7bb955fd8344bfd4e2409420105146.jpg",
+      "bytes": 62926,
+      "sha256": "aacee00300a3703433405c34e6eadabd172cc05c9fc2465cbec4949e3e80b1c9",
+      "source_line": 408,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/03e25fcadcdd22a79f5be599c750738a2a36cb3eb137c78a07bb6065d72037c6.jpg",
+      "bytes": 10392,
+      "sha256": "b578a7508c81bd7c3803b5d5433aefc006e73a444c983ef6bc895a626461b891",
+      "source_line": 421,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/9dbda2c51b677ce46e5c705a80d66e5b401ff6f61d97f3510f1469ab387dca23.jpg",
+      "bytes": 107758,
+      "sha256": "71ffc2590208c45a2d116f318eff6a069144c404d2d66171ffd9d0b8782de844",
+      "source_line": 450,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/15046f48650c9397befe0ee88855286885ff29e7eab2fc82f824c47d32639df7.jpg",
+      "bytes": 67053,
+      "sha256": "1e0c35b65f448c99858f6297c822dd246c9f842f2f292cc6a7524986e2fa05b6",
+      "source_line": 512,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/7482a3b9d397a40a2934674894e681ab65c1f04be7eee273dbe442c976d43612.jpg",
+      "bytes": 206096,
+      "sha256": "a4acf69e5537ed39d6c0ee3e494cb79a68136817a859f15683d0636d972f2ccb",
+      "source_line": 586,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/41eaa6a847c2bf3c9f5778391caf1a762fbc052dc0d557e12b8a2e5095040397.jpg",
+      "bytes": 119189,
+      "sha256": "58180d7034a58da02c16416a2a2b59a1ea16d13090516830da15137fa19feab4",
+      "source_line": 595,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/e337e7c956b682153afa6ac550c49d551f5051d59c113e9914efdafd1708efaa.jpg",
+      "bytes": 137450,
+      "sha256": "4bb14e1c628e26e9b661f4275dd53320e77524d8e7a4ed97119bd06edf2cf797",
+      "source_line": 616,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/0baed17b32be95ebb7248579f0335600daca1db28ae888e97b8892439e76cdde.jpg",
+      "bytes": 107482,
+      "sha256": "2789c01d5d4b460d54851529a2297f93d17e65290658e56878df505806167a3a",
+      "source_line": 663,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/00c47405d35d1290d331f30be9be1db18ffb6884a8495bd4cf8abb764afe47c2.jpg",
+      "bytes": 130552,
+      "sha256": "dace2fa0fa84fb0ad3b1302d95479bb3154bb1e8bbd01b95df716edb7332fa85",
+      "source_line": 676,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/a11fc3154df3cb2edb05290491a226c6728d6ecac646ccf8e06bf177acab6b1a.jpg",
+      "bytes": 89311,
+      "sha256": "7b3193c16e34b78d70d2f477f8134592fc2bc5a190ca691260c319feaa042f67",
+      "source_line": 685,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/4a0182c5fd92e3890674bafc396ddfbb9831f036054fc20996a725b2bfe60573.jpg",
+      "bytes": 212512,
+      "sha256": "1a358616efac7642f04cd1bab60ecf7b7a569b6cfb4cc8e8c8a03dcfc0a2a2e0",
+      "source_line": 701,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第25章中欧和东欧/0253619fd3911d124dabd39207b4bed8925256229e066a21132bbed0e2fecfbd.jpg",
+      "bytes": 229616,
+      "sha256": "19ad0cfe447301454a4e0c31d3bcd7b12cf0da9fd38332356481067b37a0ff52",
+      "source_line": 704,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

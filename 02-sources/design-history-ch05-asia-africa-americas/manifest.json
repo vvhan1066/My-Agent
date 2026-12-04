@@ -1,0 +1,93 @@
+{
+  "doc_id": "design-history-ch05-asia-africa-americas",
+  "title": "第5章亚洲、非洲和美洲",
+  "source_file": "E:\\设计史论\\md 设计史1\\第5章亚洲、非洲和美洲.md",
+  "original_file": "original.md",
+  "original_sha256": "22eb18d257f57467b306035c7ed537cad05bd3336210f2995deffcae61a42d1f",
+  "line_count": 269,
+  "assets": [
+    {
+      "path": "images/第5章亚洲、非洲和美洲/72187fff33a644a49674733bd1ab0ffd03196a106fbf5e27024aa09a700ed1c2.jpg",
+      "bytes": 259652,
+      "sha256": "b2b6a79110d030a8abe096f780f923e6e6f319e692a01468a74b3fb9ed14bf5d",
+      "source_line": 21,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第5章亚洲、非洲和美洲/3461e32c37bd2f361eaf70d07e593e2c191a664ab1e52ed6c3d8b30ada88d680.jpg",
+      "bytes": 285874,
+      "sha256": "642e5ee51780844715dc9613020abbaf740633122973d4c7756aae87f087a641",
+      "source_line": 39,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第5章亚洲、非洲和美洲/4c8e32737d18e6bfe12dda23a813a0cd2fc4cccfb5749bb6f2691cf48d973d89.jpg",
+      "bytes": 110624,
+      "sha256": "5c679edb53c3c860b579ff621799d1eff472a2678128a493b3ea9a18d4e848b6",
+      "source_line": 47,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第5章亚洲、非洲和美洲/4b9e48f7bc55b36ccda25abc90ceb586bc8272451fb2876e56e6adbe971512b2.jpg",
+      "bytes": 344087,
+      "sha256": "52bd3207372191709d6987a6d6b3111f474d2b7c00dd52692a2efbfee639bc2e",
+      "source_line": 75,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第5章亚洲、非洲和美洲/dcd59f91b34eac9b10e0cc2a06b980add57904ee393b33cf40bee0e8ae8a1db6.jpg",
+      "bytes": 281035,
+      "sha256": "e38584659df65326f0ef2dcd4bfd790a23f8f95861185c693b9c2b4e3056dd5c",
+      "source_line": 98,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第5章亚洲、非洲和美洲/aedaa882516081bf0200b4385ee10521391e18de04aec7bf71e7bd8ac2bb4f53.jpg",
+      "bytes": 127253,
+      "sha256": "c190f24bca037d5082dfca61cec1db1781c2ff3e831d2e837df0776c80c4e063",
+      "source_line": 108,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第5章亚洲、非洲和美洲/0c1c3a88bfc258ced8ab1f1ef39372a49a8e970a630c3c38acbf6ad12f13156a.jpg",
+      "bytes": 259833,
+      "sha256": "2311681fbcaf321bfae58c7b65dfb213cfd5f448f0c4cc9437cefce5d7f9e35a",
+      "source_line": 144,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第5章亚洲、非洲和美洲/ff5cc477f0edd77e0004d741355288bb7b2b64231150ff35152924144fb71e92.jpg",
+      "bytes": 111608,
+      "sha256": "38eb523965aff29168d488971c4c5f631b6e66a1fbea0beb609f31b50b4e5000",
+      "source_line": 153,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第5章亚洲、非洲和美洲/3de5f45627009f8bc877fc89436e3e8a64db06800af8f1ab05df4e2aaad09d6d.jpg",
+      "bytes": 88330,
+      "sha256": "61cb57df4fc59f875791ad167d0bdb4b73e2fbf215e2c87fa09e77cc53b0e42b",
+      "source_line": 183,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第5章亚洲、非洲和美洲/501a620fe2ce031c4aeccc3e706a7dfb7c365673aa553411175c061e748d0bc4.jpg",
+      "bytes": 47499,
+      "sha256": "d9bfd4f9b9d3a44b5bc96afe71c49decbb3cc6771f9d63367d7e56e259adf182",
+      "source_line": 193,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第5章亚洲、非洲和美洲/5d36800c9fd04b449b2628aec8cb5fba99fc6e00169cf8d98a3f7e1713e28835.jpg",
+      "bytes": 82758,
+      "sha256": "9c8bcdf96043812087173fae80e17a79e0f645fa729f4906a8da8e508b14c338",
+      "source_line": 197,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "22eb18d257f57467b306035c7ed537cad05bd3336210f2995deffcae61a42d1f"
+}

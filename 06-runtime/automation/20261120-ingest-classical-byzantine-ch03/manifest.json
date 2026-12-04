@@ -1,0 +1,21 @@
+{
+  "work_package_id": "20261120-ingest-classical-byzantine-ch03",
+  "doc_id": "classical-byzantine-ch03",
+  "status": "processed_pending_user_review",
+  "approved_by": "agent",
+  "approval_scope": "本包明确列出的新文件及来源目录追加；不修改既有KU/claim/relation/结构",
+  "counts": {
+    "semantic_units": 30,
+    "candidates": 25,
+    "ku_applied": 13,
+    "deferred": 9,
+    "no_delta": 3,
+    "mentions": 91,
+    "evidence_collected": 17,
+    "evidence_applied": 0,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "structure_nodes_created": 0
+  },
+  "source_sha256": "90953df09cf2ca6047f58025ad9178c6a5d77a336b414ddc742dc6a999938c07"
+}

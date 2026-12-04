@@ -1,0 +1,68 @@
+{
+  "reviewed_chapters": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "cards_reviewed": 6,
+  "evidence_reviewed": 61,
+  "points_narrowed": 1,
+  "identifier_migrations": 61,
+  "verification_status": "source_backed_only",
+  "external_verification_complete": false,
+  "images_visually_reviewed": 0,
+  "later_chapters_10_19": "already_reviewed_in_review-ch10-19",
+  "results": [
+    {
+      "chapter": 4,
+      "doc_id": "design-history-ch04-medieval-europe-islam",
+      "evidence_reviewed": 6,
+      "points_narrowed": 0,
+      "card_sha256": "ba9bc8f9da07a2e657f92c519204818a79e5f43ea0ce645d4cff50ca9aeea867",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 5,
+      "doc_id": "design-history-ch05-asia-africa-americas",
+      "evidence_reviewed": 8,
+      "points_narrowed": 0,
+      "card_sha256": "4ac209b115d1568726d784e5f22f31e53738eb3a29d843c5768ffe2462365911",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 6,
+      "doc_id": "design-history-ch06-renaissance-ottoman",
+      "evidence_reviewed": 12,
+      "points_narrowed": 0,
+      "card_sha256": "09514083898f250e391580abb25ed6299b10b4c9fbe683f7d45e885e24280bf6",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 7,
+      "doc_id": "design-history-ch07-cultural-encounters",
+      "evidence_reviewed": 11,
+      "points_narrowed": 0,
+      "card_sha256": "71a699089e46eab651dd57b0d92502729db2dd386b8c9794e08c6630d82b569d",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 8,
+      "doc_id": "design-history-ch08-industrial-revolution",
+      "evidence_reviewed": 13,
+      "points_narrowed": 0,
+      "card_sha256": "b3797ee0c70a72080aca7c692114bd43e1e8f27da72f4b2b6e66799e69747d18",
+      "result": "reviewed_at_source_level"
+    },
+    {
+      "chapter": 9,
+      "doc_id": "design-history-ch09-exhibitions-britain",
+      "evidence_reviewed": 11,
+      "points_narrowed": 1,
+      "card_sha256": "6d3f91d65a77fc010524612405b0d77eb214178ad1abca6ba1c40e87304a9f4c",
+      "result": "reviewed_at_source_level"
+    }
+  ]
+}

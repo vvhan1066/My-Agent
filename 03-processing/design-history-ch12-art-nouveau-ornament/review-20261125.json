@@ -1,0 +1,162 @@
+{
+  "review_id": "rev-20261125-design-history-ch12-art-nouveau-ornament",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-024",
+      "old_evidence_id": "ev-8e1581e6590f880a",
+      "location": {
+        "start": 9,
+        "end": 9
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者把新艺术看作多个地区和个人路径，而非从植物卷须到方格均可归为同一视觉风格。"
+    },
+    {
+      "evidence_id": "ev-20261125-025",
+      "old_evidence_id": "ev-9842a5d85f2f67ee",
+      "location": {
+        "start": 53,
+        "end": 53
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "凡德维尔德被转述为强调线是对象结构的内在组成，不只是外部装饰；这是其设计理论。"
+    },
+    {
+      "evidence_id": "ev-20261125-026",
+      "old_evidence_id": "ev-4868c3870c10566c",
+      "location": {
+        "start": 92,
+        "end": 92
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "莱曼展览封面将字体与抽象图形结合，被本章用来讨论传统文字插图分离的突破。"
+    },
+    {
+      "evidence_id": "ev-20261125-027",
+      "old_evidence_id": "ev-7acec81da3fe6b22",
+      "location": {
+        "start": 143,
+        "end": 143
+      },
+      "decision": "accepted_with_narrowing",
+      "reason": "移除定制艺术的附加判断，保留有直接文字支撑的模块化与分布。",
+      "point": "巴黎地铁入口以铸铁、瓷和玻璃模块化预制构件组合，安装于城市不同地点。"
+    },
+    {
+      "evidence_id": "ev-20261125-028",
+      "old_evidence_id": "ev-9b2ff802fbce1a9c",
+      "location": {
+        "start": 186,
+        "end": 186
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "格拉谢特把章首和书页当作整体，将文本、插图和装饰边框整合。"
+    },
+    {
+      "evidence_id": "ev-20261125-029",
+      "old_evidence_id": "ev-9af390a9bbaef422",
+      "location": {
+        "start": 200,
+        "end": 200
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "穆夏图像通过印刷合作转用于无文字装饰嵌板、日历、菜单和明信片等产品。"
+    },
+    {
+      "evidence_id": "ev-20261125-030",
+      "old_evidence_id": "ev-5f9758365cc3f3ce",
+      "location": {
+        "start": 217,
+        "end": 217
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "奥理奥勒在毛笔字样转金属字体时与印刷工紧密协作，关注微小间隙和笔触效果。"
+    },
+    {
+      "evidence_id": "ev-20261125-031",
+      "old_evidence_id": "ev-8c1cf48d9088b442",
+      "location": {
+        "start": 252,
+        "end": 252
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "格拉斯哥学校支持女性作为教员和设计师参与，姊妹工作室从事海报、刺绣和金属等制作。"
+    },
+    {
+      "evidence_id": "ev-20261125-032",
+      "old_evidence_id": "ev-335b026f364a2cdd",
+      "location": {
+        "start": 365,
+        "end": 365
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "瑞莫施密特的机器家具以机器制造成套起居、卧室和厨房家具，并设置不同价格区间。"
+    },
+    {
+      "evidence_id": "ev-20261125-033",
+      "old_evidence_id": "ev-a21710d3de9271da",
+      "location": {
+        "start": 371,
+        "end": 371
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "德布茨学校在初步课程后安排专业工作室，并将学生作品的销售与教学相联系。"
+    },
+    {
+      "evidence_id": "ev-20261125-034",
+      "old_evidence_id": "ev-ec8d59a285be92ee",
+      "location": {
+        "start": 433,
+        "end": 433
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "卢斯以拖鞋不符合室内设计的寓言批评整体设计可能压缩使用者自主性，不能据寓言证明实际客户事件。"
+    },
+    {
+      "evidence_id": "ev-20261125-035",
+      "old_evidence_id": "ev-ec3b21117d0c1929",
+      "location": {
+        "start": 457,
+        "end": 459
+      },
+      "decision": "accepted_with_narrowing",
+      "reason": "L457有群体产品叙述，L459仅明确某位设计师获奖方案生产未知；区分两者，避免把展示或获奖等同量产。",
+      "point": "葛德乐将民间工艺保护、谋生目标与纺织生产结合；本章也提及工人家具，但邻段获奖家具设计是否投入生产仍不清楚。"
+    },
+    {
+      "evidence_id": "ev-20261125-036",
+      "old_evidence_id": "ev-686404cebdd35c86",
+      "location": {
+        "start": 554,
+        "end": 554
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "本章明确提及蒂芙尼雇员及女性参与设计，德里斯科尔组织切割工作室并设计灯具，不能把全部设计归给商行老板。"
+    }
+  ]
+}

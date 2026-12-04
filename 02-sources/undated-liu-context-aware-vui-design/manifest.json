@@ -1,0 +1,40 @@
+{
+  "doc_id": "undated-liu-context-aware-vui-design",
+  "title": "基于情境分析的视障人群语音用户界面设计方法研究",
+  "document_type": "research_article_ocr",
+  "language": "zh",
+  "acquired": "2026-11-21",
+  "source_file": "E:\\用户课程\\文献\\基于情境分析的视障人群语音用户界面设计方法研究_刘晓芳.pdf",
+  "original_file": "original.pdf",
+  "original_sha256": "2d1468cd190e7f0bfe9fc518bcf6b00bd944363c1ac84b20024abfbf7b7e1d49",
+  "original_bytes": 1545949,
+  "input_markdown": "E:\\用户课程\\文献\\基于情境分析的视障人群语音用户界面设计方法研究_刘晓芳.md",
+  "markdown_original_file": "original.md",
+  "canonical_body": "full.md",
+  "body_sha256": "f0b1ce68ca356a6c5981489595553b50b3e480aa4b33743675cda04b7aefc81d",
+  "body_bytes": 12681,
+  "line_count": 118,
+  "char_count": 5453,
+  "figure_count": 1,
+  "images_localized": true,
+  "assets": [
+    {
+      "path": "images/基于情境分析的视障人群语音用户界面设计方法研究_刘晓芳/488f56b4fd0078d2a8b8ee6226ac11e0af19d089e289e9a9c3c81dee4fe4e9f9.jpg",
+      "bytes": 13070,
+      "sha256": "f8e8f4ae8fb7189dbf9052ae07c216943ac2058eb09d114b9e50ef4765e1ad74",
+      "source_lines": [
+        39
+      ],
+      "unreferenced": false,
+      "copied_verbatim": true,
+      "visual_read_status": "not_semantically_reviewed",
+      "exclude_from_evidence": true,
+      "exclusion_reason": "本次归档和链接核验，图片本体未做独立语义判读。"
+    }
+  ],
+  "independence_group": "g-undated-liu-context-aware-vui-design",
+  "independence_note": "按不同论文底本分组仅供追溯；共享引用、同一调查资料和二次转述不能据此互证，不自动提升验证状态。",
+  "ocr_tool": "MinerU API v4 (model_version=vlm)",
+  "acquisition": "本对话中经用户同意将PDF上传mineru.net解析；读取已保存Markdown及图片，本次摄入没有再次外传。",
+  "body_preservation": "full.md与用户指定解析稿逐字节一致；为保留引用，images下的原始中文目录名原样留存，此为来源资产命名例外。"
+}

@@ -1,0 +1,142 @@
+{
+  "doc_id": "design-history-ch29-cuba-mexico-brazil",
+  "title": "第29章 拉丁美洲：古巴、墨西哥和巴西",
+  "source_file": "E:\\设计史论\\md 设计史2\\第29章 拉丁美洲：古巴、墨西哥和巴西.md",
+  "original_file": "original.md",
+  "original_sha256": "bb34c539ba134dfd9a27c306b608e00a8efb0676cef8f4e110a870b1b1b63032",
+  "canonical_body": "full.md",
+  "body_sha256": "bb34c539ba134dfd9a27c306b608e00a8efb0676cef8f4e110a870b1b1b63032",
+  "line_count": 885,
+  "assets": [
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/602fda44160e84817ea1ef533506414f940b6177dc1d42a6c839344c69fb9cb9.jpg",
+      "bytes": 129458,
+      "sha256": "8c7b49c59530d90f473cb93092d3aae8a2f6868616ffde54e7458290cb454d14",
+      "source_line": 100,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/e584d38b7d0684b49acc5c9dd6a6e2eeb378e5069f85978f97873a40173000af.jpg",
+      "bytes": 88883,
+      "sha256": "f5ee5dbe0f2bc8b714c9e745e701aadbd815507bcac1c3823f5921829b0aef97",
+      "source_line": 117,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/1245166b9a2e05b7fac63f000781642b3c8d8ec5f054ef786a31b43ffca91741.jpg",
+      "bytes": 152639,
+      "sha256": "6a5f6f0cbdfc2ddb3e548ab603d84f87d2d29a32ee2faece038416e3f32ab39c",
+      "source_line": 127,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/2f3275801a35564f4b18ae1a74c65092b4d2f8b8606d2f544fbe69e4a659a26b.jpg",
+      "bytes": 168176,
+      "sha256": "f7a306da7c1e0a7ba384c989934b62d64f9fdf1b022faf8c2140331e6bbd6a52",
+      "source_line": 130,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/59ed28f52b9636227225ed07bf173e8172413844fb27a75454d17ca92af3ae08.jpg",
+      "bytes": 97264,
+      "sha256": "999ea14cda8a9e6f15b20767bdec03cd85d792e48875a7f2069e1cd0afecf8fe",
+      "source_line": 231,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/4380ea7b62f00940b9781d7a8bfec22fa594efb0cd95eebdf4fd1edc18371e46.jpg",
+      "bytes": 98256,
+      "sha256": "fbb7cbd6ec279e0fcf6250088df970a8f0fd159e535489051be0a8a9bf1ae93f",
+      "source_line": 246,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/e2502313ab411c8e4d64c64fa4ef23277a72f8ded6fa55b3e4c986fe67fa2513.jpg",
+      "bytes": 88638,
+      "sha256": "8403bc9a5233c80fcccc0bc20b1c1a7d0e59ecfacd9c05bc1c1e1e04bad67a47",
+      "source_line": 305,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/747a4f093e108e88bb9281a0876ee12778fe1fd0f69e978ab0db8c4e4ff00c53.jpg",
+      "bytes": 52886,
+      "sha256": "f40537889d5dfb94172225f040314ef17e0b8905f82cee04386f35519fa6a8c9",
+      "source_line": 330,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/61b4d0408e467286b9649cfe378b113b825322f5e3025dbcba75c77709953dbd.jpg",
+      "bytes": 100065,
+      "sha256": "a4003a520207b7bee5c8692153c34a144a231ece51ff6aef08d7a758980573f1",
+      "source_line": 344,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/67d3f18ab2392d7b4474bfa66fc58a7bab665276d84e62fba34e5c2aa5ad5374.jpg",
+      "bytes": 87135,
+      "sha256": "3b2d60d65c2db09eda09c2f3912fbea57b3fc3ab88dd480a2dee2bfce50d347b",
+      "source_line": 352,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/7f4354a5bd8c9d61e1c87428cabe83ed62034c5ef8170a70ac4b13b9f534bc64.jpg",
+      "bytes": 69258,
+      "sha256": "07f6c8a14adad56590f8875235121c400c41e4d763e5885dae9600d626e49dcb",
+      "source_line": 369,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/02840f48b1ef4f45a68ec0839e2755a14952ee61634dbe0f12e9f5147222bba1.jpg",
+      "bytes": 119212,
+      "sha256": "a2f65185d03617d4fb9d19263fa4c01047b678e968b022d51f76912122aaf822",
+      "source_line": 378,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/8251bb70080fe1013116f4fe295ad09db883320cb06c2b2fa7e304cb43bd32a3.jpg",
+      "bytes": 182191,
+      "sha256": "9dcd10bb7e82ba3b11fe73f0137eb12dfbbe7e2e8effd8fc0f86ab627866b66a",
+      "source_line": 385,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/89f058f051b030e65acd285a06d00d66f0bb0ae5a79b9424e22d05c599528834.jpg",
+      "bytes": 59442,
+      "sha256": "9faeaf77e64cdbe317fb1194c6aa3316796404a2fc6cb69a8f8b86d450e4f61f",
+      "source_line": 450,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/42b2f6f63b9916dcc7478e8313a19f7fcd87cb0434647c0223d671c942c26ba9.jpg",
+      "bytes": 44610,
+      "sha256": "dd52f8e1ede1677701e0ad802581f7948e774ff42b6a923dd30fe20c24cf7fcf",
+      "source_line": 493,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/019064447601aa1f1acc05537dc431ee5c15b6994dc7817613bf2726fc9721b0.jpg",
+      "bytes": 153097,
+      "sha256": "c3349f12735b00950662a31f79ffd3bb6202f9f18f3328b333e5e69bf2dfae3a",
+      "source_line": 542,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/90c2559b9cc9edf085f9d5d3dc0c7f27de832eb8625875b2db532801fbd561a3.jpg",
+      "bytes": 149502,
+      "sha256": "a6a3c9caf180d4564165a179334cf7aa6d0ffc19eee0f6c5b65ec0d905d4d454",
+      "source_line": 551,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第29章 拉丁美洲：古巴、墨西哥和巴西/d1625b9369ae64ce2b18a2d1906389ad68fcc184480153f863f84e4ea13b6ff2.jpg",
+      "bytes": 102493,
+      "sha256": "cb6f887c407c4fa4a39223e3a5dc4228d86035990ba10e559d9e609b67bbeee5",
+      "source_line": 566,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "用户指定第二个设计史文件夹；书名卷次有待正文确认，版次出版年ISBN按用户决定保留未知。同系列教材保守同组，不将章节互作独立佐证。"
+}

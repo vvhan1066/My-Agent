@@ -1,0 +1,82 @@
+[
+  {
+    "doc_id": "design-history-ch10-crafts-arts-movements",
+    "lines": 434,
+    "semantic_units": 29,
+    "evidence": 11,
+    "images_archived": 16,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch11-exhibitions-europe",
+    "lines": 444,
+    "semantic_units": 33,
+    "evidence": 12,
+    "images_archived": 16,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch12-art-nouveau-ornament",
+    "lines": 730,
+    "semantic_units": 42,
+    "evidence": 13,
+    "images_archived": 34,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch13-united-states",
+    "lines": 1059,
+    "semantic_units": 42,
+    "evidence": 16,
+    "images_archived": 40,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch14-canada-australia-new-zealand",
+    "lines": 503,
+    "semantic_units": 26,
+    "evidence": 12,
+    "images_archived": 18,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch15-early-industrialization",
+    "lines": 610,
+    "semantic_units": 27,
+    "evidence": 11,
+    "images_archived": 18,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch16-asia-africa-preindustrial",
+    "lines": 326,
+    "semantic_units": 25,
+    "evidence": 13,
+    "images_archived": 14,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch17-modern-design-europe-america",
+    "lines": 827,
+    "semantic_units": 49,
+    "evidence": 23,
+    "images_archived": 27,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch18-avant-garde-art-literature",
+    "lines": 631,
+    "semantic_units": 28,
+    "evidence": 18,
+    "images_archived": 20,
+    "status": "processed_pending_user_review"
+  },
+  {
+    "doc_id": "design-history-ch19-first-world-war",
+    "lines": 125,
+    "semantic_units": 12,
+    "evidence": 11,
+    "images_archived": 6,
+    "status": "processed_pending_user_review"
+  }
+]

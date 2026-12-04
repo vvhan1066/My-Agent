@@ -1,0 +1,123 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch22-france-defer-02",
+    "url": "https://www.cats-citroen.com/citroen_tractionavant/ta_history_7a.html",
+    "anchor": "Cats Citroën technical documentation / Traction Avant 7A 1934 / Interior-Dashboard",
+    "checked_scope": "仅核7A是否有仪表盘，不核每一年代版本或翻译成因",
+    "hit": "车型技术正文列中央速度表、油压、油量、电流和时钟等仪表，以及仪表旁灯光开关；不是没有仪表盘。",
+    "miss": "这是专业收藏者的车型技术整理，并非原厂1934装配图；不称厂方档案或整车所有细节均经独立确认。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "technical_documentation_page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch26-scandinavia-defer-02",
+    "url": "https://www.glamox.com/en/pbs/knowledge-centre/illuminated-magnifiers/the-history-of-our-illuminated-magnifiers/",
+    "anchor": "Glamox / Luxo L-1 / manufacturer history",
+    "checked_scope": "仅查1937产品与1940年代市场垄断之间的证据差距",
+    "hit": "制造商确认L-1于1937年开发及弹簧平衡臂脉络。",
+    "miss": "厂史没有提供1940年代美欧全市场份额、竞争者或独家销售范围；开发年份、销量或许可不等于市场垄断，仍待量化及许可材料。",
+    "conclusion": "partial",
+    "effect": "none",
+    "access_level": "manufacturer_page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch29-cuba-mexico-brazil-defer-04",
+    "url": "https://www.metmuseum.org/art/collection/search/737901",
+    "anchor": "Metropolitan Museum / Alfredo Zalce / TGP Hoja Popular Ilustrada",
+    "checked_scope": "仅核原段媒介语境，不证明工坊从未制作茶盘",
+    "hit": "馆藏对象是TGP出版的broadsheet，主题是发行宣传单页，材质为纸上印刷，支持原段版画和传单的媒介脉络。",
+    "miss": "这件对象不足以断言茶盘二字的准确英文原词，也不能由单件纸张藏品排除工坊所有其他产品；具体误译继续待核。",
+    "conclusion": "partial",
+    "effect": "none",
+    "access_level": "museum_object_page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch30-chile-argentina-defer-01",
+    "url": "https://icaa.mfah.org/s/en/item/1100268",
+    "anchor": "ICAA/MFAH / José Posada Echeverri 1906–1952",
+    "checked_scope": "仅核生卒锚点与1924后40多年是否可共存",
+    "hit": "馆方文献项目的人物主题明确1906—1952，与1924起任至去世之间40多年的组合不相容。",
+    "miss": "未查到完整人事档案；UAB研究仍转述任职40年以上，保留冲突，不填真实起止年。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "museum_catalogue_page_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch30-chile-argentina-defer-02",
+    "url": "https://buenosaires.gob.ar/gcaba_historico/noticias/enrique-larreta-y-alejandro-sirio-un-vinculo-entre-la-literatura-y-la",
+    "anchor": "Museo de Arte Español Enrique Larreta / La gloria de Don Ramiro illustrated edition 1929",
+    "checked_scope": "仅核小说初版年与Sirio插画版时点是否混用",
+    "hit": "博物馆公告将合作对应1929插画版；Rodrigo Gutiérrez Viñuales的2008馆刊研究还描述为这项工作1928赴西班牙取材。",
+    "miss": "出版年不等于每一张画的创作年，未逐张匹配MD图30.06与原画目录；拒绝1908的无据定年，具体画的精确日期仍未知。",
+    "conclusion": "partial",
+    "effect": "none",
+    "access_level": "museum_page_and_authored_archival_research"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch30-chile-argentina-defer-03",
+    "url": "https://www.acienpol.org.ve/wp-content/uploads/2021/02/BOLETIN-N%C2%B0-155-ANO-2016.pdf",
+    "anchor": "Academia de Ciencias Políticas y Sociales / Boletín155 / PDF第200页 印刷225",
+    "checked_scope": "仅核1945妇女选举权的范围限制",
+    "hit": "法政学院史论引用1945年宪制条文，说明当时有年龄、识字条件且限市政选举，支持对本章表述加范围限制。",
+    "miss": "未取得原始公报逐版核对，不在本轮裁定各文献不一致的具体通过日、实施日或全部主动被动选举权细节；不能称1945已普遍平等。",
+    "conclusion": "partial",
+    "effect": "none",
+    "access_level": "authored_legal_history_pdf_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch33-africa-defer-01",
+    "url": "https://another-roadmap.net/wp-content/uploads/2024/05/learning-unit-kampala-2.pdf",
+    "anchor": "Margaret Trowell / From Negro Sculpture to Modern Painting 1939 / 摘编PDF第22页",
+    "checked_scope": "仅核Achimota和Makerere的负责人是否错接",
+    "hit": "资料重印Trowell本人1939年文章，Achimota的Art Superintendent为Meyerwitz即Meyerowitz；与Trowell本人被放到该校的合并身份不合。",
+    "miss": "重印本不是原期刊影印；不混同Makerere实验班1937与艺术学校1939的阶段，也不由此声称她完全无任何Achimota联系。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "contemporary_author_text_reproduced_in_research_unit"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch33-africa-defer-05",
+    "url": "https://www.academia.edu/143143703/_Young_nations_love_tents_The_Mostra_dell_Attrezzatura_Coloniale_Exhibition_of_Colonial_Equipment_and_the_Staging_of_Italian_Imperialism_at_the_VII_Milan_Triennale_1940_",
+    "anchor": "Laura Moure Cecchini / Mostra dell’Attrezzatura Coloniale 1940 / DOI10.1093/jdh/epaf016",
+    "checked_scope": "仅核展品拆装描述和特定卧室材料的可核范围",
+    "hit": "原始档案研究记多数展品可不用钉、螺钉或专门工具快速组装，并记卧室四件可装一箱；研究引用Domus150期1940年6月83页。",
+    "miss": "无专门工具不等于一切无工具；文章提pressboard、masonite及轻木多种材料，尚不能据此把原文那套卧室确认为刨花板，更不等同实测性能。",
+    "conclusion": "partial",
+    "effect": "none",
+    "access_level": "authored_archival_research_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch35-china-siam-defer-03",
+    "url": "https://www.gham.art/news_info/1361",
+    "anchor": "广汇美术馆 / 月份牌 / 郑曼陀杨贵妃出浴",
+    "checked_scope": "仅核贵妃出浴署名与影响链的证据边界",
+    "hit": "馆方文章的检索摘录把杨贵妃出浴对应郑曼陀，并另述周慕桥创作；提示原段的人物错配风险。",
+    "miss": "全文访问超时，未定位原作藏品号；同题名可能多件，彩图75也未在本批图像中定位，不能据摘录坐实杭穉英受谁影响的因果链。",
+    "conclusion": "partial",
+    "effect": "none",
+    "access_level": "institutional_search_excerpt_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-06",
+    "url": "https://ntrs.nasa.gov/api/citations/20210000043/downloads/HF%20Working%20Group%20Final.pdf",
+    "anchor": "Richard Mogford NASA Ames / Human Factors 2020 / PDF第6至7页",
+    "checked_scope": "仅核形状编码对象功能，生卒沿用前轮JHU记录",
+    "hit": "NASA明确相似控制用于flaps和gear，Chapanis对起落架及襟翼控制作形状编码；不是起飞与着陆的成对功能。",
+    "miss": "NASA文本可读，在线截图未返回可见图像，本地下载不完整并停止，未声称判读图。IMechE正文记轮形与木楔形作辅助，不核所有机型改装与零事故的效果断言。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "nasa_pdf_text"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-07",
+    "url": "https://blackhistory.mit.edu/archive/joe-thompson-and-whirlwind-1951",
+    "anchor": "MIT Black History Project / MIT150 exhibit / Whirlwind",
+    "checked_scope": "仅核旋风的首例范围，不核全部计算机优先权",
+    "hit": "MIT说明将首例限定在实时运行及MIT校内，团队曾先参观ENIAC后转向数字方案，不支持无条件世界第一数字计算机。",
+    "miss": "1972报告团队Meadows的前轮记录保留；Forrester早期建模及指导不能抹去，不声称全部历史优先权、模拟器原型和数字方案日期均已查清。",
+    "conclusion": "inconsistent",
+    "effect": "none",
+    "access_level": "institutional_archive_page_text"
+  }
+]

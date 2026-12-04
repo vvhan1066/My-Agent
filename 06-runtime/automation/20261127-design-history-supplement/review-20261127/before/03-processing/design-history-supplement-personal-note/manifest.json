@@ -1,0 +1,66 @@
+{
+  "doc_id": "design-history-supplement-personal-note",
+  "source": {
+    "path": "02-sources/design-history-supplement-personal-note/full.md",
+    "sha256": "790a2d79d3523cf43d3a46d302084021af920a04e89e77316ad494f3264d4e22",
+    "line_count": 75
+  },
+  "scope": {
+    "blocks_total": 5,
+    "blocks_read": 5,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 75,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 5,
+    "mentions": 2,
+    "candidates": 1,
+    "ku_applied": 1,
+    "evidence_collected": 10
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "08c1860b2000c536199c1e759634ad4c7adc446ebbca659b93cb8c2224e4072b"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "1b3a139cf31ac6a3d946e5515517146ab2c9d31f1caae995a32ec7c9267080e4"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "0743dd2705301ca09d326dbaf54faf6105650967b73a7b62a8ef656936d9caed"
+    },
+    {
+      "file": "mention-admission-review.md",
+      "sha256": "5ccdb7d889d849b953afa099d2b0e598383b9e877b39373221a061ab25bf0112"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "088b6bef9e4d9682e0b44e8aa083c594fa653f2af4a940adf188d18b899dc811"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "0a14c2d87f317e04e9b2a345089c2202d12813ca54d8a86cf73cb53eb5165ffc"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "b0d7325b5faba381c8586bdb1cf8934f17fb13244b151caaafd7e2ca76c41056"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "0ce788efaea0007af8375c3172c0d682ed23a1c91640ac7a000754f974336271"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "c3a852f6581265c0b1e1c397c36251c59b882af1354502527b58779d30a40686"
+    }
+  ]
+}

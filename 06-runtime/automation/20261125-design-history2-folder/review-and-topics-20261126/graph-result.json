@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-11-26T08:36:11.902926+08:00",
+  "nodes": 125,
+  "knowledge_units": 108,
+  "topics": 16,
+  "domain": 1,
+  "connections": {
+    "formal": 8,
+    "primary": 42,
+    "supporting": 65,
+    "hierarchy": 16
+  },
+  "new_knowledge_relations": 0,
+  "browser_checks": [
+    "125节点与131条连接已渲染",
+    "16主题选择项均存在",
+    "选择信息设计主题可聚焦",
+    "搜索二战只突出第37章",
+    "已检查最终页面截图，隐藏无关节点"
+  ],
+  "outputs": [
+    {
+      "path": "05-outputs/graph/graph-with-topics.html",
+      "before": "8244ad2a78ad69dd97231819535a9184a4335d30ad73a796a0fdbc16d5ed1e5d",
+      "after": "b4975b8596d14f53423bc9ba0221f4d725fcdfd402daf377233256cc08c4498a"
+    },
+    {
+      "path": "05-outputs/graph/graph-with-topics.json",
+      "before": "83bfee34296c1d2171eda73c0c6b896e8f0f33d5b80cfbaf6cb1f4432a29a312",
+      "after": "1fda1ff4a9b660cc8bec92c118cbb41be75a431c205b3f8df65377b19d0c5f89"
+    },
+    {
+      "path": "05-outputs/graph/topics.html",
+      "before": "8a90a0d1f3d6e848db63dc8c81dbabac8e9e6e1cb2b8ae5ac9dac7b2dfc8ac44",
+      "after": "59971be32947225f84700e37ab1b5c93bf8d9f374164a1a0b9e637789742e3e4"
+    }
+  ]
+}

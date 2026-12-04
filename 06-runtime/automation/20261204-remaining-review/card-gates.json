@@ -1,0 +1,104 @@
+{
+  "04-knowledge/units/models/deepseek-r1.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/procedures/retrieval-augmented-generation.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/standards/model-context-protocol.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/terms/agent-concept.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/terms/agent-skill.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/terms/llm.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/terms/prompt.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/terms/token.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/tools/claude-code.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/persons/christian-thomsen.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/persons/daniel-wilson.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/places/olduvai-gorge.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/procedures/levallois-technique.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/terms/acheulean.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/terms/jomon-culture.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/terms/oldowan.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/terms/three-age-system.md": {
+    "existing_failures": [
+      "关系按宾语类型分组（≥1 个 ### 组）"
+    ],
+    "new_failures": []
+  },
+  "04-knowledge/units/works/jomon-pottery.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/works/oldowan-chopper.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/publications/design-history-ch05-asia-africa-americas.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/publications/design-history-ch07-cultural-encounters.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/publications/design-history-ch11-exhibitions-europe.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/publications/design-history-ch13-united-states.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/publications/design-history-ch18-avant-garde-art-literature.md": {
+    "existing_failures": [],
+    "new_failures": []
+  },
+  "04-knowledge/units/publications/undated-zhang-accessible-live-streaming.md": {
+    "existing_failures": [],
+    "new_failures": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "doc_id": "undated-hu-low-vision-interactive-guidance",
+  "source": {
+    "path": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+    "sha256": "431735fef57d100fab2ab76c248224796023b7c8a0caeebddafce0325a7680e9",
+    "line_count": 411
+  },
+  "scope": {
+    "blocks_read": 15,
+    "images_read": 0
+  },
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 15,
+    "mentions": 2,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 6
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "32a168a373985e586c955ec1fda0266dd9435bb7a04d2eecef5ef72bd8462db3"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "3e789b93cff6b7b246e49f4c76aaa328f2bf0feef42640adb9d9d8b86939a574"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "016d6f5cc6051b4fed9df639ade0b27b8ba7d98e60c6af36be8e86a43604c560"
+    },
+    {
+      "file": "manifest.json",
+      "sha256": "42da22c30c613c79249963091196226c046181a7acd46486398471d80b54e617"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "597793a3ee37c45267382e7d4a593edb744282a8a331b67e366133602942833f"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "8fc9f82d892c50e000bfad9002cc0345769c2971b2012cb65769905816226fa8"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "e580039a12e8578cbe9cd5229aaf146e61737188045692beb9f41e6fdde4d0f9"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "f42df92f3a4c003060f2f9709db55b670bfcf6c9832842590717d4331e78d8fd"
+    }
+  ]
+}

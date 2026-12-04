@@ -1,0 +1,91 @@
+{
+  "doc_id": "design-history-lec01",
+  "source": {
+    "path": "02-sources/design-history-lec01/full.md",
+    "sha256": "8a05ee8ad88eb1bda184a2df1667cbce3c786ed1a6cde42afed77fe83ed3b8de",
+    "line_count": 680
+  },
+  "scope": {
+    "blocks_total": 51,
+    "blocks_read": 51,
+    "content_blocks": 47,
+    "layout_noise_blocks": 4,
+    "slides": 25,
+    "headings": 81,
+    "figures": 19,
+    "read_status": "full",
+    "coverage_note": "51 条记录全部 read；47 个内容块覆盖 670 行，4 个版式噪声块覆盖 10 行，无孤儿行、无重叠行"
+  },
+  "coverage": {
+    "source_lines": 680,
+    "content_lines": 670,
+    "noise_lines": 10,
+    "orphan_lines": 0,
+    "overlapping_lines": 0,
+    "check": "每行属于恰好一个块，或列于 D1/D2 噪声清单（L16-L19、L138、L144、L188-L191）"
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "records": 51,
+      "sha256": "1d1c61f6c5f168294c5ec3dc739b0afa303381f78a190e7ccb40566cdc93a59a"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "records": 17,
+      "sha256": "54bc0d611564a980eb6256cb026a35a2a494ad86647727a1d190eba7bdbdf8c2"
+    },
+    {
+      "file": "mentions.jsonl",
+      "records": 68,
+      "sha256": "691cb9e97681679beefd02b02f7e35004b3a7fa7c9ca6c8ec3edc7101c1810c8"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "records": 18,
+      "sha256": "4dbf113bcf22d47bbe84a48a74f88cd17bd8662f5806b47cf8898670b9024dd3"
+    }
+  ],
+  "counts": {
+    "semantic_units": 17,
+    "candidates": 18,
+    "ku_applied": 7,
+    "claim_applied": 0,
+    "relation_applied": 3,
+    "evidence_applied": 10,
+    "deferred": 5,
+    "rejected": 3,
+    "mentions": 68,
+    "structure_nodes_created": 0
+  },
+  "mention_rubric": {
+    "why_not_admitted": {
+      "A1": 1,
+      "A2": 58,
+      "A3": 4,
+      "A4": 5
+    },
+    "roles": {
+      "学术装置": 56,
+      "仅提及": 7,
+      "作品题材": 5
+    }
+  },
+  "exclusions": [
+    "D1 模板装饰文字（L16-L19、L188-L191）整块排除，不作证据",
+    "D2 空标题 ## #（L138、L144）整块排除，不作标题层级",
+    "D3 多栏乱序区（L282-L330、L572-L619 等）不跨栏拼接，只按单条说明定位",
+    "D4 符号丢失处按原文保留，不补箭头、不渲染公式",
+    "D7 19 张图片无图题、无版权行，不建作品卡"
+  ],
+  "declared_status": "processed_pending_user_review",
+  "not_claimed": [
+    "未做外部交叉验证，所有知识停留在 source_backed_only",
+    "未建结构节点，7 个 KU 的 topic_memberships 为空",
+    "未运行 lint / audit-confidence / reconcile",
+    "讲者观点未建任何 claim，仅留在 cards 要点与 mention 记录中"
+  ],
+  "created": "2026-11-17",
+  "mapping_granularity": "slide-block",
+  "granularity_note": "因 OCR 版式缺陷降级：81 个标题全被压成 ##，多栏顺序打散，无法按行块切分，改以幻灯片区块为登记单位"
+}

@@ -1,0 +1,54 @@
+{
+  "doc_id": "design-history-vol2-bibliography",
+  "source": {
+    "path": "02-sources/design-history-vol2-bibliography/full.md",
+    "sha256": "917c685d8fb267f284684c821dc8af35540f089c32136be4451018072d4d9bb8",
+    "line_count": 347
+  },
+  "scope": {
+    "blocks_total": 14,
+    "blocks_read": 14,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 347,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 14,
+    "mentions": 0,
+    "candidates": 1,
+    "ku_applied": 0,
+    "evidence_collected": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "71225ed338b812dcce85a3a3ec5bb1cc2a7e20686be0cf4e0afe98719f9a5d82"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "8439f2b739664b0101542dd81795bb1aad03a42d6bbe8040af4c93bf3bf6f35f"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "58278edafc0301dfb827863382f454a44576020fc3c64a137a0d57ed0ad7cc62"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "eba463f78985ae20093391cb438ebca060ae1398331d618d95d0c99ace0df449"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "68b9469d7395ab42c77643fe6f61c8fef78c1a450cff53758e57cde56949c12e"
+    }
+  ]
+}

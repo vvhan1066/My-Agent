@@ -1,0 +1,254 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-vol2-introduction-defer-01",
+    "url": "https://encyclopedia.ushmm.org/content/en/article/german-soviet-pact",
+    "anchor": "German-Soviet Pact",
+    "hit": "馆方记1939年8月23日签署德苏互不侵犯条约，与1929年不符。",
+    "miss": "不核全章战争因果或其他日期。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch20-soviet-union-defer-01",
+    "url": "https://www.museothyssen.org/coleccion/artistas/rozanova-olga",
+    "anchor": "Olga Rozanova",
+    "hit": "馆藏人物页记1886—1918，与1886—1981不符。",
+    "miss": "只核生卒，不核全部职务与会议贡献。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch21-weimar-germany-defer-01",
+    "url": "https://www.stevens.edu/news/frederick-winslow-taylor-scientific-management",
+    "anchor": "Frederick Winslow Taylor",
+    "hit": "校方记泰勒1915年去世，不能由其本人评论1920年代已发生的企业活动。",
+    "miss": "思想后来影响与其本人生前研究不同，原句主语仍需原版。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch21-weimar-germany-defer-02",
+    "url": "https://bauhauskooperation.de/en/knowledge/the-bauhaus/training/workshops/printing-and-advertising-workshop",
+    "anchor": "Bayer / Schmidt / advertising workshop",
+    "hit": "机构记1925年拜耳主持印刷广告工坊；迈耶任内由施密特负责广告工坊，与原句角色配置不符。",
+    "miss": "不补写全部教师履历或推定错误产生环节。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch22-france-defer-01",
+    "url": "https://fashionheritage.eu/jeanne-lanvin-from-marguerite-to-couture/",
+    "anchor": "Jeanne Lanvin / Marguerite / Paul Iribe",
+    "hit": "机构资料区分女儿Marguerite与标志设计者Paul Iribe，不能把艾里布当女儿。",
+    "miss": "标志的具体创作年在不同材料中不完全一致，本轮不定年。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch22-france-defer-03",
+    "url": "https://www.christofle.com/eu_en/our-maison/charles-christofle-a-visionary",
+    "anchor": "Christofle",
+    "hit": "企业史描述珠宝、金银器与镀银业务，不能据原句把其机构类型定为玻璃器皿公司。",
+    "miss": "不声称企业历史上从未销售玻璃制品。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch24-western-southern-europe-defer-02",
+    "url": "https://www.smow.de/pdf/Vitra_Landi%20Chair%20Factsheet%20EN_458629_master_engl.pdf",
+    "anchor": "Vitra Landi Chair factsheet",
+    "hit": "仅取得制造商资料镜像的检索摘录，说明轻便、可堆叠；本地图片也显示椅架。",
+    "miss": "全文抓取超时；不能从堆叠或静态图片证明可以或绝不可以折叠，保留待核。",
+    "conclusion": "partial",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch25-central-eastern-europe-defer-01",
+    "url": "https://www.lot.com/us/en/explore/about-lot/lot-logo",
+    "anchor": "LOT logo / Tadeusz Gronowski",
+    "hit": "航空公司明确标志为圆圈内飞翔的鹤；crane在此不是起重机。",
+    "miss": "不据品牌说明核全套标识的因果效果。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch25-central-eastern-europe-defer-02",
+    "url": "https://www.wienerwohnen.at/info/hof-informationen/220/Karl-Marx-Hof.html",
+    "anchor": "Karl-Marx-Hof / Karl Ehn",
+    "hit": "市住房机构直接署建筑师Karl Ehn，与把奥托·瓦格纳当设计者不符。",
+    "miss": "不同机构对Ehn卒年也有差异，本轮不补该人物生卒。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-02",
+    "url": "https://www.cassina.com/ww/en/products/veliero.html.html",
+    "anchor": "Veliero / Franco Albini",
+    "hit": "制造商说明双面书架、房间隔断及2011年再生产，并回溯1940年原型。",
+    "miss": "网页描述未证实伸缩机构；当代再版与原型材料不可直接等同，继续待核。",
+    "conclusion": "partial",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-04",
+    "url": "https://200anos.justica.gov.pt/o-estado-novo/o-estado-novo-a-constituicao-e-as-reformas-da-administracao/",
+    "anchor": "António de Oliveira Salazar",
+    "hit": "司法机构历史页记1932年成为部长会议主席，1926任总理的候选不成立。",
+    "miss": "不把政府历史说明当对制度的价值认可，不核全章政治史。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch28-united-states-defer-01",
+    "url": "https://www.si.edu/object/chndm_2018-22-20",
+    "anchor": "Air King Model 66 Radio",
+    "hit": "史密森馆藏同系列收音机列Plaskon等材料，提示尼龙说法需查。",
+    "miss": "馆藏为66型，原候选型号未明确，不能把该条材料直接套给全部1933年款。仅检索到馆藏记录。",
+    "conclusion": "partial",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch28-united-states-defer-02",
+    "url": "https://www.moma.org/artists/4999-gilbert-rohde",
+    "anchor": "Gilbert Rohde",
+    "hit": "MoMA人物页记1894—1944，排除1941去世。",
+    "miss": "不独立确认整个任职期间及职称。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch29-cuba-mexico-brazil-defer-01",
+    "url": "https://www.moma.org/artists/36612-clara-porset",
+    "anchor": "Clara Porset",
+    "hit": "MoMA人物页记1895—1981，排除1932出生。",
+    "miss": "不核所有竞赛归属与夫妻分工。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch31-canada-australia-new-zealand-defer-02",
+    "url": "https://artbooks.artcanada.com/tom-thomson/significance-and-critical-issues",
+    "anchor": "Tom Thomson / Group of Seven",
+    "hit": "研究专著指出汤姆森1917去世，正式七人画派1920成立；可有思想联系，不能记成被卡森邀请加入该组织。",
+    "miss": "不否认其对团体的影响，不核其他成员全部入会时间。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch31-canada-australia-new-zealand-defer-03",
+    "url": "https://www.awm.gov.au/articles/encyclopedia/anzac/acronym",
+    "anchor": "ANZAC",
+    "hit": "纪念馆明确是Australian and New Zealand Army Corps缩写，原段不是安扎克级护卫舰。",
+    "miss": "不把此处判断推广到所有后来使用同名的舰船。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch32-near-middle-east-defer-06",
+    "url": "https://whc.unesco.org/en/list/1585/",
+    "anchor": "Trans-Iranian Railway",
+    "hit": "世界遗产条目记连接里海与波斯湾、1927开工1938完成，与连接英国及1939完工不符。",
+    "miss": "不以该页面核其全部融资细节、桥隧数量或预算效果。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch33-africa-defer-01",
+    "url": "https://timeline.mak.ac.ug/events/event-10",
+    "anchor": "Margaret Trowell School / Makerere",
+    "hit": "校史记Trowell艺术学校起于1937年的Makerere脉络。",
+    "miss": "只确认Makerere材料；不能仅由另一校的成立记录排除所有Achimota关联，仍待原版核其主语与1939日期。",
+    "conclusion": "partial",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-03",
+    "url": "https://www.gitapress.org/about-kalyan-centenary",
+    "anchor": "Kalyan",
+    "hit": "出版方明确为印地语月刊，与全英文刊物不符。",
+    "miss": "不据此确定其他刊物名称、海外版或所有历史期次语言。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-05",
+    "url": "https://www.cma.org.hk/en/menu/11/milestones",
+    "anchor": "Chinese Manufacturers Association / Hong Kong exhibition",
+    "hit": "会方历史记1934成立、1938联合举办工业展，确认制造商组织的脉络。",
+    "miss": "所读年表1939条为刊物创办，没有核清第二届展览日期，不以未列出当不存在；具体展次继续待核。",
+    "conclusion": "partial",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch35-china-siam-defer-02",
+    "url": "https://dag.nua.edu.cn/2026/0114/c4943a119416/page.htm",
+    "anchor": "陈之佛",
+    "hit": "南京艺术学院档案馆记1896.9—1962.1及1958年后任职，与1929卒不符。",
+    "miss": "不核该章所有封面归属、影响与其他作者日期。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch36-japan-defer-01",
+    "url": "https://www.pilot-namiki.com/en/about/history.html",
+    "anchor": "Namiki / lacquered ebonite",
+    "hit": "品牌历史在相应早期工艺脉络说明硬橡胶加漆及莳绘，不支持该历史案例以钛合金替代硬橡胶的断言。",
+    "miss": "不声称品牌所有时期均不使用钛；400支产量及其他名称年份仍未核。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch36-japan-defer-02",
+    "url": "https://bauhauskooperation.de/kooperation/jubilaeumsarchiv/magazin/folge-dem-bauhaus-in-die-welt/von-dessau-nach-tokyo",
+    "anchor": "Takehiko Mizutani / Bauhaus",
+    "hit": "机构资料将1927—1929年就读者记为Takehiko Mizutani，与中文作家三岛由纪夫错配。",
+    "miss": "只核人物对应，不把Takehiko与Takehito拼法差异另建人物。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch36-japan-defer-04",
+    "url": "https://www.toyota-global.com/company/history_of_toyota/75years/message/index.html",
+    "anchor": "Toyota Motor Corporation / Kiichiro Toyoda",
+    "hit": "企业历史序言直接记1937年8月28日注册及创办者Kiichiro，与1931分立及把Kiichiro写作章一郎不符。",
+    "miss": "另读汽车生产部史条目确认1933年9月1日成立；不核原段全部车型产量。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch36-japan-defer-05",
+    "url": "https://www.tnam.museum/exhibition/detail/465",
+    "anchor": "顏水龍 / Yen Shui-long",
+    "hit": "美术馆展览说明其台南出身与在日本学习、往返多地的经历。",
+    "miss": "出生地、艺术文化归属和当时法律国籍是不同问题；不由出生地单独裁定全部历史国籍，继续待核原文分类。",
+    "conclusion": "partial",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-02",
+    "url": "https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/air-raid-shelter-protection/",
+    "anchor": "Anderson / Morrison shelters",
+    "hit": "馆方记Anderson1938设计、战前已发放，Morrison1941年底发放；IWM展厅文本检索摘录记Morrison1941年3月新提供。与Anderson晚两年的顺序相反。",
+    "miss": "只核出现顺序，不独立确认救生效果或发放总数。",
+    "conclusion": "inconsistent",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-06",
+    "url": "https://pages.jh.edu/gazette/2002/14oct02/14obit.html",
+    "anchor": "Alphonse Chapanis",
+    "hit": "任职大学讣告记1917年3月17日出生、2002年10月4日逝世。",
+    "miss": "该讣告没有核清本章两个开关的准确功能与几何形状；复合候选继续待核，不能整项当已解决。",
+    "conclusion": "partial",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-08",
+    "url": "https://www.archives.gov/exhibits/powers-of-persuasion",
+    "anchor": "Norman Rockwell / Four Freedoms",
+    "hit": "档案机构明确《星期六晚邮报》刊登及战争债券推广的此组作品是洛克威尔四大自由。",
+    "miss": "不能据此证明沙恩从未在该刊发表其他作品；需原版确认本章代词及错接，复合归属继续待核。",
+    "conclusion": "partial",
+    "effect": "none"
+  }
+]

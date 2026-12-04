@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch15-early-industrialization",
+  "source": {
+    "path": "02-sources/design-history-ch15-early-industrialization/full.md",
+    "sha256": "963519a3d44f7068c1f2f911f0a08bd595d82311f8ec88b4a4fa9a6c44a6c286",
+    "line_count": 610
+  },
+  "scope": {
+    "blocks_total": 27,
+    "blocks_read": 27,
+    "read_status": "full_text",
+    "images_archived": 18,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 610,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 27,
+    "mentions": 1,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 11
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "f3c847e9f08d6094573632e0f8b38302f0df272c83c11c41c3d6363792ef4f75"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "5d796eca27a26e84c1194892024d17caa5032eb35668e22c6dc1d37b7dee4199"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "6506cb4ce0c9ab40c7edac8b1f06f2bf1e6eba81db67a9ad04e3f410169355ca"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "0bd279aafc97df3d1aee357c8694a5034ae4ee89833e03ea6a5c98a94fcb6734"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "cdb3ea374f41d52605ec5613bbbb190e081d3ec48b077776318ca0d66423dd5b"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "5dc96f62de78409d8aa007bb83fe0dc943918ef9b8b8fcad47ec3bbfce96d3cc"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "1aefd4c8ec48bc28447608bf58320b9dd3df586ffbec67059e10903ba3ffe249"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "1a4d53b4353eaf19f96b2a294cae27fa0f5ebb3b3bc60d8fdef2b087a8732196"
+    }
+  ]
+}

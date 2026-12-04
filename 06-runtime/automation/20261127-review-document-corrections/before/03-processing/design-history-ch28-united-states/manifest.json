@@ -1,0 +1,100 @@
+{
+  "doc_id": "design-history-ch28-united-states",
+  "source": {
+    "path": "02-sources/design-history-ch28-united-states/full.md",
+    "sha256": "2321265ecccfdbd378bc58e2d5d1faaf5de30d1a7638ff90922c04be9662f960",
+    "line_count": 1373
+  },
+  "scope": {
+    "blocks_total": 67,
+    "blocks_read": 67,
+    "read_status": "full_text",
+    "images_archived": 31,
+    "images_semantically_reviewed": 31,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 1373,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 67,
+    "mentions": 3,
+    "candidates": 7,
+    "ku_applied": 1,
+    "evidence_collected": 0,
+    "candidates_rejected_after_review": 5,
+    "candidates_deferred_after_review": 0,
+    "candidates_no_delta_after_review": 0,
+    "evidence_total": 82,
+    "evidence_applied": 82
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "75b54492e9a35fdb17b95de2201d95c843f4d70b419e3168f686557f4d479f9f"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "c91d9cfebfcb56f10f78745a9377c444a9f8cacb43b72da887a3d01f0d7b4e4d"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "d9b97ce4d66d70d5aab12cc906a19d4e6f3566142d8db6b1397b9a089e70601a"
+    },
+    {
+      "file": "candidate-review-italy-americas-visual-20261126.json",
+      "sha256": "401472239407e3d353a1eaad60bc28a71ff1f15a7ff9a143bf4b35669da8f359"
+    },
+    {
+      "file": "candidate-review-remaining-20261126.json",
+      "sha256": "880980d19036accc582d3aa838c6d8a336d9e87ae1b1e55defa4fabae4d8de4a"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "41f2255832a090ac0b7a0239d5f82a4a0ece5a30bdf45faec4aacd14d9cfb744"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "e95aa2506285f2703cab27d6a1960acf034b0db29e46a17015e0f149bd9237f7"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e64abe46a783d66892c71e484494048bb998791234cbf1a27cfb58748964d9b1"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "bfb6189e2abca24e29dd2d7f4cb4fec4f55c6d35d358f096ce0e6342683fd625"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "d2f8b5af94b33db7f90cd097d7e0c4509d9be6e20b891a5df8bfe478a1fda95d"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "3966d6ab24ad81e1427661e95c4c075cb88d0220cfab371286d81da135f61b29"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "4346c7d3cce5196a48de189919b787e39833e3ddb7e047b8334d762ecaf078b4"
+    },
+    {
+      "file": "evidence-review-20261127.json",
+      "sha256": "f3f8ae6b4fbe374e3501c80e05522ade8c8102f5cde0282a145080e5477a7850"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-italy-americas-visual-20261126.json",
+    "result": "candidate_snapshot_and_image_review_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  },
+  "evidence_review": {
+    "file": "evidence-review-20261127.json",
+    "scope": "source_attributed_points_only",
+    "whole_card_status_changed": false
+  }
+}

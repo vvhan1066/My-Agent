@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch36-japan",
+  "source": {
+    "path": "02-sources/design-history-ch36-japan/full.md",
+    "sha256": "29a4f7d26ae80afc3eb5a055768b7b14122f23990c5f9b06efdd000051654ba8",
+    "line_count": 676
+  },
+  "scope": {
+    "blocks_total": 42,
+    "blocks_read": 42,
+    "read_status": "full_text",
+    "images_archived": 14,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 676,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 42,
+    "mentions": 0,
+    "candidates": 7,
+    "ku_applied": 1,
+    "evidence_collected": 65
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "9fd1a7d71f89ee548569808e9a4dc43ed32626ade879d1e593b9325b7db835a5"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "dab9719b557a585564f23542a05f91d2245a4c053486ee8f1dce32c10642b309"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "aa10e7c891e7d1f9630f847f79273cbeca17f48af17e8565c4d9dc946ad3bbbf"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "1165cea79530f6d930b1b607934beb47cf76dba8d64daeb31142585aa21b50d6"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "fc6465c72e8065216125f92aeab9d36861f73cb87b8d0eb003ec2688e81b02bc"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "1865668a5430c9be3e030ba67da78c09048a59bf2dc94c0457b15cc0a02591a7"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "a9984e5def86fda3b6ce29ae78f44b5bc77443312f6487247ba901d231ad445d"
+    }
+  ]
+}

@@ -1,0 +1,1519 @@
+{
+  "work_package_id": "20261121-accessible-design-literature",
+  "created": "2026-11-21",
+  "declared_status": "processed_pending_user_review",
+  "totals": {
+    "sources": 10,
+    "images": 67,
+    "lines": 1701,
+    "knowledge_units": 15,
+    "semantic_units": 128,
+    "evidence_collected": 79,
+    "mentions": 28,
+    "deferred_claim_candidates": 10,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "documents": [
+    {
+      "doc_id": "undated-chen-smart-interactive-packaging",
+      "title": "针对残障人士的智能交互包装设计探索",
+      "lines": 121,
+      "images": 8,
+      "blocks": 12,
+      "semantic_units": 10,
+      "knowledge_units": 1,
+      "evidence": 5,
+      "mentions": 3
+    },
+    {
+      "doc_id": "2009-wang-accessible-information-platform",
+      "title": "视力残障人士信息交互平台",
+      "lines": 137,
+      "images": 6,
+      "blocks": 10,
+      "semantic_units": 10,
+      "knowledge_units": 1,
+      "evidence": 5,
+      "mentions": 2
+    },
+    {
+      "doc_id": "2011-li-eye-controlled-painting",
+      "title": "面向残障人士的基于眼动交互的绘画系统",
+      "lines": 225,
+      "images": 12,
+      "blocks": 13,
+      "semantic_units": 13,
+      "knowledge_units": 2,
+      "evidence": 11,
+      "mentions": 3
+    },
+    {
+      "doc_id": "2025-zhang-humanized-interaction-design",
+      "title": "基于人性化设计理念的交互创新设计研究",
+      "lines": 168,
+      "images": 8,
+      "blocks": 14,
+      "semantic_units": 14,
+      "knowledge_units": 1,
+      "evidence": 6,
+      "mentions": 3
+    },
+    {
+      "doc_id": "undated-fang-sensory-compensation-packaging",
+      "title": "感官代偿视域下视障群体包装多模态交互设计研究",
+      "lines": 147,
+      "images": 8,
+      "blocks": 13,
+      "semantic_units": 13,
+      "knowledge_units": 2,
+      "evidence": 11,
+      "mentions": 2
+    },
+    {
+      "doc_id": "2017-gu-accessible-living-room-furniture",
+      "title": "残障人客厅家具交互设计研究",
+      "lines": 164,
+      "images": 12,
+      "blocks": 14,
+      "semantic_units": 14,
+      "knowledge_units": 1,
+      "evidence": 5,
+      "mentions": 2
+    },
+    {
+      "doc_id": "undated-liu-context-aware-vui-design",
+      "title": "基于情境分析的视障人群语音用户界面设计方法研究",
+      "lines": 118,
+      "images": 1,
+      "blocks": 11,
+      "semantic_units": 11,
+      "knowledge_units": 3,
+      "evidence": 14,
+      "mentions": 3
+    },
+    {
+      "doc_id": "undated-wang-digital-reading-networks",
+      "title": "未见之见：视障者数字阅读界面的网络联结及秩序协商",
+      "lines": 202,
+      "images": 4,
+      "blocks": 13,
+      "semantic_units": 13,
+      "knowledge_units": 1,
+      "evidence": 6,
+      "mentions": 3
+    },
+    {
+      "doc_id": "undated-yang-materializing-morality-apps",
+      "title": "道德物化视阈下视障者智能手机应用程序的伦理困境审思",
+      "lines": 299,
+      "images": 2,
+      "blocks": 19,
+      "semantic_units": 19,
+      "knowledge_units": 1,
+      "evidence": 7,
+      "mentions": 4
+    },
+    {
+      "doc_id": "undated-wang-color-recognition-interaction",
+      "title": "面向视障者的交互设计色彩识别研究",
+      "lines": 120,
+      "images": 6,
+      "blocks": 11,
+      "semantic_units": 11,
+      "knowledge_units": 2,
+      "evidence": 9,
+      "mentions": 3
+    }
+  ],
+  "knowledge_cards": [
+    "04-knowledge/units/publications/undated-chen-smart-interactive-packaging.md",
+    "04-knowledge/units/publications/2009-wang-accessible-information-platform.md",
+    "04-knowledge/units/publications/2011-li-eye-controlled-painting.md",
+    "04-knowledge/units/procedures/gaze-dwell-painting-workflow.md",
+    "04-knowledge/units/publications/2025-zhang-humanized-interaction-design.md",
+    "04-knowledge/units/publications/undated-fang-sensory-compensation-packaging.md",
+    "04-knowledge/units/procedures/tactile-first-multimodal-packaging.md",
+    "04-knowledge/units/publications/2017-gu-accessible-living-room-furniture.md",
+    "04-knowledge/units/publications/undated-liu-context-aware-vui-design.md",
+    "04-knowledge/units/terms/voice-user-interface.md",
+    "04-knowledge/units/procedures/context-analysis-accessible-vui.md",
+    "04-knowledge/units/publications/undated-wang-digital-reading-networks.md",
+    "04-knowledge/units/publications/undated-yang-materializing-morality-apps.md",
+    "04-knowledge/units/publications/undated-wang-color-recognition-interaction.md",
+    "04-knowledge/units/procedures/color-universal-redundant-encoding.md"
+  ],
+  "plan": [
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/citation.md",
+      "sha256": "ee27d92c63180b4bcf893dc49766b85881a3ee54b3d23c74426849cad5d26ba8",
+      "bytes": 1341,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/full.md",
+      "sha256": "236a3bb4821dacc6910265bbd7fccb9313231ab2eb8b248d55db51be10b3f47c",
+      "bytes": 16083,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/images/视力残障人士信息交互平台_王浩/2038908858e1eeeb2edcf4f005027f3d81834af3a5fcdfc11e2e32a4dde9a31b.jpg",
+      "sha256": "5ab229af390e975ba741edfd13feaac9d463fd49dbf3ac7fa9f805d1cb7d2cf4",
+      "bytes": 22675,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/images/视力残障人士信息交互平台_王浩/2a45bf42fcb02da7f029e9026c84dacbb3acfc06c940b4e0657e6cba9703059b.jpg",
+      "sha256": "226611b23c272c34351ea3e20e93e0d57bfc83d5193d5cb15bd10d12a71db98a",
+      "bytes": 12662,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/images/视力残障人士信息交互平台_王浩/7dc3afab5d2f7b9bf6293de4b4ad4d2a86291ddbfcfffe72a2272fe1f282aea4.jpg",
+      "sha256": "97d5fa306c5dafb1280a2ee93baa53538d56a27774d917fad57d281e5c48e615",
+      "bytes": 26850,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/images/视力残障人士信息交互平台_王浩/bbb982c922e3bcda4336f100202bf7286ac9f467db149018ab7c536dcd7c23bf.jpg",
+      "sha256": "c5361a95f14b5f85f125a88e18fa98dee572b2a85ffd3ec2394a5c720fd401e3",
+      "bytes": 18508,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/images/视力残障人士信息交互平台_王浩/c9cbde9573edf80f0d1103c9e67ff17dec0b4da9eb602cd853f95814af5e9472.jpg",
+      "sha256": "dc463172f3ba8d3f04d0aadb7b282dea02d4bf07eef91c8ec961a84b49ab330b",
+      "bytes": 19124,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/images/视力残障人士信息交互平台_王浩/d432dbc399b3198fbd561d8942b632fd5713f6c8fa81bbcc0f674ec643a776e9.jpg",
+      "sha256": "47f8a94e3f1f00df17df38a4dc5c1f93c08bc1c29bb1b162475225e23f111141",
+      "bytes": 35983,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/manifest.json",
+      "sha256": "c8736d279d7013d999f6ecb60280e7859b0b927ffe2d92e40b1a3c580120526f",
+      "bytes": 4731,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/original.md",
+      "sha256": "236a3bb4821dacc6910265bbd7fccb9313231ab2eb8b248d55db51be10b3f47c",
+      "bytes": 16083,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2009-wang-accessible-information-platform/original.pdf",
+      "sha256": "a9b7a6a3ec411159386611b6aa42d4fae08794cc4eeeb45fc1f495121aef79c4",
+      "bytes": 304218,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/citation.md",
+      "sha256": "727606921b019f57107586e786ea9ea4365cbec26e817b659aadc661fef4b752",
+      "bytes": 1374,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/full.md",
+      "sha256": "fbce3954aeb6ad7805623d97a1e4b03d860f2ac52eb5d00a640dbd939782ad73",
+      "bytes": 24590,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/124b963617af200f4ec6949b3c7979b97ae0839171af1be47e97a4dc923c810e.jpg",
+      "sha256": "ca4c91e6fb1be917991bcc379ff84b1035d4103ff9ff3fe492417b6d63d4b287",
+      "bytes": 4135,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/256d2781dbae1dc9744ac9b026167619928a8fabe99bfc8711eb5f1975972112.jpg",
+      "sha256": "2213b4a7a3e422c1df2496e3839962cdcee743f4e2e94d7038ed64f299c6c714",
+      "bytes": 6453,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/52d78209b26332468e75208386b5381ed99962a36324c8dad6139f81f3d14243.jpg",
+      "sha256": "16c45d0525be53bd844a330f7f74a853aed1008d9d425ce0ab432a4631cb2dfc",
+      "bytes": 8579,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/53a744c0e71822116add6c9dca4a8b3d7dea46557f1a06b01e2c216a0403bfb6.jpg",
+      "sha256": "5fb6606e2954298512edbc3daed367a85a373bc1b9cbbc83d179253ccc8462fb",
+      "bytes": 9736,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/54e6e7b1989d129c740f4e35fb256eee387bd7d81916363ee3423116aeb6d25f.jpg",
+      "sha256": "b500ebf61cdb614f9892c7c5a9bce57071da059b10ef75390727be191d9d0eb6",
+      "bytes": 26896,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/82cc859aa70f67f544a3359d9133939c4eccdb5a36d1279739520fb06875f077.jpg",
+      "sha256": "55b012bc212d57ae380bf87a7067331923a5d2b1a72ea58944a4fccf3c81e6ad",
+      "bytes": 14894,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/b4e913311cdde33a740d70ab14f6470d7c67f256e4802c02a8ab243db9d30e32.jpg",
+      "sha256": "f1d066082c6de143ee9a9b4c91645330e5447b89fe3b3d01e929f61bf8206e19",
+      "bytes": 9277,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/bd454c3db16da962cdb02040d9fbe1802f25f9519095b9c777ef2b551c2d8868.jpg",
+      "sha256": "d3a641e2dc486f8c5ac2ef618ee0280590139f94ca6b46893d73070060ef9c24",
+      "bytes": 5383,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/d22b178cc9f459c13564c5d80963df594b73397145f6b2ca648c9d2a1848017d.jpg",
+      "sha256": "4395f401284c09b59942d5b836204f7e3c62d3b220b90b04c014bbec9e1b2825",
+      "bytes": 23737,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/da31ecbc226d7fcac6f5d74e40fb9f1910072e2144fb98b5f251036ed2cc83ef.jpg",
+      "sha256": "30e98e7972dc71fc028294c06607b9a9bb1b6a240ed2c8483f019043bfb31e1d",
+      "bytes": 11973,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/ebc950ba9b6acefdeacd09ee43f873cf280186aed3dcfa8eeec902266a7e24c9.jpg",
+      "sha256": "e46e2811b96d4ffee5a9a842414b83d03a18655fce1b212d9e18d713ffc63abf",
+      "bytes": 28792,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/images/面向残障人士的基于眼动交互的绘画系统_李姗/f9434f935c19ca0f1aad88ed0520515055110e1da48cf2b1ca52b6e693191415.jpg",
+      "sha256": "fdf825d97a5e6d6818facbacb8d5296712953a540f2f9fd8ec200f32023c033b",
+      "bytes": 6434,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/manifest.json",
+      "sha256": "80c79360f8e26ec64e60f034353bdd922fde43109a10594277e947b36cccf7f8",
+      "bytes": 8322,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/original.md",
+      "sha256": "fbce3954aeb6ad7805623d97a1e4b03d860f2ac52eb5d00a640dbd939782ad73",
+      "bytes": 24590,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2011-li-eye-controlled-painting/original.pdf",
+      "sha256": "da58e230fd4d167cb5f331cf3fdeb24490711ea80ba2e57e868c387652bcc1cf",
+      "bytes": 556049,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/citation.md",
+      "sha256": "b5d720793a4093ac1c3591df31a910018b04f86a66babda17ea5a417f9aac75d",
+      "bytes": 1389,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/full.md",
+      "sha256": "005c01bdaf6688dcb23d2f7a89cb4b7bf56336232bc378537e369a0b45ea3772",
+      "bytes": 21105,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/20cef732aed05e600c4751c65a70555dd6f3d797943e6b1565333ea0eaf34043.jpg",
+      "sha256": "43b06e2a1b30a70e2da7fa09ef699a2d8b5a7464ac779f0b45952f43dc53ca5d",
+      "bytes": 10658,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/34e53fe3316861cf20a91223960b75db4bc9be1802718c8f6662d3f5c934df89.jpg",
+      "sha256": "60b7ddc8a7c4b1f67de2e8d4bde94430988d75a2072788097b907fb988c3453b",
+      "bytes": 10323,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/3635fef12f0a6e99f9baccd853f2057c0493021552c257bbeb73db60a61b10b9.jpg",
+      "sha256": "c3090dc65dfe964f076f67e3169f08b8d7863a90eb751e311984e53455df32b0",
+      "bytes": 4018,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/654550109637783ada556661a7c61acdf557ff4853304cf7fec485d2154e9c75.jpg",
+      "sha256": "d74d6e9b43ed4a2a74b07a8055640d3b21a1918b4330553412a8f8c905a5ae6c",
+      "bytes": 60538,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/68bb1240a3414f5e229978fec81c7c12799123704c770d0677d48133300a9aef.jpg",
+      "sha256": "99cfc287454f83e55c0dd0f5bd4564e3ab796e92c74aaf838a72457d79402a5a",
+      "bytes": 21004,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/7c97d1a96ad3ee1991027e3cef1e1363893cb2df790ab8c24312b7287950a9aa.jpg",
+      "sha256": "9ce5dc13fc55feab3045466d9bae6f2ecc20819bffec174de5c8b5d88952405c",
+      "bytes": 22768,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/a2b09de3e127795c2ab6b1a0d37ffd76bfb5f80bb2c0bcee4c03fc69a11b00ba.jpg",
+      "sha256": "3b3cafd326c99da3428ba70315b5fad81f143699bb47f9e13d84ddb117cfe5e4",
+      "bytes": 49884,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/bd6e3ad9f5e0bdefa6335960543e631d6fd3dfe4dd4fff832fc09b7037719449.jpg",
+      "sha256": "8a9eb42c2385bf96738710b7cf13d842b35543271b17d0c3335ee2f8390cc251",
+      "bytes": 11639,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/d043c7d922a34d6b5a197bf1aba3d2de3fd5f7bd07237ecff318adcfca01db50.jpg",
+      "sha256": "43e0f1b967c530f59080e03357ec305f010a4d98308b9270a16dd17484ad649a",
+      "bytes": 4401,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/d5ac68268f0aaa52e780910ed5e2544c18a60a514735e3d18757ffb109d6df41.jpg",
+      "sha256": "f1351f731b5220312036d67c3617c8c8ec315f587d139caec098ec2b0cd559f8",
+      "bytes": 4625,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/e57ed3819ed7199bde1ecb673793836173dd26ffff40f80b7a71b4871522542f.jpg",
+      "sha256": "79963a3bd3877a133f61ad6f92c044c20761de20192b927e21359b20be498364",
+      "bytes": 122270,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/images/残障人客厅家具交互设计研究_辜俊丽/ee7dedd393fd9633a70e055d9142be9f3cd908500d0f33e176b8797bb340e2e3.jpg",
+      "sha256": "8c1193e10ff39c1369e941e58593c2e274c4f70f33f2f7d394348c16b607ea8f",
+      "bytes": 28800,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/manifest.json",
+      "sha256": "f6ced60ddb6d2d2bc235c7c0f1b8ed77cd3e28a6a46ed81e7c86b227b97da5e6",
+      "bytes": 8131,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/original.md",
+      "sha256": "005c01bdaf6688dcb23d2f7a89cb4b7bf56336232bc378537e369a0b45ea3772",
+      "bytes": 21105,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2017-gu-accessible-living-room-furniture/original.pdf",
+      "sha256": "e77a875f7baf8b873592e9ff249e6e428ca7970b12d999ef29a5eab9ef8b38a7",
+      "bytes": 1474068,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/citation.md",
+      "sha256": "4e17131fc620c65177f044c0b54b7ff334aae7a354309c1d7c0ed6bb9f77a138",
+      "bytes": 1405,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/full.md",
+      "sha256": "ac2b43616d8b6951cbb7c332abb5b613cc0b08030996d9401d6e6c7b9eb1abd6",
+      "bytes": 26723,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/images/基于人性化设计理念的交互创新设计研究_张夏楠/14dedadafd04c7fa540330b63f27831da79ecc0c3ec67290092c1ad64779c96b.jpg",
+      "sha256": "dcd275ca340475c52676dad3019cee792361b2166268f570a282a7b72d3b2274",
+      "bytes": 27177,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/images/基于人性化设计理念的交互创新设计研究_张夏楠/1c7131aaf2d774981f500c607eba48a1fd1593aa3f641a106f55052500fecfcf.jpg",
+      "sha256": "032712b89985e05c70049085de0b246944a172e65ac8fbd04dd1cd5454013802",
+      "bytes": 20382,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/images/基于人性化设计理念的交互创新设计研究_张夏楠/2223e12fc3877b39fed759ce85c1c54f940a062fe7f26e580e3ac49178a13569.jpg",
+      "sha256": "b727d4ce6937cec2cd40bba07fb35071d7e07dcafaa6cddb4696217d607f0263",
+      "bytes": 185814,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/images/基于人性化设计理念的交互创新设计研究_张夏楠/2808ab8c5e79beb7b85de265a801b7cf9f0c21942f684cfb54b239558ba606da.jpg",
+      "sha256": "2ecace6ba41762118a2a8e86922d33fe845b37ffc04b762cab85531a3f1faef6",
+      "bytes": 25584,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/images/基于人性化设计理念的交互创新设计研究_张夏楠/4b249ef33a4be238c78207d56eec17e102372641a4f820a3a05416a284bfe343.jpg",
+      "sha256": "12bbc4a2a412db718797789f2d1e235e066089dcd41a5d1500c4c9162465926e",
+      "bytes": 35767,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/images/基于人性化设计理念的交互创新设计研究_张夏楠/9f383b8f041b6247e87993459b4c8aa1d29770cb4bd098f5734b7f339706ec39.jpg",
+      "sha256": "debb4f87ab8c8f96d4143bbc65b87d79684170ce9a9a5f7d55d9fc97d46b97a4",
+      "bytes": 163401,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/images/基于人性化设计理念的交互创新设计研究_张夏楠/a4e95a958eebdb29cf14e17670acafd16c4019feede91f0478e2c3fbf5b1d614.jpg",
+      "sha256": "f7036c7663234370c33b786375405b73246b4de8b26cac51444bf0c961d645c9",
+      "bytes": 26236,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/images/基于人性化设计理念的交互创新设计研究_张夏楠/dfb518da7f4ada8a8f26fc39e091bae1ac7c4bfb11703218a083801d6b6010a7.jpg",
+      "sha256": "037139e50429534d8b939ff6422a2b8685d2603ecb6e2536a47eff5617e98d59",
+      "bytes": 72586,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/manifest.json",
+      "sha256": "6497ca8a1d5bdfdbaa6e24905a6d82d39e8f60ac47fe46fbacf3722b872aff5e",
+      "bytes": 6094,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/original.md",
+      "sha256": "ac2b43616d8b6951cbb7c332abb5b613cc0b08030996d9401d6e6c7b9eb1abd6",
+      "bytes": 26723,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/2025-zhang-humanized-interaction-design/original.pdf",
+      "sha256": "4a0b75f5ceb1cbd804294a64a02a3cecf14522212067f5e38f10f265cee5073f",
+      "bytes": 2267210,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/citation.md",
+      "sha256": "8cb947b3732c764ae50b24421890b391889255a9d212bc546a6c7feb059aade4",
+      "bytes": 1539,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/full.md",
+      "sha256": "b4a3723d0d7aa867c9e6cdf89241bd119e61bbe2b1cfff88d575cb1c9582de41",
+      "bytes": 14463,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/images/针对残障人士的智能交互包装设计探索_陈达强/08c5f3340d034c65d0ac20b914af76e86f1e12b058aadfa07721bed5c6497b3a.jpg",
+      "sha256": "2b17cd5a54f46a920013a660cee959dfa4ecb5ee74b60065c3f7efb1cff325bf",
+      "bytes": 8310,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/images/针对残障人士的智能交互包装设计探索_陈达强/1252942b02d491271a4fda9225183fd0f3a86b6b94eba8df4d481cf2d30cb092.jpg",
+      "sha256": "0216420ac14e49c26ed225022d6f4be1288d12eba9a1d1c187a65378a757c76e",
+      "bytes": 8887,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/images/针对残障人士的智能交互包装设计探索_陈达强/4252de0348f7e2e9aacd134fe07a5300014c9eb93ad1f75583de47eb3cf45931.jpg",
+      "sha256": "521c3526c84333e7d4c0accab78b8712d43eeb9f0656df7d9f958d08d896242a",
+      "bytes": 30466,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/images/针对残障人士的智能交互包装设计探索_陈达强/54f313c002a8ebcf891e2133e8b3bf1600ca5f39e9b64fedd662dd10b6556b86.jpg",
+      "sha256": "6da28978a1cfb7febfba25e2582dc4c87b3281dfd36fe916983a35fc67c43e73",
+      "bytes": 10358,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/images/针对残障人士的智能交互包装设计探索_陈达强/60a08d6244b516aff14c4a46d834ab94a6167f5511e8e7d45abeda7f4e67c26e.jpg",
+      "sha256": "725ff0af5848efdd9dec91e6a43c5e9527be41427cc42fad890a73425167e3fd",
+      "bytes": 59589,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/images/针对残障人士的智能交互包装设计探索_陈达强/846b0dd890b409d2c50786d3e66ad4e412faf5967e5ea6a676493cabcaf69423.jpg",
+      "sha256": "6ffd66da4f23c3f7d88916701a6a35bbd7bfb166a0e16e318295c3466bb02db6",
+      "bytes": 5336,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/images/针对残障人士的智能交互包装设计探索_陈达强/c229b2c229cf26a5fe532daf7fa791862e4948e13a22a4136f80a6bb6f15b897.jpg",
+      "sha256": "619fae3787927b94db5ae0258570541e8a63aff252a854394b1f341dca23e671",
+      "bytes": 34672,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/images/针对残障人士的智能交互包装设计探索_陈达强/c7a4b11c0cdfe0d2af0e4713e4f17332cdd4b9a193a0b21f6bbb629bb560967e.jpg",
+      "sha256": "ef305f89fae9e23b8b128b27d27f7e5838f447d90d4dec0dcc6e19d8a27d6d92",
+      "bytes": 36311,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/manifest.json",
+      "sha256": "0ce974710414a272c28cda8317a1073f4bd76f914417bb461fd3cee904ea0f70",
+      "bytes": 6059,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/original.md",
+      "sha256": "b4a3723d0d7aa867c9e6cdf89241bd119e61bbe2b1cfff88d575cb1c9582de41",
+      "bytes": 14463,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-chen-smart-interactive-packaging/original.pdf",
+      "sha256": "04753bc60e8d76e667fa96cfb49a4914bb5e655d7111dac8599252f56037064d",
+      "bytes": 1203434,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/citation.md",
+      "sha256": "986c4014535a02647fbc510a4447557be099eeafdafe18a7b2cbe7e03d3155c8",
+      "bytes": 1456,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+      "sha256": "6824e78aa2f4e5d09de3046b10203cca107e1fda9427511695708f26405f823d",
+      "bytes": 18632,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/158af455882f486257e5df0947902065cd4cd6da015c734ffe6e865a010c3cf8.jpg",
+      "sha256": "24d4c2a4141680cfe01da74375f4d3023972beffb822a6424c37977de1510b97",
+      "bytes": 12360,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/27ee4bb535a63d94f2628e9a5944c9a0a4aeb88a5980960b71ce2afb25e9c05f.jpg",
+      "sha256": "541078e2696c40225dd327ccbd9f20c760273ce6877eee2c37742a0e1e3708c9",
+      "bytes": 15324,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/2ff86fad2a1a6c1c506d3ab15a5fe151b02e221594fb255a6f27bb285f40ce1c.jpg",
+      "sha256": "6caaa11e41577eb88244bb4dd2cc8aac9c25bdaf80c567bcdb7e1d8bc7a4db0f",
+      "bytes": 37078,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/3d92d24ebb500f3841534eeab22c3e1fc72145df971157fed3d7fe06100c5b39.jpg",
+      "sha256": "5d844c5a73725bfc1de4feafca80416e197130ef85c7a710971d5a7d6a44590a",
+      "bytes": 8079,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/4b8b0d5a2af264b1beb4a5c0e626b65e612d0090f76608b74dc0a7e2fb950ab9.jpg",
+      "sha256": "b5fad9cbaaba8c8bacd6be89cf150be7d9d4d67cd65779b746c88fefd495d120",
+      "bytes": 9410,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/550a10ff273bd1b4014f3d676d7b433111aaaf9bf9be4d5d8bb0e7a7d55ce18d.jpg",
+      "sha256": "442261010ac80a455fda175c0d07e50bf28b2945d8e50e5c169e2f7df52cc19f",
+      "bytes": 17086,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/91ea5e42986726ab07641cadb685e52d68979aae4c4d258cbf6b9daa58883747.jpg",
+      "sha256": "0eb6b6b08a2e01cfce39016f17de739999fcfd9b2da0d9a3dbaf3d6767fe93a6",
+      "bytes": 10660,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/images/感官代偿视域下视障群体包装多模态交互设计研究_方棋/fd3e048263cd0ddd786a9f1928547a831fc6aca8888fbaff46e58c380e1d7b06.jpg",
+      "sha256": "b5aefdd8fe9f9343dfee09174f5015f5132273c571d4c2b96f18d9ac508648f1",
+      "bytes": 22621,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/manifest.json",
+      "sha256": "6939a6e080a698d64b255c872905b2609abafc5bf3f998837b2ba7f9d3dac4d4",
+      "bytes": 6199,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/original.md",
+      "sha256": "6824e78aa2f4e5d09de3046b10203cca107e1fda9427511695708f26405f823d",
+      "bytes": 18632,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-fang-sensory-compensation-packaging/original.pdf",
+      "sha256": "909b3c1fb3c6d75ce4390d9c679ceb462315805e546f154ac7b98c72116298e9",
+      "bytes": 1563133,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-liu-context-aware-vui-design/citation.md",
+      "sha256": "7c47964bd3b53686bbca73b1180286f5139181b1ee4f8e0719c23b830d729f44",
+      "bytes": 1471,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-liu-context-aware-vui-design/full.md",
+      "sha256": "f0b1ce68ca356a6c5981489595553b50b3e480aa4b33743675cda04b7aefc81d",
+      "bytes": 12681,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-liu-context-aware-vui-design/images/基于情境分析的视障人群语音用户界面设计方法研究_刘晓芳/488f56b4fd0078d2a8b8ee6226ac11e0af19d089e289e9a9c3c81dee4fe4e9f9.jpg",
+      "sha256": "f8e8f4ae8fb7189dbf9052ae07c216943ac2058eb09d114b9e50ef4765e1ad74",
+      "bytes": 13070,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-liu-context-aware-vui-design/manifest.json",
+      "sha256": "c2b8a098b7a5f0695738b61046599b216967eb33a9039c7a792bd7944b701667",
+      "bytes": 2132,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-liu-context-aware-vui-design/original.md",
+      "sha256": "f0b1ce68ca356a6c5981489595553b50b3e480aa4b33743675cda04b7aefc81d",
+      "bytes": 12681,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-liu-context-aware-vui-design/original.pdf",
+      "sha256": "2d1468cd190e7f0bfe9fc518bcf6b00bd944363c1ac84b20024abfbf7b7e1d49",
+      "bytes": 1545949,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/citation.md",
+      "sha256": "108719cbdb88e930dbc8c72f9005951e7535cdff29d6bb5e676caa016dd9dcd9",
+      "bytes": 1396,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/full.md",
+      "sha256": "424a5e94d45891f9436e5f6cb655288911feed39f2f9c22347441a40a197bd91",
+      "bytes": 16515,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/images/面向视障者的交互设计色彩识别研究_王佳怡/3f0abbd9717f0a94e3adf972a5034e9bd0d37d8b886d733293e69e320e2df5ef.jpg",
+      "sha256": "dd2ae7a1cfdbe65b57435b303117214632ec4fa8c2ae8e655838088f93def057",
+      "bytes": 24306,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/images/面向视障者的交互设计色彩识别研究_王佳怡/63ab338bf2853cba2d12684a1b015bcea2af2855d1107ca72963a7e7ed91cf6e.jpg",
+      "sha256": "6e777d64be85f0eb86363d2e9fa95e931895822534447ba3b138576668e3f351",
+      "bytes": 20827,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/images/面向视障者的交互设计色彩识别研究_王佳怡/72c8ef94348a7483c305bd4a595c1cd20e90d7ee336b498bce4efa29e6851d36.jpg",
+      "sha256": "ec172898b54113fe83ae555deedd8f04caac99f7c1b8345d257716e499c0ab7b",
+      "bytes": 28849,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/images/面向视障者的交互设计色彩识别研究_王佳怡/7fc38deea978aa24d1173d2c60a164fa9ddb9886ed566a2874d515d428a4c634.jpg",
+      "sha256": "431de24f1b4030698e92c68d5abfbe558bfdfd671c821ce3167219679b2e9a6f",
+      "bytes": 12977,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/images/面向视障者的交互设计色彩识别研究_王佳怡/87c391fac1f160d84c327d1a279384b39216466ff77f5b86e8fc77ec4cbe4452.jpg",
+      "sha256": "9cdff9035992a517562a5c1aada451815fab468ac91b1a87f1bcc9681ccb17dc",
+      "bytes": 21653,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/images/面向视障者的交互设计色彩识别研究_王佳怡/e87052ff2c71d8d543e4faec9dac271caf07b30bae114b255b2d3da418844582.jpg",
+      "sha256": "5afd15160058c07d0353146ba31a3121a4ea5af80f5410ff621271e9e5a07676",
+      "bytes": 23484,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/manifest.json",
+      "sha256": "f9167dcec8913301a7db0fa9b3cee7e5e75c12db8463f4f608032c4f9b665562",
+      "bytes": 4896,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/original.md",
+      "sha256": "424a5e94d45891f9436e5f6cb655288911feed39f2f9c22347441a40a197bd91",
+      "bytes": 16515,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-color-recognition-interaction/original.pdf",
+      "sha256": "e4c9990aa673cf82c20e5d0b42cd06ad407df5753614f486bb13b82760103263",
+      "bytes": 1744135,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-digital-reading-networks/citation.md",
+      "sha256": "d11bcef97d4412c8ed562ffb5cdea069d7053ce2a2531ee280d49f3c3eae1196",
+      "bytes": 1511,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-digital-reading-networks/full.md",
+      "sha256": "1110d231500f77e16448fd2260925c1951f69d55afb5ea2fbe04f61d6049e885",
+      "bytes": 39359,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-digital-reading-networks/images/未见之见：视障者数字阅读界面的网络联结及秩序协商_王亚莘/26a1095f4c40266652b6e030538455ee41c97bf881b1c581ae3f85dc7690b197.jpg",
+      "sha256": "b53d1af5ddf1072b9f810ac74a13ad293ac26b4a60825630fe939c38c4abf101",
+      "bytes": 117654,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-digital-reading-networks/images/未见之见：视障者数字阅读界面的网络联结及秩序协商_王亚莘/94fd02315a4a1f8da553a2a21698bb82e7c418f60eab2d6464510c616722601b.jpg",
+      "sha256": "1f055afea1436ab5f0697a4bd93319d8fa8f271780e05514aad28d4b8cdfafc4",
+      "bytes": 73410,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-digital-reading-networks/images/未见之见：视障者数字阅读界面的网络联结及秩序协商_王亚莘/9c38d2c0b726c6dbfb711f5045c0b4f2ce011dd36af0af81d98ddb1ed8ef8115.jpg",
+      "sha256": "55606e4254d94c067111906fa0d9efcab43c43566909852823d6fe902f7e4f7b",
+      "bytes": 48251,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-digital-reading-networks/images/未见之见：视障者数字阅读界面的网络联结及秩序协商_王亚莘/e4fba8ba1e5a407dfae40ab4a3bb07a97605fb3df3ea371853b606a84a4be074.jpg",
+      "sha256": "246a7ffe741c2e1c81ee8b619676d6ad689e69a97c7492b2a8b7baca26477d42",
+      "bytes": 26225,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-digital-reading-networks/manifest.json",
+      "sha256": "ed630e5730bc47af31908b72cee83cccfe79c132f400f72052cfbcd76dca55a8",
+      "bytes": 3919,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-digital-reading-networks/original.md",
+      "sha256": "1110d231500f77e16448fd2260925c1951f69d55afb5ea2fbe04f61d6049e885",
+      "bytes": 39359,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-wang-digital-reading-networks/original.pdf",
+      "sha256": "c6a3556971e72b7971bac0bd3fca3ef5dcd61e6000c1066e9d01591d8b402602",
+      "bytes": 1461690,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-yang-materializing-morality-apps/citation.md",
+      "sha256": "435d92fd13fc64297480e0e3c4f6a8ef92b59fb61bf8920a141c37d1900d03f2",
+      "bytes": 1509,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-yang-materializing-morality-apps/full.md",
+      "sha256": "37c73a76326bc6aff2199e9ae7594d3b83741d72b03b2e1b91f9ca8ff3e6c0d6",
+      "bytes": 71645,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-yang-materializing-morality-apps/images/道德物化视阈下视障者智能手机应用程序的伦理困境审思_杨先顺/414d510c937f2da5c0a2c7dbbb6b92201d50d9257f29e4fe857862367767044b.jpg",
+      "sha256": "8955b893884e948354702e06e3ec6e1f0e7a52de779d580f6ed27eb6de7c6e27",
+      "bytes": 91721,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-yang-materializing-morality-apps/images/道德物化视阈下视障者智能手机应用程序的伦理困境审思_杨先顺/6087ba2f968256412d3cca94a5073c7d9e533a9c15547a35442e4f58b1e85900.jpg",
+      "sha256": "4d093d00f68dc4c3d41332b29cc7764c1c9d027468b5f8a1c219f6abc1f4e64d",
+      "bytes": 51323,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-yang-materializing-morality-apps/manifest.json",
+      "sha256": "5a7814617fafc2fbc1310fb88865e4c3b946b8a31ef0a6dca4503723e7af1c6b",
+      "bytes": 2757,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-yang-materializing-morality-apps/original.md",
+      "sha256": "37c73a76326bc6aff2199e9ae7594d3b83741d72b03b2e1b91f9ca8ff3e6c0d6",
+      "bytes": 71645,
+      "action": "create_only"
+    },
+    {
+      "path": "02-sources/undated-yang-materializing-morality-apps/original.pdf",
+      "sha256": "461e256470d2b1ab832e854e13e52f236e48d5137b45fea9a95e4603e207a4f4",
+      "bytes": 1882212,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2009-wang-accessible-information-platform/candidate-ledger.jsonl",
+      "sha256": "1ecd38268415b925caee82b672662947cf7b3d70770f5e214c9a215be723a52b",
+      "bytes": 1948,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2009-wang-accessible-information-platform/defects.md",
+      "sha256": "6f592c3cb59e66e4db3e02ad1a319479a5eaa2d80bc6f85142f67586a41a238a",
+      "bytes": 879,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2009-wang-accessible-information-platform/figures.md",
+      "sha256": "59c6f98a04f0a9e3f02e719f62a120a6a38c914f54e1b8fbb40c6035793eb3df",
+      "bytes": 1930,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2009-wang-accessible-information-platform/manifest.json",
+      "sha256": "ebc64614b3bb038a8e1d1dc7752964d7f6693c309c1c886c40e7418dcca114eb",
+      "bytes": 2037,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2009-wang-accessible-information-platform/mentions.jsonl",
+      "sha256": "a402b24f2b857cc24a83958f622f5641a0fbbe69baff6ca6ad4f49b4c639ff10",
+      "bytes": 656,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2009-wang-accessible-information-platform/semantic-units.jsonl",
+      "sha256": "6e20d1b2ede63fd1f8bd0bb4aea66e49dd86f1c73cec562de2cf3096b59bff41",
+      "bytes": 4437,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2009-wang-accessible-information-platform/source-map.jsonl",
+      "sha256": "6325529ec3c4fc10c059c8bae0457ddd7c10a4e190eae20dec8cc884dcfe9142",
+      "bytes": 4078,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2009-wang-accessible-information-platform/summary.md",
+      "sha256": "15eb75b987182238e03b5290ece1eddff50f5d48c535ee7caaa3e7182cc3021c",
+      "bytes": 1282,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2011-li-eye-controlled-painting/candidate-ledger.jsonl",
+      "sha256": "fa0551d8170e4cab7f525aef7346e1fee3746c290224ee96762ee858f54b334b",
+      "bytes": 3144,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2011-li-eye-controlled-painting/defects.md",
+      "sha256": "4e1af00ed73671693d3e68dce7bbb72386a9ab249b0eef2af9adf8c8c30dee8b",
+      "bytes": 860,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2011-li-eye-controlled-painting/figures.md",
+      "sha256": "8f37f4f8a55e836e229804bb503c0bba994dca739917f06155d43d683b2c5cf1",
+      "bytes": 4036,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2011-li-eye-controlled-painting/manifest.json",
+      "sha256": "92255a19166ee5dba1f954cf5a8ad2f03b674256f2cee5a667fc85f77bf378f5",
+      "bytes": 2019,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2011-li-eye-controlled-painting/mentions.jsonl",
+      "sha256": "f06f6ad429182be9749d46850d1c85c87c477cbcaef84b8eb1ed5ffd26e3b316",
+      "bytes": 845,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2011-li-eye-controlled-painting/semantic-units.jsonl",
+      "sha256": "867f96bb8398e750c4cf978c3ad30ae2fc3d9647735a7ed083d6cf1b406e46e7",
+      "bytes": 5503,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2011-li-eye-controlled-painting/source-map.jsonl",
+      "sha256": "a0a7dd23e4d5e499ddec424afc9db1e1f56a2b5e23fc263bc53d6b3d8ee3335f",
+      "bytes": 5183,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2011-li-eye-controlled-painting/summary.md",
+      "sha256": "19f96a5e2f1eba3b58ba2169d55e2bb05bdba4fa25b2ab19c4177d280d16e0d3",
+      "bytes": 1363,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2017-gu-accessible-living-room-furniture/candidate-ledger.jsonl",
+      "sha256": "4106b264a82ed434b4aa7bbda2dce0d3cc6589f5b137ef4c833c2d9f3b1592bf",
+      "bytes": 1948,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2017-gu-accessible-living-room-furniture/defects.md",
+      "sha256": "5c551698af426000bece417f0801798a26acae5f048df855298d882944a17d39",
+      "bytes": 942,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2017-gu-accessible-living-room-furniture/figures.md",
+      "sha256": "ba639ebd5b94c42241f549354394aa33cc0d4b117d1b31f99a6ddf4fd3a8f688",
+      "bytes": 3833,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2017-gu-accessible-living-room-furniture/manifest.json",
+      "sha256": "b30384e85ba7ea5d3adfa92cde24c6690020f6bbf3a5597508726e88de50f7d8",
+      "bytes": 2036,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2017-gu-accessible-living-room-furniture/mentions.jsonl",
+      "sha256": "d0d144e03fac39e20acaf3fd0aa68cd42bfa33b556c7477515e0b336a870c118",
+      "bytes": 590,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2017-gu-accessible-living-room-furniture/semantic-units.jsonl",
+      "sha256": "85a169f1700d6b8db9cca731c162dd7657d0129e045d2ba870a0ba7ce82e564e",
+      "bytes": 6132,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2017-gu-accessible-living-room-furniture/source-map.jsonl",
+      "sha256": "1ac879572ef50f6aea0fee39f8520e50655f43eb5ed9ee19e764b3806be4e48f",
+      "bytes": 5616,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2017-gu-accessible-living-room-furniture/summary.md",
+      "sha256": "adf8ee2e6adf2662edd88f6ddb4b4efc0e5ef346f53f9cd84bb7c4d5b28fc13d",
+      "bytes": 1315,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2025-zhang-humanized-interaction-design/candidate-ledger.jsonl",
+      "sha256": "cad1517710123d48f996a54f2d5a0e10c257c68611c321ab6d7ef8fec8e4d240",
+      "bytes": 1983,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2025-zhang-humanized-interaction-design/defects.md",
+      "sha256": "553982d27c34364925408813ac13fe4c4f536649dfcc90ad1175cecdceddb60d",
+      "bytes": 957,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2025-zhang-humanized-interaction-design/figures.md",
+      "sha256": "dc47be0d395b758386abc4469db5ec41cb4c8e596d103c9fcce04ef9406642d9",
+      "bytes": 2764,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2025-zhang-humanized-interaction-design/manifest.json",
+      "sha256": "2351c90c840753d7d9bb605fffa8fec248826203ddb7f91aa15ffe1921219742",
+      "bytes": 2033,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2025-zhang-humanized-interaction-design/mentions.jsonl",
+      "sha256": "d30617953800e0bbd02cdc83031a74b1f75be5f1efc745dd4f9d6c4e75024fc0",
+      "bytes": 989,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2025-zhang-humanized-interaction-design/semantic-units.jsonl",
+      "sha256": "d4b9f7c24ee54b5bbc182b514be89c0870bd2a573af669f6e02fd57667eb124f",
+      "bytes": 6102,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2025-zhang-humanized-interaction-design/source-map.jsonl",
+      "sha256": "461dc6c1c5fdb63d26bf27a7301ee71849d9223382a6810eb1e4d1d537577410",
+      "bytes": 5589,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/2025-zhang-humanized-interaction-design/summary.md",
+      "sha256": "8b44fd4376e7157667a74ed1c92259aa4ad32465cad4f08d996e67494103e599",
+      "bytes": 1373,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-chen-smart-interactive-packaging/candidate-ledger.jsonl",
+      "sha256": "0959c46798a651152052d6900f4d8a689f2b834becf9ec2301a7b3e60947831f",
+      "bytes": 1960,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-chen-smart-interactive-packaging/defects.md",
+      "sha256": "b8526feb6b508adbbcc0e7cf9824aa87a952ae424bad74dd7e1a725f1416de99",
+      "bytes": 903,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-chen-smart-interactive-packaging/figures.md",
+      "sha256": "8cd17bee2dfd8e5ea21b76e05a01ae552725065023dc4536ba2bf77c0db24448",
+      "bytes": 2717,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-chen-smart-interactive-packaging/manifest.json",
+      "sha256": "8c15b8094e222ea700020adced76444cad3ad7352e7aa719ca61e300d423c5dc",
+      "bytes": 2060,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-chen-smart-interactive-packaging/mentions.jsonl",
+      "sha256": "55918922c6f098801be0ed51c72a9745712ff6c7f32a1da8eb58f9f41d74ce39",
+      "bytes": 917,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-chen-smart-interactive-packaging/semantic-units.jsonl",
+      "sha256": "95de04658061a739241992bd825c6d309993dcf35a926eefd75235341fec03a0",
+      "bytes": 4450,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-chen-smart-interactive-packaging/source-map.jsonl",
+      "sha256": "fd2447b7dbfbfd9eeb27decb899e5f2fa369b6879ad634d8cd2f4fde8bddf109",
+      "bytes": 4663,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-chen-smart-interactive-packaging/summary.md",
+      "sha256": "771d0f03f3751c1f5b289f3b2272790de4929deb3024bda54a30a6fd50dcdf54",
+      "bytes": 1286,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-fang-sensory-compensation-packaging/candidate-ledger.jsonl",
+      "sha256": "4068de6637bc0500534e16900c651f3d642daeedc6daf90cb4ad89bb10652086",
+      "bytes": 3210,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-fang-sensory-compensation-packaging/defects.md",
+      "sha256": "3e2dbd3d351e3071958063233673e863b0c74788e1fcf24df8de501d6bc38d6c",
+      "bytes": 1003,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-fang-sensory-compensation-packaging/figures.md",
+      "sha256": "c13d7f6f957c2b9cd8b50fa46706fc3a401f275e240d21cd05fe7ae29e8eecbe",
+      "bytes": 2861,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-fang-sensory-compensation-packaging/manifest.json",
+      "sha256": "38c59ecb02baa4bbd88061d08d4a02d5953a8c98826b29bd6d085db77e7215a9",
+      "bytes": 2042,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-fang-sensory-compensation-packaging/mentions.jsonl",
+      "sha256": "ca48a85bd4ace022d4a9831914b61075d6dd08d462255b1455db2d52f2d095b3",
+      "bytes": 644,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-fang-sensory-compensation-packaging/semantic-units.jsonl",
+      "sha256": "34c1dc62c0b9bd875ef5f3fa5299dd2355107f95c3265d944501f9ebe69c6aa8",
+      "bytes": 5672,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-fang-sensory-compensation-packaging/source-map.jsonl",
+      "sha256": "bce9f0ef586cd0ea1be304375d3a9651da068ddf6bf4ac64cf38d420e3cee7e8",
+      "bytes": 5170,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-fang-sensory-compensation-packaging/summary.md",
+      "sha256": "c819a454d0273ec4be53678d0c40a12ea58aa806078db06fb84d3a2762a7d8a0",
+      "bytes": 1407,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-liu-context-aware-vui-design/candidate-ledger.jsonl",
+      "sha256": "42116123b367e36b52863627ffb7e8749650088488b7ee4bfb6f3a16cb142888",
+      "bytes": 4284,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-liu-context-aware-vui-design/defects.md",
+      "sha256": "c7b3792d3fbde788e7ee0a0085b1e005bdca62b530c1716ab333d83bf8cf75d3",
+      "bytes": 761,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-liu-context-aware-vui-design/figures.md",
+      "sha256": "fbab30bee52c7a44ad2cb571c19222a6b8a5e5aa7eb29e453737cbf2b8dc7841",
+      "bytes": 533,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-liu-context-aware-vui-design/manifest.json",
+      "sha256": "d2fecc3d2ef1c1e613a536f81eedb818fc81285bd3261fec259f1cf0811ee441",
+      "bytes": 2028,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-liu-context-aware-vui-design/mentions.jsonl",
+      "sha256": "06ded94f6a2126d06a367cb95160a7e3f334d2e97580f88513abad03384bac14",
+      "bytes": 825,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-liu-context-aware-vui-design/semantic-units.jsonl",
+      "sha256": "78f5a1d5dd6ac1a139f596aa497301078d75a018085ea744b9ff3a7d9d65204a",
+      "bytes": 4710,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-liu-context-aware-vui-design/source-map.jsonl",
+      "sha256": "99a8e7bdae63e5898de647f7abfb71b3ddfce3c1673301b61c7ed10bcf4dc92d",
+      "bytes": 4361,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-liu-context-aware-vui-design/summary.md",
+      "sha256": "03eb8d26095bc3a8032a19fc6e92884ddc6a0e30a59b75412a9306106271787c",
+      "bytes": 1355,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-color-recognition-interaction/candidate-ledger.jsonl",
+      "sha256": "2c333d9c94b92cd3de6cb89e9591d575161ea054da51e31934161eeecaa5168e",
+      "bytes": 3130,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-color-recognition-interaction/defects.md",
+      "sha256": "3ecae96e74a523418214935563a8269bfbd585e00ce39e62ca880fbd2183595b",
+      "bytes": 1106,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-color-recognition-interaction/figures.md",
+      "sha256": "285538c339d3d90145eeb011ae94c7be63017fc2c9657042d0dbf3cd9d1f380f",
+      "bytes": 2062,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-color-recognition-interaction/manifest.json",
+      "sha256": "2f552c9a98e854952b5a698f7fca15e8b63f7508b3fe871721430b57f2804468",
+      "bytes": 2039,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-color-recognition-interaction/mentions.jsonl",
+      "sha256": "1580af8d6acef8b91ec94e047fb3f1d0ef0f8d2c71bd98368cf1812782a34aac",
+      "bytes": 872,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-color-recognition-interaction/semantic-units.jsonl",
+      "sha256": "4706710bb053051ac169bbef7c0c888601dbc4551499634b2eec08541af9342a",
+      "bytes": 4840,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-color-recognition-interaction/source-map.jsonl",
+      "sha256": "b8d8cfae718a758e665b7fecb3e540907892a3d499cebb8cfe7793f405fdb936",
+      "bytes": 4465,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-color-recognition-interaction/summary.md",
+      "sha256": "b9e5e0c67ff303d1ddc9d71cfb779000250b9fedffd0336ce83288c587fb70f4",
+      "bytes": 1325,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-digital-reading-networks/candidate-ledger.jsonl",
+      "sha256": "6245e9f8b2d7ad9b4b2cb1c450bce3c629553b11a9c776e3932f7100340ada09",
+      "bytes": 1995,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-digital-reading-networks/defects.md",
+      "sha256": "c4a13280f9185a12189cb7adf86d69af66b5767537e2fc140a6e7cd3408eeb56",
+      "bytes": 949,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-digital-reading-networks/figures.md",
+      "sha256": "61998b589abdb4d11dd7fb009ec621856139ff489dc515940e6ec4fd08cd8b80",
+      "bytes": 1603,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-digital-reading-networks/manifest.json",
+      "sha256": "e5e348fc279e44270dc76244adbdce19d393c75adb3f3476a7c6b8785f91c9ec",
+      "bytes": 2029,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-digital-reading-networks/mentions.jsonl",
+      "sha256": "ffbb456110077ab3ff80d7b3b3ce0bec4e0720363e6eec241ca91d26bf5d543b",
+      "bytes": 915,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-digital-reading-networks/semantic-units.jsonl",
+      "sha256": "1392706d79a5f201e03f96b6656034cf118e1e2e3a2843da250c4621ff101e39",
+      "bytes": 5732,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-digital-reading-networks/source-map.jsonl",
+      "sha256": "893cdb2a336467b372ffea915f57bd2ce37808f2493779908aa6fa882f906c76",
+      "bytes": 5326,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-wang-digital-reading-networks/summary.md",
+      "sha256": "e61ccc703e2bdc5483acbfc17efa0802edd25f560dec63a07ea523f06f6ff2cc",
+      "bytes": 1482,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-yang-materializing-morality-apps/candidate-ledger.jsonl",
+      "sha256": "ae9f8e7da83d71d37bab986b9a63d9c65f7b79031180061aeb10ec5645974bf7",
+      "bytes": 2030,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-yang-materializing-morality-apps/defects.md",
+      "sha256": "115a8e26b700708c0bf98d11dc6e0d1b2dd45b9f5510ae6a12c91c406dcb3e61",
+      "bytes": 1089,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-yang-materializing-morality-apps/figures.md",
+      "sha256": "935b790479a0f761032c07d70dc6f3f4f5c79258297c5045cb9b1320f1cb34a6",
+      "bytes": 918,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-yang-materializing-morality-apps/manifest.json",
+      "sha256": "8a177f457f0b37208280520aff2ec710dc5056443c197ce94c3fac651d28bd33",
+      "bytes": 2035,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-yang-materializing-morality-apps/mentions.jsonl",
+      "sha256": "d3d62b180bfd1a9e901ee5fd95ae1ad14414787cc04737ec11b72bbc1c4246d7",
+      "bytes": 1234,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-yang-materializing-morality-apps/semantic-units.jsonl",
+      "sha256": "e13cf018f42b0277014d68340f0b68a7f282f6f17029410703579eed1d37ecb6",
+      "bytes": 8378,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-yang-materializing-morality-apps/source-map.jsonl",
+      "sha256": "aa8ec18a7818e21fbd92b30f6de1a64b484bec30e7fe7861ba29c05395d407ea",
+      "bytes": 7663,
+      "action": "create_only"
+    },
+    {
+      "path": "03-processing/undated-yang-materializing-morality-apps/summary.md",
+      "sha256": "feb905f47f06c3aa55dbc6eaee13aff0e560a1242989e57f04f95b254209d04b",
+      "bytes": 1592,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl",
+      "sha256": "638c6799433ad3e701c8d7bb1ded49ce998404af3a0bb4fabdefd39e0f52dd7a",
+      "bytes": 4092,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl",
+      "sha256": "82b72fe88f2aaf4f193963b6db1ad3a5abe27ef48cb2eed42b8bb91ce2c2dd1c",
+      "bytes": 12530,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl",
+      "sha256": "80b8ecc2727311486e63ac048da1d10babd934d1e693b61f1489fe5b2c630bda",
+      "bytes": 5094,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl",
+      "sha256": "f9cf603b2c6acb8cfacec6927d790098d9df649ac14084239ca18748c39ea8e6",
+      "bytes": 6494,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl",
+      "sha256": "e48b45b8ac255c92d5aeb0f718ebe7bcd8f1624ad85f6d3597703823b864b2da",
+      "bytes": 5193,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl",
+      "sha256": "b0dcea9b36e51906c12f3dc34087ab235386475dbe7957b2c448e6e04e9efb61",
+      "bytes": 11957,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl",
+      "sha256": "cb692477f6ee604b9026d07b7789d4ec4495ee9b131b92d3a074cf27bded7885",
+      "bytes": 12290,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl",
+      "sha256": "1fbdae342f5b2d5e35cabcf374afe98681bb1d444b0c9310ee2593a18eb7f6d7",
+      "bytes": 9699,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl",
+      "sha256": "f8dfe70b520b9e85a8940791241aaa97e7a18b5d2f266c4c4779f6a7556e0bb6",
+      "bytes": 8790,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl",
+      "sha256": "e2487fd4e63437c77d46aae113b3f9d68e3e5be8f494d4c0acfa5c010acc2799",
+      "bytes": 10691,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/procedures/color-universal-redundant-encoding.md",
+      "sha256": "82b51aa4b6f21ba1e59cb64bfe61745701c0c6421ccfbd3095ce75ca59b39134",
+      "bytes": 2395,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/procedures/context-analysis-accessible-vui.md",
+      "sha256": "c64499637d26a44a8fad0a2fffa8cdc17e3493f0d98e394f382fb81c56353892",
+      "bytes": 2649,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/procedures/gaze-dwell-painting-workflow.md",
+      "sha256": "1f2415dfe03b3950473384e84363f78c197246f3e6e90162c9d12ff824d5b5a8",
+      "bytes": 2699,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/procedures/tactile-first-multimodal-packaging.md",
+      "sha256": "f4948bbf1b517a783fd2322c9655221c0739aff34bc3dbd3af3a0019d8a507c4",
+      "bytes": 2719,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/publications/2009-wang-accessible-information-platform.md",
+      "sha256": "eed7725d8f75af3d1270291d652d832ee03c0f77abfb3f89b084be4d2e6ef547",
+      "bytes": 2201,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/publications/2011-li-eye-controlled-painting.md",
+      "sha256": "4fa31c1433d1ff4c2f0f082de17bc736596312000b96934cd17735a5c9417d71",
+      "bytes": 2314,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/publications/2017-gu-accessible-living-room-furniture.md",
+      "sha256": "01c03aa4dae3d5d0eed1b02ba4d72892e13217101060bca1fd515e6eb68b0b3e",
+      "bytes": 2319,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/publications/2025-zhang-humanized-interaction-design.md",
+      "sha256": "76ddef43c2d24ae1a3743bc00c7a5c0435828ce18b6afe60a750713fe1e61a15",
+      "bytes": 2351,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/publications/undated-chen-smart-interactive-packaging.md",
+      "sha256": "74102c45a9de1c2c28e09882fd3f13ce5844014bb4856463d7e9c8554ec32120",
+      "bytes": 2608,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/publications/undated-fang-sensory-compensation-packaging.md",
+      "sha256": "0c3ac16bb410d2137dd2a855c6a5544e7d872ea28f780eb9e67c50a0443bd8a3",
+      "bytes": 2658,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/publications/undated-liu-context-aware-vui-design.md",
+      "sha256": "71a222f3edbf5f44e972ba608a3713941e930aa1f0f992792cc4578fcb8b3c1e",
+      "bytes": 2500,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/publications/undated-wang-color-recognition-interaction.md",
+      "sha256": "cce20ef0313c1f1df3ba259424db9307db09065338902c438f1b18dbbe36ca4a",
+      "bytes": 2478,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/publications/undated-wang-digital-reading-networks.md",
+      "sha256": "df6b8a4fc3cec5524a5eade22d83145813ffa4ca96f92a62a8ade62c0488854c",
+      "bytes": 2674,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/publications/undated-yang-materializing-morality-apps.md",
+      "sha256": "fab4134247952694856ed387b283ebfad9399d57a7be95177f29168e0e01bbc5",
+      "bytes": 2846,
+      "action": "create_only"
+    },
+    {
+      "path": "04-knowledge/units/terms/voice-user-interface.md",
+      "sha256": "589980c89ba8cd2023da160575d4c5e801bf47860cf465329b249844fab191d5",
+      "bytes": 1868,
+      "action": "create_only"
+    },
+    {
+      "path": "06-runtime/automation/20261121-accessible-design-literature/candidate-ledger.jsonl",
+      "sha256": "dbf0fad73d0273045a4ef0d5c937459a4bf380e2be9df186f4db24768accaefc",
+      "bytes": 25632,
+      "action": "create_only"
+    },
+    {
+      "path": "06-runtime/automation/20261121-accessible-design-literature/catalog-append.md",
+      "sha256": "c61cba12929c8da545070f4eb43eb06261b60036db7e961a87efd1bbd51205ed",
+      "bytes": 4127,
+      "action": "create_only"
+    },
+    {
+      "path": "06-runtime/automation/20261121-accessible-design-literature/cross-source-review.md",
+      "sha256": "e4a4ffdc5264ecaa2409087524a378abf23ddefdaaf70c7a882d32414ed4cd17",
+      "bytes": 782,
+      "action": "create_only"
+    },
+    {
+      "path": "06-runtime/automation/20261121-accessible-design-literature/dedup-review.json",
+      "sha256": "7b46140720e1b9bd7f16715ddbcc131015583bf2ca259f16e6a687ed645160d5",
+      "bytes": 9215,
+      "action": "create_only"
+    },
+    {
+      "path": "06-runtime/automation/20261121-accessible-design-literature/input-inventory.json",
+      "sha256": "a086f6ace2f3478be8b686f74c848d140a6bca6fcd12c8e93771519b34d992c1",
+      "bytes": 16115,
+      "action": "create_only"
+    },
+    {
+      "path": "06-runtime/automation/20261121-accessible-design-literature/summary.md",
+      "sha256": "2f00033cc30375e5f6aa89639b9790548734c8ce0594ca69d084b5a8b2eb35df",
+      "bytes": 1728,
+      "action": "create_only"
+    }
+  ],
+  "catalog_before_sha256": "2adc4ada5685ddbdb72c5fbdaae4828ce1d6df4e79fde4cf81cc831f69b0b9a6",
+  "catalog_append_sha256": "c61cba12929c8da545070f4eb43eb06261b60036db7e961a87efd1bbd51205ed",
+  "agent_approval": "批准本manifest记录哈希对应的exact change-set；不覆盖既有来源或KU，只追加来源目录登记和新对象。"
+}

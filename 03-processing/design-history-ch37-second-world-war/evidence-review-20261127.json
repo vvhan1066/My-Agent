@@ -1,0 +1,1911 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 100,
+  "evidence_applied": 100,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261126-153",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 15,
+        "end": 15
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——复杂研发由科学、工程、设计与制造共同完成，成果不应只归于单个设计者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述复杂研发由科学工程设计制造共同协作。",
+      "excluded_scope": "全部国家能力数量及技术领先排名已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-154",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 25,
+        "end": 25
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——标准化和减少产品变型的目标会受到产业利益及持续改型负担影响。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将减少变型和标准化目标与部门产业利益及改型负担联系。",
+      "excluded_scope": "全部改型必然浪费、具体组织和成本已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-155",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 31,
+        "end": 31
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——迫害造成科研人员流失，政治环境影响研发体系的人才能力。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将迫害引发科研人员流失与研发人才条件联系。",
+      "excluded_scope": "所有官员动机和各国科研优劣已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-156",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 39,
+        "end": 39
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——未经充分测试的仓促投产会把可靠性问题带入使用阶段并增加资源负担。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者在本章装备案例中将测试不足和机械故障资源损失联系。",
+      "excluded_scope": "所有产品都同一因果、故障率与损失及后续修复已独立验证。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-157",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 67,
+        "end": 67
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——信息处理设备也可能被定制用于人口控制与强迫劳动，技术用途应纳入伦理分析；具体史实未外核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章指称制表信息设备被定制用于人口控制和强迫劳动管理。",
+      "excluded_scope": "具体企业全部责任年代覆盖率已外核、可据单章作当前法律归责。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-158",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 94,
+        "end": 94
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——原型增加装备后性能会变化，不能把早期试验表现直接等同于完整产品表现。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述原型增加装备重量后性能变化。",
+      "excluded_scope": "纪录性能和坠毁因果已测定、全部意大利制造水平与引擎技术概括已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-159",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 136,
+        "end": 136
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——实验项目可能因技术困难及战略需求变化而取消，原型存在不证明实际采用。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述实验项目因技术困难及需求变化而取消。",
+      "excluded_scope": "原型已实际采用、材料性能与取消全部原因已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-160",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 140,
+        "end": 140
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——便携运输设计需同时考虑收拢体积、动力和路面条件，便携并不自动带来易用。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将便携折叠目标与动力车轮及路面使用限制并列。",
+      "excluded_scope": "最小优先权产量和性能已核实、便携必然易用。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-161",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 149,
+        "end": 149
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——产品完成时点会限制其实际使用机会，研发产出与及时交付分别判断。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把产品完成时间联系未能获得实际使用机会。",
+      "excluded_scope": "所有交付地点数量及二战完全未使用的断言已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-162",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 157,
+        "end": 157
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——可拆卸车体把车辆与移动通信工作空间结合，交通平台可围绕任务重新配置。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述可拆卸车体与移动通信工作空间结合。",
+      "excluded_scope": "车型年份及性能已核实、可由文字推定具体设备操作方案。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-163",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 165,
+        "end": 165
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——航空设计整合既有部件与其他工程师成果，最终对象包含多人的技术贡献。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述最终航空对象整合其他人的部件贡献。",
+      "excluded_scope": "最有效排名及全部署名结构和服役年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-164",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 185,
+        "end": 185
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——有效系统依赖组织和设备之间的连接，单个装置不能代替协同安排。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将协同系统联系多组织设备连接。",
+      "excluded_scope": "世界首个优先权及获胜单一因果已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-165",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 187,
+        "end": 187
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——地图、状态标记、时钟和电话共同组织态势信息，信息呈现与人员协调结合；不将原文术语解释为现代数字显示。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述地图状态标记灯光时钟电话组织态势信息。",
+      "excluded_scope": "视频词表示现代电子屏、全部设备及设计方法史传承已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-166",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 199,
+        "end": 199
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——计算设备案例包含理论、设计与制造分工，个人发明叙事不能替代协作链条。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章分别记述计算设备理论工程设计及制造贡献。",
+      "excluded_scope": "机构译名完整职能和个人发明优先权已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-167",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 205,
+        "end": 205
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——运筹学把系统分析用于实际问题，方法价值需结合具体使用条件判断。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将运筹学描述为科学方法分析实际系统问题。",
+      "excluded_scope": "不是科学构成可靠学科定义、起源唯一和所有战略效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-168",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 211,
+        "end": 211
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——研究者与决策者的联系有助于发现现有设备的使用问题，改进不只来自新增产品。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述研究者连接开发和决策人员并关注现有设备使用的主张。",
+      "excluded_scope": "开山鼻祖优先权与全部机构任职年表已确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-169",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 213,
+        "end": 213
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——设备技术效率、制造可靠性与人员部署彼此关联，设计评价应关注完整使用过程。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把技术效率制造可靠性与人员设备使用并列。",
+      "excluded_scope": "解决不计其数问题或最优部署效果已有独立验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-170",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 215,
+        "end": 215
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——本章将运筹学与设计关注使用者的转向联系；这是该来源的解释，未独立确立学科起源。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将运筹学关注使用者与后续商业产品开发联系。",
+      "excluded_scope": "这足以确立用户体验学科的独立历史起源。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-171",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 224,
+        "end": 224
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——民防设施设计参考对建筑受损情况的观察，需求判断与环境证据结合；效果未核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述民防设计收集建筑受损观察以形成防护需求。",
+      "excluded_scope": "设施实测安全救命数量和命名年表均已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-172",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 230,
+        "end": 230
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——实用家具方案回应流离失所和新家庭的低成本需求，政策把设计与基本生活供给结合。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述低价家具政策面向住所受损者及新婚家庭的目标。",
+      "excluded_scope": "政策法规现行有效、供给实际覆盖和战后影响已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-173",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 234,
+        "end": 234
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——实用家具委员会集合不同职业成员，日用品政策通过跨专业讨论形成。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者列举家具顾问委员会不同职业成员。",
+      "excluded_scope": "人物任职及经济和质量评价已核实、全部生产政策由该委员会独立完成。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-174",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 236,
+        "end": 236
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家具产品标准和组合选择可以同时存在，分散生产仍可能出现质量差异。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述家具标准组合选择与分散生产质量差异。",
+      "excluded_scope": "海威科姆为公司、材料700家数字与实际质量已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-175",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 242,
+        "end": 242
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——陶瓷设计提出可堆叠、易清洁和耐用目标；目标不等于已经通过性能验证。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "残段明确提出陶瓷储存清洁耐久等设计目标。",
+      "excluded_scope": "人物可由残段独立确认、各目标已有性能测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-176",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 244,
+        "end": 244
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——原型评审小组扩展为更广的机构安排，设计治理可以从具体项目积累。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将家具设计小组与更广设计机构安排联系。",
+      "excluded_scope": "成立日期全部职责及机构演变因果已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-177",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 250,
+        "end": 250
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——厨房规划比较不同设备配置和工作安排，不能将书中倒置的历史叙事当作可靠年代顺序。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章列举厨房设备配置及工作空间的不同方案。",
+      "excluded_scope": "段落倒置叙事可当可靠年代顺序、热水器配置已证明最佳。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-178",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 254,
+        "end": 254
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——面向偶尔短途使用者的汽车设想不同于爱好者需求，用户任务会改变产品目标；提案未获采用。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分偶尔短途使用者与爱好者需求并记述提案未采用。",
+      "excluded_scope": "提案已量产、标准化必使人人幸福平等或后世影响已证实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-179",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 258,
+        "end": 258
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——实用服装在资源约束下形成，也受到不同评价，政策推广不代表社会意见一致。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述短缺条件下实用服装计划及评价分歧。",
+      "excluded_scope": "奶酪译名可建实体、所有人接受或实际节约效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-180",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 260,
+        "end": 260
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——剩余织物用于新服装及配饰，材料再利用与设计者、行业机构协作结合。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述丝绸边角料和围巾用于新服装配饰及行业协作。",
+      "excluded_scope": "机构为公司或委托方向无误、爱国与销售效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-181",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 268,
+        "end": 268
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——生产体系同时受援助资源及集中批准机制影响，批准与技术品质并非同一判断。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将外援资源与集中批准机制联系生产配置。",
+      "excluded_scope": "批准等于技术优越、所有机型译名及援助份额已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-182",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 280,
+        "end": 280
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——试验表现良好的原型仍可能未获采用，项目选择包含竞争和行政条件。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者记述试验评价较好原型仍未获生产选择。",
+      "excluded_scope": "竞争机型人物年表已核实、试验优劣已独立测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-183",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 286,
+        "end": 286
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——设计局承担概念与原型，批量生产另由指定工厂完成，设计能力和量产配置需要衔接。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "残段明确记述设计局做概念原型、政府选择并分配工厂的流程。",
+      "excluded_scope": "该条已完整覆盖后续量产实施、实际工厂产量已核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-184",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 290,
+        "end": 290
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——强制拘禁环境中的研究也是工业设计史的一部分，不能用成果掩盖劳动条件。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述拘禁和劳动营环境中的研究设计工作。",
+      "excluded_scope": "拘禁提高效率得到证明、所有拘捕原因人物经历已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-185",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 304,
+        "end": 304
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——军种间采购与研发分立会影响资源协调，机构竞争不能由技术对象列表解释充分。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将军种研发采购分立联系资源协调困难。",
+      "excluded_scope": "全部政治制度细节与军事表现单一因果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-186",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 338,
+        "end": 338
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——服装统一化同时关联节约与集体身份，但政策目标不等同于所有人的实际采用。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将统一服装联系资源节约和集体身份目标。",
+      "excluded_scope": "10%比例已外核、所有人实际采用同样服装。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-187",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 346,
+        "end": 346
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——资源紧缺推动木、竹、纸、黏土等材料替代，传统工艺与现代设计的外观边界因而变化。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述资源短缺下木竹纸黏土替代钢铁及其展览。",
+      "excluded_scope": "简洁廉价等评价已有测量、机构异名及全部材料性能已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-188",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 354,
+        "end": 354
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——设计成果包含团队分工与顾问经历；本章明确未能判断佩里安对军国主义计划的知情程度，应保留未知。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述合作顾问经历并明确佩里安对军国主义计划知情程度未知。",
+      "excluded_scope": "政治知情或动机已确定、机构人名及时间已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-189",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 360,
+        "end": 360
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——展览并置既有工艺、材料及新设计，展出原型不等于当时量产；段末缺文且不外推到后续年代。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分展览工艺材料新设计与原型未生产的记述。",
+      "excluded_scope": "缺尾可补、当时未生产证明后来从未生产及全部思想归属已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-190",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 366,
+        "end": 366
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——生产规划覆盖科研、融资、制造、交付与训练，设计实施依赖整条组织链。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将规划科研融资制造交付及人员训练联系完整实施链。",
+      "excluded_scope": "有效系统的全部成效已核实、训练足以保证所有岗位能力。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-191",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 374,
+        "end": 374
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——采购咨询把工程、经济及其他知识纳入评估，决策并非只由造型或单一性能决定。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者列举采购咨询委员会工程师实业家军事人员及审查职责。",
+      "excluded_scope": "此条明确列入经济学家等专业、25及49等数字和机构年表已核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-192",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 376,
+        "end": 376
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——合同、生产、交付和分配需要统一协调，采购活动贯穿产品实现过程。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述合同生产交付分配的采购协调目标和范围。",
+      "excluded_scope": "所有采购实际统一、航空管理机构名及全部时序已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-193",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 378,
+        "end": 378
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——表格及档案组织用于连接采购信息；本章给出的数量和后续影响仅作作者报告。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述表单记录整合采购信息并提出后续系统管理影响解释。",
+      "excluded_scope": "项目数量500条及首次优先权或阿波罗传承已独立证实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-194",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 384,
+        "end": 384
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——不同企业协作需要零件及接口标准，标准化作用发生于供应链关系之中。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将跨企业协作联系零件标准及相同供应配套。",
+      "excluded_scope": "全部车辆同一把手、29与60等统计或标准化成效已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-195",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 390,
+        "end": 390
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——分散预制和集中装配改变生产组织，培训新进入的工人也是扩大产能的条件。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述异地预制集中装配及新进入工人的培训。",
+      "excluded_scope": "速成即可保证安全质量、全部工艺性能和产能效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-196",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 398,
+        "end": 398
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——现成零件有助于快速形成车辆原型，但批量合同还取决于制造能力。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述现成零件形成原型与量产合同考虑制造能力。",
+      "excluded_scope": "产量重量和具体归属已外核、唯一合同选择原因已确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-197",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 410,
+        "end": 410
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——在既有方案上持续改进与不断推出新型号是不同生产策略，数量优势的原因仍需独立资料核验。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分持续改进既有方案与不断新型号的生产策略。",
+      "excluded_scope": "产量质量和数量优势单一原因已独立验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-198",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 426,
+        "end": 426
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——货运用途通过门、地板、起重和内部配置调整实现，平台适配围绕装卸任务组织；该段历史引语未核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将货运功能联系舱门地板装卸及内部配置调整。",
+      "excluded_scope": "胜利工具引语归属机型绰号和性能参数已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-199",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 438,
+        "end": 438
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——复杂供应网络中设计变更可能引起出厂后返工，装配速度不是交付可用性的唯一指标。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述频繁变更导致出厂后准备飞行前改装的情况。",
+      "excluded_scope": "该条单独证明复杂供应网络原因、全部返工成本已测量。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-200",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 444,
+        "end": 444
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——便携无线电设计将通信纳入移动使用情境；设备型号、调制方式和首次使用时间仍需核验。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述便携通信进入移动使用情境。",
+      "excluded_scope": "调制方式机型投用及战役年表已核实、实际通讯效果已有测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-201",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 461,
+        "end": 461
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——模压胶合板技术从家具实验进入医疗夹板等项目，规模生产还需要制造组织承接。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将模压胶合板家具实验联系医疗夹板及制造组织承接。",
+      "excluded_scope": "竞赛署名合作年表和鳗鱼译法已核实、临床性能及订单数量已验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-202",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 470,
+        "end": 470
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——设计师的工作涉及假肢、功能组织、仿真模型及潮湿地区家具，专业角色超出物体外观。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章列举设计工作覆盖假肢功能组织仿真及潮湿环境家具。",
+      "excluded_scope": "具体人名归属和时间缩短效果已有独立检查。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-203",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 472,
+        "end": 472
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——情报展示项目虽有方案和模型仍未建成，不能把规划图当作完成的建筑或系统。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者明确记述情报室虽有方案模型但最终未建成。",
+      "excluded_scope": "最先进或最知名排名已核实、模型等于完成系统。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-204",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 474,
+        "end": 474
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——艺术家、编辑、插画师、工业设计师和社会科学家共同用报告、图表和地图简化复杂信息。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述多专业团队用报告图表地图简化信息的工作。",
+      "excluded_scope": "会议纽伦堡项目职责全部归属已外核、实际理解效果已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-205",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 478,
+        "end": 478
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——咨询与成果转化之间的困难推动研发组织调整；机构名称及日期不据本章独立确认。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将咨询成果转化困难联系研发组织调整。",
+      "excluded_scope": "NDRC为当代发改委、机构人物及日期已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-206",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 482,
+        "end": 482
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——系统集成把组件兼容性问题提前处理，但完成集成仍不保证及时量产。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述提前处理组件兼容性的集成工作及未及时量产。",
+      "excluded_scope": "Mark56是机枪、系统所有性能与年代已核实或集成必然及时交付。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-207",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 484,
+        "end": 484
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——设计机械部件应考虑使用者能力，并尝试借助人的行动模型评价系统；不要求人单向适应既有设备。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述设备适合人的能力并借行动模型评价的主张。",
+      "excluded_scope": "模型已有效验证、使用者无需任何学习或现行人因标准已满足。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-208",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 494,
+        "end": 494
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——事故研究促使座椅、控制面板和安全装置重新设计；相似外形的控制件存在混淆风险，人物生卒及具体功能译法待核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者记述事故研究与座椅面板安全设备改设计及相似控件混淆。",
+      "excluded_scope": "人物生卒机构身份起飞着陆译法及事故因果已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-209",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 501,
+        "end": 501
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——形状差异可支持触觉区分操作功能，本章将其与减少混淆相联系；未据此推定适用于所有使用者或已完成无障碍验证。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "续段将触觉形状区分联系减少功能混淆的作者报告。",
+      "excluded_scope": "减少事故已有独立实测、对所有使用者适用或已完成无障碍验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-210",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 503,
+        "end": 503
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——两栖运输方案在已有卡车平台上改型，概念提出者与最终生产工程团队均有贡献。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分概念提出与卡车平台改型后最终工程生产贡献。",
+      "excluded_scope": "人员型号机构译名及性能均已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-211",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 507,
+        "end": 507
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——运筹学所需的近距离协作与机构管理理念可能冲突，方法采用取决于组织条件。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章记述运筹学协作条件与机构管理理念的张力。",
+      "excluded_scope": "所有管理者同样反对、引进年表及方法收益已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-212",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 519,
+        "end": 519
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——计算设备项目区分功能定义、硬件开发与外观决定，工程对象也包含视觉呈现选择。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分计算设备功能定义硬件开发与外观选择。",
+      "excluded_scope": "最大视觉标准排名日期尺寸和全部署名已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-213",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 521,
+        "end": 521
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——远程终端拓展计算访问方式，但系统同时使用能力仍受限制；最早终端优先权不确认。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述电传终端访问计算设备及一次仅一终端的限制。",
+      "excluded_scope": "首终端优先权和具体年份已核实、已有同时多用户能力。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-214",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 525,
+        "end": 525
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——早期计算工作包含女性承担的人工计算与程序操作，技术史需记录分工而非只列男性设计者；速度倍数未核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者记述女性人工计算及程序操作的技术分工。",
+      "excluded_scope": "全部程序员性别概括与1000倍速度日期损坏及设备称谓已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-215",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 535,
+        "end": 535
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——未来厨房模型通过商场展出和消费者投票征求偏好，企业未来设想与顾客实际品位存在差异。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述未来厨房模型商场展示消费者投票及偏好差异。",
+      "excluded_scope": "所有美国人同样保守、投票有全国代表性或家务效率已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-216",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 539,
+        "end": 539
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——广播与有声电影扩大宣传的声音和影像渠道，同时改变与印刷媒介的关系。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将广播有声电影联系声音影像渠道及印刷媒介变化。",
+      "excluded_scope": "全部传播密度数量与说服效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-217",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 545,
+        "end": 545
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——新媒介发展未消除海报、报刊和传单的作用，多媒介可以并存。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述新媒介兴起后印刷宣传仍并存。",
+      "excluded_scope": "每国每地均覆盖、传单实际影响和全部发行量已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-218",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 551,
+        "end": 551
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——宣传组织按本国、敌方和占领区等受众区分任务，信息对象与渠道选择相关。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述面向本国敌方占领区等受众的宣传任务分工。",
+      "excluded_scope": "全部机构名称谱系和实际受众效果已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-219",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 555,
+        "end": 555
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——照片、短句和色彩能被组合用于歪曲事件责任，视觉冲击力不保证信息真实；跨段原文结尾见562。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "残段仍描述照片短句色彩被用于歪曲责任和煽动情感。",
+      "excluded_scope": "缺失的标语可补全、图像冲击力证明叙事真实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-220",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 568,
+        "end": 568
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——反犹电影和海报以刻板形象相互强化，媒介设计也可能参与歧视与迫害。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者分析反犹电影与海报刻板形象相互强化。",
+      "excluded_scope": "歧视形象代表群体真实特征、具体作品年表及受众效应已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-221",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 582,
+        "end": 582
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——境外画报采用跨语言发行、摄影及跨页布局服务政治叙事；发行量及语言数未外核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述境外画报跨语言摄影跨页布局服务政治叙事。",
+      "excluded_scope": "六年30语言及领先排名已核实、相似形式确定师承。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-222",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 584,
+        "end": 584
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——官方字体政策与读者可辨识条件影响出版排版，但规定发布与所有刊物实际改版须分开。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分官方字体规定与刊物实际改版差异。",
+      "excluded_scope": "反犹文字起源宣传为事实、混用字体术语和政策年表已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-223",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 597,
+        "end": 597
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——V符号被对立力量竞争使用，意义来自语境与传播位置，不能仅按字形固定解释。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述对立力量争用V符号及场景意义。",
+      "excluded_scope": "运动成功程度已测定、V字在所有语境固定同义。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-224",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 609,
+        "end": 609
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——国家称呼与口号改变参与建构价值观，语言选择是政治视觉传播的一部分。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将国家称呼口号改动联系政治价值传播。",
+      "excluded_scope": "全部名称沿革人物年表已外核、口号必然改变受众价值观。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-225",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 619,
+        "end": 619
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——统一印刷政策提案未完全应用，规范设想不能直接当作已运行的制度。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者记述统一印刷政策提案未完全应用。",
+      "excluded_scope": "理性主义办公室任务全部落实、人物立场完整演变已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-226",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 637,
+        "end": 637
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——秘密出版既承担抵抗传播也提供图形实验机会，作品创作数量与实际出版数量需要区分。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "续段描述秘密出版兼具抵抗与实验机会并区别创作出版数量。",
+      "excluded_scope": "全部题名人名19与5等数量已核实、所有册子均实际发行。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-227",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 663,
+        "end": 663
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——官方视觉材料依靠设计、印刷、修图和文案等多种职业合作，多机构仍可分别出版。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述多职业团队制作官方视觉材料且其他机构也出版。",
+      "excluded_scope": "所有文献均归同一机构、具体部门名称与贡献完整归属已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-228",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 667,
+        "end": 667
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——跨学科设计组织试图承担广泛领域任务，机构目标与战时实际项目数量不同。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "残段明确区分跨学科机构目标和战时只有少量项目。",
+      "excluded_scope": "设计研究院为教育学院、截断后战后发展可补或具体日期已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-229",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 677,
+        "end": 677
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——公共宣传把资源节约、出行、衣物修补及健康安全纳入日常行为话题；实际效果仅本章报告。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者列举节约出行修补健康安全等日常宣传主题。",
+      "excluded_scope": "很大成效已有实测、所有民众均采纳倡议。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-230",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 682,
+        "end": 682
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——幽默和日常情境被用于提醒信息保密及资源节约；说服力不能仅据图像描述量化。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述幽默与日常情境用于保密和节约提醒。",
+      "excluded_scope": "国家性格概括成立、说服力和作品人数数量已独立验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-231",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 697,
+        "end": 697
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——重建主题用未来建筑与废墟形成对照，海报与书籍封面共同传播战后愿景。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将未来建筑与废墟对照联系海报书封的重建愿景。",
+      "excluded_scope": "停止流通原因及12本数量已外核、图形叙事实际说服效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-232",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 707,
+        "end": 707
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——加拿大海报通过广告机构和艺术家协作，部分以双语面向不同语言读者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述加拿大艺术家广告机构合作与部分双语海报。",
+      "excluded_scope": "700多种数字及所有人物归属已核实、全部读者均双语。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-233",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 726,
+        "end": 726
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——电影宣传与海报由同一机构联动，丝网印刷的预算和图形表现被一并考虑。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述电影宣传与海报联动，并将丝印成本与图形表现联系。",
+      "excluded_scope": "丝印在任何条件下都廉价、题名年表及效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-234",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 736,
+        "end": 736
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——海报由艺术家与诗人共同拟草图并经过审批，生产流程和内容控制同时存在。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述艺术家诗人共同草图并经批准才制作的流程。",
+      "excluded_scope": "12到65号模板译法正确、所有风格及审批年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-235",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 742,
+        "end": 742
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——不同印刷方式影响海报传播规模，作品种数和总发行量不是同一指标；数字仅来源报告。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分海报种数与发行量并将印刷方式联系传播规模。",
+      "excluded_scope": "1240与880数字及全部署名已核实、平版必定带来更大传播。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-236",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 746,
+        "end": 746
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——女性既被塑造成有力的国家贡献者，也被描绘为脆弱或受害者，不能把所有海报归为同一种性别表达。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章并列女性作为有力贡献者和脆弱受害者的不同图像。",
+      "excluded_scope": "具体海报多人署名可靠、图像直接代表全体女性社会地位。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-237",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 756,
+        "end": 756
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——审查组织和纸张短缺共同影响出版环境，媒介数量变化不能只解释为读者偏好。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将审查及纸张短缺联系出版环境变化。",
+      "excluded_scope": "完全控制与刊物存余统计机构谱系已核实、读者偏好是唯一原因。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-238",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 762,
+        "end": 762
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——面向本国、外国、殖民地和敌方的宣传区分受众，现代视觉形式不保证政治内容正当。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分日本宣传面向本国国外殖民地和敌方受众。",
+      "excluded_scope": "宣传内容真实或正当、共荣圈宣传称谓代表受益事实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-239",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 768,
+        "end": 768
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——摄影画报结合跨语言发行、多色印刷和蒙太奇，版面形式与帝国宣传目标相关。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述跨语言多色摄影蒙太奇画报与帝国传播目标。",
+      "excluded_scope": "15语言及中英错配姓名归属已核实、模仿形式足以证实具体师承。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-240",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 776,
+        "end": 776
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——印刷材料短缺促成木刻与现场讲解等传播形式，限制条件推动媒介调整；不确认首创。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将锌板短缺联系木刻漫画，并记述解画用于解释横幅漫画。",
+      "excluded_scope": "解画可仅据本条确定为现场口头讲解、首创和800人数已核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-241",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 778,
+        "end": 778
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——漫画传播从城市杂志转向展览和村庄活动，扩大受众涉及接触场景而非只改绘画风格。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将漫画受众扩展联系展览和村庄活动而非只改画风。",
+      "excluded_scope": "第一个前线写生优先权与团队完整经历已核实、实际覆盖已统计。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-242",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 795,
+        "end": 795
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——广告人员与作家艺术家对机构使命有不同理解，行为动员与价值倡议之间存在组织分歧。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述广告人员与作家艺术家对机构使命的分歧。",
+      "excluded_scope": "机构全部谱系无误、群体意见人人一致或实际动员效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-243",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 797,
+        "end": 797
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——职业群体和管理偏好影响海报风格选择，视觉结果不应只归为创作者个人选择。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将管理职业偏好联系海报风格与任务选择。",
+      "excluded_scope": "人名性别博士译法已核实、所有视觉结果单由保守官员决定。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-244",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 809,
+        "end": 809
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——本章将妖魔化图像与对日裔群体的伤害联系，需反思传播伦理；不采海报单独造成拘禁的因果断言。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将妖魔化宣传联系对日裔群体的伤害，作为传播伦理问题。",
+      "excluded_scope": "海报单独导致拘禁、人数及最成功宣传效果已独立证实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-245",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 811,
+        "end": 811
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——公司内部使用的女工海报在战时传播有限，不能由后来知名度反推当时广泛流通；团结主题另包含跨种族劳动者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述女工海报战时公司内部有限传播及另一跨种族劳动主题。",
+      "excluded_scope": "后来知名度证明战时广泛流通、图注定年和缺尾后作品归属已确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-246",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 834,
+        "end": 834
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——民防识别把共同基本符号与不同岗位图标结合，识别体系服务角色区分；原文程序不按软件解释。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述民防共同符号与岗位图标组成视觉识别方案。",
+      "excluded_scope": "程序指软件、译文足以重绘准确几何层级或全部年表已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-247",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 839,
+        "end": 839
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——企业广告可通过解释产品用途提供信息，同时给现代设计者与艺术家合作机会。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述企业广告解释产品用途并组织不同设计艺术人员合作。",
+      "excluded_scope": "宣传效果和全部署名已外核、艺术排名与突破性是独立事实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-248",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 841,
+        "end": 841
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——比赛获奖、博物馆展出和政府印制分发是不同传播环节；本章明确部分海报实际分发情况不确定。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区别竞赛获奖展出与政府印制分发，并明确后者部分未知。",
+      "excluded_scope": "获奖证明广泛分发、数量及因过于刻薄未传播的原因已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-249",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 843,
+        "end": 843
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——展览以照片尺度、角度和照明组织观看，空间编排参与信息叙述；最先进等评价不作独立事实。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述照片尺度角度照明组织观看及文本摄影设计分工。",
+      "excluded_scope": "最先进排名实际影响和全部展名年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-250",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 845,
+        "end": 845
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——步入式球体把地图、地球仪与图表组织为沉浸展示，传播对象扩展到观众行走的空间。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述步入式球体组织地图地球仪图表的空间展示。",
+      "excluded_scope": "展名译法年代全部归属和真实观众理解成效已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-251",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 849,
+        "end": 849
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——反法西斯立场并不必然意味着接受亲美政策，政治图形群体不能用单一联盟标签替代其分歧。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章区分反法西斯立场与是否接受亲美政策。",
+      "excluded_scope": "拉丁美洲所有国家均亲美、各艺术家立场可简化为同一联盟。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-252",
+      "target": "ku-publication-design-history-ch37-second-world-war",
+      "doc_id": "design-history-ch37-second-world-war",
+      "location": {
+        "start": 853,
+        "end": 853
+      },
+      "source_ref": "02-sources/design-history-ch37-second-world-war/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——流亡作家、出版社与跨国艺术家合作组织图文出版，文本和图像共同记录战争暴行；段末残缺不补。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "残段描述流亡组织出版社跨国作家艺术家的图文合作出版。",
+      "excluded_scope": "末段缺尾可补、全部署名年份图像事件及发行情况已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-ww2-20261127"
+}

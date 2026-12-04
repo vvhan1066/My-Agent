@@ -1,0 +1,80 @@
+{
+  "doc_id": "design-history-ch32-near-middle-east",
+  "source": {
+    "path": "02-sources/design-history-ch32-near-middle-east/full.md",
+    "sha256": "61243a5d67721797bee8da24047760f17a334ae8a6c8c9859900c056d8f57ccc",
+    "line_count": 1175
+  },
+  "scope": {
+    "blocks_total": 74,
+    "blocks_read": 74,
+    "read_status": "full_text",
+    "images_archived": 49,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 1175,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 74,
+    "mentions": 0,
+    "candidates": 9,
+    "ku_applied": 1,
+    "evidence_collected": 78,
+    "candidates_rejected_after_review": 5,
+    "candidates_deferred_after_review": 2,
+    "candidates_no_delta_after_review": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "61b255a9aa8a95cce7099ac08beb2d77023c43974aae2a6c16e4e4fe1b75646a"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "40dac6fa9b4f22a55684ff6c27353f4fec2c7fff1a034ff0fe702d926595a835"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "96780a3f4d4eba1371eb3a3fb89df2af65302da180c24639fd8afc2ce864d775"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "2c9c2458207bb37d8a16fbc123df2084694659492c4757686f92f50e36c7bd1e"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "79ca101f1c345cfbefa22e88031bca2c8a7e7d29ab7e210b054af6194eaba7f1"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "7fc45da08cdd02d14e8c9f3c44d77cf509216a9b0d0282bd781c68def6ef94a5"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "00aa3955d7433eb1460aad60a32f0fe1ac6820729eb18fc0334d68ef4621edb0"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "7c6a70d28e6a2ecea47413ca2f3f9599e0de40ac291815d9447a47b5e2d29f48"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "bac885eee13a3eb1ea590b22f90875e34e56a290c3f2724ca8d3fa375cb529cf"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-continued-20261126.json",
+    "result": "candidate_reviewed_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

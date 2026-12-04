@@ -1,0 +1,58 @@
+{
+  "doc_id": "design-history-ch19-first-world-war",
+  "title": "第19章第一次世界大战",
+  "source_file": "E:\\设计史论\\md 设计史1\\第19章第一次世界大战.md",
+  "original_file": "original.md",
+  "original_sha256": "b101e8b552cb5c98f1d4b73aa2dd7c087f11321c1d9693197ae4c44374ebf3a0",
+  "line_count": 125,
+  "assets": [
+    {
+      "path": "images/第19章第一次世界大战/4f4dc0c99e8391bdd44ea807a1a9cc076565cc1d32b8087e37fbb525b283f586.jpg",
+      "bytes": 120664,
+      "sha256": "d4b31ca87fcad7888d1c4f856f50263d05564d004bea83ecad134a41fd1281ce",
+      "source_line": 33,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第19章第一次世界大战/fe26770f3e90784c88f92d878c3fa4799195ed1995ba8a721e6493c6d6c31166.jpg",
+      "bytes": 157101,
+      "sha256": "85d7a9b12920369af2ba78878aebd950e09d32860f52f9948fb26bc392d1b279",
+      "source_line": 37,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第19章第一次世界大战/0050394c03db68e3bd786465e93ef4dfca1e7ae79c049984a2ddf8f6176c9609.jpg",
+      "bytes": 136981,
+      "sha256": "e6c0e0d4f01aea8ab7930a19642539ddf809f1fe995a6e01e30c363f566cd921",
+      "source_line": 45,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第19章第一次世界大战/7f39bf7fbd0a24b8b58fcfdf4402adce5b44ad21baa1dccaf4d30d66c68230db.jpg",
+      "bytes": 166980,
+      "sha256": "ff9c4041647446ffa768697cb486703a800a7c014ca61f88697787cb45c87f40",
+      "source_line": 55,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第19章第一次世界大战/f47988b6c272bb0061884e921aa45449f155178282193f75a575811732a6d4c4.jpg",
+      "bytes": 128910,
+      "sha256": "a957316836b196520876e3abd9aa04f98382887b3fc82ce0aaff1ff557322ed6",
+      "source_line": 75,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第19章第一次世界大战/999ac63360d7d68c551946069d3413fa9514d36d78f3adc5bc89c99206d4d322.jpg",
+      "bytes": 135923,
+      "sha256": "ee059149c1bf10ac7986e25321bac221df971178de986dfd930d2660b534bd1a",
+      "source_line": 87,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "b101e8b552cb5c98f1d4b73aa2dd7c087f11321c1d9693197ae4c44374ebf3a0"
+}

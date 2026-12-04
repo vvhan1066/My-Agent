@@ -1,0 +1,151 @@
+{
+  "review_id": "rev-20261125-design-history-ch14-canada-australia-new-zealand",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-053",
+      "old_evidence_id": "ev-66f53be7c735b1e3",
+      "location": {
+        "start": 11,
+        "end": 11
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "先民设计实例把蒙皮船、帐篷、雪屋和工具与当地材料及寒冷环境联系。"
+    },
+    {
+      "evidence_id": "ev-20261125-054",
+      "old_evidence_id": "ev-54471f9e6bd4daea",
+      "location": {
+        "start": 33,
+        "end": 33
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "旋转雪犁在不同地区测试后调整尺寸和部件以应对加拿大落基山条件。"
+    },
+    {
+      "evidence_id": "ev-20261125-055",
+      "old_evidence_id": "ev-ade73116e5c191e5",
+      "location": {
+        "start": 45,
+        "end": 45
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "农机企业通过并购扩展到播种、耕耘和收获等完整设备范围，再组织生产。"
+    },
+    {
+      "evidence_id": "ev-20261125-056",
+      "old_evidence_id": "ev-78d1a79cdf6e6a5d",
+      "location": {
+        "start": 102,
+        "end": 102
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "加拿大太平洋铁路被预想为连接铁路、海运、酒店和公园的旅游系统。"
+    },
+    {
+      "evidence_id": "ev-20261125-057",
+      "old_evidence_id": "ev-49e47505afde9331",
+      "location": {
+        "start": 112,
+        "end": 112
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "铁路宣传借助多语言出版和海外代理分发，调动画家、插画家、商业艺术家和摄影师。"
+    },
+    {
+      "evidence_id": "ev-20261125-058",
+      "old_evidence_id": "ev-ba3d82767234cd12",
+      "location": {
+        "start": 143,
+        "end": 143
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "库尔加迪食柜利用供水湿材料的蒸发冷却来适应干旱环境；不据此保证现代食品安全。"
+    },
+    {
+      "evidence_id": "ev-20261125-059",
+      "old_evidence_id": "ev-fffe708c46330595",
+      "location": {
+        "start": 161,
+        "end": 161
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "越障犁通过受力部件上滑越过树根再落回工作位置，体现对当地耕作障碍的适应。"
+    },
+    {
+      "evidence_id": "ev-20261125-060",
+      "old_evidence_id": "ev-bf91857981ea6a25",
+      "location": {
+        "start": 189,
+        "end": 189
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "澳洲车辆制造从组装进口套件积累经验，逐渐转为本土生产。"
+    },
+    {
+      "evidence_id": "ev-20261125-061",
+      "old_evidence_id": "ev-a70a91ed3c9fa59f",
+      "location": {
+        "start": 191,
+        "end": 191
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "各殖民地铁路独立发展造成规格不一致，为后来系统连接带来问题。"
+    },
+    {
+      "evidence_id": "ev-20261125-062",
+      "old_evidence_id": "ev-3af1f66223e3a174",
+      "location": {
+        "start": 207,
+        "end": 207
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "吕西安亨利用澳洲动植物研究推动本土装饰，并通过学生扩散设计教育。"
+    },
+    {
+      "evidence_id": "ev-20261125-063",
+      "old_evidence_id": "ev-ba7e8ab22ce0bc80",
+      "location": {
+        "start": 281,
+        "end": 281
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "新西兰将已有压缩制冷机装入远洋船以支持肉类运输，产品技术与物流系统共同作用。"
+    },
+    {
+      "evidence_id": "ev-20261125-064",
+      "old_evidence_id": "ev-d3136aaa4d3ce94d",
+      "location": {
+        "start": 308,
+        "end": 308
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者把设计学校难以进入工业生产与课程取向和社会对女性的就业偏见联系。"
+    }
+  ]
+}

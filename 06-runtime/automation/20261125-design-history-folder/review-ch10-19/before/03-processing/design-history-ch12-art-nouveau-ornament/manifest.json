@@ -1,0 +1,62 @@
+{
+  "doc_id": "design-history-ch12-art-nouveau-ornament",
+  "source": {
+    "path": "02-sources/design-history-ch12-art-nouveau-ornament/full.md",
+    "sha256": "8d2b7e8adee99cc678c154b9d13100d77c99bf8fd8abbf14bdc3811ac572df9c",
+    "line_count": 730
+  },
+  "scope": {
+    "blocks_total": 42,
+    "blocks_read": 42,
+    "read_status": "full_text",
+    "images_archived": 34,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 730,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 42,
+    "mentions": 3,
+    "candidates": 4,
+    "ku_applied": 1,
+    "evidence_collected": 13
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "663082d82d8cdee7a61b4d72bf98d5e51f9f699194c075ec89bfdbc244b8dfb7"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "5b0c8890302f134a58ae66dc01f3c827922025f61f3ad1e399c646c510ff1bee"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "4cdfdf7bab99be9147d8960e8b3d14e0d68cfa94bde404d1b81b5847b347b873"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "a28e1aa368fd1b4fc176f089d95f6a82a7883ff4e7afc2562cb5c3ce1f7b72b4"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "02c0de90ab2fb6b3a501c8d466c96dd1fcd8e3961eb9cab6fa9d6fbf58fb3498"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "abedcfe2fe2dc5a879129538c3e6a5580ae3bd5fce969eb6e8406bb8dd88508b"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "1a1758125c44f6bf82c8171ed215bdade830592994b3a0709e8eb3a653d290b2"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "ff7cc9b6cd12c06c2deb3931c79ca548b604cbd4f5e35a068b4e081ceef7be94"
+    }
+  ]
+}

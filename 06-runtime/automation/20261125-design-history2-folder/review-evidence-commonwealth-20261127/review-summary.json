@@ -1,0 +1,20 @@
+{
+  "scope": "source_attributed_point_evidence_review",
+  "new_evidence_ids": 0,
+  "evidence_total": 864,
+  "newly_reviewed_and_applied": 70,
+  "applied_in_batch": 474,
+  "collected_remaining_in_batch": 390,
+  "cards_reviewed": 1,
+  "points_narrowed": 6,
+  "global_evidence_total": 1282,
+  "global_applied_evidence_log_pairs": 690,
+  "source_bodies_changed": 0,
+  "whole_card_verification_status_changes": 0,
+  "formal_relations_added": 0,
+  "new_formal_claims": 0,
+  "topic_changes": 0,
+  "images_observed": 412,
+  "previous_candidate_doubts_pending": 15,
+  "image_doubts_pending": 5
+}

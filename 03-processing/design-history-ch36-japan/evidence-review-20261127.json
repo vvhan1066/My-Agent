@@ -1,0 +1,1246 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 65,
+  "evidence_applied": 65,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261126-088",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 23,
+        "end": 23
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——出口设计推广结合博物馆、竞赛和展览，商品质量目标与专业设计投入之间仍有落差。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述出口工艺推广的博物馆竞赛展览提案及专业设计投入不足。",
+      "excluded_scope": "所有提案已经落实、机构译名年表及专业投入落差的单一原因已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-089",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 35,
+        "end": 35
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工艺群体把外来现代形态与日本材料技法结合，并批评只抄表面细节；产品形式不是单向复制。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述工艺团体结合现代形态与本地技法并批评表面模仿。",
+      "excluded_scope": "全部人名团体译名正确、图似即可证明师承或艺术质量评价已测试。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-090",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 37,
+        "end": 37
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——传统莳绘用于钢笔等外销产品，通过分销合作面向小众市场；材质、产量及年代疑误不独立确认。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章以莳绘钢笔和分销合作说明传统工艺面向小众外销市场。",
+      "excluded_scope": "1998生年、钛合金材料、400支产量及改名避战动机已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-091",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 51,
+        "end": 51
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——研究所通过产品评估、工艺模型、外派人员、工坊和刊物传播知识，设计支持包含生产方法与信息组织。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述研究所产品评估模型工坊外派人员及刊物传播。",
+      "excluded_scope": "迁址年代机构译名和全部研究效果已外核、战前完全不发展工业产品。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-092",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 59,
+        "end": 59
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——顾问提出结合本地工艺发展现代产品，但其评价也受东方主义视角影响，不把外来专家意见当中性标准。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章转述顾问主张本地工艺现代化，并引述东方主义视角的批评。",
+      "excluded_scope": "外来评价是中性质量标准、灯具材料及高度复刻关系已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-093",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 63,
+        "end": 63
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家具改革被理解为生活组织的一部分，家务可由家庭成员共同承担，而非仅改变装饰风格。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将家具改革联系生活组织，并转述家务由家庭成员分担的主张。",
+      "excluded_scope": "家庭已经普遍共同承担、效率民主程度已有实测或姓名异写已解决。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-094",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 65,
+        "end": 65
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——设计者通过跨国考察学习制图、生产和教育流程，技能迁移包括组织方法。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述跨国考察学习制图生产设计教育和博物馆经验。",
+      "excluded_scope": "所有流程已经成功迁移、完整行程任职年表及教学效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-095",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 67,
+        "end": 67
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——中等价位家具工作室在找到制造商前终止，模型完成并不等于实现批量生产。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分中价家具量产目标模型制作与未找到厂商即终止的活动。",
+      "excluded_scope": "模型已经批量生产、各风格归属和阶层消费效果已独立验证。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-096",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 71,
+        "end": 71
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——邮购与杂志被用于扩大家具受众，但缺少分销、市场和使用场景仍限制量产。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述杂志邮购推广及分销市场使用场景不足下未量产的情况。",
+      "excluded_scope": "Eva椅影响归属年代已核实、后世影响与未量产全部因果已确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-097",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 73,
+        "end": 73
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——本章明确没有证据确认包豪斯对特定工作室的具体影响，形式相近不能自动建立师承关系。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章明确称没有证据确认包豪斯对该工作室的具体影响。",
+      "excluded_scope": "形式相近可确立师承、留学生中文姓名及所有就读年表已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-098",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 81,
+        "end": 81
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——基础设计思想通过教材与译文进入小学课程，知识传播不只限专业设计学校。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述基础设计教材及译文思想进入小学课程。",
+      "excluded_scope": "人名书名译法年代及全国课程采用范围与效果已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-099",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 83,
+        "end": 83
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——国家展馆把现代建筑方法与传统开放构造和网格元素结合，建筑是国家形象表达的一环。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章把国家展馆的现代建筑方法与传统开放结构网格元素联系。",
+      "excluded_scope": "借鉴等于全部设计归属确认、委托唯一适任者排名或形象传播效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-100",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 93,
+        "end": 93
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——百货室内展示参与形成新的消费想象，昂贵陈列并不代表所有顾客都能采用。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者引述百货室内陈列与新消费群体想象的关系。",
+      "excluded_scope": "首百货设计师人名优先权及消费阶层形成因果已证实、人人都能购买。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-101",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 103,
+        "end": 103
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——厨房家电的采用受价格、空间和消费者理解影响，销售技术存在不等于家庭普及。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者以价格空间和顾客理解说明部分厨房设备销售限制。",
+      "excluded_scope": "燃气与电饭锅译法正确、大部分家庭负担能力及销售比例已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-102",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 107,
+        "end": 107
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——有限电器条件下的厨房改革侧重姿势和动作组织，效率不必只由增添设备实现；比例与效果未独立核实。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述有限设备下厨房改革关注姿势动作的计划。",
+      "excluded_scope": "该计划已实测提高效率、日本领先称谓及跨国普及率口径已核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-103",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 113,
+        "end": 113
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——住房改革把功能需求从访客转向家庭成员，并在震灾后强调家具简化牢固；政策倡导不等于强制实际改变。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者转述住房改革强调家庭功能与简化牢固家具，并区别倡导和强制。",
+      "excluded_scope": "政策已经普遍实施、六主题译法与震灾损失及改革效果已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-104",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 123,
+        "end": 123
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——民艺展馆把不同建筑与家具传统组合，展览呈现也改变了民艺原有的普通日用品定义。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述民艺展馆混合建筑家具传统，并引述其与日用品定义的张力。",
+      "excluded_scope": "全部工会成员署名年表及莫里斯影响已确认、展馆代表所有民艺消费。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-105",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 125,
+        "end": 125
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——柳宗悦对量产西式家具的支持与此前反机器立场并存，应记录思想变化而非归为固定反工业标签。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章记述柳宗悦支持批量西式家具并要求体现日本特色。",
+      "excluded_scope": "单篇文章足以确定完整思想演变、与他人思想的反事实对照及军事运用因果已证实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-106",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 129,
+        "end": 129
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——面向普通人的民艺理念与富裕城市消费存在落差，市场的阶级和性别结构影响产品实际定位。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者转述民艺普通人理念与富裕城市消费及阶级性别结构的落差。",
+      "excluded_scope": "只属于富人的绝对概括、消费比例和民族凝聚实际效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-107",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 137,
+        "end": 137
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——购买模型、试验改造和专家训练构成工程学习路径，能力积累不能只由成品外形判断。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "残段仍描述购买模型试验改造及外国专家参与的工程学习路径。",
+      "excluded_scope": "损坏日期可补全、第一军舰与全部工程自主能力或缺失规格比较已确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-108",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 145,
+        "end": 145
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——客舱由家具公司与日本纺织企业等协作，交通内饰的贡献包含不同工艺生产者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者分别记述家具公司与日本纺织企业参与客舱装饰。",
+      "excluded_scope": "一流评价已实测、全部交通内饰署名与企业完整贡献已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-109",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 153,
+        "end": 153
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——流线型外壳的潜在节能收益可能不足以抵消维护费用，造型现代感与运行成本须分开。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者报告特定流线外壳节省燃料不足抵维护费的情况。",
+      "excluded_scope": "车型年份译法或费用已有独立测试、所有流线造型均不经济。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-110",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 159,
+        "end": 159
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——军用车辆合同和补助支持初期生产能力，后续技术再用于一般市场；历史政策范围未外核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将军用车辆补助与早期生产及后来民用技术应用联系。",
+      "excluded_scope": "补助法律现行有效、全部条文年代与批产规模及单一政策因果已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-111",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 163,
+        "end": 163
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——汽车体系包括零件质量、维修服务、备件销售及付款方式，整车制造依赖配套组织；没有美国便不可能发展为反事实不采。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将汽车生产联系零件质量维修备件销售和付款组织。",
+      "excluded_scope": "没有美国便不可能发展的反事实成立、产量与首次引进等排名已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-112",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 169,
+        "end": 169
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——少量原型可成为后续市场车型依据，原型数量和量产数量应分别记录；企业日期另列疑点。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分少量原型与后续市场车型。",
+      "excluded_scope": "三辆1400辆及企业年表已外核、1933部门与1931分立冲突或人物混名已解决。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-113",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 175,
+        "end": 175
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——航空工程研究和教育帮助本地人员承担设计工作，人才形成与项目经验结合。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述研究教育和项目经验使本地工程人员逐渐承担设计。",
+      "excluded_scope": "飞机首例名称和年代已核实、完全替代外来人员及自主技术比例已确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-114",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 181,
+        "end": 181
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——制造业的军用创新与商业航空经营有联系但并非同一任务，航空服务仍可采用进口产品。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分军用设计与商业航空运营，并记述后者使用外购飞机。",
+      "excluded_scope": "最伟大或首家排名、企业合并许可生产年表与全部机型已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-115",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 199,
+        "end": 199
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——面对庞大字符集，字形风格实验可先用于标题海报等，而非立即形成完整印刷字体库。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把庞大字符集与先在标题海报封面上实验字形风格联系。",
+      "excluded_scope": "已有完整字库、字符精确数量与全部文字分类及广告效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-116",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 203,
+        "end": 203
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——阅读方向约定影响横排文字组织，文字技术不仅涉及单个字形；政府规定时点未独立核实。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者讨论横排阅读方向约定对文字组织的影响。",
+      "excluded_scope": "战时政府规定年代适用范围及圆满解决全部排字问题已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-117",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 230,
+        "end": 230
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——整体书籍设计同时考虑文字插图、字体、纸张、封面和版画，视觉质量不只在封面。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述书籍设计同时考虑文本插画字体纸张封面版画。",
+      "excluded_scope": "视觉质量排名和所有作品贡献或色数已有独立作品检查。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-118",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 232,
+        "end": 232
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——设计月刊交流书籍形式、排版和国外信息，专业出版成为持续学习渠道。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述设计月刊讨论书籍样式排版字体插画并提供国外信息。",
+      "excluded_scope": "刊物人名题名日期已外核、读者学习及师承影响效果已证实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-119",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 238,
+        "end": 238
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——彩色海报制作需要多道工序，视觉复杂度依赖印刷组织；35工序和首例仅原文。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章以彩色海报制作说明丰富色彩与多道印刷工序的关系。",
+      "excluded_scope": "35道工序及任教身份比赛人数首例均已核实、更多工序必然质量更佳。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-120",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 242,
+        "end": 242
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——企业海报把服饰、家具和产品目录同置一景，以人物活动串联多类商品及室内风格。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述海报将服饰家具目录和人物活动置于同一场景。",
+      "excluded_scope": "广告销售效果及全部任职年月已核实、图中物件能代表全国住宅。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-121",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 262,
+        "end": 262
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——摄影海报由艺术指导、设计师和照相工作室合作，广告成果不能只归给一个创作者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "残段仍明确分别列出海报主导设计和照相工作室的贡献。",
+      "excluded_scope": "首裸身首凹版优先权、人名译法及技术性能与女性地位已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-122",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 266,
+        "end": 266
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——摄影进入广告后绘画传统仍继续，媒介发展并非必然完全替代。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者记述摄影海报兴起后绘画传统仍继续。",
+      "excluded_scope": "文字作用微乎其微适用于所有海报、画面风尚证明全体女性生活变化。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-123",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 278,
+        "end": 278
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——商业设计资料集汇集橱窗、标识、字体及海报，让设计者和客户接触跨国范例。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述商业设计资料集汇集跨国橱窗招牌字体海报供设计和商业人员接触。",
+      "excluded_scope": "24册及编委归属销量排名和深远影响均已独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-124",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 280,
+        "end": 280
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——范例资料同时承担学习、接触国际变化与本地设计发展的任务，范例不等于照搬许可。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将范例资料用途列为视觉学习接触国外趋势和本地现代设计发展。",
+      "excluded_scope": "资料提供复制许可或已证明全部设计者学习成效。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-125",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 286,
+        "end": 286
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——企业标志、定制文字、包装、橱窗与刊物由创意部门统筹，识别形成于多载体实践。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述企业标志定制文字包装橱窗广告刊物等多载体设计。",
+      "excluded_scope": "公司首例人名和刊物年表已核实、所有载体均由同一人创作或品牌效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-126",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 291,
+        "end": 291
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——包装纸图案和广告设计参与品牌形象建立，设计工作同时包含摄影人员合作。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将包装纸广告联系品牌形象，并记述设计者与摄影人员合作。",
+      "excluded_scope": "公众认可已有测量、乔治教皇译名及全部影响链和署名已确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-127",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 297,
+        "end": 297
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——海报将放大文字与木版图像统一，设计者可按项目采用不同方法而不附属单一风格。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述海报放大文字与木版图像统一，并强调不同项目方法差异。",
+      "excluded_scope": "姓名工作室沿革已外核、完全没有任何风格影响或全国知名度已确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-128",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 310,
+        "end": 310
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——电影海报把人物图像、粗体文字和留白组织为概念构成，区别于直接复述剧情。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者分析人物粗体文字留白组成海报构图而非直接复述剧情。",
+      "excluded_scope": "剧情疑译正确、完全不借鉴欧洲或影响力排名已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-129",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 318,
+        "end": 318
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——先锋刊物以文字倒置、分隔线、拼贴和不同文字系统进行实验，版面本身参与艺术表达。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述先锋刊物文字倒置分隔线拼贴和罗马字片假名的版面实验。",
+      "excluded_scope": "刊物频次与理论术语准确、相似期刊构成确定师承。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-130",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 328,
+        "end": 328
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——字体大小、拟声字及抽象图形用于表达声音情绪，文字可兼具语言和视觉角色。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "续接段描述诗集通过不同字体尺寸拟声字及抽象图形表达声音情绪。",
+      "excluded_scope": "拟声字完全没有意义属于普遍语言事实、书籍题名及全部参与者归属已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-131",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 334,
+        "end": 334
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——先锋艺术成员也承接插画、页边及橱窗商业工作，实验与谋生实践并存。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者记述先锋成员也从事杂志插画页边和橱窗商业设计。",
+      "excluded_scope": "具体企业产品年表已外核、商业工作意味着放弃所有实验立场。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-132",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 354,
+        "end": 354
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——摄影书通过多角度表现工业结构，并把物体材料用于书籍形式；作品年代和署名疑点不确认。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述摄影书多角度表现工业结构以及以金属参与书籍形式。",
+      "excluded_scope": "1993年代署名与材料已独立验物核实、与欧洲作品相似即确定影响。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-133",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 356,
+        "end": 356
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——商业摄影借助角度、灯光、焦距和蒙太奇形成不同意境，摄影不是单纯替代绘画载体。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述商业摄影使用蒙太奇角度灯光和焦距形成意境。",
+      "excluded_scope": "杉浦康平人物归属及首家工作室年代已确认、经营成功只有该技术原因。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-134",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 366,
+        "end": 366
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——商品摄影广告也呈现临时住房和日常劳动，但人物是否震灾幸存者仅属猜测。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述商品广告中的临时棚屋和洗衣劳动，并保留幸存者猜测。",
+      "excluded_scope": "人物确为震灾幸存者、产品全国知名度或社会功能效果已实测。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-135",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 374,
+        "end": 374
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——摄影理论主张结合本地文化而非盲目复制欧洲，方法迁移需要语境转换。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者转述摄影理论主张切合本地文化而不盲目复制欧洲。",
+      "excluded_scope": "所有方法迁移必然采用同一转换流程、人名及观点实际执行效果已核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-136",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 376,
+        "end": 376
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——海报把模特照片与手绘彩色围巾及双语文字结合，摄影构图可以保留诗意表达。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述模特照片手绘彩色围巾与日英文字并置的海报。",
+      "excluded_scope": "诗意评价具有统一受众效果、19世纪30年代时点及全部借鉴署名已确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-137",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 384,
+        "end": 384
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——多用途工作室集合摄影、评论、制片和平面人才，同时经历成员退出和重建，团队名称不代表人员始终不变。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者记述多专业工作室成员退出重建及广告新闻宣传交叉任务。",
+      "excluded_scope": "人名室内设计师译法及先锋优先权已核实、成员从未变化。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-138",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 386,
+        "end": 386
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——外语画报将传统景物与工业生活照片结合面向国外，图片选择服务旅游和国家形象。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述面向国外的画报以传统景物和工业照片组织旅游国家形象。",
+      "excluded_scope": "发行频次规模已外核、全部国外读者同样接受宣传或实际工业成绩由图片证实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-139",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 390,
+        "end": 390
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——摄影师和平面设计者协作制作蒙太奇海报，图片拍摄与版面组织分别有贡献。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者分别记述摄影拍摄与平面设计合作制作蒙太奇广告。",
+      "excluded_scope": "艺术总监姓名公司名和年份已核实、所有项目贡献可只归给一人。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-140",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 392,
+        "end": 392
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——宣传刊物网络参与日本扩张计划，现代视觉方法不能独立视为社会进步。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将宣传出版网络联系日本扩张计划。",
+      "excluded_scope": "宣战及国外法制译词准确、视觉现代意味着扩张正当或各刊年表已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-141",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 411,
+        "end": 411
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——列车以色彩、流线外壳与室内设计塑造旅游现代感，并用于帝国形象宣传；实际速度舒适度未测。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述列车色彩流线外壳内饰与旅游和帝国形象宣传的联系。",
+      "excluded_scope": "最摩登排名与速度舒适度已有实测、殖民宣传证明统治利益成立。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-142",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 419,
+        "end": 419
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——殖民教育中的制图和手工课程传递技能，也与语言同化及统治目标结合，两者应同时记录。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将殖民教育的制图手工课程与语言同化目标并列描述。",
+      "excluded_scope": "设计领军人物日本台湾指代正确、教育收益可抵消统治或全部学习效果已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-143",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 423,
+        "end": 423
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——人力推车与蒸汽铁路形成运输补充，平台和轨距围绕乘客货物任务组织；载荷数值仅原文。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述人力推车平台轨道服务乘客货物并补充蒸汽铁路。",
+      "excluded_scope": "四人450磅载荷线路覆盖及取代年表已外核、运输安全效率已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-144",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 429,
+        "end": 429
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工艺调查、设计作品和市场销售试图连接乡村生产与外部市场；复苏效果仅作者引述。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者叙述工艺调查设计销售连接乡村与外部市场，并引述复苏解释。",
+      "excluded_scope": "颜水龙是外国移民、机构年份及乡村增长实际因果已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-145",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 431,
+        "end": 431
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——工艺推广提出复现经典纪念品与传统基础上设计新产品两条路径，后续跨图续接保留。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "残段明确列出复现经典工艺为纪念品的第一策略并开始第二策略。",
+      "excluded_scope": "该条引文已完整覆盖第二策略、世界第二排名及增收效果已核实。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-146",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 440,
+        "end": 440
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——战时金属替代需求推动竹制品展示，本地材料的使用也受军事资源条件影响。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将战时金属替代需求联系竹制品及地方展览。",
+      "excluded_scope": "19世纪初中心年表及机构译名已核实、竹替代性能安全和环保效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-147",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 448,
+        "end": 448
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——包装与城市标识等展览以跨地比较推动产品质量，但殖民当局同时借其证明统治收益。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述包装标识等跨地展览的质量目标与殖民收益宣传并存。",
+      "excluded_scope": "宣传证明殖民收益真实、展览确已提高质量或具体年表已外核。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-148",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 454,
+        "end": 454
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——展会带来海报街标及城市广告布置，宣传图形扩展到多种街头设施。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者列举展会海报街标及街头设施上的广告布置。",
+      "excluded_scope": "展览大小比较正确、全地区广告均普及或城市效果已统计。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-149",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 478,
+        "end": 478
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——橡胶鞋借传统鞋形适应本地市场，新材料产品不一定放弃既有使用形式。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章记述橡胶鞋采用当地传统鞋形面向本地市场。",
+      "excluded_scope": "所有人物企业报刊译名及销量已核实、节俭劳动是创业成功唯一原因。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-150",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 482,
+        "end": 482
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——消费合作运动把学校、消费者组织和信用合作结合，商品自主也依靠教育与融资组织。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述消费合作运动与学校消费者协会信用合作社的组织联系。",
+      "excluded_scope": "人物社区名年表已外核、抵制实际效果或融资普及程度已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-151",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 488,
+        "end": 488
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——报刊利用不同字号形成视觉层级，多文字版本的选择同时关联不同读者群。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述报刊不同字号层级及不同文字版本面向不同读者群。",
+      "excluded_scope": "日本政府机构归属首份韩文报及刊物谱系已确认、读者阶层比例已有统计。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261126-152",
+      "target": "ku-publication-design-history-ch36-japan",
+      "doc_id": "design-history-ch36-japan",
+      "location": {
+        "start": 492,
+        "end": 492
+      },
+      "source_ref": "02-sources/design-history-ch36-japan/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——报纸从混合文字转向韩文以扩大可阅读人群，同时保留外语版本，语言选择影响信息接触。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将转用韩文的意图联系扩大可阅读人群，并记述并行英文版。",
+      "excluded_scope": "创刊年份题名谱系已外核、真实覆盖增加及政治意识效果已测量。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-japan-20261127"
+}

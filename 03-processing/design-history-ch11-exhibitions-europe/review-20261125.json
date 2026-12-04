@@ -1,0 +1,151 @@
+{
+  "review_id": "rev-20261125-design-history-ch11-exhibitions-europe",
+  "reviewer": "agent",
+  "scope": "source_text_entailment",
+  "date": "2026-11-25",
+  "result": "reviewed_at_source_level",
+  "verification_status": "source_backed_only",
+  "independence_group": "g1-设计史-综述教材",
+  "metadata_gaps": [
+    "authors",
+    "published_date",
+    "identifier"
+  ],
+  "image_review": "not_performed",
+  "external_review": "not_performed",
+  "human_review": "not_recorded",
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-012",
+      "old_evidence_id": "ev-19f681a6fc174cb6",
+      "location": {
+        "start": 26,
+        "end": 26
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "巴黎百货商店被描述为通过集中商品和举办音乐会、展览等活动连接消费与文化生活。"
+    },
+    {
+      "evidence_id": "ev-20261125-013",
+      "old_evidence_id": "ev-6c019f2aba3cb01c",
+      "location": {
+        "start": 28,
+        "end": 28
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "1867年博览会中的廉价住房和日用品展示使设计讨论延伸到劳动阶级需求，效果仍为作者解释。"
+    },
+    {
+      "evidence_id": "ev-20261125-014",
+      "old_evidence_id": "ev-08aaff5d2b63f1e0",
+      "location": {
+        "start": 46,
+        "end": 46
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "施耐德实验室被描述为同时监督现有产品、考察新建议并推动工序标准化。"
+    },
+    {
+      "evidence_id": "ev-20261125-015",
+      "old_evidence_id": "ev-ed0fdebbaf9575b6",
+      "location": {
+        "start": 74,
+        "end": 74
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "海报生产中艺术家可能为后加文字预留位置，字体与绘画并不总由同一人完成。"
+    },
+    {
+      "evidence_id": "ev-20261125-016",
+      "old_evidence_id": "ev-e156b0e09f953408",
+      "location": {
+        "start": 107,
+        "end": 107
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "德国博物馆论争在历史典范和现代生产过程作为设计资源之间形成分歧。"
+    },
+    {
+      "evidence_id": "ev-20261125-017",
+      "old_evidence_id": "ev-3c17204f50d15d33",
+      "location": {
+        "start": 147,
+        "end": 147
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "索耐特椅以部件运输并在目的地组装，被本章作为适于出口的生产运输方式。"
+    },
+    {
+      "evidence_id": "ev-20261125-018",
+      "old_evidence_id": "ev-704695b18e1eb3e6",
+      "location": {
+        "start": 160,
+        "end": 160
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "索耐特通过少类别可互换构件构成多样产品，延伸到不同用户所需的专门座椅。"
+    },
+    {
+      "evidence_id": "ev-20261125-019",
+      "old_evidence_id": "ev-6b7192ae52204004",
+      "location": {
+        "start": 189,
+        "end": 189
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "岗茨电动地板打蜡机的刷子被描述为适合家具下、拐角和难接近位置，未经实测确认节能程度。"
+    },
+    {
+      "evidence_id": "ev-20261125-020",
+      "old_evidence_id": "ev-ca8b38df942830e6",
+      "location": {
+        "start": 225,
+        "end": 225
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "意大利工业博物馆以展示、讲座和附属制作工作室结合工程与艺术学习。"
+    },
+    {
+      "evidence_id": "ev-20261125-021",
+      "old_evidence_id": "ev-6fb51e702f5deccb",
+      "location": {
+        "start": 257,
+        "end": 257
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "写作球被描述为最初面向失聪和失明者设计，后来进入更广的办公室市场；不据此验证具体可用性。"
+    },
+    {
+      "evidence_id": "ev-20261125-022",
+      "old_evidence_id": "ev-d0ac62210bba001d",
+      "location": {
+        "start": 281,
+        "end": 281
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "本章明确区分爱立信改良推广电话设计与单体听筒构想的发明权，不将二者混为首创。"
+    },
+    {
+      "evidence_id": "ev-20261125-023",
+      "old_evidence_id": "ev-a57cb0910c3138d6",
+      "location": {
+        "start": 330,
+        "end": 330
+      },
+      "decision": "accepted_as_source_report",
+      "reason": "引文直接支持该要点，或要点已明确归因作者并限制结论范围。",
+      "point": "作者指出博览会展品可能遗漏希腊的造船能力，因此展览评价并不能完整代表一国技术。"
+    }
+  ]
+}

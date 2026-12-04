@@ -1,0 +1,84 @@
+{
+  "doc_id": "design-history-ch29-cuba-mexico-brazil",
+  "source": {
+    "path": "02-sources/design-history-ch29-cuba-mexico-brazil/full.md",
+    "sha256": "bb34c539ba134dfd9a27c306b608e00a8efb0676cef8f4e110a870b1b1b63032",
+    "line_count": 885
+  },
+  "scope": {
+    "blocks_total": 38,
+    "blocks_read": 38,
+    "read_status": "full_text",
+    "images_archived": 18,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 885,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 38,
+    "mentions": 0,
+    "candidates": 7,
+    "ku_applied": 1,
+    "evidence_collected": 36,
+    "candidates_rejected_after_review": 4,
+    "candidates_deferred_after_review": 1,
+    "candidates_no_delta_after_review": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "e727e33794f48a625178dc7032398a911f5b968d3441b13e4c825f62a72830cf"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "ce22d182067332ac5b30fdcbf3f18f3bb8d28f5ed58dd1d1c46644d1c198d971"
+    },
+    {
+      "file": "candidate-review-africa-asia-20261126.json",
+      "sha256": "d399550343920102d1db4d14bf57cfad81a247c4b376917697fbe05f4fe40404"
+    },
+    {
+      "file": "candidate-review-remaining-20261126.json",
+      "sha256": "95a7d1e5badd91097c9a62891dd03d349494debe75fa25f5e7babb6bb3359447"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "e2af8cdef6a6de2881cec33a47641beb74adb2ce0581a0dd6389be771309284d"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "92c3696bb491e6b09d73c4c1f36bb6357a3dfcf9e11c46904943c94f9cfe1a86"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "c4613de1c77cdd6eda0763470964cf3d2f3692d77eba175de4b8dd05e7bd77de"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "2b19a5d01bfd9ade059f6552faac20afd9a4c7ce58880168e559c73f2bd73da5"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "3e4d804c5db5c31bd6b9e46426554d3359aff7f68013d4fc80c47ca7af81c943"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "a77e61c9bcbc6ea2afd2e999f942c3c5258bae73395c5e96151adcace871c8ba"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-africa-asia-20261126.json",
+    "result": "candidate_reviewed_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  }
+}

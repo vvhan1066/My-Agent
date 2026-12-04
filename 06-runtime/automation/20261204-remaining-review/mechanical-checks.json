@@ -1,0 +1,67 @@
+[
+  [
+    "change-set 已批准且字段齐全",
+    true,
+    ""
+  ],
+  [
+    "staged_file 存在",
+    true,
+    ""
+  ],
+  [
+    "staged evidence 每行可解析",
+    true,
+    ""
+  ],
+  [
+    "evidence 9 字段齐全",
+    true,
+    "缺字段: []"
+  ],
+  [
+    "evidence_id 格式合法且批次内不重复",
+    true,
+    "非法: [] 重复: []"
+  ],
+  [
+    "状态迁移合法（只允许 collected → applied）",
+    true,
+    "非法起始状态: []"
+  ],
+  [
+    "source_ref 指向的文件存在",
+    true,
+    "缺失: []"
+  ],
+  [
+    "location 合法",
+    true,
+    "非法: []"
+  ],
+  [
+    "quote 是覆盖行的逐字子串",
+    true,
+    "不符: []"
+  ],
+  [
+    "claim_id 可解析",
+    true,
+    "悬空: []"
+  ],
+  [
+    "target_file 可解析",
+    true,
+    ""
+  ],
+  [
+    "evidence_id 不与目标文件重复",
+    true,
+    "冲突: []"
+  ],
+  [
+    "每条证据都有日志 target 映射",
+    true,
+    "缺映射: []"
+  ]
+]

@@ -1,0 +1,30 @@
+{
+  "title": "工艺训练如何转化为工业原型",
+  "subtitle": "1919—1930年包豪斯设计教育的组织机制及其限度",
+  "date": "2026-11-30",
+  "audience": "设计史论课程论文",
+  "sources": [
+    "design-history-ch21-weimar-germany",
+    "design-history-supplement-prefaces"
+  ],
+  "knowledge_units": [
+    "ku-publication-design-history-ch21-weimar-germany",
+    "ku-publication-design-history-supplement-prefaces"
+  ],
+  "claims": [],
+  "evidence": [
+    "ev-20261125-228",
+    "ev-20261125-229",
+    "ev-20261125-231",
+    "ev-20261125-232",
+    "ev-20261125-235"
+  ],
+  "status": "draft",
+  "body_han_excluding_citations_notes_headings": 5115,
+  "body_nonwhitespace_excluding_citations_notes_headings": 5619,
+  "external_references": 10,
+  "bibliographic_entries": 12,
+  "knowledge_status_unchanged": true,
+  "length_target": "用户最新要求正文5000字左右；低于最初6000字课程底线",
+  "base_version": "20261130-bauhaus-paper-draft/书目修订版"
+}

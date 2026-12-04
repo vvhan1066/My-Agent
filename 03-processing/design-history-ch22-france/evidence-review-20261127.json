@@ -1,0 +1,410 @@
+{
+  "scope": "source_attributed_points_only",
+  "evidence_total": 21,
+  "evidence_applied": 21,
+  "evidence_collected_remaining": 0,
+  "whole_card_status": "source_backed_only",
+  "whole_card_status_changed": false,
+  "decisions": [
+    {
+      "evidence_id": "ev-20261125-248",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 19,
+        "end": 19
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——百货公司的工作室把家具、室内服务与成组房间展示结合，夏洛特·乔森特-吉列尔担任艺术指导。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述百货公司工作室提供家具和室内服务，并按房间展示，且明确提及夏洛特担任美术总监。",
+      "excluded_scope": "各机构全部任职、人物拼写生卒及沙龙缩写已核实，或所有展示都产生销售成效。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-249",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 63,
+        "end": 63
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——黎明宫由不同设计者分工完成，但业主很快改造，不能仅以艺术创新推论使用者接受。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章分别叙述陶伯-阿尔普、汉斯·阿尔普和凡·杜斯伯格的空间分工，以及业主很快改造装饰。",
+      "excluded_scope": "业主意见等于所有使用者的接受程度、改造确切时间与范围已独立核实，或艺术创新必然被欢迎。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-250",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 108,
+        "end": 108
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——格雷将悬臂阅读桌、可调书撑、旋转抽屉和收纳结构联系日常方便与舒适；效果仍为原文描述。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述格雷的收纳、旋转抽屉及带旋转臂和可调书撑的阅读桌，并将方便舒适作为设计基本点。",
+      "excluded_scope": "具体人体工学和日常使用效果已测试，或勒·柯布西耶等人的影响已获因果证实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-251",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 110,
+        "end": 110
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——格雷的移动家具包含升降和折叠结构，部分设计直到晚年才进入批量生产，原型可能性不等于当时量产。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述格雷移动家具的升降折叠结构，并区分可批量生产与部分作品晚年才批量生产。",
+      "excluded_scope": "首批钢管家具的优先权、量产确切型号数量日期、米其林形象别名或柔软舒适度已核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-252",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 114,
+        "end": 114
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——贝里安、勒·柯布西耶和皮埃尔·纳雷的家具以合作方式完成，并联系建筑委托和厂商产品目录。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将贝里安与原文称勒·柯布西埃、皮埃尔·纳雷者的家具写为合作，并联系建筑委托和索耐特目录。",
+      "excluded_scope": "段首工作室先后与人物译名已经校勘、单件家具精确构造和完整作者归属已独立确认。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-253",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 119,
+        "end": 119
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——现代艺术家联盟包含不同职业和奢侈工艺成员，作者明确指出其并无统一的大众住宅或批量生产立场。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者列出现代艺术家联盟的多种职业，并认为成员未形成统一的大众住宅或批量生产立场。",
+      "excluded_scope": "该联盟所有时期均无统一立场、其工业贡献排名已测量，或成员名单及成立原因全获独立核实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-254",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 130,
+        "end": 130
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家居艺术沙龙通过竞赛和论坛联系消费者、工程师及设计师，也将机构使用的机器介绍到家庭市场。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述家居沙龙以竞赛论坛联系消费者、工程师及设计师，并鼓励制造商采纳原为机构开发的机器。",
+      "excluded_scope": "机器已进入家庭市场或普及、论坛确实大幅促进发明，或家庭劳动效率已经提高。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-255",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 132,
+        "end": 132
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——家居沙龙从展示单件设备转向整体家居、公寓及连续厨房设备组合。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述家居沙龙提倡整体家居和公寓设计，并转述厨房功能被组织为连贯设备组合的解释。",
+      "excluded_scope": "所有法国家庭均采用该布局、沙龙导致厨房改变的独立因果，或科学管理带来实测效率提升。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-256",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 140,
+        "end": 140
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——铁路设计策略将机车客车、站房和海报宣传纳入协调范围，不只是单一交通工具外观。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章把机车客车、站房与铁路海报宣传纳入相互协调的设计叙述。",
+      "excluded_scope": "铁路机构法定名称、人物生卒和型号全部核实，或最复杂及缺乏流线型等评价成立。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-257",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 146,
+        "end": 146
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——可收纳硬顶的设计与车身制造由不同专业参与；发明优先权和原文参军措辞均未核。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者区分硬顶发明与车身设计的参与者，并描述硬顶可收入车厢的方案。",
+      "excluded_scope": "世界第一、专利内容和确切年份已查证，或参军措辞、造型师排名与全部客户范围正确。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-258",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 170,
+        "end": 170
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——雪铁龙C型系列通过不同座位布局调整车体，并有运输用途改装；原文性能和首例不据此确认。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述C型系列以座位布局改变车体，并有为运输用途改装的车身。",
+      "excluded_scope": "各型号座位数量与位置已独立核实、欧宝仿制方向成立，或第一款德国量产车与欧洲全钢车身优先权。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-259",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 174,
+        "end": 174
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——2CV在本章中被区分为战前原型与1948年市场投放，不把设计时间等同上市时间。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者在2CV叙述中明确区分战前原型阶段与1948年市场投放，支持不把设计时间直接当作上市时间。",
+      "excluded_scope": "1948已独立外核、博兰格尔任期与收购时间均正确，或飞机灵感及破产原因已有独立证明。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-260",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 196,
+        "end": 196
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——殖民展览以统计图表、立体模型和建筑复制品呈现教化成就；这些是宣传表征，不能替代实际福利证明。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者把建筑复制、图表及立体模型解读为殖民展览争取公众支持的宣传手段。",
+      "excluded_scope": "殖民统治实际改善健康福利、展厅忠实代表当地社会或文化，或统计数字可以直接作为成效证据。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-261",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 210,
+        "end": 210
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——诺曼底内饰设计涉及材料、空间和间接照明等多项协作，不宜只按船体外形归属单一设计者。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章分别叙述诺曼底号室内的空间、材料、艺术面板及间接照明安排，存在多位参与者。",
+      "excluded_scope": "整船或所有内饰归一个作者、全部材料尺寸及个人归属已独立核实，或照明与空间体验已实测。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-262",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 236,
+        "end": 236
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——摄影师同时参与新闻人物报道、跨页广告和设计杂志封面，图像技术跨越不同商业场景。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述摄影师参与人物报道、跨页广告和设计杂志封面等多种商业场景。",
+      "excluded_scope": "每一摄影师都参与全部媒介、人物生卒及搭档时期已核实，或艺术兴趣造成特定传播效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-263",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 263,
+        "end": 263
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——作者将卡桑德拉的片段图文解释为让读者补足信息、删除无关细节的语言；易理解并未获得本轮测试。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将卡桑德拉的片段图文解释为省略细节、以部分代整体并要求观众补足信息的修辞方式。",
+      "excluded_scope": "观众一定正确补全、理解更快或更简易，或海报中的速度形象证明真实新闻传输速度。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-264",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 269,
+        "end": 269
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——卡桑德拉将字体、透视线、绘画和照片拼贴纳入海报构图，文字不只是图外附加。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述卡桑德拉把透视线、绘画或照片拼贴与字母一起组织到海报构图内。",
+      "excluded_scope": "所有海报均用同一技法、每件制作媒介与年代已独立核实，或透视必然提升传播效果。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-265",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 303,
+        "end": 303
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——毕弗体被定位于广告和画册的现代感表达，设计者的实用性主张不等于普遍阅读效果。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者将毕弗体与广告画册的现代感联系，并转述设计者对其实用性如铁路标志的主张。",
+      "excluded_scope": "普遍阅读效果、字体的实际使用规模和销量，或第一张海报及获奖年代全部准确。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-266",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 305,
+        "end": 305
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——佩尼奥体被设想用于书籍和展示，字形实验与具体用途及展览推广相联系。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章将佩尼奥体写为设想用于书籍与展示的字形实验，并叙述其展览推广。",
+      "excluded_scope": "书籍阅读效果、发布及展览官方身份已独立核实，或优雅威严等评价是可测事实。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-267",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 309,
+        "end": 309
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——设计杂志使用铸字厂目录中的字体，通过编辑内容和创新布局同时传播印刷文化及产品认知。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "作者描述设计杂志以印刷史等编辑内容和创新布局使用铸字厂目录字体，并意在使读者熟悉它们。",
+      "excluded_scope": "读者实际认识或购买字体的效果已测量、所有字体均出自该目录已独立核实，或受德国刊物影响的猜测成定论。",
+      "point_narrowed": true,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    },
+    {
+      "evidence_id": "ev-20261125-268",
+      "target": "ku-publication-design-history-ch22-france",
+      "doc_id": "design-history-ch22-france",
+      "location": {
+        "start": 311,
+        "end": 311
+      },
+      "source_ref": "02-sources/design-history-ch22-france/full.md",
+      "before_status": "collected",
+      "after_status": "applied",
+      "previous_interpretation": "支持：本章叙述——样本书与平面工作室把字体放进文本、图像和实际委托情境，字体推广不限于展示字母表。 不支持：独立证实历史事实、优先权、现代可用性或因果效果；不消除原文疑点。",
+      "accepted_scope": "本章描述样本书把字体与作者文本及视觉表达结合，工作室再将字体用于广告和出版委托。",
+      "excluded_scope": "字体吸引力或销量确有提升、样本书精确题名与人物生卒已独立核实，或每次委托均出于同一推广动机。",
+      "point_narrowed": false,
+      "verification_level": "source_backed_only",
+      "reviewer": "agent",
+      "reviewed_at": "2026-11-27"
+    }
+  ],
+  "checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-evidence-france-britain-20261127"
+}

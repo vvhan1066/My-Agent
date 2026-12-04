@@ -1,0 +1,54 @@
+{
+  "doc_id": "design-history-vol2-contents",
+  "source": {
+    "path": "02-sources/design-history-vol2-contents/full.md",
+    "sha256": "997507f3219dd6ace53db99a1c9a68ed5f5551887b29126e9da093ca60b3eb8d",
+    "line_count": 73
+  },
+  "scope": {
+    "blocks_total": 5,
+    "blocks_read": 5,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 73,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 5,
+    "mentions": 0,
+    "candidates": 1,
+    "ku_applied": 0,
+    "evidence_collected": 0
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "639948398e08d1f36eddb1e4367a8940bb99d23119bcd2a39a6e4cae2fb47bdc"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "4bc94d1e8325d9d74f8592f57956f8f4b6f3e4498bee86658d56201b75929f47"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "23862de9092066c899de83857cfc1c2417c6b874abe7bb542bd7fae7b5b4aca4"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "eba463f78985ae20093391cb438ebca060ae1398331d618d95d0c99ace0df449"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "68b9469d7395ab42c77643fe6f61c8fef78c1a450cff53758e57cde56949c12e"
+    }
+  ]
+}

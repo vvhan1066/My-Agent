@@ -1,0 +1,71 @@
+{
+  "doc_id": "undated-su-accessible-campus-wayfinding",
+  "source": {
+    "path": "02-sources/undated-su-accessible-campus-wayfinding/full.md",
+    "sha256": "00ae6b192fe844b4431be1496ad0a92ba583112df5801e9c416b0c9b5b4afd88",
+    "line_count": 128
+  },
+  "scope": {
+    "blocks_read": 13,
+    "images_read": 0
+  },
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 13,
+    "mentions": 2,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 6
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "36856a248b654000726dc7da87bce8ea0eca1cdadb33a869d78ff284408b97e1"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "7feb0fd4f223f2b31ac104d66c8bd275e749eb92f8137678c55482f80dff0087"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "2e1b788cbb506bb724f8144dd3f0de7fe82b92cb22da4618717d025b216d82a8"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "6f76a8578f586970088bc7d573c27fad106b27a6278f805048e44090f270a835"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "52c0caed08339e3a86e3d05258d4c669addf78ff07b6ab6ae7a19847a132b6d6"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "78c45f6213e6c09a95af69e8cba55b3ac0a7831dc2d69bfaabeeb8338303dbe2"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "282103f12769cbf5d787e7edd27fec44fb39811a8bd87d2818652c130d28f382"
+    }
+  ],
+  "review_status": "routine_reviewed_with_evidence_limits",
+  "review_work_package": "06-runtime/automation/20261122-review-five",
+  "topic_classification_work_package": "06-runtime/automation/20261122-publication-topics",
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "backlog_resolution": {
+    "new_ku": 0,
+    "existing_collected_applied": 6,
+    "new_evidence_applied": 0,
+    "verification_level": "source_backed_only"
+  },
+  "current_evidence_counts": {
+    "applied": 6
+  },
+  "remaining_review_counts": {
+    "deferred": 1
+  }
+}

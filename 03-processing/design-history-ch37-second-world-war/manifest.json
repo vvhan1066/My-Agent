@@ -1,0 +1,105 @@
+{
+  "doc_id": "design-history-ch37-second-world-war",
+  "source": {
+    "path": "02-sources/design-history-ch37-second-world-war/full.md",
+    "sha256": "ae2e7fe67db85a1480e21da4d816cfc259984057d82aa2e4117aad688e133c95",
+    "line_count": 877
+  },
+  "scope": {
+    "blocks_total": 69,
+    "blocks_read": 69,
+    "read_status": "full_text",
+    "images_archived": 34,
+    "images_semantically_reviewed": 34,
+    "images_review_scope": "targeted_visual_observation_with_limits"
+  },
+  "coverage": {
+    "source_lines": 877,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 69,
+    "mentions": 0,
+    "candidates": 11,
+    "ku_applied": 1,
+    "evidence_collected": 0,
+    "candidates_rejected_after_review": 7,
+    "candidates_deferred_after_review": 2,
+    "candidates_no_delta_after_review": 0,
+    "evidence_total": 100,
+    "evidence_applied": 100
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "253fa33debffc962cb3865f075e90cc3c3fd229ca704e7cfac5d564b2b7e4d5e"
+    },
+    {
+      "file": "candidate-review-20261126.json",
+      "sha256": "1f9df9c18dcf2830db35dc9c0119ef22fcee094d69d5f5aace5656bd1993ed17"
+    },
+    {
+      "file": "candidate-review-africa-asia-20261126.json",
+      "sha256": "ca2f5356f3a95a9bdb1487fee2eeef2296d4528f5d827eb869065da66127d974"
+    },
+    {
+      "file": "candidate-review-continued-20261126.json",
+      "sha256": "a1ae18ce34435108ec24f0e695f06a6a4b21a2509ad9a9ef9797635c76deaf07"
+    },
+    {
+      "file": "candidate-review-image-coverage-20261126.json",
+      "sha256": "a3229c98d848a224cc3cf4b4082d40fa97bd708ba81699ec8b310bba50bf3228"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "96c3454136929030fe01b5a0487782750d6971d2bb87fa1a45b6ec0dfd9d3e74"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "236667f643fb977d06976ae06ff4454dece479eef998ba8a951841d2e4137012"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "2ffedf5e6baf535187bb60ef0efcae4c375aa24aab66fa9e9c4db6d125014bcb"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "968958c3cba9dde6e819128f0c5d1692e3e4e985a1c08b5c2c7ca225cb4f8e9f"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "b0618add65a4639ed9372915cdfb6c4beb9d197957eee3463d8d9a01eae758d1"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "286f3d74240ede27ca6b355cd0852ad61c9ae0238fbe9a9a96d9f2208c048f1d"
+    },
+    {
+      "file": "evidence-review-20261127.json",
+      "sha256": "fb093708de25487ee42fbe0cb2b67882a5ce791c7821a35418227bcdce477126"
+    }
+  ],
+  "review": {
+    "file": "candidate-review-image-coverage-20261126.json",
+    "result": "candidate_snapshot_and_image_review_not_whole_card_verified",
+    "external_review": "partial",
+    "human_topic_plan_approved": true,
+    "knowledge_status_unchanged": true
+  },
+  "evidence_review": {
+    "file": "evidence-review-20261127.json",
+    "scope": "source_attributed_points_only",
+    "whole_card_status_changed": false
+  },
+  "updated": "2026-12-04",
+  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "remaining_review_counts": {
+    "deferred": 2
+  }
+}

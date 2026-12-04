@@ -1,0 +1,74 @@
+{
+  "doc_id": "undated-fang-sensory-compensation-packaging",
+  "source": {
+    "path": "02-sources/undated-fang-sensory-compensation-packaging/full.md",
+    "sha256": "6824e78aa2f4e5d09de3046b10203cca107e1fda9427511695708f26405f823d",
+    "line_count": 147
+  },
+  "mapping_granularity": "line-block",
+  "scope": {
+    "blocks_total": 13,
+    "blocks_read": 13,
+    "read_status": "full_text",
+    "images_archived": 8,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 147,
+    "content_lines": 147,
+    "noise_lines": 0,
+    "noise_line_numbers": [],
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 13,
+    "candidates": 3,
+    "ku_applied": 2,
+    "claim_applied": 0,
+    "relation_applied": 0,
+    "evidence_collected": 11,
+    "evidence_applied": 0,
+    "deferred": 1,
+    "mentions": 2,
+    "structure_nodes_created": 0
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "bce9f0ef586cd0ea1be304375d3a9651da068ddf6bf4ac64cf38d420e3cee7e8"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "34c1dc62c0b9bd875ef5f3fa5299dd2355107f95c3265d944501f9ebe69c6aa8"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "3e2dbd3d351e3071958063233673e863b0c74788e1fcf24df8de501d6bc38d6c"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "c13d7f6f957c2b9cd8b50fa46706fc3a401f275e240d21cd05fe7ae29e8eecbe"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "ca48a85bd4ace022d4a9831914b61075d6dd08d462255b1455db2d52f2d095b3"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "4068de6637bc0500534e16900c651f3d642daeedc6daf90cb4ad89bb10652086"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "c819a454d0273ec4be53678d0c40a12ea58aa806078db06fb84d3a2762a7d8a0"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-11-21",
+  "not_claimed": [
+    "外部交叉验证",
+    "图像语义阅读",
+    "目标用户效果验证",
+    "所有概念穷尽抽取"
+  ]
+}

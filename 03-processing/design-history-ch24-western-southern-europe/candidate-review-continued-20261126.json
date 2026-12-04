@@ -1,0 +1,13 @@
+{
+  "scope": "cumulative_deferred_candidate_admissibility",
+  "reviewed_candidates": 4,
+  "rejected_candidates": 1,
+  "deferred_candidates": 3,
+  "no_delta_candidates": 0,
+  "external_candidates_checked": 2,
+  "knowledge_verification_status": "source_backed_only",
+  "full_card_864_evidence_review": "not_performed",
+  "images_targeted_visually_reviewed": 1,
+  "details": "06-runtime/automation/20261125-design-history2-folder/review-continued-20261126/candidate-decisions-cumulative.jsonl",
+  "previous_checkpoint": "06-runtime/automation/20261125-design-history2-folder/review-and-topics-20261126"
+}

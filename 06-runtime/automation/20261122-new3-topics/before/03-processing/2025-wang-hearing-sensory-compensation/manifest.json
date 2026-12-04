@@ -1,0 +1,62 @@
+{
+  "doc_id": "2025-wang-hearing-sensory-compensation",
+  "source": {
+    "path": "02-sources/2025-wang-hearing-sensory-compensation/full.md",
+    "sha256": "ef6067ed4dd2cf64cd892804de12c828369838d895ce15f744afee6b15a9417a",
+    "line_count": 190
+  },
+  "scope": {
+    "blocks_total": 12,
+    "blocks_read": 12,
+    "read_status": "full_text",
+    "images_archived": 0,
+    "images_semantically_reviewed": 0
+  },
+  "coverage": {
+    "source_lines": 190,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "counts": {
+    "semantic_units": 12,
+    "mentions": 3,
+    "candidates": 3,
+    "ku_applied": 1,
+    "evidence_collected": 7
+  },
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "6e2fa6b51165ac9ecfcbdd6dde0e052e6ae5b91acb84e8498c78b5a3ec628e68"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "d3c9f8f76ca93dcddff1f0b9af32e2bc0dfdb420d5d38c0d1c7e6194a5c9eba6"
+    },
+    {
+      "file": "figures.md",
+      "sha256": "38b2ee181a9752844d58b9c17c26b00f412aa998e59d26cd93c0a31119090abf"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "964e495bcbaff82ac8f03bcdbdbdd57392759e57ce74e631f96379fafc880b44"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "ba4a90c510eb4a2290d76089ed69cefe8a9c5cc286327caf0e26bb91d02521e6"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "ad1ed849edad9de69419e43a7c4ba009c069bf74555934501f8bcca2a9a51d47"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "b9c66fe27b770cb9eeace056495803ede41cc376d56a5f89518c129d2c75192c"
+    },
+    {
+      "file": "topic-proposal.md",
+      "sha256": "e2b7804d99cb0c97fa493a21d87322386125bfacd30624e98b77d80fcad44e4a"
+    }
+  ]
+}

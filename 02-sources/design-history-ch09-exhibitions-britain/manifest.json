@@ -1,0 +1,93 @@
+{
+  "doc_id": "design-history-ch09-exhibitions-britain",
+  "title": "第9章博览会时代：英国",
+  "source_file": "E:\\设计史论\\md 设计史1\\第9章博览会时代：英国.md",
+  "original_file": "original.md",
+  "original_sha256": "2e8770e66f0a07f0dcd86288fa867369da4238044b02dc4aebb5d06b07f216d1",
+  "line_count": 333,
+  "assets": [
+    {
+      "path": "images/第9章博览会时代：英国/cf2025bdadc9dbf321172ae86ef68a33150303632100d472676ade32ef48e05a.jpg",
+      "bytes": 28418,
+      "sha256": "8d9a4c00d44f8879a05924a9d93b98151a688566f256c9d03fd2a8bafe9b6614",
+      "source_line": 31,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第9章博览会时代：英国/471800da043af2eaaef9eb65ed8ac18582d9352d8dd31b1f8dfc159ba59dd017.jpg",
+      "bytes": 280766,
+      "sha256": "dc70ef481f922ea1ad2efc98140aa896569784641e0904e3db3383ec8e8f9a4d",
+      "source_line": 47,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第9章博览会时代：英国/5b4808baf8c03438e31f1a66790fe5161d76782fb55f547e6061200606ddeee4.jpg",
+      "bytes": 116661,
+      "sha256": "a3fa0ebdfb972c564c0d97e72f643031a0177d30d8d9e2040577dc5f488478fa",
+      "source_line": 65,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第9章博览会时代：英国/296b0b927559129e8c0876f2d2f8a089f1eb5d323c42168ddc8d65be14dcdaa4.jpg",
+      "bytes": 34784,
+      "sha256": "2926f818e0885bf6a5f5debcec1813c897e9116b4ba7023b6ba4d7705bcd7e73",
+      "source_line": 119,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第9章博览会时代：英国/ff19610bfd552cabc0207e6fb902b5e7effd75b2cd38dd7aa22bc1cbadcb0f2b.jpg",
+      "bytes": 61299,
+      "sha256": "782cf458f8201136467b9423fe678dd755593222f8b43e7aff206d8bc34525fa",
+      "source_line": 133,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第9章博览会时代：英国/2d4789de059508b9c9e29023ec60457ea565953f868e965998abbe19afb5deb3.jpg",
+      "bytes": 53891,
+      "sha256": "2bfac1de211ac9ba50f11672cdb8bf014146763520c2ae2c7203998709a9bfa4",
+      "source_line": 159,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第9章博览会时代：英国/0aa5585f6af7ed21fe4f05e104ac69570af37760acaa906430452b85f3fbd3c7.jpg",
+      "bytes": 91137,
+      "sha256": "54500ede7bd74cd07923f3fe09ece0d59d91a42d1abab083aaba607ccc699b14",
+      "source_line": 185,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第9章博览会时代：英国/e82618d752af090704b93b6cd8e233690397fd101a33d7aa43ab52b80247d7db.jpg",
+      "bytes": 70708,
+      "sha256": "6674b242af795b21f2b2dd3161ec1d32177ed606773258990691beca0483f276",
+      "source_line": 221,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第9章博览会时代：英国/fd09fb5a85da811a263335e8310837fb2a8df188baa49a09edebde1efcf2c84f.jpg",
+      "bytes": 101450,
+      "sha256": "79309dc8284805bc8f0547ae9f2c6f90290b14e642a74f1383c447702b348050",
+      "source_line": 230,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第9章博览会时代：英国/014ec7068db32251e98e2aa4d8229495be120cd18c98f25e4a9e8e74248d5f54.jpg",
+      "bytes": 103534,
+      "sha256": "46b58f27d129f1c4f7f55de11ba7eb63ecbb4ec245345a9545022d6a5f0979cb",
+      "source_line": 234,
+      "visual_read_status": "not_read"
+    },
+    {
+      "path": "images/第9章博览会时代：英国/03334a2edae4496321edb9fa0507f3bf9b0ee65864cbf16d5885e6ab5c4efda5.jpg",
+      "bytes": 49515,
+      "sha256": "5ea42af7b0f903e77c4360aa6123138f1291c8d86be7c3f38ca7990d96fc68d9",
+      "source_line": 247,
+      "visual_read_status": "not_read"
+    }
+  ],
+  "acquired": "2026-11-25",
+  "independence_group": "g1-设计史-综述教材",
+  "status": "registered_pending_reading",
+  "parent_publication_identity": "未提供原书书名页、作者与版本；暂按同一教材章节保守分组，不互作独立佐证。",
+  "canonical_body": "full.md",
+  "body_sha256": "2e8770e66f0a07f0dcd86288fa867369da4238044b02dc4aebb5d06b07f216d1"
+}

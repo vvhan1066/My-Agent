@@ -12,7 +12,8 @@ Step 4 精选核心执行器（方案见 `docs/step4-plan.md`），其余按需�
 | `audit_repo.py` | 已建（M3） | 只读结构、字段、链接、状态审计（13 项；原件缺件＝warning、坏件＝blocking） | 只读 |
 | `verify_apply_evidence.py` | 已建（M3） | evidence 预检、dry-run、原子写回（证据 + 日志同事务，K11） | 需确认（`--apply`） |
 | `build_output_index.py` | 已建（M4，P3） | 生成输出索引（K9）；生成内容不含时间戳，二次运行幂等 | 派生写回（`--fix`） |
-| `agent_guard.py`、`validate_processing.py`、`skill_registry.py`、`build_runtime_index.py`、`build_knowledge_graph_data.py`、`evidence_batch_runner.py`、`run_sync_closure.py` | 按需 | 见 `docs/step4-plan.md` §3.2（各有触发条件） | 只读 / 派生写回 / 需确认 |
+| `build_knowledge_graph_data.py` | 已建（2026-11-20，原 §3.2 第 11 项） | 从 KU + `relations.yml` 生成图谱数据与只读页面（`05-outputs/graph/`）；未批准谓词与悬空边只记缺口不画 | 派生写回（`--fix`） |
+| `agent_guard.py`、`validate_processing.py`、`skill_registry.py`、`build_runtime_index.py`、`evidence_batch_runner.py`、`run_sync_closure.py` | 按需 | 见 `docs/step4-plan.md` §3.2（各有触发条件） | 只读 / 派生写回 / 需确认 |
 
 权限边界：
 

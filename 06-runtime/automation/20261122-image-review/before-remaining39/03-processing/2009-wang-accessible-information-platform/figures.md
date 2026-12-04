@@ -1,0 +1,10 @@
+# 图片归档：视力残障人士信息交互平台
+
+图片全部按原路径复制；以下是机械资产定位，未建立作品卡、未推断图像内容。
+
+- `images/视力残障人士信息交互平台_王浩/2038908858e1eeeb2edcf4f005027f3d81834af3a5fcdfc11e2e32a4dde9a31b.jpg`；源行[102]；22675字节；SHA-256`5ab229af390e975ba741edfd13feaac9d463fd49dbf3ac7fa9f805d1cb7d2cf4`；异文图片，不属于目标论文。
+- `images/视力残障人士信息交互平台_王浩/2a45bf42fcb02da7f029e9026c84dacbb3acfc06c940b4e0657e6cba9703059b.jpg`；源行[91]；12662字节；SHA-256`226611b23c272c34351ea3e20e93e0d57bfc83d5193d5cb15bd10d12a71db98a`；本次归档和链接核验，图片本体未做独立语义判读。
+- `images/视力残障人士信息交互平台_王浩/7dc3afab5d2f7b9bf6293de4b4ad4d2a86291ddbfcfffe72a2272fe1f282aea4.jpg`；源行[88]；26850字节；SHA-256`97d5fa306c5dafb1280a2ee93baa53538d56a27774d917fad57d281e5c48e615`；本次归档和链接核验，图片本体未做独立语义判读。
+- `images/视力残障人士信息交互平台_王浩/bbb982c922e3bcda4336f100202bf7286ac9f467db149018ab7c536dcd7c23bf.jpg`；源行[79]；18508字节；SHA-256`c5361a95f14b5f85f125a88e18fa98dee572b2a85ffd3ec2394a5c720fd401e3`；本次归档和链接核验，图片本体未做独立语义判读。
+- `images/视力残障人士信息交互平台_王浩/c9cbde9573edf80f0d1103c9e67ff17dec0b4da9eb602cd853f95814af5e9472.jpg`；源行[85]；19124字节；SHA-256`dc463172f3ba8d3f04d0aadb7b282dea02d4bf07eef91c8ec961a84b49ab330b`；本次归档和链接核验，图片本体未做独立语义判读。
+- `images/视力残障人士信息交互平台_王浩/d432dbc399b3198fbd561d8942b632fd5713f6c8fa81bbcc0f674ec643a776e9.jpg`；源行[82]；35983字节；SHA-256`47f8a94e3f1f00df17df38a4dc5c1f93c08bc1c29bb1b162475225e23f111141`；本次归档和链接核验，图片本体未做独立语义判读。

@@ -1,0 +1,18 @@
+{
+  "changeset_id": "cs-20261203-three-age-system",
+  "approved": true,
+  "approved_by": "agent",
+  "approved_at": "2026-12-03",
+  "reviewer": "agent",
+  "authorization": "用户要求核对，结合前文补卡与更新图谱范围；Agent完成逐项语义裁决后批准本精确变更集。",
+  "staged_file": "C:\\Users\\Meaooy\\Documents\\Codex\\2026-11-21\\new-chat-6\\outputs\\三时代系统复核\\evidence-collected.jsonl",
+  "target_file": "04-knowledge/quality/evidence/prehistory-ch01.jsonl",
+  "log_defaults": {
+    "claim_scope": "single_source",
+    "verification_level": "source_backed_only"
+  },
+  "log_targets": {
+    "ev-20261203-001": "ku-term-three-age-system",
+    "ev-20261203-002": "ku-term-three-age-system"
+  }
+}

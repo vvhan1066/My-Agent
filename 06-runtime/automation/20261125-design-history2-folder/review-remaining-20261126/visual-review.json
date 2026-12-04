@@ -1,0 +1,322 @@
+[
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 1,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/b6a1a3903ab1a07c2c0a573e84f66c024e2aa9466d0383735e358847a0e17b5b.jpg",
+    "sha256": "f4f544f15e87614d1a2a9d0d824fc268524028d9e5af9d01c3bbe3a43bd97201",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "图片是黑底白字的法国章标题页，可辨章节与1918—1939时段；它不是原书封面或版权页，不能补作者、版次、ISBN及出版年。",
+    "asset_role": "chapter_title_page",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 31,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/c3527d2c363e5e7df9fa283c7296e54d684e4db2bea97becfa0c7fbb981d4572.jpg",
+    "sha256": "ad4fff1d96cc2dd81208d85a8f55f124b6700613f7cb3e178ed7303c9a9f5908",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见圆弧顶、收腰外轮廓的储物柜，上部对开门及下方抽屉或分格，浅色环状拉手与细腿；不据黑白颗粒判断鲨鱼皮材料、木种或柜内结构。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 36,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/238b28a5223e86c09979ea1b093e3c7a214dc260a4e9e97c973106393e4a281a.jpg",
+    "sha256": "934e661f7781dcde32862da8f29e1208e292c5b92e113daf5a8b3f766fc33498",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见圆腹窄口容器，周身横向点列与几何带状纹样；照片不能确认蛋壳漆工艺、颜料、器物实际尺寸或制作年份。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 41,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/544b3867559f85a5e9516801bc3098221164f3e359f152f704ee3b5d88239ed9.jpg",
+    "sha256": "108ca434aa82d6cc4f06539b84a796e0d89d6d547766bb3c6dac490f55afac04",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见近对称展馆外观，中央突出圆弧体、两侧阶梯状体量、柱廊及前方人形雕塑；不由图确认建筑师、雕塑作者或具体展陈效果。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 48,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/cfd92827858358c2bcdf319ce8167196c37ce37d40ec27e601ec421e21d8f3c5.jpg",
+    "sha256": "64d90b1aa5c24a4b1839681dc03d509308aa6e90459269635fe959fbdccdded7",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见横向深色柜体、弯曲边部与四腿轮廓，中间有浅色器物状装饰图案；暗部较多，不能确认完整图案、材料、柜门开合或工艺。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 75,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/fc86ea1714bdfd34dc16a69a532e3ce7d621951944b48b64f84d82766b49c1a8.jpg",
+    "sha256": "ea386bb50c39ee2edcbd96f57f86681545bef50d686b992f1f3321fef91e6d2d",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见室内椅子、桌面、较低分隔或柜体及开敞上部空间；扫描对比强，不能据图完整还原房间平面、动线或实际居住便利程度。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 86,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/997e89e30ed397953eea3620a358a639065cfeda84f23b89c58383c06da0b037.jpg",
+    "sha256": "c1665d396f37413f806984f4f7af105036bd821cd432379cb9d8e9294c4d4a79",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见大字LE CŒUR A BARBE及AVRIL 1922等字样，刀具、飞艇、船、手指、相机人物等不同尺度图形与文字组合；不直接把图内文字当逐字证据，也不补定中文标题译法或全部版式作者。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 100,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/c62df0e9d6b6cd861f2c6c82a70a807e89422016954a398a1bd15381a2a90da9.jpg",
+    "sha256": "f36785574332383cd5b2076f5f02409312615f0ed3e592f8ad5743dc934e62eb",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见一人站在汽车旁、另一人坐车内，衣物有大块条带分区，车身部分暗；不能据黑白图确认衣服与车身的完整色彩配对、身份或归属。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 105,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/d20011c6f3edc78ceb87173509b2057cb48991da14283e5c428c6819b85267f1.jpg",
+    "sha256": "a11abf4a564806cdab3331eaf920f3edf8d0f11e797e402cb01a7b09e718ab5a",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见四件几何形茶具或容器，曲线深色把手、棱面器身和台阶形盖钮形成对照；不能确认贵金属成分、保温性能或使用舒适性。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 116,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/0d3f9fdffd3ed9843e9a115de33f6f037067168333424b4915fd0d8c3ea75b2b.jpg",
+    "sha256": "71b58d7a577b19b00da165ea846d9fc2d4633b96f898ceb7ba134e9138d467a8",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见弧形躺椅、连续承托面、圆柱形头枕和独立底架；静态图没有展示调节动作，不证明全部姿态范围、载荷或人体工学效果。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 127,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/79e2b42bbae065c0f61a527c0829abdcc23d16c9be88193222571ab99624610d.jpg",
+    "sha256": "6b44356c62eab55ef458da51106f7a4884ed85366df7596d7fe9305286aa49f0",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见深底浅色几何人物及两个齿轮形符号，底部为家居艺术展大字和多行展讯；只记录视觉组织，不把人物象征当实际机械结构或社会事实。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 148,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/df0f659fccc72f4b96db7ae560d3371c8f6304aa85b3e1239eb7ef7bbc124bb6.jpg",
+    "sha256": "df86cdeb7579e28915c51bfdce957ecd7c9393c2cbf100b59a116875cd0aacd2",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见汽车侧面及部分升起或移动中的顶盖轮廓；单帧不足以还原完整开合过程、驱动方式和可靠性，不据相邻段落把它当雪铁龙7型内部图。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 166,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/771df5bbbcfb1752c21dbae0f3cb0c929dc800588eaa77841581a25a61fb435d.jpg",
+    "sha256": "cdb9dd10d516b0b6daeda24e18b46c5ebb3466506b5de338dd9a6df168e6bf99",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见开放汽车的俯视斜角、坐垫、挡风玻璃、前部灯具和车体轮廓；图注对应5CV C型，与待核7型不同，不能拿这幅图直接解决7型仪表盘问题。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 188,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/a96dc157462f2701a587b51b9680afa42892ca1ece8883e1617cde2917789aa4.jpg",
+    "sha256": "0af21b810803832b7eae76aef226999c2387c7cb7775cb9878ed04c33f667cbe",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见1931巴黎殖民展标题及多层人形轮廓，外围环绕宣传文字；这是殖民展广告的图像建构，不能当被描绘群体的真实生活、族群差异或代表性证明。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 214,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/342dda019c1920ea4a84d279045133ada861cd20571972d4f89335ef999cfae8.jpg",
+    "sha256": "e673d88ecd243168478cbcf63a486642c62db284b84020204dce28a19d798346",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见室内高墙装饰面、柱状或灯具构件及局部器物轮廓，多数下部很暗；不能据此可靠判读所有家具、锡质花瓶材质或整体空间体验。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 240,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/b5bbaa60cda5f4f1885d30ca5c22757ad5f6650f583d2d94f3b4b39a0bcb82fd.jpg",
+    "sha256": "43fdc7218c7b5da6de7a9c86c930783db0fba69e798df835cb80825564902575",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见VU大字、放大人物脸部、后背人形和底部IL A GAGNÉ!字样的摄影组合；暗部明显，不据版面确认政治人物身份、选举结果或传播效果。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 265,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/4b2b7eb321ecc7f0bb5529bd32a644721d108c78b0758f500847f42cc8c37217.jpg",
+    "sha256": "70014036a0bb8ab0815f4a5d71671fa35138f660f785e14345532c3de6a7df8a",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见侧脸轮廓、耳部汇聚的放射线及左侧成列设施形图案，标题沿斜线组织；不把图形比喻当真实通信原理、报纸影响力或制作技术证据。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 275,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/b8a137eb7a8637179559ad1cd9e6082568066368daae8642c925448744a494fe.jpg",
+    "sha256": "0f46fd37665a2554f360124754453a106267199484585ed8fe7a2dc47609a191",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见铁轨状线条朝远方星形汇聚、渐淡车体轮廓、外围线路文字及底部ÉTOILE DU NORD标题；不能从透视图证明列车速度或服务实际范围。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 280,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/74495b32f8127456d2f108512dfb8e926ffcc54c22db8bee03963ea1ab52f2b2.jpg",
+    "sha256": "31aec08b785d89a6caa98a6903cbee819e38790a33b7cf4f1b0f999a40490e57",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见两个人形围绕小圆桌、瓶杯与椅子剪影，顶部品牌字有裁切；只描述黑白图的形状，不把奎宁广告当药效或健康证据。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  },
+  {
+    "doc_id": "design-history-ch22-france",
+    "source_line": 296,
+    "image_path": "02-sources/design-history-ch22-france/images/第22章法国/ded607d9b246de9c95c3219cb8b8de1959237433e78ce894dfaa5a818a02a80b.jpg",
+    "sha256": "ed9537dd739d848dacbe0b7a0f1d2a0fc2f596660a763626fc23624a43fe32d4",
+    "reviewer": "agent",
+    "reviewed_at": "2026-11-26T09:10:24+08:00",
+    "scope": "targeted_visual_observation",
+    "observation": "可见拟人化笑脸牛头、两耳圆形耳饰及LA VACHE QUI RIT等大字，构成商品广告；质量重量宣称只是版面内容，不能当产品质量经验证明。",
+    "asset_role": "figure",
+    "not_verified": [
+      "署名与完整出处",
+      "不可见机构和技术性能",
+      "设计效果或无障碍可用性"
+    ]
+  }
+]

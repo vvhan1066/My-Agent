@@ -1,0 +1,40 @@
+{
+  "doc_id": "undated-wan-accessible-taxi-app",
+  "source_sha256": "fdde1f413dec79b2c13c87b3ceb85ee9bf7392456387811ed47792d072512dc2",
+  "line_count": 121,
+  "coverage": {
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "blocks_read": 18,
+  "semantic_units": 18,
+  "ku_applied": 1,
+  "evidence_collected": 5,
+  "declared_status": "processed_pending_user_review",
+  "outputs": [
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "86e1f401584c07d4ea73dee5423b1c7b9fdfe080ef0dcabc8e48599def9267c2"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "9d5c8330d36da08c6ca5ffd67d5e58e0c91f8eb72f2268c7f8d3744979684971"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "372b21e32b31b692f998ad018aefab2458d992043e6fd5b99b6546d9523fcf8b"
+    },
+    {
+      "file": "source-map.jsonl",
+      "sha256": "89d809962b7b1c4c7e1ff4363fe4037a7088a24812364a5ae7bb834cad49b4ff"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "e036c28a6e5f7f61ea47ff1cf74bf77f3fcd212fe7d05a338db49b821debb2a4"
+    }
+  ]
+}
