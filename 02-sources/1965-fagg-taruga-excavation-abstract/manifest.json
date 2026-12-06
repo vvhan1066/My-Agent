@@ -1,0 +1,18 @@
+{
+  "doc_id": "1965-fagg-taruga-excavation-abstract",
+  "title": "Bernard Fagg《尼日利亚北部诺克文化的放射性碳定年》摘要摘录",
+  "document_type": "excavation_abstract_excerpt",
+  "language": "en",
+  "source_url": "https://www.nature.com/articles/205212a0",
+  "original_file": "original.md",
+  "original_sha256": "aaada96323b701dfe2e6231f07be932ab355f06311da172446131c8d6241c8e5",
+  "canonical_body": "full.md",
+  "body_sha256": "aaada96323b701dfe2e6231f07be932ab355f06311da172446131c8d6241c8e5",
+  "line_count": 3,
+  "acquired": "2026-12-04",
+  "independence_group": "g-taruga-excavation-and-reanalysis",
+  "assets": [],
+  "archived_scope": "Nature 原发掘作者论文摘要L30–32。书目信息为 Nature 205（1965），212页，DOI 10.1038/205212a0。",
+  "status": "processed_pending_user_review",
+  "independence_note": "原发掘及后续复查共享塔鲁加档案材料，统一分组。"
+}

@@ -1,0 +1,54 @@
+{
+  "doc_id": "2017-fagg-rackham-taruga-reanalysis-abstract",
+  "source": {
+    "path": "02-sources/2017-fagg-rackham-taruga-reanalysis-abstract/full.md",
+    "sha256": "fa1d9976457ddaf7dc51a26b3951ff5e9a74ba6b7ba7f250e42e42e5418430f8",
+    "line_count": 3
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "官方出版页摘要L39–43。African Archaeological Review 34（2017），321–343页，DOI 10.1007/s10437-017-9262-2。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 3,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 3,
+    "evidence_applied": 3
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "76c0a57b416b9fe72cf45b4cd578fab3437b31101d71185debed553fa2b41632"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "4ea1fb64b1bdcdc9913ecf4facbb0aa1dd5a90737722eb3b99939aae83c7d8c1"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "f1c3fc78bbafe54705279d7e3e24e83b9f2e10a7c31f184510fe1b6903d4a49c"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "7cade8fd73057a3a9082bfb8fc13389e642581e2c7b31598e614fb1317e4616e"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "127c4421898ea9fe7a2d1a1476a65be12270ee9a2d1b57ef58f359eefd7f9c43"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

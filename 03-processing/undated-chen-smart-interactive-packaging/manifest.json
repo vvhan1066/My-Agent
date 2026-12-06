@@ -32,14 +32,14 @@
     "relation_applied": 0,
     "evidence_collected": 5,
     "evidence_applied": 0,
-    "deferred": 2,
+    "deferred": 0,
     "mentions": 3,
     "structure_nodes_created": 0
   },
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "10f65064a9ce1fddf5c6618631093142ce096b7d79bce5fc4e23fae7e4b0420e"
+      "sha256": "540b10b9168294134ec92f60aeeafefe537804d5784cf317d66b26bfa4b977fe"
     },
     {
       "file": "defects.md",
@@ -86,8 +86,8 @@
   "review_work_package": "06-runtime/automation/20261122-repair-ten",
   "image_review_work_package": "06-runtime/automation/20261122-image-review",
   "topic_classification_work_package": "06-runtime/automation/20261122-publication-topics",
-  "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "updated": "2026-12-05",
+  "incremental_review": "06-runtime/automation/20261205-markdown-verification-batch-3",
   "backlog_resolution": {
     "new_ku": 0,
     "existing_collected_applied": 5,
@@ -99,5 +99,8 @@
   },
   "remaining_review_counts": {
     "deferred": 2
+  },
+  "chronology_batch_counts": {
+    "rejected": 1
   }
 }

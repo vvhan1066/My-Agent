@@ -1,0 +1,233 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history-folder-01-defer-01",
+    "doc": "design-history-ch04-medieval-europe-islam",
+    "title": "加扎利《精巧机械装置知识》的成书时序",
+    "outcome": "rejected",
+    "quote": "艾尔·加扎利于1198年开始撰写此书，历时28年。",
+    "finding": "按教材这两个数字相加，写作将延续至约1226年，与同章L195的1206年说冲突。TDV百科专名条目依据作品序言解读为1205年完成。排除“1198年开始、写28年、1206年出版同一部书”的组合。",
+    "limit": "1205/1206的具体成书纪年需按抄本对勘，完成、抄写和刊印分别处理。",
+    "refs": [
+      {
+        "name": "TDV《伊斯兰百科全书》加扎利条目",
+        "url": "https://islamansiklopedisi.org.tr/cezeri-ismail-b-rezzaz",
+        "segment": "作者序言、受委托著书及1205年，L94–100"
+      }
+    ],
+    "origin": "02-sources/design-history-ch04-medieval-europe-islam/full.md#L197",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。L195与L197时间不相容，需要原书和史学来源核对。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch06-renaissance-ottoman-defer-02",
+    "doc": "design-history-ch06-renaissance-ottoman",
+    "title": "拉特多特与1476年《历书》标题页",
+    "outcome": "deferred",
+    "quote": "据说他在1476年约翰内斯·雷格蒙塔努斯",
+    "finding": "史密森学会和维也纳大学的版本著录定位到1476年《历书》。维也纳大学列拉特多特、洛斯莱因与马勒三位出版者，可确认版本锚点。",
+    "limit": "标题页各人的设计分工、何谓“第一”及霍尔贝因的具体影响方向仍需作品和版本史研究。",
+    "refs": [
+      {
+        "name": "史密森学会 Dibner 早期印本",
+        "url": "https://www.sil.si.edu/DigitalCollections/incunabula/CF/browse-results-title.cfm?title=Calendarium",
+        "segment": "Calendarium 项，L0–17"
+      },
+      {
+        "name": "维也纳大学珍稀印本著录",
+        "url": "https://hwastro.univie.ac.at/rare/1476_Regiomontanus.htm",
+        "segment": "书名、日期与出版者，L0–11"
+      }
+    ],
+    "origin": "02-sources/design-history-ch06-renaissance-ottoman/full.md#L418",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。人物年代及第一的范围需核，不能据本章接受优先权。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch06-renaissance-ottoman-defer-03",
+    "doc": "design-history-ch06-renaissance-ottoman",
+    "title": "《阿拉伯语字母表》1591与1592",
+    "outcome": "deferred",
+    "quote": "《阿拉伯语字母表》（Alphabetum Arabicum，图6.19）",
+    "finding": "直接查看本地图6.19，书名页下方可读到“ROMAE”“Typographia Medicea”和“M. D. XC II”（1592）。巴塞尔大学图书馆所存同题书也著录罗马、梅蒂奇印刷所、1592年。所见图版印记对应1592年，教材图注的1591年与印记不符。",
+    "limit": "本次核实书名页印记与馆藏版本。实际发行时间以及其他年份、印本的书目关系需另查。",
+    "refs": [
+      {
+        "name": "巴塞尔大学图书馆数字馆藏",
+        "url": "https://www.e-rara.ch/bau_1/content/titleinfo/23161509",
+        "segment": "UBH FB III 6:2，题名、排印地及年份L91、L144"
+      },
+      {
+        "name": "贝鲁特美国大学图书馆数字展览",
+        "url": "https://online-exhibit.aub.edu.lb/items/show/3075",
+        "segment": "馆藏来源和印刷著录L40–54，使用地点与年份字段"
+      }
+    ],
+    "origin": "02-sources/design-history-ch06-renaissance-ottoman/full.md#L667",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。相邻图注L664为1591，保留两种日期待原件核验。",
+    "evidence_scope": "candidate_only",
+    "local_plate": {
+      "path": "02-sources/design-history-ch06-renaissance-ottoman/images/第6章 欧洲文艺复兴与奥斯曼帝国/be17fe030f92c4106e2018f97dd3c4ae2e0e8eed4ec5de844f046bd92583c3f4.jpg",
+      "sha256": "d0f060a22b1241a1ef483bb79dacb39199ef1d183a77ea1bb1cd792313befa95",
+      "visual_read": true,
+      "location": "图版书名页下端罗马数字"
+    }
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch09-exhibitions-britain-defer-01",
+    "doc": "design-history-ch09-exhibitions-britain",
+    "title": "1885年 Rover Safety 的传动与座椅",
+    "outcome": "rejected",
+    "quote": "靠背座椅、车把以及一根连接了前后轮的铰链",
+    "finding": "英国科学博物馆馆藏1885年 Rover Safety 实物说明列固定前叉、连接管、弹簧鞍座和链条驱动后轮。排除把“前后轮用铰链连接”和“靠背座椅”当作该车代表性特征。",
+    "limit": "馆方注明现存鞍座于1961年重制，不能据此复原全部原装版本，也未核教材图9.05的对应件。",
+    "refs": [
+      {
+        "name": "英国科学博物馆馆藏 Rover Safety",
+        "url": "https://collection.sciencemuseumgroup.org.uk/objects/co25833/rover-safety-bicycle-1885-bicycle",
+        "segment": "co25833实物结构与1885年说明，L85–90"
+      }
+    ],
+    "origin": "02-sources/design-history-ch09-exhibitions-britain/full.md#L131",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。疑似技术翻译或OCR问题，需原版、广告图和机械结构资料。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch09-exhibitions-britain-defer-03",
+    "doc": "design-history-ch09-exhibitions-britain",
+    "title": "《伦敦新闻画报》的“伦敦第一份带插图周刊”",
+    "outcome": "rejected",
+    "quote": "这座城市的第一份带插图周刊",
+    "finding": "宾夕法尼亚大学的期刊目录记《便士杂志》1832年在伦敦创刊并按周出版。Linda Hall 图书馆展示了1832年第1卷含木刻插图的实页，早于《伦敦新闻画报》1842年创刊。排除“伦敦第一份带插图周刊”的广义表述。",
+    "limit": "专业图像新闻周报的定义和优先权，以及木刻印刷技术的具体首创另查。",
+    "refs": [
+      {
+        "name": "宾夕法尼亚大学期刊档案",
+        "url": "https://onlinebooks.library.upenn.edu/webbin/serial?id=pennymagsduk",
+        "segment": "出版地点、周期及创刊年L4–13"
+      },
+      {
+        "name": "Linda Hall 图书馆1832年原刊图版",
+        "url": "https://www.lindahall.org/about/news/scientist-of-the-day/charles-knight-publisher/",
+        "segment": "第1卷木版插图著录L213–216"
+      }
+    ],
+    "origin": "02-sources/design-history-ch09-exhibitions-britain/full.md#L173",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需明确地域、连续发行和图文形式范围，不能据教材作世界首例判断。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch11-exhibitions-europe-defer-01",
+    "doc": "design-history-ch11-exhibitions-europe",
+    "title": "约瑟夫·埃特沃什与1885年协会",
+    "outcome": "rejected",
+    "quote": "1885年，在匈牙利应用艺术协会（Hungarian Applied Arts Society）的成立中，他主张",
+    "finding": "匈牙利国立公共服务大学传记列出约瑟夫·埃特沃什的生卒年为1813—1871。罗兰大学的校史纪念文也列1871年2月2日去世。排除他在1885年成立活动中亲自提出该主张的表述。",
+    "limit": "其更早的教育主张、是否通过他人转引及1885年活动的真正发言者另查。",
+    "refs": [
+      {
+        "name": "匈牙利国立公共服务大学埃特沃什研究中心",
+        "url": "https://ejkk.uni-nke.hu/baro-eotvos-jozsef",
+        "segment": "传主及生卒年L74起"
+      },
+      {
+        "name": "罗兰大学校友史料",
+        "url": "https://www.alumni.elte.hu/hu/article/evfordulosaink-150-eve-hunyt-el-eotvos-jozsef-az-eotvos-collegium-nevadoja/11/05/2021/1113",
+        "segment": "1871年2月2日卒，L187及L225"
+      }
+    ],
+    "origin": "02-sources/design-history-ch11-exhibitions-europe/full.md#L185",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。时间不协调，需区别前期倡议与追述引文。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch11-exhibitions-europe-defer-02",
+    "doc": "design-history-ch11-exhibitions-europe",
+    "title": "马林－汉森写作球的优先权",
+    "outcome": "rejected",
+    "quote": "通常被认为是最早的打字机",
+    "finding": "号码为X 5,581的美国专利扫描件将W. A. Burt 的 Typographer 记为1829年7月23日获专利，早于教材所述1870年写作球。按早期机械打字装置比较，排除未限定口径的“最早”。",
+    "limit": "专利先例的商业应用、写作球的量产优先权及其教育用途需各自找资料。",
+    "refs": [
+      {
+        "name": "Burt 1829年专利扫描件与著录",
+        "url": "https://patents.google.com/patent/USX5581I1/en",
+        "segment": "原专利图页及案号X 5,581、申请人和日期，L36–53"
+      }
+    ],
+    "origin": "02-sources/design-history-ch11-exhibitions-europe/full.md#L257",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。本章仅称通常被认为，需明确实验商业用途及其他先例。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch13-united-states-defer-01",
+    "doc": "design-history-ch13-united-states",
+    "title": "1876年费城妇女馆中的技术展品",
+    "outcome": "rejected",
+    "quote": "并没有妇女参与技术革新的痕迹，费城百年博览会也是如此",
+    "finding": "费城自由图书馆的百年博览会数字展指出，妇女馆除针线和家用品外，还展出咬合砖模型和获专利的碎土装置等发明，与教材L109—113的专利展叙述相应。排除费城妇女馆没有女性技术创新痕迹的概括。",
+    "limit": "1893年芝加哥妇女馆及其目录是另外的对象，各展品的专利号与发明人须继续按目录核对。",
+    "refs": [
+      {
+        "name": "费城自由图书馆百年博览会档案展",
+        "url": "https://libwww.freelibrary.org/digital/feature/centennial/tours/",
+        "segment": "Women's Pavilion 说明，L78–83"
+      }
+    ],
+    "origin": "02-sources/design-history-ch13-united-states/full.md#L454",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。与109—113段记载直接冲突，需展品目录核实，暂缓概括。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch15-early-industrialization-defer-02",
+    "doc": "design-history-ch15-early-industrialization",
+    "title": "日本百货广告与三菱、三越名称",
+    "outcome": "deferred",
+    "quote": "三菱这样的大百货商场",
+    "finding": "日本国立国会图书馆的原件展览将1899年美人画广告先例和1914年日本桥海报明确归到三越，后者由杉浦非水为三越设计。东京江户博物馆也保存三越从和服店走向百货经营的展陈资料。教材L326、L332的三菱名称需要版本核对。",
+    "limit": "在未对勘教材原版前，不给本段每处“三菱”统一替换，也不外推哪家企业带动了全行业。",
+    "refs": [
+      {
+        "name": "日本国立国会图书馆百货广告展",
+        "url": "https://www.ndl.go.jp/kaleido/e/entry/27/1.html",
+        "segment": "1899年与1914年广告，L23–29"
+      },
+      {
+        "name": "东京江户博物馆三越专题展",
+        "url": "https://www.edo-tokyo-museum.or.jp/en/s-exhibition/mitsukoshi/",
+        "segment": "展览主题及三越呉服店个案"
+      }
+    ],
+    "origin": "02-sources/design-history-ch15-early-industrialization/full.md#L326",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。百货名称可能误译，不据此创建企业关系。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-01",
+    "doc": "design-history-ch37-second-world-war",
+    "title": "楚泽 Z1 与 Z3 的年代",
+    "outcome": "rejected",
+    "quote": "楚泽的第一台机器Z1于1941年问世",
+    "finding": "德国技术博物馆记录Z1于1938年完成，1941年展示的是改用电磁继电器的Z3。排除“Z1于1941年问世”的机型和年份配对。",
+    "limit": "世界第一的范围须分别限定机械、继电器或电子技术，以及可编程和实际运行等口径。施莱尔的具体贡献另待档案。",
+    "refs": [
+      {
+        "name": "德国技术博物馆计算机常设展",
+        "url": "https://technikmuseum.berlin/en/program/permanent-exhibitions/computers",
+        "segment": "Z1和Z3展品说明L126–130及L154–164"
+      }
+    ],
+    "origin": "02-sources/design-history-ch37-second-world-war/full.md#L57",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。本轮只核清局部：博物馆档案生平将Z1实验机完成记为1938年、Z3演示记为1941年5月12日，已核清原段存在机型与日期错接。 未解部分：复合候选还含自动编程、世界首次、领先两年及合作者贡献；这些尚未全核，不将整个复合问题当作已解决。",
+    "evidence_scope": "candidate_only"
+  }
+]

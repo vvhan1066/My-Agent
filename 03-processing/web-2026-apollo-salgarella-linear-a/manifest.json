@@ -1,0 +1,54 @@
+{
+  "doc_id": "web-2026-apollo-salgarella-linear-a",
+  "source": {
+    "path": "02-sources/web-2026-apollo-salgarella-linear-a/full.md",
+    "sha256": "8ffb10233145c3b91ca96fee7951381b7baeb8e5877e0e914726daa92914f8bc",
+    "line_count": 3
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "剑桥 Apollo 的 Ester Salgarella 条目，核作者、版本以及摘要L41–45。出版物 DOI 10.1093/acrefore/9780199381135.013.8927。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 3,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 3,
+    "evidence_applied": 3
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "76c0a57b416b9fe72cf45b4cd578fab3437b31101d71185debed553fa2b41632"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "e48ee45a5302f73b13b63d971f16d97b06fc864c3957c85bd889cfa3c3faf4f2"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "a1f9ae24015f3d9bfa7f7e400ceed87c8cd20a15c1fbc1217e003db15f1878d5"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "83eea01ae773ec0fd04e50a7981b5880e689ed135b3be321f8eb38e68a29b7e1"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "c0f11ae7cc13ac395a87da443ca707b9bdf2819bb5b328400305ac6b9a722aab"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

@@ -1,0 +1,17 @@
+{
+  "doc_id": "2024-liu-lost-in-the-middle-abstract",
+  "title": "Liu 等《Lost in the Middle》论文摘要摘录",
+  "document_type": "research_abstract_excerpt",
+  "language": "en",
+  "source_url": "https://aclanthology.org/2024.tacl-1.9/",
+  "original_file": "original.md",
+  "original_sha256": "a37c06eaa71b032a5f46f77dfb53a465b2012b004597f553c09f8cf820d02873",
+  "canonical_body": "full.md",
+  "body_sha256": "a37c06eaa71b032a5f46f77dfb53a465b2012b004597f553c09f8cf820d02873",
+  "line_count": 2,
+  "acquired": "2026-12-04",
+  "independence_group": "g-2024-liu-lost-in-the-middle-abstract",
+  "assets": [],
+  "archived_scope": "ACL Anthology 书目和原论文摘要L57–60。发表于 TACL 12（2024），157–173页，DOI 10.1162/tacl_a_00638。",
+  "status": "processed_pending_user_review"
+}

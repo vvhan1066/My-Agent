@@ -1,0 +1,54 @@
+{
+  "doc_id": "web-2026-cambridge-linear-b-decipherment",
+  "source": {
+    "path": "02-sources/web-2026-cambridge-linear-b-decipherment/full.md",
+    "sha256": "09fd094b2d764f8d7713b25d8e97565fdb0cdfd8c84f0b3569266a48109991de",
+    "line_count": 2
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "剑桥大学古典学系项目介绍，核对L11及L17–18两处。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 2,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 2,
+    "evidence_applied": 2
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "98ece6d25bb7e677c27918711ada7158508b603151b7ade8759becbde925bebf"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "314ea8d559cb5212e5c4f53d6bd07d0daeee0e02593e4ea2a9782661de61bbee"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "ec955e2946223f8e4aeebfda44868e1f47b47f9afc0570cc3732e5d882e1b2ee"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "f1d2c790a6f3ffe7a485c1ed5eb95463679492f595f921b08e21787bb75c20a8"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "ff4c8fa0dbed15aa94a2cd4cebf2f4a21482541d5f2687e9a99c6c16b4b4e833"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

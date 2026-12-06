@@ -1,0 +1,1 @@
+{"unit_id": "su-web-2026-anthropic-context-windows-01", "blocks": ["b01"], "span": {"start": 1, "end": 2}, "label": "Anthropic《Context windows》技术说明摘录", "key_points": ["文档以会话历史及本轮模型输出描述窗口内容", "在所列思考配置下，输入、输出及思考令牌纳入窗口计量"], "evidence_cap": "source_backed_only", "excluded": []}

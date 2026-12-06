@@ -1,0 +1,241 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch26-scandinavia-defer-03",
+    "doc": "design-history-ch26-scandinavia",
+    "title": "图26.19《神秘女人》海报署名",
+    "outcome": "rejected",
+    "quote": "图 26.19：司福尔·比特森，《神秘女人》，海报，1929 年。",
+    "finding": "教材图版与丹麦再版图的嘉宝肖像、右上 WORLD CINEMA 影院名、两组场次电话2192与4443、底部片名和发行标志一致，可对应同一海报设计。再版目录明确署名斯温·博拉西（Sven Brasch），与教材正文L303指向图26.19的设计者一致。",
+    "limit": "排除图注所署比特森作为知识断言。博拉西为目前有图版和著录支持的归属，具体原作印本的签名和馆藏号仍待核。",
+    "refs": [
+      {
+        "name": "教材正文及图注",
+        "url": "../../../02-sources/design-history-ch26-scandinavia/full.md#L303",
+        "segment": "L303–308，正文指向图26.19及与图注的冲突"
+      },
+      {
+        "name": "教材图26.19",
+        "url": "../../../02-sources/design-history-ch26-scandinavia/images/第26章%20斯堪的纳维亚/29257c8fe60c29ec6d932a061e0fd4aec80e83f161927e4a777cee4095ed92d0.jpg",
+        "segment": "与再版图对照肖像、影院名、电话和片名"
+      },
+      {
+        "name": "Dansk Plakatkunst 再版目录",
+        "url": "https://www.danskplakatkunst.dk/plakater/film-teater/den-mystiske-kvinde",
+        "segment": "作品图、作者栏、1929年、原尺寸62×86厘米"
+      },
+      {
+        "name": "丹麦海报博物馆作者页",
+        "url": "https://www.dengamleby.dk/mere-om/dansk-plakatmuseum/plakatkunstnere/danske-plakatkunstnere/sven-brasch/",
+        "segment": "作者姓名及电影海报创作背景"
+      }
+    ],
+    "anchor": "visual_match_and_catalog_attribution",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch26-scandinavia/full.md#L308",
+    "before_state": "deferred",
+    "before_reason": "正文以斯温·博拉西所作嘉宝肖像明确指向图26.19，图注却署司福尔·比特森。丹麦海报博物馆的博拉西作者页可核对其姓名及电影海报创作背景。再版机构将同名、同年、同演员、同影院的海报署给博拉西，且注明原尺寸62×86厘米，为向馆方定位版本补充了一个可核字段。 图注的比特森署名继续暂缓。再版目录当前可作作品辨认线索，最终署名需对应原作藏号或可辨签名。 见 06-runtime/automation/20261206-markdown-verification-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch09-exhibitions-britain-defer-02",
+    "doc": "design-history-ch09-exhibitions-britain",
+    "title": "森佩尔所说的建筑围护与产品装饰",
+    "outcome": "rejected",
+    "quote": "与森佩尔一样，他也把装饰从产品的主体结构中剥离开来",
+    "finding": "森佩尔1851年《建筑的四个要素》第57至58页讨论编织物如何界定室内空间。他以织物为可见的空间边界，另列实体墙体在承重、安全与耐久方面的用途。边界在他的论证里具有空间功能。德雷瑟的家具章讨论设计、装饰和使用要求，室内章要求装饰与建筑特征协调。",
+    "limit": "排除把森佩尔的围护论概括成一条产品装饰剥离原则。具体引证可限定到可见围护与支承构造的功能区别。两位作者在其他文本中的装饰价值判断待核。",
+    "refs": [
+      {
+        "name": "教材论述",
+        "url": "../../../02-sources/design-history-ch09-exhibitions-britain/full.md#L117",
+        "segment": "L117，将森佩尔与德雷瑟并置的概括"
+      },
+      {
+        "name": "森佩尔《建筑的四个要素》1851年版",
+        "url": "https://www.e-rara.ch/zut/download/ftpack/plain/13302911",
+        "segment": "印刷页57–58，织物的空间边界和实体墙的功能"
+      },
+      {
+        "name": "德雷瑟《装饰设计原理》",
+        "url": "https://www.gutenberg.org/files/39749/39749-h/39749-h.htm",
+        "segment": "第三章 Furniture，第四章 Internal Decoration"
+      }
+    ],
+    "anchor": "primary_text_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch09-exhibitions-britain/full.md#L117",
+    "before_state": "deferred",
+    "before_reason": "德雷瑟《装饰设计原理》的家具章把设计和装饰作为需要分别考虑的问题，构造先满足使用要求，该章也引用雷德格雷夫将装饰纳入设计整体的定义。论及室内表面时，他又要求室内装饰与建筑特征协调。结合上一轮森佩尔关于建筑围护的材料，教材的“剥离”需要限定到各作者所说的具体对象和论述层次。 两人的区分可分别引证。教材把其推广为对所有产品的同一主张，并比较两人对装饰的价值判断，仍需同范围的一手文本。 见 06-runtime/automation/20261205-markdown-verification-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch10-crafts-arts-movements-defer-01",
+    "doc": "design-history-ch10-crafts-arts-movements",
+    "title": "马克穆多的早期展览记录",
+    "outcome": "deferred",
+    "quote": "马克穆多作品第一次正式在英格兰露面是在1862年",
+    "finding": "史密森学会所藏1884年道德斯韦尔画廊目录将作者与展出对象均列为惠斯勒。格拉斯哥大学惠斯勒书信项目记载马克穆多协助该展的布置，并保存了他对于白框、白墙和白色席垫的回忆。这项记录可以定位其参与展陈的时间与角色。1862年的阿礼国目录则明确著录日本展品。",
+    "limit": "协助1884年布展与本人作品首展是两项不同记录。教材的1862年首次展出仍须马克穆多名下的展品条目或同版原句。",
+    "refs": [
+      {
+        "name": "教材展览叙述",
+        "url": "../../../02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+        "segment": "L136，将马克穆多与1862年日本展品并置"
+      },
+      {
+        "name": "史密森学会1884年展览目录",
+        "url": "https://library.si.edu/digital-library/book/notesharmoniesn00whisc",
+        "segment": "道德斯韦尔画廊展览册"
+      },
+      {
+        "name": "格拉斯哥大学马克穆多档案",
+        "url": "https://www.whistler.arts.gla.ac.uk/correspondence/people/biog/?bid=Mack_AH&initial=",
+        "segment": "生卒、布展角色及本人回忆"
+      },
+      {
+        "name": "史密森学会1862年阿礼国目录",
+        "url": "https://www.si.edu/object/siris_sil_472063",
+        "segment": "1862年博览会的日本展品"
+      }
+    ],
+    "anchor": "exhibition_catalog_and_participant_role",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+    "before_state": "deferred",
+    "before_reason": "格拉斯哥大学惠斯勒书信项目的人物档案将马克穆多的生年列为1851年，并记录了其后在查特菲尔德·克拉克和詹姆斯·布鲁克斯处的学习经历。1862年他约十岁。同期的阿礼国目录题明展品来自日本。这些记录把展场的日本工艺输入和设计师个人的职业时序分别锚定。 年龄与早期履历为复核线索。马克穆多个人1862年参展须有可定位展品和名录，最初在英格兰展出及教材原版主语仍未确认。 见 06-runtime/automation/20261206-markdown-verification-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-02",
+    "doc": "design-history-ch27-italy-germany-ussr-portugal",
+    "title": "阿尔比尼 Veliero 书架的结构术语",
+    "outcome": "deferred",
+    "quote": "一款概念可伸缩书架",
+    "finding": "教材L186和L190均称Veliero可伸缩，正文随即描述钢索、支撑与悬置玻璃隔板。卡西纳 Veliero 再版资料的结构叙述围绕平衡与悬置展开。该厂另将阿尔比尼与弗兰卡·赫尔格于1956至1957年设计的 Infinito 书架明确著录为可组合的模块系统。两件书架都可作空间隔断，结构说明指向不同的作品。",
+    "limit": "再版构造说明和另一件家具的模块性无法核实早期Veliero有何伸缩动作。教材此词继续暂缓，需对应原型图纸说明或教材原版措辞。",
+    "refs": [
+      {
+        "name": "教材家具正文与图注",
+        "url": "../../../02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md#L190",
+        "segment": "L186、L190，功能词与结构描述"
+      },
+      {
+        "name": "卡西纳 Veliero 资料",
+        "url": "https://www.cassina.com/ww/en/products/product-page.veliero.html",
+        "segment": "再版结构与平衡说明"
+      },
+      {
+        "name": "卡西纳 Infinito 资料",
+        "url": "https://www.cassina.com/be/en/products/infinito.html",
+        "segment": "另一件书架的年代、共同设计者及模块性"
+      }
+    ],
+    "anchor": "product_name_and_function_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md#L190",
+    "before_state": "deferred",
+    "before_reason": "米兰理工机构库的研究收录1941年7月《Domus》第163期的封面与住宅报道跨页，可把该书架与阿尔比尼住宅中的早期原型对应起来。阿尔比尼基金会的书目也给出该期报道定位。制造商后来按1940年原型开发再版，这两类记录对应不同版本。 早期照片能锚定原型的陈设和外观。照片和再版说明都没有展示伸缩动作，功能词仍需原设计图说明或教材原版。 见 06-runtime/automation/20261205-markdown-verification-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-021",
+    "doc": "early-civilizations-ch02",
+    "title": "阿希雷姆石棺的制作、使用与刻铭",
+    "outcome": "deferred",
+    "quote": "它可以追溯到公元前11世纪",
+    "finding": "马尔科·罗西2023年的研究把比布鲁斯王室墓葬V中的三具石棺分别列出，阿希雷姆石棺是其中有雕饰的一具。文中列出按器形与装饰比较所作的较早制造年代方案，也转述依据铭文字形将阿希雷姆下葬放在公元前10世纪初的方案，并追溯了表面修复与再用判断。",
+    "limit": "教材正文的公元前11世纪与图注的公元前10世纪要分别追问所指事件。保留按制作、再用、刻铭分别引用的证据，不以其中一个世纪覆盖整件石棺的历史。",
+    "refs": [
+      {
+        "name": "教材正文与图注",
+        "url": "../../../02-sources/early-civilizations-ch02/full.md#L124",
+        "segment": "L124–128，两个不同年代写法"
+      },
+      {
+        "name": "罗西《腓尼基人形石棺新见》",
+        "url": "https://open.rstfen.cnr.it/index.php/rsf/article/download/264/115#page=4",
+        "segment": "印刷页10–13，墓V、图3–4、刻铭断代与修复讨论"
+      },
+      {
+        "name": "俄亥俄州立大学铭文库",
+        "url": "https://deaps.osu.edu/text_objects/11441",
+        "segment": "KAI 1，铭文与石棺的不同断代依据"
+      }
+    ],
+    "anchor": "separate_manufacture_reuse_and_inscription_dates",
+    "candidate_type": "claim",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L124",
+    "before_state": "deferred",
+    "before_reason": "Dussaud的1924年初刊有拓片、线图和文字转写，铭文可用KAI 1唯一定位。俄亥俄州立大学的铭文数据库并列石棺的考古断代与铭文的字形断代，其中列有石棺考古语境可上溯公元前13世纪、铭文按部分研究置于公元前10世纪的方案。教材图注的前10世纪与正文的前11世纪均需先明确日期指向。 石棺制作、墓葬使用和现存铭文刻写可能属于不同阶段。尚需把相对年代、墓葬组合和各铭文年代方案逐项对照，无法给唯一精确断年。 见 06-runtime/automation/20261205-history-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-023",
+    "doc": "early-civilizations-ch02",
+    "title": "印章、银贷文书与吕底亚铸币",
+    "outcome": "deferred",
+    "quote": "它秉承于苏美尔印章的外形",
+    "finding": "大都会艺术博物馆藏泥版66.245.16a记录一笔白银借贷的清偿，约为公元前20至19世纪，可能出自安纳托利亚屈尔泰佩。馆方指出见证人的印记在泥版封套66.245.16b上。另有苏美尔大麦配给泥版上的滚筒印记。实物把印记承担的记录或见证功能，与后来萨第斯钱币上所见的打戳区分开来。",
+    "limit": "屈尔泰佩个案能证明近东的交易文书和印章技术进入安纳托利亚商贸活动。要论证它与后来的吕底亚币制有直接传承，仍需连续的器物、制作或制度证据。",
+    "refs": [
+      {
+        "name": "教材印章与硬币叙述",
+        "url": "../../../02-sources/early-civilizations-ch02/full.md#L61",
+        "segment": "L61，外形继承与起源因果"
+      },
+      {
+        "name": "大都会艺术博物馆银贷清偿泥版",
+        "url": "https://www.metmuseum.org/art/collection/search/325857",
+        "segment": "66.245.16a及带见证人印记的封套66.245.16b"
+      },
+      {
+        "name": "大都会艺术博物馆苏美尔配给泥版",
+        "url": "https://www.metmuseum.org/art/collection/search/329081",
+        "segment": "大麦配给与滚筒印记"
+      },
+      {
+        "name": "萨第斯发掘项目钱币研究",
+        "url": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+        "segment": "早期打戳币与吕底亚类型的器物证据"
+      }
+    ],
+    "anchor": "artifact_function_and_causal_link",
+    "candidate_type": "claim",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L61",
+    "before_state": "deferred",
+    "before_reason": "萨第斯发掘项目的货币研究依据以弗所出土记录，区分早期打戳金银合金币坯、带吕底亚铭文的狮首币以及附近城邦发行的不同类型，并提出称量和成色识别可以解释标准化币制的部分动力。奥地利科学院另将早期吕底亚铸币的分期作为专门研究议题。可核事实集中在币样、出土语境和铸印特征。 从两地器物的符号或形态相似推到有传承关系，仍需制作技术、制度或传播路径的中间材料。两种媒介的关联应保留为待证假说。 见 06-runtime/automation/20261205-history-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-028",
+    "doc": "early-civilizations-ch02",
+    "title": "古埃及工程人员与吉萨聚落",
+    "outcome": "deferred",
+    "quote": "如果没有大量的奴隶完成繁重的建筑劳动，就无法建造出宏伟的建筑",
+    "finding": "吉萨发掘队2011至2012年度报告显示，III.3长廊柱廊足迹磨耗较轻，发掘者提出王室卫队偶尔使用的可能。长廊后部住宅则有持续烹煮活动的痕迹，使用者仍待定。这是对特定建筑空间的解释。瓦迪杰尔夫纸草另能把梅雷尔所辖队伍和向吉萨运送石料的任务对应起来。",
+    "limit": "聚落空间用途和石料运输任务均不足以确定人员法律身份或推算奴隶劳动比例。教材关于全部大型工程的必要条件仍待证。",
+    "refs": [
+      {
+        "name": "教材大型工程段",
+        "url": "../../../02-sources/early-civilizations-ch02/full.md#L132",
+        "segment": "L132，普遍性用工命题"
+      },
+      {
+        "name": "吉萨发掘队年度报告",
+        "url": "https://aeraweb.org/wp-content/uploads/2022/08/AERA_2012.pdf#page=15",
+        "segment": "第14–15页，III.3长廊的磨耗、使用者假说和居住活动"
+      },
+      {
+        "name": "法国东方考古研究院纸草出版目录",
+        "url": "https://www.ifao.egnet.net/publications/catalogue/?coll=Athribis&nb=10&nv=0&page=69&total=4201",
+        "segment": "瓦迪杰尔夫纸草和梅雷尔运输日志"
+      }
+    ],
+    "anchor": "site_function_and_legal_status_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L132",
+    "before_state": "deferred",
+    "before_reason": "继工人聚落资料之后，补对瓦迪杰尔夫纸草《梅雷尔日志》的发掘者出版记录。日志涉及胡夫在位后期由梅雷尔管理的队伍向吉萨运送图拉石料。它能把队伍、材料和运输任务定位到特定建设工程，与聚落材料补充了不同侧面的组织证据。 石料运输日志的任务记录不能换算全体工程人员的法律身份或劳动力比例。教材的普遍性叙述继续暂缓，吉萨个案按所见任务和年代引用。 见 06-runtime/automation/20261205-markdown-verification-batch-3。",
+    "evidence_scope": "candidate_only"
+  }
+]

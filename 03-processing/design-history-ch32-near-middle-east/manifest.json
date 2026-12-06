@@ -28,13 +28,14 @@
     "candidates_deferred_after_review": 1,
     "candidates_no_delta_after_review": 0,
     "evidence_total": 78,
-    "evidence_applied": 78
+    "evidence_applied": 78,
+    "deferred": 0
   },
   "declared_status": "processed_pending_user_review",
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "dc5870fcac3ab272d1f8e32b311e9b7ea10b3f09271fe4690325d42eb2802bb6"
+      "sha256": "c20f1ba49a92ff175314c81806b62051fa1e86d4ed9738a711fffd83d76a1b3a"
     },
     {
       "file": "candidate-review-20261126.json",
@@ -98,8 +99,11 @@
     "whole_card_status_changed": false
   },
   "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "incremental_review": "06-runtime/automation/20261204-history-review-batch-2",
   "remaining_review_counts": {
     "deferred": 1
+  },
+  "chronology_batch_counts": {
+    "rejected": 1
   }
 }

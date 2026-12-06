@@ -22,13 +22,14 @@
     "mentions": 2,
     "candidates": 3,
     "ku_applied": 1,
-    "evidence_collected": 6
+    "evidence_collected": 6,
+    "deferred": 0
   },
   "declared_status": "processed_pending_user_review",
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "ef34ca05c8c2fc3605402ad9e133e186d4fde4c1e63a44eef1445ec940694555"
+      "sha256": "ffc61da24714cb80bddec8ee0871db5d308a70148aef1ff9254e76fb90512bf8"
     },
     {
       "file": "defects.md",
@@ -60,8 +61,8 @@
     }
   ],
   "topic_classification_work_package": "06-runtime/automation/20261122-new3-topics",
-  "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "updated": "2026-12-05",
+  "incremental_review": "06-runtime/automation/20261205-accessibility-review-batch-2",
   "backlog_resolution": {
     "new_ku": 0,
     "existing_collected_applied": 6,
@@ -73,5 +74,8 @@
   },
   "remaining_review_counts": {
     "deferred": 1
+  },
+  "chronology_batch_counts": {
+    "rejected": 1
   }
 }

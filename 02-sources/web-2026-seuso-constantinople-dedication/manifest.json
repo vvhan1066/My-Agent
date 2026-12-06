@@ -1,0 +1,17 @@
+{
+  "doc_id": "web-2026-seuso-constantinople-dedication",
+  "title": "匈牙利国家博物馆 Seuso 项目：君士坦丁堡启用纪事摘录",
+  "document_type": "museum_chronology_excerpt",
+  "language": "en",
+  "source_url": "https://seuso.mnm.hu/en/the-seuso-treasuer/chronology/foundation-constantinople",
+  "original_file": "original.md",
+  "original_sha256": "3ba4e7ff4515bdea8046eb8a273b2eb953ac0fa974b9007a73e8688547645f4c",
+  "canonical_body": "full.md",
+  "body_sha256": "3ba4e7ff4515bdea8046eb8a273b2eb953ac0fa974b9007a73e8688547645f4c",
+  "line_count": 2,
+  "acquired": "2026-12-04",
+  "independence_group": "g-web-2026-seuso-constantinople-dedication",
+  "assets": [],
+  "archived_scope": "博物馆项目《Foundation of Constantinople》网页L25–30，核对纪事与历史城市名称。",
+  "status": "processed_pending_user_review"
+}

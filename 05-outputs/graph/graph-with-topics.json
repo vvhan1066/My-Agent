@@ -1,6 +1,6 @@
 {
   "schema": "verified-force-graph/v1",
-  "generated_at": "2026-12-04T16:02:57.400288+08:00",
+  "generated_at": "2026-12-06T17:39:36.095686+08:00",
   "nodes": [
     {
       "id": "ku-model-deepseek-r1",
@@ -228,6 +228,108 @@
       ]
     },
     {
+      "id": "ku-person-louis-leakey",
+      "title": "路易斯·利基",
+      "type": "person",
+      "sub_type": "researcher",
+      "status": "source_backed_only",
+      "source_count": 3,
+      "aliases": [
+        "Louis Leakey",
+        "Louis Seymour Bazett Leakey",
+        "L. S. B. Leakey"
+      ],
+      "path": "04-knowledge/units/persons/louis-leakey.md",
+      "degree": 0,
+      "source_refs": [
+        "02-sources/web-2026-leakey-foundation-louis-leakey/full.md#L1-L4",
+        "02-sources/1964-leakey-tobias-napier-olduvai-homo-citation/full.md#L1-L2",
+        "02-sources/prehistory-ch01/full.md#L38"
+      ],
+      "paper_direct": false,
+      "summary": "出生于肯尼亚的古人类学研究者，曾赴奥杜韦峡谷考察，并合著1964年奥杜韦研究论文。",
+      "topics": [],
+      "evidence": [
+        {
+          "evidence_id": "ev-20261204-007",
+          "source_ref": "02-sources/1964-leakey-tobias-napier-olduvai-homo-citation/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "L. S. B. Leakey, P. V. Tobias, and J. Napier. A New Species of the Genus Homo from Olduvai Gorge.",
+          "interpretation": "支持三位具名作者和论文题名。论文作者与野外标本发现者采用不同归属。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-008",
+          "source_ref": "02-sources/1964-leakey-tobias-napier-olduvai-homo-citation/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "Nature, 202(4927), 7-9, 1964",
+          "interpretation": "支持期刊、卷期、页码及1964年出版时间。研究结论的现代接受程度须另核。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261117-001",
+          "source_ref": "02-sources/prehistory-ch01/full.md",
+          "location": {
+            "start": 38,
+            "end": 40
+          },
+          "quote": "被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
+          "interpretation": "支持：奥杜韦文化得名于奥杜韦峡谷，利基在 20 世纪 30 年代于该地发现首批此类工具。不支持：该文化的起止年代、传播路线与器物组合细节。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-003",
+          "source_ref": "02-sources/web-2026-leakey-foundation-louis-leakey/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "Louis Seymour Bazett Leakey (1903-1972)",
+          "interpretation": "支持人物全名及1903—1972生卒年。出生与去世的具体日期须另引资料。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-004",
+          "source_ref": "02-sources/web-2026-leakey-foundation-louis-leakey/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "Kenyan-born paleoanthropologist",
+          "interpretation": "支持肯尼亚出生及古人类学研究者身份。出生地与国籍须分别著录。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-005",
+          "source_ref": "02-sources/web-2026-leakey-foundation-louis-leakey/full.md",
+          "location": {
+            "start": 3,
+            "end": 3
+          },
+          "quote": "in 1926, he graduated with honors",
+          "interpretation": "支持传记剑桥求学段所列1926年毕业。学位名称与任职区间须另核。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-006",
+          "source_ref": "02-sources/web-2026-leakey-foundation-louis-leakey/full.md",
+          "location": {
+            "start": 4,
+            "end": 4
+          },
+          "quote": "In 1931, Leakey made his first expedition to Oldupai Gorge",
+          "interpretation": "支持1931年首次赴奥杜韦峡谷考察。该条无法单独确定最早器物发现及其完整参与者。",
+          "status": "applied"
+        }
+      ]
+    },
+    {
       "id": "ku-person-philo-of-byzantium",
       "title": "拜占庭的菲隆",
       "type": "person",
@@ -268,6 +370,109 @@
           },
           "quote": "正如之前提到的，菲隆是最早的一批机械装置理论家。他随后又将目光转向了其他领域的物品上，如首次出现在他所著的《气体力学》（Pneumatics）一书中的水磨；弩上的链条装置，让弓可以不断射箭直到射完为止；流体动力卡纵装置，可以使得盥洗盆内的水自动流出。他还对自动装置感兴趣，包括像机器人那样右手持有酒壶的类似人类的自动装置，当把杯子放在左手时，可激发酒壶自动倾倒装置，之后按照预期将水同酒混合在一起。菲隆依据基础机械原理设想了多种应用方式，这种能力是在物质世界建构多样化手工艺品综合思考的早期案例。这种思想极为罕见，并随着时间的推移被保留下来。",
           "interpretation": "支持本章对古希腊工程师菲隆及其著作或流体/自动装置的描述；古城地名不等于后世帝国时期，排除水磨首创、大炮译词和性能保证。",
+          "status": "applied"
+        }
+      ]
+    },
+    {
+      "id": "ku-place-constantinople",
+      "title": "君士坦丁堡",
+      "type": "place",
+      "sub_type": null,
+      "status": "source_backed_only",
+      "source_count": 3,
+      "aliases": [
+        "Constantinople",
+        "Constantinopolis",
+        "新罗马",
+        "Nova Roma"
+      ],
+      "path": "04-knowledge/units/places/constantinople.md",
+      "degree": 0,
+      "source_refs": [
+        "02-sources/web-2026-va-constantinople-city-guide/full.md#L1-L3",
+        "02-sources/web-2026-seuso-constantinople-dedication/full.md#L1-L2",
+        "02-sources/web-2026-unesco-istanbul-historic-areas/full.md#L1-L2"
+      ],
+      "paper_direct": false,
+      "summary": "今伊斯坦布尔历史半岛上的历史城市，330年正式启用为罗马帝国的新首都。",
+      "topics": [],
+      "evidence": [
+        {
+          "evidence_id": "ev-20261204-023",
+          "source_ref": "02-sources/web-2026-seuso-constantinople-dedication/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "Constantinopolis (Constantinople, today Istanbul)",
+          "interpretation": "支持名称及地点对应。现代都会区与历史城址的尺度有别。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-024",
+          "source_ref": "02-sources/web-2026-seuso-constantinople-dedication/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "was officially and ceremonially inaugurated on 11 May 330.",
+          "interpretation": "支持博物馆纪事所载启用日。此日期不能覆盖此前建城、工程阶段和一切名称的初用。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-025",
+          "source_ref": "02-sources/web-2026-unesco-istanbul-historic-areas/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "on the Bosphorus peninsula between the Balkans and Anatolia",
+          "interpretation": "支持历史城市的地理定位。各期行政或城墙边界仍需专门地图。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-026",
+          "source_ref": "02-sources/web-2026-unesco-istanbul-historic-areas/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "the ancient Hippodrome of Constantine, the 6th-century Hagia Sophia",
+          "interpretation": "支持世界遗产说明列出的两处历史遗存。施工各阶段和图像释读需查建筑史资料。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-020",
+          "source_ref": "02-sources/web-2026-va-constantinople-city-guide/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "ancient Greek city of Byzantion",
+          "interpretation": "支持旧城及新都所在地的关联。早期殖民时间与其创建者传说需另查。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-021",
+          "source_ref": "02-sources/web-2026-va-constantinople-city-guide/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "Constantine renamed it Nova Roma (New Rome) in 330 CE.",
+          "interpretation": "支持该展览说明中的330年命名表述。不同称谓何时通行须另查史料。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-022",
+          "source_ref": "02-sources/web-2026-va-constantinople-city-guide/full.md",
+          "location": {
+            "start": 3,
+            "end": 3
+          },
+          "quote": "In 1453, the Byzantine capital fell, and the empire ended.",
+          "interpretation": "支持城市政权转换所在年份。各残余领地的存续范围须另查。",
           "status": "applied"
         }
       ]
@@ -362,6 +567,95 @@
           },
           "quote": "被考古学家称为奥杜韦文化（Oldowan），该文化得名于坦桑尼亚的奥杜韦峡谷，在那里，考古学家路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具。",
           "interpretation": "支持：奥杜韦文化得名于奥杜韦峡谷，利基在 20 世纪 30 年代于该地发现首批此类工具。不支持：该文化的起止年代、传播路线与器物组合细节。",
+          "status": "applied"
+        }
+      ]
+    },
+    {
+      "id": "ku-place-taruga",
+      "title": "塔鲁加遗址",
+      "type": "place",
+      "sub_type": "archaeological_site",
+      "status": "source_backed_only",
+      "source_count": 2,
+      "aliases": [
+        "Taruga",
+        "塔鲁加"
+      ],
+      "path": "04-knowledge/units/places/taruga.md",
+      "degree": 0,
+      "source_refs": [
+        "02-sources/1965-fagg-taruga-excavation-abstract/full.md#L1-L3",
+        "02-sources/2017-fagg-rackham-taruga-reanalysis-abstract/full.md#L1-L3"
+      ],
+      "paper_direct": false,
+      "summary": "尼日利亚阿布贾东南的考古遗址，保存与诺克文化和早期冶铁相关的材料。",
+      "topics": [],
+      "evidence": [
+        {
+          "evidence_id": "ev-20261204-032",
+          "source_ref": "02-sources/1965-fagg-taruga-excavation-abstract/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "Taruga, southeast of Abuja",
+          "interpretation": "支持发掘报告描述的相对地理位置。精确坐标与遗址边界须查勘探报告。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-033",
+          "source_ref": "02-sources/1965-fagg-taruga-excavation-abstract/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "fourteen exploratory trenches were dug by me early in January, 1961,",
+          "interpretation": "支持该次勘探的时段及探沟数。不能用这次探沟数量估计遗址大小。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-034",
+          "source_ref": "02-sources/1965-fagg-taruga-excavation-abstract/full.md",
+          "location": {
+            "start": 3,
+            "end": 3
+          },
+          "quote": "iron slag and quantities of charcoal",
+          "interpretation": "支持报告所述材料存在。两类材料在具体炉址或地层中的关联须查原始记录。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-035",
+          "source_ref": "02-sources/2017-fagg-rackham-taruga-reanalysis-abstract/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "furnaces and iron objects",
+          "interpretation": "支持复查作者所列器物和遗迹类型。独立起源与传入路线需区域对比。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-036",
+          "source_ref": "02-sources/2017-fagg-rackham-taruga-reanalysis-abstract/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "dating to the first millennium bc",
+          "interpretation": "支持早期材料的宽年代区间。不能按此给每处炉址定年。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-037",
+          "source_ref": "02-sources/2017-fagg-rackham-taruga-reanalysis-abstract/full.md",
+          "location": {
+            "start": 3,
+            "end": 3
+          },
+          "quote": "second phase of iron production at Taruga in the middle of the second millennium ad.",
+          "interpretation": "支持作者对后一期的判断。两期之间的连续性与技术传播尚待证实。",
           "status": "applied"
         }
       ]
@@ -823,6 +1117,17 @@
           },
           "quote": "然而，在罗马手工艺改革的过程中，玻璃制品再次兴起。公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。融化后的玻璃通过由内而外吹胀可以被塑造成容器或其他物品。人们有时也会将容器置于模具中塑成特殊形状。罗马人还精通玻璃切削，将玻璃表层制成浮雕图形。公元前1世纪的波特兰花瓶（Portland Vase）就是很好的例子，紫罗兰双耳瓶外层覆盖着一层坚硬的白色玻璃，玻璃上雕刻着一名身体略微倾斜的女性与侧面的几名裸体男性的画面（图3.05）。",
           "interpretation": "支持本章对玻璃吹制、表层雕刻，以及波特兰花瓶双耳形态和白色玻璃层的描述；不支持“发明彻底改变”之确定因果、精确制作年代或具体神话人物识别。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261206-004",
+          "source_ref": "02-sources/classical-byzantine-ch03/full.md",
+          "location": {
+            "start": 103,
+            "end": 103
+          },
+          "quote": "公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。",
+          "interpretation": "支持本章把玻璃吹制的出现放在公元前1世纪。本文引用到世纪级，确切发明年份、地点、归属和对生产的影响程度仍须另证。",
           "status": "applied"
         }
       ]
@@ -1931,6 +2236,17 @@
           "quote": "最后进行设计评价，选取 100 名听障用户对优化后的网约车APP界面与市面现有网约车APP界面进行对比打分，评分包含功能属性、情感属性、易用性、无障碍属性四个维度 [13]，采用五级李克特量表量化结果。对比数据可知，优化后的界面在上述四个维度的得分均高于现有界面，由此验证了本文提出的界面优化设计策略的有效性，如图12所示。",
           "interpretation": "支持作者报告100名听障用户、四维度五点量表比较；本段未给显著性检验，不能只凭得分方向证明设计因果效果。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
           "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261206-005",
+          "source_ref": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md",
+          "location": {
+            "start": 244,
+            "end": 244
+          },
+          "quote": "优化后的界面在上述四个维度的得分均高于现有界面",
+          "interpretation": "支持论文报告的四项描述性升分。原段不能推知逐人改善、总体人群效应或实际出行结果。",
+          "status": "applied"
         }
       ]
     },
@@ -2363,6 +2679,28 @@
           },
           "quote": "在穆特菲卡呈给苏丹的请愿书中，一篇标题为《印刷的效用》（The Utility of Printing）的论文强调了保存政府文档的必要性，以及艺术和科学类的知识需要通过图书来保存，以防战争对其的破坏。他还单独论述了词典的作用，即帮助土耳其语使用者学习阿拉伯文。他在文中写道，印刷书籍还可以向整个帝国传播知识。作为进一步的论证，他批评了欧洲人早先印刷的阿拉伯文书籍。他说，那些书籍里充斥着错误，而且文字非常丑陋。",
           "interpretation": "支持：本章有该叙述——穆特菲卡请愿书被转述为强调印刷对政府文档保存、知识传递和语言学习的用途。 不支持：独立确认历史事实、优先权、因果效果或现代无障碍可用性；不消除该章未解决项。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261206-001",
+          "source_ref": "02-sources/design-history-ch06-renaissance-ottoman/full.md",
+          "location": {
+            "start": 656,
+            "end": 656
+          },
+          "quote": "1592年，梅蒂奇出版社发行了一",
+          "interpretation": "提供正文对年份与出版机构的记载。句尾在图版后接续，所述具体书名应结合第667行，不能由本句片段独立辨认。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261206-002",
+          "source_ref": "02-sources/design-history-ch06-renaissance-ottoman/full.md",
+          "location": {
+            "start": 667,
+            "end": 667
+          },
+          "quote": "份阿拉伯字模的使用说明《阿拉伯语字母表》（Alphabetum Arabicum，图6.19）。",
+          "interpretation": "提供第656行接续的题名和图号。该段未给精确发行日期，版本与印行地依书名页和馆藏著录核对。",
           "status": "applied"
         }
       ]
@@ -9348,6 +9686,17 @@
           "quote": "Carré）的创始人之一，并于1934年回到蒙得维的亚，随后创立了建筑艺术协会（Asociación de Arte Constructivo），该协会出版了许多基于加西亚关于构成主义理论的讲座而整理的书籍。托雷斯-加西亚亲自为这些书进行了设计，其中一些封面采用特色的手写字体和图画，另一些则使用了刚劲的无衬线文字。在为自己的书中文字进行设计时，他没有应用既有的字体，而是动手设计了自己的字体。1944年，托雷斯-加西亚成立了一个工作室，向学生介绍自己的想法，并创办了一本新的构成主义杂志《瑞莫乌多》（Removedor）。",
           "interpretation": "支持：仅作为本章作者叙述，作者描述Torres-García设计理论书籍文字并结合讲授出版和工作室。 不支持：建筑艺术协会译名即建筑机构、字形等同完整铸字或数字字体，及1944年表已外核。 单一章节不构成独立历史事实核验。",
           "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261206-003",
+          "source_ref": "02-sources/design-history-ch30-chile-argentina/full.md",
+          "location": {
+            "start": 371,
+            "end": 371
+          },
+          "quote": "推动了部分宪法改革，其中包括赋予妇女投票权。",
+          "interpretation": "支持教材把妇女投票权列入相关宪法改革。条款编号、资格与市政范围由宪法文本限定，不能由教材概述推知实际投票日期或全国性选举权。",
+          "status": "applied"
         }
       ]
     },
@@ -15568,6 +15917,28 @@
           "quote": "本文围绕低视力人群使用智能终端时的典型障碍，提出了“剩余视觉强化—多模态确认—分步引导—容错回退—协作支持”的交互导识策略。该策略将界面识别、路径定位、操作确认和失败恢复放在同一任务链条中考虑，强调辅助设计不仅要帮助用户完成操作，也要增强其对过程的理解和控制感。原型测试表明，在本次样本和任务范围内，交互导识能够改善扫码支付、电子凭证调取和公交路线查询等任务的完成情况。当然，研究仍存在一定局限：测试场景数量有限，样本差异尚未进行更细致的分层分析，长期使用中的学习效应也有待进一步观察。后续研究将结合不同视力等级、年龄和使用经验开展对照实验，并在真实公共服务场景中验证系统的稳定性与适配性。",
           "interpretation": "作者明确样本分层不足、任务场景有限及长期学习效应待检验。 仅支持作者报告及本文内容，不构成外部验证。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
           "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261206-006",
+          "source_ref": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+          "location": {
+            "start": 139,
+            "end": 139
+          },
+          "quote": "查验任务成功率从 38% 上升至 100%",
+          "interpretation": "支持论文报告的电子凭证任务比例。两条件各自的有效分母、成功人数和任何外推效果均无法由本句推出。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261206-007",
+          "source_ref": "02-sources/undated-hu-low-vision-interactive-guidance/full.md",
+          "location": {
+            "start": 145,
+            "end": 145
+          },
+          "quote": "<td>电子凭证调取(原型阶段以健康码页面为例)</td><td>38%</td><td>100%</td>",
+          "interpretation": "支持表3中的任务名称、原型示例及两个条件对应的比率。表中没有提供可核的逐人试次或成功频数。",
+          "status": "applied"
         }
       ]
     },
@@ -16702,6 +17073,84 @@
       ]
     },
     {
+      "id": "ku-term-context-window",
+      "title": "上下文窗口",
+      "type": "term",
+      "sub_type": "concept",
+      "status": "source_backed_only",
+      "source_count": 3,
+      "aliases": [
+        "Context Window"
+      ],
+      "path": "04-knowledge/units/terms/context-window.md",
+      "degree": 0,
+      "source_refs": [
+        "02-sources/design-history-lec01/full.md#L216",
+        "02-sources/web-2026-anthropic-context-windows/full.md#L1-L2",
+        "02-sources/2024-liu-lost-in-the-middle-abstract/full.md#L1-L2"
+      ],
+      "paper_direct": false,
+      "summary": "语言模型一次处理或生成时可用的上下文容量，通常以令牌计量。",
+      "topics": [],
+      "evidence": [
+        {
+          "evidence_id": "ev-20261204-030",
+          "source_ref": "02-sources/2024-liu-lost-in-the-middle-abstract/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "multi-document question answering and key-value retrieval",
+          "interpretation": "支持实验的任务范围。没有覆盖所有史论研究或文档处理流程。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-031",
+          "source_ref": "02-sources/2024-liu-lost-in-the-middle-abstract/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "significantly degrades when models must access relevant information in the middle of long contexts",
+          "interpretation": "支持作者在所研究的模型与任务中观察到位置效应。不能据此为任意系统或任务指定统一衰减幅度。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-027",
+          "source_ref": "02-sources/design-history-lec01/full.md",
+          "location": {
+            "start": 216,
+            "end": 216
+          },
+          "quote": "Context Window 是该临时记忆的物理容量上限。",
+          "interpretation": "支持讲义对窗口容量上限的定义。L218的比喻与L220的效果判断另作边界记录。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-028",
+          "source_ref": "02-sources/web-2026-anthropic-context-windows/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "the conversation history plus the new output Claude generates.",
+          "interpretation": "支持所引接口将传入的对话历史和本轮生成内容计入窗口。保留历史的方式取决于客户端及服务设置。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-029",
+          "source_ref": "02-sources/web-2026-anthropic-context-windows/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "all input and output tokens, including thinking tokens, count toward the context window limit",
+          "interpretation": "支持用令牌计量容量并区分输入、输出。其他接口怎样计量及保留思考令牌需查各自说明。",
+          "status": "applied"
+        }
+      ]
+    },
+    {
       "id": "ku-term-cuneiform",
       "title": "楔形文字",
       "type": "term",
@@ -17155,6 +17604,173 @@
           },
           "quote": "罗马人还设计了早期的海报用于公示信息及宣传贩售商品。这些海报充当着希伯来人和希腊人熟知的城邦叫卖者的职能。被称为 libelli 的罗马海报用于宣传在售地产、公布潜逃债务人及招领失物。它们通常由专业文字书写员书写在某种材料的便笺上，并被张贴于柱子上。公元 79 年维苏威火山（Mt. Vesuvius）爆发，庞贝一片狼藉，在庞贝废墟中的房屋和商店墙壁上也发现了类似公告，例如公共浴室正式开业、选举、商品广告及斗剑表演等。罗马公告或早期广告书写在便笺上，传播效果也因此受到了限制。",
           "interpretation": "支持：罗马公告（libelli）卡中相应定位的来源转述。不支持：原文未给的细节、独立交叉验证、发明优先权或图片本体判断。 本次仅确认所引来源如何记述；不据此独立确认历史优先权、实际效果、统计因果或跨情境普遍性，整卡验证等级不提升。",
+          "status": "applied"
+        }
+      ]
+    },
+    {
+      "id": "ku-term-linear-a",
+      "title": "线形文字A",
+      "type": "term",
+      "sub_type": null,
+      "status": "source_backed_only",
+      "source_count": 2,
+      "aliases": [
+        "Linear A",
+        "克里特线形文字A"
+      ],
+      "path": "04-knowledge/units/terms/linear-a.md",
+      "degree": 0,
+      "source_refs": [
+        "02-sources/web-2026-apollo-salgarella-linear-a/full.md#L1-L3",
+        "02-sources/web-2026-ashmolean-linear-a-an1938-872/full.md#L1-L2"
+      ],
+      "paper_direct": false,
+      "summary": "青铜时代主要见于克里特的文字系统，整体尚未破译。",
+      "topics": [],
+      "evidence": [
+        {
+          "evidence_id": "ev-20261204-009",
+          "source_ref": "02-sources/web-2026-apollo-salgarella-linear-a/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "Bronze Age (c. 1800–1450 bce) script attested primarily on Crete",
+          "interpretation": "支持该条目所用的约略年代和主要分布。其他地域与具体器物须查相应著录。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-010",
+          "source_ref": "02-sources/web-2026-apollo-salgarella-linear-a/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "remains undeciphered",
+          "interpretation": "支持线形文字A整体尚未破译。部分符号和交易信息仍可通过上下文研究。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-011",
+          "source_ref": "02-sources/web-2026-apollo-salgarella-linear-a/full.md",
+          "location": {
+            "start": 3,
+            "end": 3
+          },
+          "quote": "incised clay documents (tablets, roundels, and sealings) were used in palace administration",
+          "interpretation": "支持所列泥质载体的行政用途。其他材质与使用语境须分别核对。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-012",
+          "source_ref": "02-sources/web-2026-ashmolean-linear-a-an1938-872/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "AN1938.872",
+          "interpretation": "支持对象的稳定馆藏定位。编号本身不提供释文。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-013",
+          "source_ref": "02-sources/web-2026-ashmolean-linear-a-an1938-872/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "Fragment of stone bowl inscribed with Linear A found to the north of the Palace.",
+          "interpretation": "支持石质载体及馆方所著录的发现方向。具体字义和残器功能无法从这段说明获得。",
+          "status": "applied"
+        }
+      ]
+    },
+    {
+      "id": "ku-term-linear-b",
+      "title": "线形文字B",
+      "type": "term",
+      "sub_type": null,
+      "status": "source_backed_only",
+      "source_count": 2,
+      "aliases": [
+        "Linear B",
+        "克里特线形文字B"
+      ],
+      "path": "04-knowledge/units/terms/linear-b.md",
+      "degree": 0,
+      "source_refs": [
+        "02-sources/web-2026-cambridge-linear-b-decipherment/full.md#L1-L2",
+        "02-sources/web-2026-ashmolean-linear-b-an1910-213/full.md#L1-L4"
+      ],
+      "paper_direct": false,
+      "summary": "保存早期希腊语记录的文字系统，1952年取得关键破译。",
+      "topics": [],
+      "evidence": [
+        {
+          "evidence_id": "ev-20261204-016",
+          "source_ref": "02-sources/web-2026-ashmolean-linear-b-an1910-213/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "AN1910.213",
+          "interpretation": "支持对象识别，目录号不承载释文。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-017",
+          "source_ref": "02-sources/web-2026-ashmolean-linear-b-an1910-213/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "c. 1350 BCE",
+          "interpretation": "支持单件器物的约略断代，线形文字B整体沿用时期须另核。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-018",
+          "source_ref": "02-sources/web-2026-ashmolean-linear-b-an1910-213/full.md",
+          "location": {
+            "start": 3,
+            "end": 3
+          },
+          "quote": "clay",
+          "interpretation": "支持这件泥板的材料。其他有铭文器物须按各自记录著录。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-019",
+          "source_ref": "02-sources/web-2026-ashmolean-linear-b-an1910-213/full.md",
+          "location": {
+            "start": 4,
+            "end": 4
+          },
+          "quote": "Linear B tablet detailing chariots.",
+          "interpretation": "支持馆方所列这件泥板的内容。数量、归属、术语读法需查释文。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-014",
+          "source_ref": "02-sources/web-2026-cambridge-linear-b-decipherment/full.md",
+          "location": {
+            "start": 1,
+            "end": 1
+          },
+          "quote": "earliest known examples of written Greek",
+          "interpretation": "支持这个文字系统保留早期希腊语文献。希腊语与其他符号体系的关系需另核。",
+          "status": "applied"
+        },
+        {
+          "evidence_id": "ev-20261204-015",
+          "source_ref": "02-sources/web-2026-cambridge-linear-b-decipherment/full.md",
+          "location": {
+            "start": 2,
+            "end": 2
+          },
+          "quote": "The decipherment was achieved in 1952 by a young British architect, Michael Ventris.",
+          "interpretation": "支持剑桥研究项目对破译年份和人物的著录。其他研究者的具体贡献需查通信和发表记录。",
           "status": "applied"
         }
       ]
@@ -19892,10 +20508,10 @@
     }
   ],
   "counts": {
-    "knowledge_units": 120,
+    "knowledge_units": 126,
     "topics": 18,
     "domains": 1,
-    "nodes": 139,
+    "nodes": 145,
     "edges_by_kind": {
       "formal": 8,
       "primary": 64,
@@ -19903,7 +20519,7 @@
       "hierarchy": 18
     },
     "status": {
-      "source_backed_only": 120
+      "source_backed_only": 126
     }
   },
   "predicate_legend": [
@@ -19959,8 +20575,11 @@
       "ku-person-daniel-wilson",
       "ku-person-feng-baifan",
       "ku-person-hero-of-alexandria",
+      "ku-person-louis-leakey",
       "ku-person-philo-of-byzantium",
+      "ku-place-constantinople",
       "ku-place-mohenjo-daro",
+      "ku-place-taruga",
       "ku-procedure-color-universal-redundant-encoding",
       "ku-procedure-context-analysis-accessible-vui",
       "ku-procedure-gaze-dwell-painting-workflow",
@@ -20035,6 +20654,7 @@
       "ku-term-agent-skill",
       "ku-term-banausoi",
       "ku-term-bireme",
+      "ku-term-context-window",
       "ku-term-cuneiform",
       "ku-term-cylinder-seal",
       "ku-term-ding-vessel",
@@ -20045,6 +20665,8 @@
       "ku-term-klismos-chair",
       "ku-term-la-tene-culture",
       "ku-term-libelli",
+      "ku-term-linear-a",
+      "ku-term-linear-b",
       "ku-term-longshan-culture",
       "ku-term-oracle-bone-script",
       "ku-term-papyrus",
@@ -20073,19 +20695,23 @@
   },
   "input_sha256": {
     "05-outputs/20261130-bauhaus-paper-draft/书目修订版/metadata.json": "838be0312755d2f3fd3d17ea30d412fd6a2def378befc1c775621ab36e68d97f",
+    "04-knowledge/quality/evidence/1964-leakey-tobias-napier-olduvai-homo-citation.jsonl": "c7123996b6f1e526cbcab3b07ebc2b7d82f29f90e1eed09bf5552a7239e570d7",
+    "04-knowledge/quality/evidence/1965-fagg-taruga-excavation-abstract.jsonl": "a531c3654155e3b1efd3cf02a4b93188a4b01bc80a1401f93d7a013a47512e3f",
     "04-knowledge/quality/evidence/2009-wang-accessible-information-platform.jsonl": "3bea6b7ae842ff39314a8f26908b6769780210650e761e8612cb48b11f662523",
     "04-knowledge/quality/evidence/2011-li-eye-controlled-painting.jsonl": "e9127c3f95190539a9d11058f42515f15cf9d3819c12ccc58bb773edd2cbe10e",
+    "04-knowledge/quality/evidence/2017-fagg-rackham-taruga-reanalysis-abstract.jsonl": "cb505d6337942cfc71002293817a3c7b9d02f2c38970258af9979c9dbee364da",
     "04-knowledge/quality/evidence/2017-gu-accessible-living-room-furniture.jsonl": "b68d0b141c768188e7852778a7e5c7163bbfce1c5b0ab50d39f3ffede9ce0761",
     "04-knowledge/quality/evidence/2023-sun-context-vui-design.jsonl": "8030272d51fb9f271dd27bcdb93309753c26fb2487ae154f899ad83a3431af65",
     "04-knowledge/quality/evidence/2024-li-hearing-media-representation.jsonl": "fbdc6f4c0dc393c9526f17ee2b04ab8f7203f9cf9377c072c938cfdfeaad4232",
+    "04-knowledge/quality/evidence/2024-liu-lost-in-the-middle-abstract.jsonl": "1b729f46de8df5634af943eb1069d589dcbf5b70b29b93efac61e9c9902078e2",
     "04-knowledge/quality/evidence/2025-wang-hearing-sensory-compensation.jsonl": "fbf4a156877932ec279cd3d0e40e86c15e6b0a2a7e9eb3382d4c8ee9d3a109c1",
     "04-knowledge/quality/evidence/2025-zhang-humanized-interaction-design.jsonl": "0dfa7ff1aa4391f3f1c5f3146c4cab5611f18f9b70bd21e7e3a6f28098d72bb1",
-    "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl": "c892e2d51b2d1526f9c205fbfbbc8ab38c2f00b7622a67729b4f7925dfa6e482",
+    "04-knowledge/quality/evidence/2026-feng-inclusive-hearing-ride-hailing.jsonl": "7fbd6ad83d15715c7cbc703a6b4b9e3dbfc8ca8fec6a678667ededee2e4970c0",
     "04-knowledge/quality/evidence/2026-wang-accessible-visual-communication.jsonl": "c02f489b4a80742062c8194cc164e0cd69c0f406adb79f77dcae8bf159529dc7",
-    "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl": "9c4503c40ae41ac5113b476a6839216731dd7977b7c147cecfbd2b3ad9d742e0",
+    "04-knowledge/quality/evidence/classical-byzantine-ch03.jsonl": "3f648394f978c8ebdb50c9a90eb4bc4aadbccfa08c50218379940cd57d0dfb81",
     "04-knowledge/quality/evidence/design-history-ch04-medieval-europe-islam.jsonl": "f0061121eeb2302c5117969812c3e27968a3c362ff7a43da164b6e5755015aee",
     "04-knowledge/quality/evidence/design-history-ch05-asia-africa-americas.jsonl": "71e0b2adc5dba26ece77991c4c143d06d0255fc38734d6d786177e80d6e55292",
-    "04-knowledge/quality/evidence/design-history-ch06-renaissance-ottoman.jsonl": "9481a0449e1298527c15892b6073441095ea6cad11444782c104acb3c3800cf5",
+    "04-knowledge/quality/evidence/design-history-ch06-renaissance-ottoman.jsonl": "456d53e2872a4c7a92d2d2be5df93bb4ec3485d296e94a5478f47b76b2f3f741",
     "04-knowledge/quality/evidence/design-history-ch07-cultural-encounters.jsonl": "4239e78388308261aab6b74f095df98d7af8d1a4c27ef197c33b7f1bcda4cdfe",
     "04-knowledge/quality/evidence/design-history-ch08-industrial-revolution.jsonl": "3aaa4251b8e46a4e5014c99675b3fe4e19a3e27a8d997599fcae3dbbdf7dde22",
     "04-knowledge/quality/evidence/design-history-ch09-exhibitions-britain.jsonl": "64df9b8fbf939620c2d29cfe2be55f26301ca70d84047823c319c66a7c086448",
@@ -20109,7 +20735,7 @@
     "04-knowledge/quality/evidence/design-history-ch27-italy-germany-ussr-portugal.jsonl": "1754b760acc2bab3bdff7c8b3157d242c54892fed0a3c179249f1a31bd90da08",
     "04-knowledge/quality/evidence/design-history-ch28-united-states.jsonl": "8d5603a51019664633b5daf4a25a96aace62f4e2e46de1306a0ea4ad18d91f02",
     "04-knowledge/quality/evidence/design-history-ch29-cuba-mexico-brazil.jsonl": "2a4172b3c8adf610434abb858ea0169707b979b1749735ad9300eb9de2c16852",
-    "04-knowledge/quality/evidence/design-history-ch30-chile-argentina.jsonl": "2cf221e2e84e160706696aeffe2edf94f64bb735c6153bfbee6eb9206dad2324",
+    "04-knowledge/quality/evidence/design-history-ch30-chile-argentina.jsonl": "d382ab11c2029807dfad423ad684b7402a775232183dea64b10f8e6e8bf07b89",
     "04-knowledge/quality/evidence/design-history-ch31-canada-australia-new-zealand.jsonl": "2484945e36e6cb8718d89f8290adbc7ff8640ba0c284ca4b9b7ca50e0e6c86c1",
     "04-knowledge/quality/evidence/design-history-ch32-near-middle-east.jsonl": "324386877976b229d7e2e1487074b12d03e90b33139ba6b7456d348a6d4ff1d6",
     "04-knowledge/quality/evidence/design-history-ch33-africa.jsonl": "20784c73897e866b062cd8f95ca93e89e662638b6ca35a02fe484a644aaaff17",
@@ -20117,7 +20743,7 @@
     "04-knowledge/quality/evidence/design-history-ch35-china-siam.jsonl": "22c115165b6382bf86c68ada86ad5f85586d2701145842eac989bad152b8e7af",
     "04-knowledge/quality/evidence/design-history-ch36-japan.jsonl": "162823f957dcff3f3d9c16140d1dee567de88971c615b231ca7a828c4b7fd0b4",
     "04-knowledge/quality/evidence/design-history-ch37-second-world-war.jsonl": "1dd999ad355c3a7b08a2eda7ebc786fe08bad48ae9bb971b7f084229471eef75",
-    "04-knowledge/quality/evidence/design-history-lec01.jsonl": "47c07c651384efeccf2552cab973b0aa7e0298b27faec9d3ad9e911a7336f7e9",
+    "04-knowledge/quality/evidence/design-history-lec01.jsonl": "d9970f305d1518787619aff44c2e0a86d51b3edc4ef6bd83712180c71bce43ed",
     "04-knowledge/quality/evidence/design-history-supplement-general-introduction.jsonl": "126019ae6add9a1467d42cc643b29b63a3464c80e49312dc822e0d2b88fe55b5",
     "04-knowledge/quality/evidence/design-history-supplement-personal-note.jsonl": "82e9b798a9096ba756294f6b2e0bbff0e5196889ca7c54b287881a581d00894a",
     "04-knowledge/quality/evidence/design-history-supplement-prefaces.jsonl": "c63ba895552ed577c29f994ade4f273cc5807e7f6a8e6fd4611a57eee7a331bd",
@@ -20127,7 +20753,7 @@
     "04-knowledge/quality/evidence/undated-chang-sign-language-memory.jsonl": "fd50eba46678112625acb72bac7d9df284466f8d284bf1cc4d771ce9b2bbff16",
     "04-knowledge/quality/evidence/undated-chen-smart-interactive-packaging.jsonl": "dc2d89db70deabd7a69c517395ba987d91185b7c4ff85946a525c2a3fe215133",
     "04-knowledge/quality/evidence/undated-fang-sensory-compensation-packaging.jsonl": "a453f206fb0459e0519621faa84ce6f6271495958a0b1ea9a66f555d936b9212",
-    "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl": "ec2cdfae94b18b0d95d9475d184bf855a093bc86d6a17d97aa6b6f1606ac8553",
+    "04-knowledge/quality/evidence/undated-hu-low-vision-interactive-guidance.jsonl": "8ba1e099e2fb8de1b5d2436dd121793fc4559f6ce710c5f0dc8345dd3faf2dd6",
     "04-knowledge/quality/evidence/undated-li-smart-mobility-review.jsonl": "52806f510be502c9df1547d50ddc27278a0a6e235a19e9695bd907b384872611",
     "04-knowledge/quality/evidence/undated-liu-context-aware-vui-design.jsonl": "443cce836f9ecf0807c669e5da2cbf59e957c894372cd2d7d89c15cd8e547501",
     "04-knowledge/quality/evidence/undated-liu-multimodal-job-app.jsonl": "555efada543aadc9e4f44027ca3e455f7ca312980d191b0986a26ceb2795e0f8",
@@ -20136,7 +20762,16 @@
     "04-knowledge/quality/evidence/undated-wang-color-recognition-interaction.jsonl": "de2081466f28483a07457c6fcfbed957389cbe7e4082501ac6b985597a39b80b",
     "04-knowledge/quality/evidence/undated-wang-digital-reading-networks.jsonl": "1653b05eaca08b602acfae283cd697bbefed169f2482590eaffc6f19c5ee4be2",
     "04-knowledge/quality/evidence/undated-yang-materializing-morality-apps.jsonl": "32a16f95e8bf5f4f389ce1eeb1c0ab330cdfe9fee93cabd7cf88c95f71400973",
-    "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl": "2b1104674dcc60cd83cbe93d407942f20caa8bc597c7137400d5366e672411a4",
+    "04-knowledge/quality/evidence/undated-zhang-accessible-live-streaming.jsonl": "5f8a48ecb34a245d3f2ec8bcf96e5d82420c2d4650a45aba4460439828597ace",
+    "04-knowledge/quality/evidence/web-2026-anthropic-context-windows.jsonl": "4cd45d28d2f42a894a54fd4d234ca956dfc2e136c985834b5db758bb0d8fa0e3",
+    "04-knowledge/quality/evidence/web-2026-apollo-salgarella-linear-a.jsonl": "08e17b765f4d5be73cd1a9096adb0cb4a7a8da9c97170e9f61c301b7cfc31890",
+    "04-knowledge/quality/evidence/web-2026-ashmolean-linear-a-an1938-872.jsonl": "f5a72619f235f52667992d0663eb81ca1bf5b8ccd9e0b2018374e769f6f8bacc",
+    "04-knowledge/quality/evidence/web-2026-ashmolean-linear-b-an1910-213.jsonl": "c112bc1ca4aa25d0dc72d338d0d4942bd36b4af50ca9d2f6b36fdd4433354a4b",
+    "04-knowledge/quality/evidence/web-2026-cambridge-linear-b-decipherment.jsonl": "46cbfab757b817b1a936a029ae796d147977dc5757af7ed39bbdad0fb8ee7575",
+    "04-knowledge/quality/evidence/web-2026-leakey-foundation-louis-leakey.jsonl": "de1e0486f5f5398f3b25b01e7f5189ebc618478f707169106b5ed3b6be7566e7",
+    "04-knowledge/quality/evidence/web-2026-seuso-constantinople-dedication.jsonl": "cca0098120f84cf7f05bb40271ed2cb5212b24c451ecae0a719ff1b592fd8d11",
+    "04-knowledge/quality/evidence/web-2026-unesco-istanbul-historic-areas.jsonl": "de53c62eb466d0d186846a23596dfcafc66a7b372ae1288d284e31b419d53b8b",
+    "04-knowledge/quality/evidence/web-2026-va-constantinople-city-guide.jsonl": "92d88eb6bc028dbb3ecabcb18071172652b8ea0731922653143c980b03669a71",
     "04-knowledge/structure/topics/accessibility-ethics-participation.md": "12649fdaa09292b2208806eca12b18398bcf6eadfac0e8581ced1ed8b9a53bff",
     "04-knowledge/structure/topics/accessible-creative-entertainment.md": "1b1e8b79e20d4c5eaef931a77e9dd4339d229bf6cc6ce2b0a49cdd7f8bc6b9ee",
     "04-knowledge/structure/topics/accessible-digital-reading.md": "7aa860f621b8f049e950619424f9ae7e71388133438669f2b41a775344c077d0",
@@ -20161,9 +20796,12 @@
     "04-knowledge/units/persons/daniel-wilson.md": "9f4b4988ca12012809fe3d143221c5830a4ed248f4dd7e3926e9bc3a3b0022cb",
     "04-knowledge/units/persons/feng-baifan.md": "aa51971e87cc7d706108c1b97b2b82c1a484063df053b39dd812bfa1ff5f25da",
     "04-knowledge/units/persons/hero-of-alexandria.md": "afb383076dc26e3fd8cce831248cb4d9a33cc0d83c218a992b67027830910a17",
+    "04-knowledge/units/persons/louis-leakey.md": "98029f8ab756fb990cc41e695f85836e59059c18fbdf16301d1099d33abf381d",
     "04-knowledge/units/persons/philo-of-byzantium.md": "840a9c7c94799aabbff605ec255bef0c2f565de1dd01baf0891fffad3be7b1aa",
+    "04-knowledge/units/places/constantinople.md": "78a867370efc72b57b12e5d4d52475f157be8a390a4727ecffab2b149b78193a",
     "04-knowledge/units/places/mohenjo-daro.md": "26bcc32fc4b5839c3a980689f7c0d0a0fa1289ac9b2dc7d1f549e9bc377811a9",
-    "04-knowledge/units/places/olduvai-gorge.md": "0cedd6a4e627eeb34338a68ea44e5f7c3577b4c3f8fb46a11c4d2dcf7f718e28",
+    "04-knowledge/units/places/olduvai-gorge.md": "51170e8176f9f951e8b5b53c7419f96b16deedf45be26df6838b3167be28cf1f",
+    "04-knowledge/units/places/taruga.md": "324a10743ac4555329e49f88ba27ee9d77166c90c742ef37b425a39cfab89aec",
     "04-knowledge/units/procedures/color-universal-redundant-encoding.md": "9654140455bc4738c3e1bae41c532435228a463e1b5b46f4dc1a60bb61433dbc",
     "04-knowledge/units/procedures/context-analysis-accessible-vui.md": "5f7947da5f1f51cf4f88f5448db89fa08187ad3676ced0f05f206cefc737ce53",
     "04-knowledge/units/procedures/gaze-dwell-painting-workflow.md": "ae2dda531acc79103509db62afcfad7e9fd2fd53e0c9e70d777f6ed9e825514b",
@@ -20241,6 +20879,7 @@
     "04-knowledge/units/terms/agent-skill.md": "dc0c53ace3511777ceafeeea786f2a61739f79b170a17d89d33efc9a2b5bc423",
     "04-knowledge/units/terms/banausoi.md": "d7c8cb6a43e240f61380d3b1fce75e77b1d9415fa577015ceff4d3a58d57e481",
     "04-knowledge/units/terms/bireme.md": "004beccd28cc6a5069e4aae4058d68cc1637136f72d0cbd3ac320bbefa5543f3",
+    "04-knowledge/units/terms/context-window.md": "f890195beeaebd44f8ed5c5e22fed339f7586581531e0b4be26a2bd6e87fdecf",
     "04-knowledge/units/terms/cuneiform.md": "67144d23b99d8d4b4a4a49340f62dcbc1e7be65d6e853761735f2c93ef0e838b",
     "04-knowledge/units/terms/cylinder-seal.md": "90008577a1c9ec34959956182070a8dd0c43d84f779510536e5a451ffad3bbd2",
     "04-knowledge/units/terms/ding-vessel.md": "d0905b832720965b0823be3b2e13fc1eda7f440f18f533d5b86b40a2d6ae0a5a",
@@ -20252,6 +20891,8 @@
     "04-knowledge/units/terms/klismos-chair.md": "d9a50ee6be6363d542dfe511a97729282df6a758094adebba02c7c617de6d4fe",
     "04-knowledge/units/terms/la-tene-culture.md": "9c8c3867d3d458d574647ae995c121b65c317c450b8d5cc23088eab8c420ead4",
     "04-knowledge/units/terms/libelli.md": "c7b1954824fcf3f261dd6b3defdaa68c18590cdd08b82dbc40ae4e87395214ed",
+    "04-knowledge/units/terms/linear-a.md": "c04bcddd0f39396762cf7937fabe8d6bc70d2986b0e688e31c9826ba59baa70d",
+    "04-knowledge/units/terms/linear-b.md": "0ebe921076dd55b01d8f066fb57dafeb50230a71a8694eac75686590d0fd5bb9",
     "04-knowledge/units/terms/llm.md": "0f1e097711545afe519c9034c88d9be672a7a5ded0f5ef8991c75f07654e1ecc",
     "04-knowledge/units/terms/longshan-culture.md": "0f2d12ad0d28eac778f0e324a3616e63c2d75879fcb1cb8acffcb7540273120c",
     "04-knowledge/units/terms/oldowan.md": "5d4185516e7f458a4190b9db4e2e104c6f3481ea6cf9ece5ba17c171131c7067",
@@ -20277,6 +20918,14 @@
     "04-knowledge/units/works/oldowan-chopper.md": "319263ef0c4461537074076531fdfc0ab0f6be60f12e20704da144cfdec5c2dd",
     "04-knowledge/units/works/portland-vase.md": "c93cd6d6dc38c50a22c2ddd519a5b2e53946514250e759f22c1fe38e7f034838",
     "04-knowledge/quality/relations.yml": "7ad61dfa1823e390cfd2724c758556ddfe90ceb776d786a84b419b464f3c1e22",
-    "01-domain/rules/predicates.yml": "1d4e06fc4a5955ba595880e0890fbfdc980ec9e3b6eb9b65256293c7b9b54bc2"
+    "01-domain/rules/predicates.yml": "1d4e06fc4a5955ba595880e0890fbfdc980ec9e3b6eb9b65256293c7b9b54bc2",
+    "06-runtime/automation/20261206-archive-location-review/继续暂缓清单.csv": "09d267b7e8690005a8bd5fa3f960570bd35293f1955861de7a1d3850a6e14726",
+    "06-runtime/automation/20261206-archive-location-review/复核报告.md": "bded7d1f7551d1c3b4ac91e9ebaa68bfc95bc3dbf5b45cfa280c1eec3e4e4c2d",
+    "04-knowledge/quality/claim-registry.yml": "de7b2839b4c7afb854fe8936f568179523f2e2804b05c34169b86840a83718f4"
+  },
+  "review_summary": {
+    "deferred": 11,
+    "research_hypotheses": 4,
+    "report": "06-runtime/automation/20261206-archive-location-review/复核报告.md"
   }
 }

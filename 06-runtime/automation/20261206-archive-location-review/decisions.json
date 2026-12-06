@@ -1,0 +1,103 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch07-cultural-encounters-defer-02",
+    "doc": "design-history-ch07-cultural-encounters",
+    "title": "九鬼嘉隆的大船及木津川口两次事件",
+    "outcome": "rejected",
+    "quote": "1576年，织田信长下令建造六艘铁甲安宅船，这是历史上的第一艘铁甲战船。",
+    "finding": "《多闻院日记》天正六年七月二十日条将大船到达堺浦的消息记在1578年，并使用了“铁船”的措辞。日本观光厅资料将1576年第一次木津川口事件和1578年第二次事件分开，六艘船出现在后者的叙述中。该资料对世界首次也采用保留性措辞。",
+    "limit": "排除把1576年、六艘船和世界首艘合为一项确定事实。1578年的船只出现时间可回查同期日记。确切下令日期、当时所称铁船的含义及世界范围的优先性各自仍需证据。",
+    "refs": [
+      {
+        "name": "教材安宅船段落",
+        "url": "../../../02-sources/design-history-ch07-cultural-encounters/full.md#L419",
+        "segment": "L419，合并表述的年份与首例"
+      },
+      {
+        "name": "《多闻院日记》条目研究与引文",
+        "url": "https://cir.nii.ac.jp/crid/1050019058226003200",
+        "segment": "天正六年七月二十日，堺浦与大船的同期记录"
+      },
+      {
+        "name": "日本观光厅九鬼嘉隆资料",
+        "url": "https://www.mlit.go.jp/tagengo-db/en/R2-00768.html",
+        "segment": "1576年与1578年的事件次序及首次措辞"
+      }
+    ],
+    "anchor": "historical_event_date_and_priority",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch07-cultural-encounters/full.md#L419",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需辨明装甲材质结构、实际造船记录及比较范围，单章不足证明。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch19-first-world-war-defer-01",
+    "doc": "design-history-ch19-first-world-war",
+    "title": "巴黎炮击文献中的名称",
+    "outcome": "deferred",
+    "quote": "“长马克斯”使德国人能够",
+    "finding": "法国陆军博物馆把1918年巴黎相关馆藏归于巴黎炮（Pariser Kanonen），澳大利亚战争纪念馆的同期照片著录也使用巴黎炮（Paris Gun）。法国《军队历史评论》的一项研究同时记录了巴黎炮与“Lange Max”的名称用法。这些记录说明需要先区分馆藏名称、历史别称与教材所指对象。",
+    "limit": "本轮仅核对名称与事件归属。既有资料不足以仅凭一个别称裁定教材整句，候选继续暂缓。",
+    "refs": [
+      {
+        "name": "教材名称与巴黎叙述",
+        "url": "../../../02-sources/design-history-ch19-first-world-war/full.md#L17",
+        "segment": "L17，名称指向"
+      },
+      {
+        "name": "法国陆军博物馆馆藏说明",
+        "url": "https://collections.musee-armee.fr/1914-1918-paris-bombardee-par-lartillerie-33/",
+        "segment": "1918年巴黎炮击与馆藏使用的名称"
+      },
+      {
+        "name": "澳大利亚战争纪念馆照片记录",
+        "url": "https://www.awm.gov.au/collection/A03671",
+        "segment": "馆藏号A03671的题名"
+      },
+      {
+        "name": "《军队历史评论》名称考证",
+        "url": "https://www.persee.fr/doc/rharm_0035-3299_1988_num_173_4_6734",
+        "segment": "不同称呼的历史用法"
+      }
+    ],
+    "anchor": "historical_object_nomenclature",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch19-first-world-war/full.md#L17",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。武器名称与巴黎炮可能混写，需原版和可靠史料。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-01",
+    "doc": "design-history-ch34-india-burma-regions",
+    "title": "印度手工作坊四阶段待查版本",
+    "outcome": "deferred",
+    "quote": "甘地认为城市手工作坊的发展共经历4个步骤",
+    "finding": "克什米尔大学阿拉玛·伊克巴尔图书馆的数字化图书清单第114页列出同名《近代印度工业演变》两条可申请核对的条目，馆藏号145680和96738，另有近似题名条目97577。《经济学杂志》1926年书评目录则有D. R. Gadgil同名作品的著录。目录和书评将加德吉尔线索定位到图书馆藏及早期发表记录。",
+    "limit": "尚未取得这两个馆藏号对应的版本和手工业章节页影。馆藏条目只用于找书，甘地或加德吉尔的四阶段归属及教材缺失的末句仍待原文确认。",
+    "refs": [
+      {
+        "name": "教材城市手工作坊段",
+        "url": "../../../02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+        "segment": "L33，署名和末句缺字"
+      },
+      {
+        "name": "克什米尔大学图书馆数字化清单",
+        "url": "https://ail.uok.edu.in/Files/c5e30c7a-c8f1-4b92-86c6-6f5b191d6fd1/Custom/english.pdf#page=114",
+        "segment": "145680、96738及近似题名97577"
+      },
+      {
+        "name": "《经济学杂志》1926年书评目录",
+        "url": "https://academic.oup.com/ej/article-abstract/36/141/111/5285901",
+        "segment": "卷36期141，第111页，作者与题名"
+      }
+    ],
+    "anchor": "library_accession_and_edition_locator",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+    "before_state": "deferred",
+    "before_reason": "甘地自传《卡迪布的诞生》回忆了在萨巴尔马蒂引进手织机、向织工购布、从工厂取得纱线及推动自行纺纱的经历，其叙述对象是修行院的生产实践。道格拉斯·海恩斯对1880至1940年孟买管辖区的原始研究另区分外包商人与雇佣工资工人的工场业主，利用工坊资料和访谈分析了两者与织工的债务、庇护关系。两处内容为教材四阶段所用的组织概念提供不同语境。 本轮取得的甘地原文指向卡迪布实践，四阶段的确切出处仍未定位。海恩斯的区域性研究可用于具体工场与外包做法，作者归属和教材第四阶段缺文仍待同版原文。 见 06-runtime/automation/20261206-editions-and-production-review。",
+    "evidence_scope": "candidate_only"
+  }
+]

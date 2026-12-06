@@ -1,0 +1,13 @@
+{
+  "original_quotes_match": 9,
+  "decision_counts": {
+    "rejected": 6,
+    "deferred": 3
+  },
+  "remaining_counts": {
+    "claim": 89,
+    "ku": 6
+  },
+  "existing_evidence_writes": 0,
+  "knowledge_card_writes": 0
+}

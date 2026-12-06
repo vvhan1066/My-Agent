@@ -1,4 +1,4 @@
-# total: 3
+# total: 9
 claims:
   - id: clm-20261117-001
     statement: 奥杜韦文化得名于坦桑尼亚的奥杜韦峡谷，利基在 20 世纪 30 年代于此发现第一批该类工具。
@@ -43,3 +43,90 @@ claims:
     source_count: 1
     created: 2026-11-17
     updated: 2026-11-17
+  - id: clm-20261206-001
+    statement: 第6章图6.19所示《阿拉伯语字母表》对应1592年在罗马由梅蒂奇印刷所印行的版本。
+    statement_type: factual
+    subject_refs:
+    - ku-publication-design-history-ch06-renaissance-ottoman
+    scope: single_source
+    evidence_refs:
+    - ev-20261206-001
+    - ev-20261206-002
+    verification_status: source_backed_only
+    verification_flags:
+    - needs_evidence
+    source_count: 1
+    created: '2026-12-06'
+    updated: '2026-12-06'
+  - id: clm-20261206-002
+    statement: 委内瑞拉1945年宪法第32条第14项b款规定，符合资格的妇女在组成市政议会时享有选举权与被选举权。
+    statement_type: factual
+    subject_refs:
+    - ku-publication-design-history-ch30-chile-argentina
+    scope: single_source
+    evidence_refs:
+    - ev-20261206-003
+    verification_status: source_backed_only
+    verification_flags:
+    - needs_evidence
+    source_count: 1
+    created: '2026-12-06'
+    updated: '2026-12-06'
+  - id: clm-20261206-003
+    statement: 考古材料表明，公元前1世纪已有玻璃吹制相关的试验和早期制品。
+    statement_type: factual
+    subject_refs:
+    - ku-procedure-glassblowing
+    scope: single_source
+    evidence_refs:
+    - ev-20261206-004
+    verification_status: source_backed_only
+    verification_flags:
+    - needs_evidence
+    source_count: 1
+    created: '2026-12-06'
+    updated: '2026-12-06'
+  - id: clm-20261206-004
+    statement: 听障用户网约车界面研究报告，优化方案在功能、情感、易用和无障碍四项界面评分中均高于所比较的现有方案。
+    statement_type: factual
+    subject_refs:
+    - ku-publication-2026-feng-inclusive-hearing-ride-hailing
+    scope: single_source
+    evidence_refs:
+    - ev-20261206-005
+    verification_status: source_backed_only
+    verification_flags:
+    - needs_evidence
+    source_count: 1
+    created: '2026-12-06'
+    updated: '2026-12-06'
+  - id: clm-20261206-005
+    statement: 低视力导识研究的表3报告，在以健康码页面为例的电子凭证调取任务中，无导识与有导识条件的成功率分别为38%和100%。
+    statement_type: factual
+    subject_refs:
+    - ku-publication-undated-hu-low-vision-interactive-guidance
+    scope: single_source
+    evidence_refs:
+    - ev-20261206-006
+    - ev-20261206-007
+    verification_status: source_backed_only
+    verification_flags:
+    - needs_evidence
+    source_count: 1
+    created: '2026-12-06'
+    updated: '2026-12-06'
+  - id: clm-20261206-006
+    statement: 无障碍直播原型研究中，4名低视力参与者按先对照后原型的顺序完成任务，前四项任务总耗时的组内平均值分别为338.25秒和174.50秒。
+    statement_type: factual
+    subject_refs:
+    - ku-publication-undated-zhang-accessible-live-streaming
+    scope: single_source
+    evidence_refs:
+    - ev-20261206-008
+    - ev-20261206-009
+    verification_status: source_backed_only
+    verification_flags:
+    - needs_evidence
+    source_count: 1
+    created: '2026-12-06'
+    updated: '2026-12-06'

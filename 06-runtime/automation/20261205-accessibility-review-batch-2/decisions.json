@@ -1,0 +1,331 @@
+[
+  {
+    "candidate_id": "cand-20261121-004",
+    "doc": "2009-wang-accessible-information-platform",
+    "title": "视力残障人士信息交互平台",
+    "outcome": "no_delta",
+    "quote": "动态模糊逻辑查询处理模块在这里还处于探索阶段",
+    "finding": "原条目是整篇范围备注。论文分别描述汉字与拼音、拼音与盲文设备驱动两步转换，以及服务器端、用户端、终端控制三类软件。摘要单独标明语境消歧模块的开发阶段，可核内容已有明确位置。",
+    "limit": "平台端到端转换质量将来需以具体任务和版本核验。消歧模块此前已按专项处理。 现有专项记录为cand-20261122-repair-ten-02-claim-01。",
+    "refs": [
+      {
+        "name": "已登记的论文正文",
+        "url": "../../../02-sources/2009-wang-accessible-information-platform/full.md#L7",
+        "segment": "full.md L7，与专项记录及文献卡对照"
+      }
+    ],
+    "anchor": "whole_article_scope_note",
+    "related_candidates": [
+      "cand-20261122-repair-ten-02-claim-01"
+    ],
+    "review_line": 7,
+    "candidate_type": "claim",
+    "origin": "02-sources/2009-wang-accessible-information-platform/full.md#L1-L137",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261121-007",
+    "doc": "2011-li-eye-controlled-painting",
+    "title": "面向残障人士的眼动绘画系统",
+    "outcome": "no_delta",
+    "quote": "普通用户模拟肢障者",
+    "finding": "原备注混括了眼动绘画实现及可用性。原文第4.4节和表1可分别定位模拟样本、任务及自评数据，表头列A、B、C三位测试者。目标人群外推已有独立裁决。",
+    "limit": "正式引用时可按模拟体验记录表1里的评分。严重肢体残障用户的长期可用性仍需目标用户试验。 现有专项记录为cand-20261122-repair-ten-03-claim-01。",
+    "refs": [
+      {
+        "name": "已登记的论文正文",
+        "url": "../../../02-sources/2011-li-eye-controlled-painting/full.md#L170",
+        "segment": "full.md L170，与专项记录及文献卡对照"
+      }
+    ],
+    "anchor": "whole_article_scope_note",
+    "related_candidates": [
+      "cand-20261122-repair-ten-03-claim-01"
+    ],
+    "review_line": 170,
+    "candidate_type": "claim",
+    "origin": "02-sources/2011-li-eye-controlled-painting/full.md#L1-L225",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261121-014",
+    "doc": "2017-gu-accessible-living-room-furniture",
+    "title": "残障人客厅家具交互设计",
+    "outcome": "no_delta",
+    "quote": "笔者提出了一个设计方案——高度可调节的茶几设计",
+    "finding": "第4节记录既有家具的身体动作与取物尺度，第5节将可调茶几作为设计方案。可把动作观察定位为设计依据，将改型后的使用效果放在对应产品问题下追踪。",
+    "limit": "疲劳、独立取物及改型测试继续由可调茶几专项承接。 现有专项记录为cand-20261122-repair-ten-06-claim-01。",
+    "refs": [
+      {
+        "name": "已登记的论文正文",
+        "url": "../../../02-sources/2017-gu-accessible-living-room-furniture/full.md#L106",
+        "segment": "full.md L106，与专项记录及文献卡对照"
+      }
+    ],
+    "anchor": "whole_article_scope_note",
+    "related_candidates": [
+      "cand-20261122-repair-ten-06-claim-01"
+    ],
+    "review_line": 106,
+    "candidate_type": "claim",
+    "origin": "02-sources/2017-gu-accessible-living-room-furniture/full.md#L1-L164",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261121-009",
+    "doc": "2025-zhang-humanized-interaction-design",
+    "title": "基于人性化设计理念的交互创新设计",
+    "outcome": "no_delta",
+    "quote": "部分用户反映长时间握持后手指压痕明显",
+    "finding": "原备注同时涵盖掌机与VR穿戴。正文第109至111行的反馈属于掌机，涉及握持压痕和震动分级。第113行才进入VR穿戴设计。两个对象可以按各自功能与证据引用。",
+    "limit": "掌机反馈仍限于文中报告。穿戴效果和配色已有独立裁决和待证记录。 现有专项记录为cand-20261122-repair-ten-04-claim-01、cand-20261122-repair-ten-04-claim-02。",
+    "refs": [
+      {
+        "name": "已登记的论文正文",
+        "url": "../../../02-sources/2025-zhang-humanized-interaction-design/full.md#L111",
+        "segment": "full.md L111，与专项记录及文献卡对照"
+      }
+    ],
+    "anchor": "whole_article_scope_note",
+    "related_candidates": [
+      "cand-20261122-repair-ten-04-claim-01",
+      "cand-20261122-repair-ten-04-claim-02"
+    ],
+    "review_line": 111,
+    "candidate_type": "claim",
+    "origin": "02-sources/2025-zhang-humanized-interaction-design/full.md#L1-L168",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261121-002",
+    "doc": "undated-chen-smart-interactive-packaging",
+    "title": "针对残障人士的智能交互包装设计",
+    "outcome": "no_delta",
+    "quote": "解决的预想方案二",
+    "finding": "文章按购物定位和取用过程分列预想方案，稻米包装、液体调料容器等属于不同设计对象。整篇备注没有指定可复核的测试对象或指标。与实际使用独立性直接相关的稻米包装已有独立问题。",
+    "limit": "其他概念可按具体功能引用。若要检验独立使用、检测准确度或使用者反馈，应注明具体包装版本和任务。 现有专项记录为cand-20261122-repair-ten-01-claim-01。",
+    "refs": [
+      {
+        "name": "已登记的论文正文",
+        "url": "../../../02-sources/undated-chen-smart-interactive-packaging/full.md#L53",
+        "segment": "full.md L53，与专项记录及文献卡对照"
+      }
+    ],
+    "anchor": "whole_article_scope_note",
+    "related_candidates": [
+      "cand-20261122-repair-ten-01-claim-01"
+    ],
+    "review_line": 53,
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-chen-smart-interactive-packaging/full.md#L1-L121",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-01-claim-01",
+    "doc": "undated-chen-smart-interactive-packaging",
+    "title": "智能稻米包装的三种语音提示",
+    "outcome": "deferred",
+    "quote": "包装盒配备智能语音称量提醒",
+    "finding": "紧邻前段把这一组设计明确称为预想方案二。稻米盒的设想有三步，称量取出重量，按取量计算并提醒蒸煮时长，库存接近用尽时发出补给提醒。后段另设带终端控制的稻米容器，不能把其零部件直接归给盒装方案。",
+    "limit": "称量精度、蒸煮估算的条件、余量阈值与独立完成率均需各自记录。当前限于概念功能。",
+    "refs": [
+      {
+        "name": "稻米盒和独立的稻米容器方案",
+        "url": "../../../02-sources/undated-chen-smart-interactive-packaging/full.md#L55",
+        "segment": "L53–59，三项功能及相邻方案边界"
+      }
+    ],
+    "anchor": "proposal_and_user_task_validation",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-chen-smart-interactive-packaging/full.md#L55",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要传感器与时长计算实现、误差测试和目标用户任务数据；原文仅为方案。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261121-012",
+    "doc": "undated-fang-sensory-compensation-packaging",
+    "title": "感官代偿与多模态包装",
+    "outcome": "no_delta",
+    "quote": "该案例综合体现了前述“触觉优先、多模态协同”的设计策略",
+    "finding": "正文第99至103行归纳纹理编码及工艺，药盒方案和单件成本分见第115、119行。三处内容分别落到推荐规则、概念实例及成本陈述，整篇备注无独立测试对象。",
+    "limit": "药盒安全与成本已有对应记录。若使用第99行提到的触觉辨识实验作为效果证据，还需找到实验任务与数据。 现有专项记录为cand-20261122-repair-ten-05-claim-01、cand-20261122-repair-ten-05-claim-02。",
+    "refs": [
+      {
+        "name": "已登记的论文正文",
+        "url": "../../../02-sources/undated-fang-sensory-compensation-packaging/full.md#L115",
+        "segment": "full.md L115，与专项记录及文献卡对照"
+      }
+    ],
+    "anchor": "whole_article_scope_note",
+    "related_candidates": [
+      "cand-20261122-repair-ten-05-claim-01",
+      "cand-20261122-repair-ten-05-claim-02"
+    ],
+    "review_line": 115,
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-fang-sensory-compensation-packaging/full.md#L1-L147",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261121-018",
+    "doc": "undated-liu-context-aware-vui-design",
+    "title": "视障人群语音用户界面的情境分析",
+    "outcome": "no_delta",
+    "quote": "这些方法有望提高用户体验和操作效率",
+    "finding": "摘要明确是四类情境的设计方法，正文分别列用户、时间、环境和任务策略。结语以预期描述效率改善，把语音识别精度和环境噪声列为待解决问题。整篇备注无单独效果指标。",
+    "limit": "导航与阅读任务的效率已有专项，仍待可比较的任务数据。 现有专项记录为cand-20261122-repair-ten-07-claim-01。",
+    "refs": [
+      {
+        "name": "已登记的论文正文",
+        "url": "../../../02-sources/undated-liu-context-aware-vui-design/full.md#L106",
+        "segment": "full.md L106，与专项记录及文献卡对照"
+      }
+    ],
+    "anchor": "whole_article_scope_note",
+    "related_candidates": [
+      "cand-20261122-repair-ten-07-claim-01"
+    ],
+    "review_line": 106,
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-liu-context-aware-vui-design/full.md#L1-L118",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261121-025",
+    "doc": "undated-wang-color-recognition-interaction",
+    "title": "面向视障者的交互设计色彩识别",
+    "outcome": "no_delta",
+    "quote": "Delazio等人的研究表明",
+    "finding": "正文讨论多种视觉和触觉设计办法，同时把色彩振动映射举证归到不同被引研究。HaptiColor是其中一个装置案例，需和摘要所说的实验、调查、分析分别核对。整篇范围无法共同回答某一群体的色彩识别效果。",
+    "limit": "手环的判断任务和适用人群已有专项。若引用其他映射实验的效果，应分别检查其受试者和测试条件。 现有专项记录为cand-20261122-repair-ten-10-claim-01。",
+    "refs": [
+      {
+        "name": "已登记的论文正文",
+        "url": "../../../02-sources/undated-wang-color-recognition-interaction/full.md#L91",
+        "segment": "full.md L91，与专项记录及文献卡对照"
+      }
+    ],
+    "anchor": "whole_article_scope_note",
+    "related_candidates": [
+      "cand-20261122-repair-ten-10-claim-01"
+    ],
+    "review_line": 91,
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-wang-color-recognition-interaction/full.md#L1-L120",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261121-020",
+    "doc": "undated-wang-digital-reading-networks",
+    "title": "数字阅读界面的网络联结与秩序协商",
+    "outcome": "no_delta",
+    "quote": "视障员工测试并反馈界面使用中的障碍",
+    "finding": "文献主要提供网络民族志、现场观察和访谈材料。界面标注、读屏测试和修补是受调查团队的协作过程，可具体定位。整篇范围备注重复提示了效果外推问题。",
+    "limit": "跨平台持续改善的外推此前已有专项裁决。协作方式与参与经验可按质性材料分别引用。 现有专项记录为cand-20261122-repair-ten-08-claim-01。",
+    "refs": [
+      {
+        "name": "已登记的论文正文",
+        "url": "../../../02-sources/undated-wang-digital-reading-networks/full.md#L97",
+        "segment": "full.md L97，与专项记录及文献卡对照"
+      }
+    ],
+    "anchor": "whole_article_scope_note",
+    "related_candidates": [
+      "cand-20261122-repair-ten-08-claim-01"
+    ],
+    "review_line": 97,
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-wang-digital-reading-networks/full.md#L1-L202",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261121-022",
+    "doc": "undated-yang-materializing-morality-apps",
+    "title": "视障者智能手机应用的伦理困境",
+    "outcome": "no_delta",
+    "quote": "从其中选取 14 名个体作为分析对象",
+    "finding": "第43行明确样本和访谈方式，广告、验证码等案例来自这些经历。身份标注、隐私要求及手势设置随后作为设计建议展开。整篇备注没有给进一步的独立效果命题。",
+    "limit": "标注效率、隐私保护及统一手势带来的影响仍可分别按两个专项裁决追踪。 现有专项记录为cand-20261122-repair-ten-09-claim-01、cand-20261122-repair-ten-09-claim-02。",
+    "refs": [
+      {
+        "name": "已登记的论文正文",
+        "url": "../../../02-sources/undated-yang-materializing-morality-apps/full.md#L43",
+        "segment": "full.md L43，与专项记录及文献卡对照"
+      }
+    ],
+    "anchor": "whole_article_scope_note",
+    "related_candidates": [
+      "cand-20261122-repair-ten-09-claim-01",
+      "cand-20261122-repair-ten-09-claim-02"
+    ],
+    "review_line": 43,
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-yang-materializing-morality-apps/full.md#L1-L299",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。A4：本文的建议、推广结论或评价不是经外部验证的可直接写回事实；缺少原始试验、样本或外部核验，不以文献数量替代证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-02-defer-1",
+    "doc": "2023-sun-context-vui-design",
+    "title": "厨房环境下自适应音量的安全假说",
+    "outcome": "deferred",
+    "quote": "如果语音输出音量能够自动升高，以保证声音始终被听到，将大大降低厨房危险",
+    "finding": "摘要把工作界定为基于情境分析提出设计策略。第151行以火焰、沸腾、抽油烟机噪声为条件提出自动升高音量，论述经过提示可被听见这一环节，才推及厨房风险。这段话可确认为环境情境中的条件性设想。",
+    "limit": "是否听到、是否听懂并及时采取动作、危险事件是否减少，需分别有对应记录。现有正文没有实际厨房安全比较数据。",
+    "refs": [
+      {
+        "name": "环境情境的自适应功能",
+        "url": "../../../02-sources/2023-sun-context-vui-design/full.md#L151",
+        "segment": "L7、L147–151、L159–161"
+      }
+    ],
+    "anchor": "conditional_hypothesis_and_outcome",
+    "candidate_type": "claim",
+    "origin": "02-sources/2023-sun-context-vui-design/full.md#L151",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。缺少实测安全结果，不转为已验证效果。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-03-defer-01",
+    "doc": "2026-wang-accessible-visual-communication",
+    "title": "视觉设计策略对不同群体的适用边界",
+    "outcome": "rejected",
+    "quote": "又能精准破解特殊群体的信息接收障碍",
+    "finding": "正文依次提出色彩、字体、图形与版式优化，第81至85行再按群体和场景提出不同方案，结语明确把具体场景的实证研究留待以后。可保留这些策略及其预期用途，排除以该文确证跨群体、跨场景信息障碍已得到解决的推论。",
+    "limit": "个别策略对特定人群的效果仍需任务、识别或理解结果和参照条件。",
+    "refs": [
+      {
+        "name": "视觉要素优化及差异化策略",
+        "url": "../../../02-sources/2026-wang-accessible-visual-communication/full.md#L69",
+        "segment": "L65–89，设计建议、适用场景和未来研究"
+      }
+    ],
+    "anchor": "design_recommendations_and_effect_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/2026-wang-accessible-visual-communication/full.md#L69",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需具体任务、群体分层和比较数据；本文属于策略论述。",
+    "evidence_scope": "candidate_only"
+  }
+]

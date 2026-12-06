@@ -1,0 +1,17 @@
+{
+  "doc_id": "web-2026-anthropic-context-windows",
+  "title": "Anthropic《Context windows》技术说明摘录",
+  "document_type": "platform_documentation_excerpt",
+  "language": "en",
+  "source_url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+  "original_file": "original.md",
+  "original_sha256": "66839b726214f3fc8d94256304fdc56fd041b533b407ff52c48158f496458993",
+  "canonical_body": "full.md",
+  "body_sha256": "66839b726214f3fc8d94256304fdc56fd041b533b407ff52c48158f496458993",
+  "line_count": 2,
+  "acquired": "2026-12-04",
+  "independence_group": "g-web-2026-anthropic-context-windows",
+  "assets": [],
+  "archived_scope": "官方文档关于对话历史与输出的L89–95及令牌计量的L113–118，按访问当日短引归档。",
+  "status": "processed_pending_user_review"
+}

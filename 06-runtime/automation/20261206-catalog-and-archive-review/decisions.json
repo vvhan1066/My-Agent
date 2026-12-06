@@ -1,0 +1,172 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch29-cuba-mexico-brazil-defer-04",
+    "doc": "design-history-ch29-cuba-mexico-brazil",
+    "title": "墨西哥大众图形工作室的 volante",
+    "outcome": "rejected",
+    "quote": "最受欢迎的媒介是传单或茶盘",
+    "finding": "教材L398将同段媒介用于征订宣传，并以一张带有工坊标志的格雷罗作品为例。洛杉矶郡艺术博物馆馆藏M.2003.92.31的图像和著录对应1938年带工坊标志、宣传《La Hoja Educativa Ilustrada》的单张印刷品，媒介标为油毡版画，题名并列 flyer 和 volante。门迪兹作品目录第669项也将这一图版著录为油毡版图像配排印文字，印成 volante。大都会艺术博物馆的46.46.390进一步给出同一工坊同年印在一整张纸上、预定裁成四份的传单实例。",
+    "limit": "排除据本段登记茶盘器物。该处可用“单张传单”解释，传播量和受欢迎程度另待资料。洛杉矶藏品归名格雷罗，作品目录另提示门迪兹名下存有标志草图，图标的个人分工仍有不确定性。",
+    "refs": [
+      {
+        "name": "教材印刷媒介段落",
+        "url": "../../../02-sources/design-history-ch29-cuba-mexico-brazil/full.md#L396",
+        "segment": "L396、L398，媒介名称、格雷罗案例及 volante 原词"
+      },
+      {
+        "name": "洛杉矶郡艺术博物馆藏传单 M.2003.92.31",
+        "url": "https://collections.lacma.org/object/122358",
+        "segment": "1938年，馆藏图版、作品名称及印刷类别"
+      },
+      {
+        "name": "门迪兹作品目录第669项",
+        "url": "https://www.leopoldomendez.com/catalogue-cat%C3%A1logo/folder-with-print-entries/hoja-educativa-ilustrada",
+        "segment": "图像、印刷方式、工坊标志和署名讨论"
+      },
+      {
+        "name": "大都会艺术博物馆传单合印稿46.46.390",
+        "url": "https://www.metmuseum.org/art/collection/search/746811",
+        "segment": "1938年，四张传单合在一张纸上"
+      }
+    ],
+    "anchor": "identified_print_and_medium",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch29-cuba-mexico-brazil/full.md#L396",
+    "before_state": "deferred",
+    "before_reason": "美国国会图书馆著录了1947年工坊出版的《墨西哥革命版画》，著录列出版画集的印刷类别、套装形式及馆藏副本编号425。另一件工坊作品集列有版画和石版画。此前核到的宣传传单与这里的成套印刷品可分别引用。 馆藏作品类型无法推出各媒介的流通量或受欢迎程度。“茶盘”一词仍需同版原句和版式对照。 见 06-runtime/automation/20261206-source-anchored-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-02",
+    "doc": "design-history-ch34-india-burma-regions",
+    "title": "殖民时期印度的维修条件与对外比较",
+    "outcome": "rejected",
+    "quote": "在印度，无论是机器、电力，还是设备与零部件的维修，都与国外同样便利",
+    "finding": "1916至1918年印度工业委员会报告第36至37节记载，铁路工场承担车辆与设备维护，也训练了工程技工。报告同时指出铁路工场技术水平较高但覆盖的工程实践范围有限。第73至74节说明铁路设备及纺织机械依赖外部供给，纺织业设备和备件近乎全靠进口，就地维修需求推动工程修理工场出现，但配套制造能力没有同步形成。",
+    "limit": "排除把机器、电力和修理条件整体概括为与国外同样便利。本次能引用的是报告对特定行业维修、供应与制造条件的区分。各行业实际维修时间、费用、覆盖率及教材是否漏译仍待核。",
+    "refs": [
+      {
+        "name": "教材机械条件段落",
+        "url": "../../../02-sources/design-history-ch34-india-burma-regions/full.md#L137",
+        "segment": "L133–139，印度工业条件及与国外的比较"
+      },
+      {
+        "name": "印度工业委员会报告馆藏记录",
+        "url": "https://ir.nbu.ac.in/items/21ce6e19-7be6-4d18-805f-ee3d73dfb86a",
+        "segment": "委员会报告的出版与馆藏"
+      },
+      {
+        "name": "印度工业委员会报告英文全文转录",
+        "url": "https://www.scribd.com/document/691939886/Report-of-the-Indian-Industrial-Commission-1916-18",
+        "segment": "印刷页26–27第36–37节、印刷页45第73–74节"
+      }
+    ],
+    "anchor": "primary_report_industry_comparison_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch34-india-burma-regions/full.md#L137",
+    "before_state": "deferred",
+    "before_reason": "1916至1918年印度工业委员会正式报告的目录把铁路工场、机械进口、制成材料短缺分列。教材同段先谈工业基础与人才缺口，后句直接推广到机器、电力和维修便利。报告有助于按行业、地点和保障来源继续查证，也提示不能把个别铁路工场的能力直接推广到各行业和各地区。 报告目录目前用于定位档案，未提供与指定外国对照的维修时间或覆盖率。原文是否漏掉否定词，须等原版句子对勘。 见 06-runtime/automation/20261206-markdown-verification-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-02",
+    "doc": "design-history-ch27-italy-germany-ussr-portugal",
+    "title": "Veliero原型的张拉结构",
+    "outcome": "deferred",
+    "quote": "一款概念可伸缩书架",
+    "finding": "维托里奥·普里纳于1991年在《Domus》第729期发表的家具结构研究，结合阿尔比尼自宅原型照片，以张拉结构描述Veliero：两根立柱通过张拉体系连接，体系悬挂用于托住玻璃板的构件。同篇对阿尔比尼的可拆卸与可折叠椅子另外标注相关功能。该文给出了再版说明以外可定位的原型结构分析。",
+    "limit": "具体结构可引为“张拉支撑、悬置玻璃隔板”。‘可伸缩’的原词、运动机构及伸缩的对象仍需教材原版或原型说明确认。",
+    "refs": [
+      {
+        "name": "教材的原型说明",
+        "url": "../../../02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md#L190",
+        "segment": "L186、L190，名称、结构与伸缩措辞"
+      },
+      {
+        "name": "《Domus》重刊普里纳的家具结构研究",
+        "url": "https://www.domusweb.it/it/dall-archivio/2011/04/07/franco-albini-mobili-1938-1959.amp.amp.gallery.html",
+        "segment": "原刊第729期，Veliero原型照片与双立柱张拉体系说明"
+      },
+      {
+        "name": "卡西纳 Veliero 再版资料",
+        "url": "https://www.cassina.com/gb/en/products/veliero.html",
+        "segment": "再版结构及材料"
+      }
+    ],
+    "anchor": "prototype_structural_description",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md#L190",
+    "before_state": "deferred",
+    "before_reason": "教材L186和L190均称Veliero可伸缩，正文随即描述钢索、支撑与悬置玻璃隔板。卡西纳 Veliero 再版资料的结构叙述围绕平衡与悬置展开。该厂另将阿尔比尼与弗兰卡·赫尔格于1956至1957年设计的 Infinito 书架明确著录为可组合的模块系统。两件书架都可作空间隔断，结构说明指向不同的作品。 再版构造说明和另一件家具的模块性无法核实早期Veliero有何伸缩动作。教材此词继续暂缓，需对应原型图纸说明或教材原版措辞。 见 06-runtime/automation/20261206-design-history-followup。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-08",
+    "doc": "design-history-ch37-second-world-war",
+    "title": "沙恩海报与洛克威尔作品的发表记录",
+    "outcome": "deferred",
+    "quote": "本·沙恩（Ben Shahn）的这两个作品最初发表在《星期六晚邮报》上",
+    "finding": "《星期六晚邮报》自己的档案重刊了布思·塔金顿与洛克威尔《言论自由》配套的文章，标明原刊日期为1943年2月20日。沙恩的利迪思项目则可由迪克尔研究的注24定位到美国国家档案馆RG 208、NC-148、E-251、盒1154中的项目卷宗，编号243与256，标年1942。这些是分别指向洛克威尔刊物和沙恩委制的档案定位。",
+    "limit": "已知的期刊日期只用于洛克威尔的《言论自由》。沙恩两件作品仍缺同一图版的对应刊期和页码，该句继续待核。",
+    "refs": [
+      {
+        "name": "教材两位画家的同段叙述",
+        "url": "../../../02-sources/design-history-ch37-second-world-war/full.md#L816",
+        "segment": "L816，沙恩海报与洛克威尔组画的比较及刊载归属"
+      },
+      {
+        "name": "《星期六晚邮报》刊登者档案",
+        "url": "https://www.saturdayeveningpost.com/2017/12/booth-tarkingtons-freedom-speech/",
+        "segment": "洛克威尔《言论自由》及配套文章的原刊日"
+      },
+      {
+        "name": "迪克尔的沙恩研究",
+        "url": "https://www.en.amerikanistik.uni-muenchen.de/personen/professoren/decker/decker_publications/files/decker_free_world.pdf#page=21",
+        "segment": "注24，战时新闻局利迪思项目卷宗定位"
+      }
+    ],
+    "anchor": "publication_date_and_commission_file",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch37-second-world-war/full.md#L816",
+    "before_state": "deferred",
+    "before_reason": "美国政府1943年5月出版物目录收录沙恩的利迪思题材海报，作品行明确回标1942年及战时新闻局海报第11号。罗斯福图书馆所藏原件底边也印有同一编号和1942年政府印刷局标记。两处材料共同确定了政府版的发布机构、编号和年份。 月度目录的编印时间和其中所著录的海报年份应分别引用。尚未定位更早的《星期六晚邮报》卷期和同一图版，先刊次序仍待核。 见 06-runtime/automation/20261206-source-anchored-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-021",
+    "doc": "early-civilizations-ch02",
+    "title": "阿希雷姆石棺年代的两种解释",
+    "outcome": "deferred",
+    "quote": "它可以追溯到公元前11世纪",
+    "finding": "伊迪丝·波拉达1973年的论文第358及363页讨论两件有拉美西斯二世铭名的石质容器残片和墓V井道的象牙残片。她提出其中一部分是较早葬次的残留，并基于石棺雕饰比较把阿希雷姆石棺置于约公元前1000年或稍后。罗西2023年论文还列出棺体较早制造、后来再用于下葬并刻铭的方案。两种解释对早期遗物和现存石棺之间的关系有不同判断。",
+    "limit": "约公元前1000年是波拉达的断代判断。正文的公元前11世纪仍不能作为整体的统一年代。引用时标出各研究者所指对象及依据。",
+    "refs": [
+      {
+        "name": "教材正文和图注",
+        "url": "../../../02-sources/early-civilizations-ch02/full.md#L124",
+        "segment": "L124–128，两个世纪的表述"
+      },
+      {
+        "name": "波拉达原文第358页",
+        "url": "https://janes.scholasticahq.com/article/2166-notes-on-the-sarcophagus-of-ahiram.pdf#page=4",
+        "segment": "容器残片、象牙片和早期葬次"
+      },
+      {
+        "name": "波拉达原文第363页",
+        "url": "https://janes.scholasticahq.com/article/2166-notes-on-the-sarcophagus-of-ahiram.pdf#page=9",
+        "segment": "器物比较和约公元前1000年或稍后的判断"
+      },
+      {
+        "name": "罗西论文",
+        "url": "https://open.rstfen.cnr.it/index.php/rsf/article/download/264/115#page=4",
+        "segment": "印刷页10–13，棺体和刻铭分期及再用研究"
+      }
+    ],
+    "anchor": "competing_archaeological_chronologies",
+    "candidate_type": "claim",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L124",
+    "before_state": "deferred",
+    "before_reason": "马尔科·罗西2023年的研究把比布鲁斯王室墓葬V中的三具石棺分别列出，阿希雷姆石棺是其中有雕饰的一具。文中列出按器形与装饰比较所作的较早制造年代方案，也转述依据铭文字形将阿希雷姆下葬放在公元前10世纪初的方案，并追溯了表面修复与再用判断。 教材正文的公元前11世纪与图注的公元前10世纪要分别追问所指事件。保留按制作、再用、刻铭分别引用的证据，不以其中一个世纪覆盖整件石棺的历史。 见 06-runtime/automation/20261206-design-history-followup。",
+    "evidence_scope": "candidate_only"
+  }
+]

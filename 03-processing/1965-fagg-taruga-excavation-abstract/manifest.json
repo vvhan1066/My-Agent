@@ -1,0 +1,55 @@
+{
+  "doc_id": "1965-fagg-taruga-excavation-abstract",
+  "source": {
+    "path": "02-sources/1965-fagg-taruga-excavation-abstract/full.md",
+    "sha256": "aaada96323b701dfe2e6231f07be932ab355f06311da172446131c8d6241c8e5",
+    "line_count": 3
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "Nature 原发掘作者论文摘要L30–32。书目信息为 Nature 205（1965），212页，DOI 10.1038/205212a0。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 3,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 4,
+    "evidence_applied": 3,
+    "ku_applied": 1
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "76c0a57b416b9fe72cf45b4cd578fab3437b31101d71185debed553fa2b41632"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "9a3b3583c4e6ea1d888ca0eeb96a11dc4bef6f579850ff6ee7b8024d5cd9837b"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "32456d3738da361b310de917172b1e465dc1bff8e125826a1dd154a9303f495a"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "4a2161867e6671816f101a76d142d5704b5001c9235a011f7a498cba9a209fa2"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "070c71186c95bba93b724f0d5a098b89e2d5f40f187620dc6f0a8c315e6cbb28"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

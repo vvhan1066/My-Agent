@@ -22,7 +22,7 @@
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "33977d1b532df73178a0a07adf536349ea59d44a3d60be1c91a5489042cc180a"
+      "sha256": "fe0d649973eb4b1925708913ee321065351f49f1cfd304005e49e7e31822f047"
     },
     {
       "file": "defects.md",
@@ -56,13 +56,13 @@
   "counts": {
     "semantic_units": 30,
     "candidates": 25,
-    "ku_applied": 13,
-    "deferred": 9,
+    "ku_applied": 17,
+    "deferred": 1,
     "no_delta": 3,
     "mentions": 91,
-    "evidence_collected": 17,
-    "evidence_applied": 0,
-    "claim_applied": 0,
+    "evidence_collected": 21,
+    "evidence_applied": 21,
+    "claim_applied": 1,
     "relation_applied": 0,
     "structure_nodes_created": 0
   },
@@ -70,8 +70,8 @@
   "created": "2026-11-20",
   "review_status": "routine_reviewed_with_evidence_limits",
   "review_work_package": "06-runtime/automation/20261122-history-version-review",
-  "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "updated": "2026-12-06",
+  "incremental_review": "06-runtime/automation/20261206-editions-and-production-review",
   "backlog_resolution": {
     "new_ku": 3,
     "existing_collected_applied": 17,
@@ -83,5 +83,12 @@
   },
   "remaining_review_counts": {
     "deferred": 4
+  },
+  "city_and_lintel_review": {
+    "applied": 1,
+    "deferred": 1
+  },
+  "chronology_batch_counts": {
+    "deferred": 1
   }
 }

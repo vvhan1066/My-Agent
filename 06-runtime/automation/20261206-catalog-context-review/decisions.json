@@ -1,0 +1,150 @@
+[
+  {
+    "candidate_id": "cand-20261120-021",
+    "doc": "early-civilizations-ch02",
+    "title": "阿希雷姆石棺铭文与雕饰的年代",
+    "outcome": "rejected",
+    "quote": "它可以追溯到公元前11世纪",
+    "finding": "已核图注实际位于L119，标注公元前10世纪，正文L124则写公元前11世纪。沃尔夫冈·勒利希在原论文第372至373页比较比布鲁斯铭文及外地刻字材料，将棺盖边缘的阿希雷姆铭文定在约公元前1000至970年，并指出墓井短铭可能更早。2026年巴黎阿拉伯世界研究院比布鲁斯展览指南第9页将铭文标为公元前10世纪，另列出雕饰多断为公元前13世纪、也有棺体和铭文同为公元前10世纪的方案。",
+    "limit": "排除将正文公元前11世纪作为该石棺或阿希雷姆铭文的确定年代。铭文可按作者和展览著录引作公元前10世纪，棺体制作、雕饰与再用仍有不同方案。本轮定位以L119图注、L124正文为准。",
+    "refs": [
+      {
+        "name": "教材图2.06图注",
+        "url": "../../../02-sources/early-civilizations-ch02/full.md#L119",
+        "segment": "L119，图注所列世纪"
+      },
+      {
+        "name": "教材正文",
+        "url": "../../../02-sources/early-civilizations-ch02/full.md#L124",
+        "segment": "L124，正文所列世纪及图2.06"
+      },
+      {
+        "name": "勒利希1982年铭文研究",
+        "url": "https://archiv.ub.uni-heidelberg.de/propylaeumdok/1086/1/Roellig_Die_Ahirom_Inschrift_1982.pdf.pdf#page=6",
+        "segment": "印刷页372–373，字形比较、棺盖铭文与墓井短铭的相对断代"
+      },
+      {
+        "name": "阿拉伯世界研究院比布鲁斯展览指南",
+        "url": "https://www.imarabe.org/sites/default/files/2026-03/byblos-guide-du-vsiteur-fr.pdf#page=10",
+        "segment": "印刷页9，雕饰和铭文的年代及两种解释"
+      }
+    ],
+    "anchor": "explicit_inscription_and_carrier_datation",
+    "candidate_type": "claim",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L124",
+    "before_state": "deferred",
+    "before_reason": "伊迪丝·波拉达1973年的论文第358及363页讨论两件有拉美西斯二世铭名的石质容器残片和墓V井道的象牙残片。她提出其中一部分是较早葬次的残留，并基于石棺雕饰比较把阿希雷姆石棺置于约公元前1000年或稍后。罗西2023年论文还列出棺体较早制造、后来再用于下葬并刻铭的方案。两种解释对早期遗物和现存石棺之间的关系有不同判断。 约公元前1000年是波拉达的断代判断。正文的公元前11世纪仍不能作为整体的统一年代。引用时标出各研究者所指对象及依据。 见 06-runtime/automation/20261206-catalog-and-archive-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-023",
+    "doc": "early-civilizations-ch02",
+    "title": "苏美尔计价、印章与铸币起源",
+    "outcome": "rejected",
+    "quote": "苏美尔印章所导致的结果之一是公元前7世纪安纳托利亚西部的吕底亚人",
+    "finding": "教材L61同时把吕底亚铸币写成苏美尔印章的结果，并称钱币使用始于苏美尔。意大利央行货币博物馆的泥版展区用有关银与大麦的计价、借贷和储值记录说明两河流域较早的货币行为。米兰大学所藏佩罗内尔的研究列举乌鲁克楔文、银环及碎银证据。萨第斯考古项目则从以弗所出土语境和实物区分早期打戳金银合金币与后来标有吕底亚铭文的类型。两组材料的器物、技术和时代可以分别定位。",
+    "limit": "排除把苏美尔称量计价直接写成钱币起源、并把吕底亚铸币确认为苏美尔印章所致的复合断言。印章与铸币可能共享印记技术相关观念，具体跨期传播仍可作为待证问题保留在复核记录中。",
+    "refs": [
+      {
+        "name": "教材印章、货币与钱币段落",
+        "url": "../../../02-sources/early-civilizations-ch02/full.md#L61",
+        "segment": "L61，直接因果与钱币使用起点"
+      },
+      {
+        "name": "意大利央行货币博物馆泥版展区",
+        "url": "https://www.bancaditalia.it/servizi-cittadino/musei-e-visite/museo-moneta/tavolette-mesopotamiche/index.html?com.dotmarketing.htmlpage.language=1&dotcache=refresh",
+        "segment": "展柜2和3，计价、储值与银贷实物"
+      },
+      {
+        "name": "佩罗内尔的称量与交易研究",
+        "url": "https://air.unimi.it/bitstream/2434/745440/2/peyronel_2019_in%20weights%20and%20marketplaces.pdf#page=17",
+        "segment": "印刷页76–77，银环、碎银及文献"
+      },
+      {
+        "name": "萨第斯发掘项目钱币研究",
+        "url": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+        "segment": "以弗所币样、打戳合金币与吕底亚铭文"
+      }
+    ],
+    "anchor": "weighed_value_and_minted_coin_evidence",
+    "candidate_type": "claim",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L61",
+    "before_state": "deferred",
+    "before_reason": "希罗多德《历史》卷一第94节称，吕底亚人是他所知最早铸造并使用金银钱币的人。德尼兹·卡普坦比较了达斯基勒永印痕与安纳托利亚钱币，讨论刻凹模、形成凸印时的工艺近似，并举出公元前5世纪末至前4世纪初一些币样与印痕共享图像的案例。她还讨论钱币图像可能出现在个人印章上的情形。 后期实物对照支持印章与钱币之间的图样和技术联系。它不足以定位公元前7世纪吕底亚铸币与更早苏美尔印章的单向传承，起源因果继续待证。 见 06-runtime/automation/20261206-attribution-and-source-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch10-crafts-arts-movements-defer-01",
+    "doc": "design-history-ch10-crafts-arts-movements",
+    "title": "1862年伦敦博览会日本区与马克穆多的职业时序",
+    "outcome": "deferred",
+    "quote": "马克穆多作品第一次正式在英格兰露面是在1862年",
+    "finding": "找到1862年博览会《工业部官方目录》第三版的目录索引，日本区起自第307页，可据此复查展品名单。西垣惠理子的展品研究以阿礼国的收藏和日本工艺为出发点，另以克里斯托弗·德雷瑟的作品分析这一收藏的后续影响。芝加哥艺术博物馆的马克穆多藏品研究把他的伦敦建筑事务所学徒经历置于1870年代。",
+    "limit": "这批资料可以定位日本区的目录位置及马克穆多其后的职业活动。目录索引尚不能证明他在1862年参展，仍需该届博览会的具体具名条目或教材对应原句。",
+    "refs": [
+      {
+        "name": "教材关于首次展出的表述",
+        "url": "../../../02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+        "segment": "L136，日本区与马克穆多在同段出现"
+      },
+      {
+        "name": "1862年《工业部官方目录》第三版",
+        "url": "https://books.google.com/books/about/Official_Catalogue_of_the_Industrial_Dep.html?id=W0gskKrYRucC",
+        "segment": "目录索引，日本区起页307"
+      },
+      {
+        "name": "西垣惠理子的阿礼国收藏研究",
+        "url": "https://www.jstage.jst.go.jp/article/jssd/65/0/65_36/_article/-char/en",
+        "segment": "收藏的展出及德雷瑟案例"
+      },
+      {
+        "name": "芝加哥艺术博物馆的马克穆多藏品研究",
+        "url": "https://www.artic.edu/files/64b94465-907f-4e3b-a4b8-7743198e039f/AIC_MuseumStudies_32-1_UPDF.pdf#page=84",
+        "segment": "马克穆多1870年代学徒经历及世纪行会"
+      }
+    ],
+    "anchor": "exhibition_index_and_training_timeline",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+    "before_state": "deferred",
+    "before_reason": "英爱家具制造者数据库转录工艺美术展览协会1888年首届展览目录。第125号黄铜灯在世纪行会名下展出，条目明确将设计署给马克穆多，并分别列出黄铜加工与剪影制作者。格拉斯哥大学的世纪行会记录还把该行会参展追溯至1884年伦敦卫生博览会。两处材料分别锚定了个人具名展品和组织参展时间。 1888年是该协会第一届展览的年份。1884年是本次核到的世纪行会集体参展记录。马克穆多个人于1862年首展仍须该届博览会中具名展项或同版原句确认。 见 06-runtime/automation/20261206-attribution-and-source-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-01-defer-01",
+    "doc": "2025-wang-hearing-sensory-compensation",
+    "title": "不同听力调查中78%的统计口径",
+    "outcome": "deferred",
+    "quote": "78%听障者因沟通障碍而回避社交",
+    "finding": "2024年GN发布的七国调查报告恰好也使用78%。调查发布方说，总计访问了约1.4万人，78%对应其中听力受损人士改变社交方式，例如选择较安静的场所或调整座位。另有一项2021年实施的加拿大线上问卷在656份完整答卷中报告78%，对应的是自我认定为重听者的样本构成。两个相同比例的统计对象和指标都可从发布原文查明。",
+    "limit": "GN结果中的改变社交方式不能替代回避社交。口罩沟通研究的样本构成也无法替代该指标。两项调查均晚于原文所引2020年文章，不能为其引注提供直接出处。所引论文正文、原问项和分母仍待核。",
+    "refs": [
+      {
+        "name": "王文的比例陈述",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+        "segment": "L39，明确表述为回避社交"
+      },
+      {
+        "name": "王文引文条目",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L162",
+        "segment": "L162，引文年份及责任者"
+      },
+      {
+        "name": "GN七国调查发布原文",
+        "url": "https://www.gn.com/newsroom/news/2024/january/listen-up",
+        "segment": "2024年1月，改变社交方式与调查总访问量"
+      },
+      {
+        "name": "口罩沟通线上问卷的原论文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8935619/",
+        "segment": "Methods、Results，2021年访期、656份完整问卷及78%的样本构成"
+      }
+    ],
+    "anchor": "same_percentage_distinct_measures_and_denominators",
+    "candidate_type": "claim",
+    "origin": "02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+    "before_state": "deferred",
+    "before_reason": "Markdown第162行列出郭亚军、卢星宇、张瀚文的文章及第43卷第8期第57至63、69页。新找到的参考文献表按三名作者及相同页码著录同一篇文章，并给出DOI 10.16353/j.cnki.1000-7490.2020.08.009。已将标识符补至追溯记录。 DOI用于定位所引论文。该论文的正文以及78%对应的原始调查仍未取得，尚须查到统计出处、调查对象、抽样范围、问项和有效样本。 见 06-runtime/automation/20261206-attribution-and-source-review。",
+    "evidence_scope": "candidate_only"
+  }
+]

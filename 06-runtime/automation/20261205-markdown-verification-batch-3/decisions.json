@@ -1,0 +1,282 @@
+[
+  {
+    "candidate_id": "cand-20261122-repair-ten-06-claim-01",
+    "doc": "2017-gu-accessible-living-room-furniture",
+    "title": "可调茶几的尺寸依据与使用效果",
+    "outcome": "rejected",
+    "quote": "做出弯腰等会加速疲劳的不必要动作",
+    "finding": "表1以女性为例，台面高度400毫米，两类使用者纵向舒适伸手范围分别为530至900和660至1130毫米，交集为660至900毫米。横向舒适触及上限分别为535和610毫米，共同上限为535毫米。第5节把台面高度与横向距离做成可调变量。表中尺寸及录像来自既有家具，排除把它们用作改型后疲劳下降或独立取物的验证数据。",
+    "limit": "上述尺寸仅适用于文内测量示例。改型的可调行程、不同身材的覆盖率与任务结果仍需原型记录。",
+    "refs": [
+      {
+        "name": "参与者和尺寸测量方法",
+        "url": "../../../02-sources/2017-gu-accessible-living-room-furniture/full.md#L57",
+        "segment": "L55–59"
+      },
+      {
+        "name": "表1交互尺寸",
+        "url": "../../../02-sources/2017-gu-accessible-living-room-furniture/full.md#L82",
+        "segment": "L77–86，既有台面和两类使用者的舒适触及"
+      },
+      {
+        "name": "可调方案",
+        "url": "../../../02-sources/2017-gu-accessible-living-room-furniture/full.md#L108",
+        "segment": "L104–108，台面高低和横向距离"
+      }
+    ],
+    "anchor": "baseline_measurement_and_design_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/2017-gu-accessible-living-room-furniture/full.md#L108",
+    "before_state": "deferred",
+    "before_reason": "研究用测量和录像描述轮椅、助行器使用者与既有家具的交互，报告茶几取物时的前倾与伸手范围。原PDF第89页的图6是升降与连接结构，图7是控制开关、台面升起、取物及复位的流程示意。可据此追踪设计如何回应既有取物障碍。 研究中的原家具测量无法估计改型后的疲劳或独立取物效果。尚缺目标用户使用改型的完成率、姿势变化、疲劳记录及安全性测试。 见 06-runtime/automation/20261205-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-04-claim-02",
+    "doc": "2025-zhang-humanized-interaction-design",
+    "title": "淡蓝配色的普遍性表述",
+    "outcome": "rejected",
+    "quote": "淡蓝色对于视障者来说是最为舒适和友好的",
+    "finding": "正文采用淡蓝作为手机端主色，并提供可调对比度和两种界面模式。低视力成人数字阅读调查中，46%偏好黑底白字，39%偏好白底黑字。这项调查测的是阅读配色偏好。它提供了同类用户存在不同设置偏好的实证例子，原文也未给出可核查的淡蓝比较实验。排除把淡蓝作为所有视障用户的最优配色。",
+    "limit": "保留淡蓝作为这一方案的设计选择。阅读偏好、识别表现和该App的使用舒适度分别取证，调查中的比例只适用于受访样本和任务。",
+    "refs": [
+      {
+        "name": "App配色及可调设置",
+        "url": "../../../02-sources/2025-zhang-humanized-interaction-design/full.md#L123",
+        "segment": "L121–123、L136，设计说明及图7题注"
+      },
+      {
+        "name": "低视力成人数字阅读调查原文",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7172011/",
+        "segment": "阅读对比度偏好表及样本适用范围"
+      }
+    ],
+    "anchor": "interface_preference_and_generalization",
+    "candidate_type": "claim",
+    "origin": "02-sources/2025-zhang-humanized-interaction-design/full.md#L123",
+    "before_state": "deferred",
+    "before_reason": "原PDF图7显示App确实采用淡蓝主色，并示出对比度、字体大小的可调控制。正文写了此配色理由，附近未给足以识别具体配色实验的引注。W3C的文字可读性评估按前景与背景的对比度和文字尺寸判断，为核查该界面的数字可读性提供了可操作条件。 单一色相的舒适度还需按视力特征、光照和任务开展比较，图示也未提供可复算的最终界面色值。保留淡蓝作为本设计的实际选择。 见 06-runtime/automation/20261205-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-049",
+    "doc": "classical-byzantine-ch03",
+    "title": "罗马铁器使用的优先权",
+    "outcome": "rejected",
+    "quote": "罗马人是最先认识到铁的真正价值的",
+    "finding": "对关中秦人平民墓葬出土铁器的研究分析了43件样品，记载最晚至战国晚期已有服务民用需求的铸铁生产。维也纳自然史博物馆也收录罗马扩张前的哈尔施塔特文化铁器。已有不同地区、更早的铁器利用证据。原句所谓“真正价值”没有提出可比较的指标，排除按该措辞断言罗马拥有铁器应用的普遍优先权。",
+    "limit": "罗马时期铁器的使用史仍可按地区、年代和具体用途引用，本次只处理跨文明的优先权断言。",
+    "refs": [
+      {
+        "name": "关中秦人墓葬铁器原始研究",
+        "url": "https://www.repository.cam.ac.uk/items/54b68599-84e4-4579-a714-615ff42cc36b",
+        "segment": "样本数、战国晚期及民用生产的研究范围"
+      },
+      {
+        "name": "维也纳自然史博物馆早期铁器藏品",
+        "url": "https://www.nhm.at/en/research/prehistory/collections/early_iron_age",
+        "segment": "哈尔施塔特阶段与馆藏范围"
+      }
+    ],
+    "anchor": "artifact_chronology_and_priority",
+    "candidate_type": "claim",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L99-L99",
+    "before_state": "deferred",
+    "before_reason": "维也纳自然史博物馆将哈尔施塔特的一件铁斧列入公元前800至450年的文化期。伊斯特拉考古博物馆研究整理了罗马时期的手工和农业用具。两者可作为不同时地铁器用途的材料锚点。 “最先认识到铁的真正价值”缺少可比较指标。若研究工具用途、生产规模或冶金方法的先后，应按地区、器类和年代分别核对。 见 06-runtime/automation/20261205-history-review-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-028",
+    "doc": "early-civilizations-ch02",
+    "title": "吉萨营造中可识别的石料运输队",
+    "outcome": "deferred",
+    "quote": "如果没有大量的奴隶完成繁重的建筑劳动",
+    "finding": "继工人聚落资料之后，补对瓦迪杰尔夫纸草《梅雷尔日志》的发掘者出版记录。日志涉及胡夫在位后期由梅雷尔管理的队伍向吉萨运送图拉石料。它能把队伍、材料和运输任务定位到特定建设工程，与聚落材料补充了不同侧面的组织证据。",
+    "limit": "石料运输日志的任务记录不能换算全体工程人员的法律身份或劳动力比例。教材的普遍性叙述继续暂缓，吉萨个案按所见任务和年代引用。",
+    "refs": [
+      {
+        "name": "法国东方考古研究所《梅雷尔日志》",
+        "url": "https://www.ifao.egnet.net/publications/catalogue/?coll=Athribis&nb=10&nv=0&page=69&total=4201",
+        "segment": "MIFAO 136 发掘和纸草说明"
+      },
+      {
+        "name": "发掘者研究及日志英文节录",
+        "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/RedSea/WadiJarf-Tallet2017.pdf#page=16",
+        "segment": "胡夫工程的运输组织与两份日志"
+      },
+      {
+        "name": "吉萨工人聚落原始发掘报告",
+        "url": "https://gizamedia.rc.fas.harvard.edu/images/MFA-images/Giza/GizaImage/full/library/lehner_jarce_38_2001.pdf#page=4",
+        "segment": "聚落及社会组织的证据来源"
+      }
+    ],
+    "anchor": "archival_labor_and_legal_status",
+    "candidate_type": "claim",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L132",
+    "before_state": "deferred",
+    "before_reason": "吉萨工人聚落的发掘团队记录了劳工、工匠、管理者与供应人员的分工，能确认吉萨一处大型工程相关聚落存在分层的施工与供给组织。 聚落的职业分工无法单独确定劳动者的法律身份、义务来源或构成比例。全古埃及的各类营造工程仍需分别取证。 见 06-runtime/automation/20261204-history-review-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-01-claim-01",
+    "doc": "undated-chen-smart-interactive-packaging",
+    "title": "稻米盒与图3稻米容器的适用范围",
+    "outcome": "rejected",
+    "quote": "包装盒配备智能语音称量提醒",
+    "finding": "第55行列盒装稻米的称量、蒸煮和补给三种语音提醒。第59行另列通过终端感应开启的稻米容器、把手与导盲手表，图3在第70行也题作散装稻米容器交互使用图。图示对象有明确题注，排除把图3当作三项盒装功能已经实现或通过独立使用测试的证据。",
+    "limit": "盒装功能按预想方案引用。称量、估算、库存提醒与独立操作结果待有对应原型记录再核验。",
+    "refs": [
+      {
+        "name": "预想方案及三类包装",
+        "url": "../../../02-sources/undated-chen-smart-interactive-packaging/full.md#L53",
+        "segment": "L53–59，盒装稻米与终端控制容器"
+      },
+      {
+        "name": "图3题注",
+        "url": "../../../02-sources/undated-chen-smart-interactive-packaging/full.md#L70",
+        "segment": "L70，散装稻米容器的交互使用图"
+      }
+    ],
+    "anchor": "design_object_and_prototype_validation",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-chen-smart-interactive-packaging/full.md#L55",
+    "before_state": "deferred",
+    "before_reason": "紧邻前段把这一组设计明确称为预想方案二。稻米盒的设想有三步，称量取出重量，按取量计算并提醒蒸煮时长，库存接近用尽时发出补给提醒。后段另设带终端控制的稻米容器，不能把其零部件直接归给盒装方案。 称量精度、蒸煮估算的条件、余量阈值与独立完成率均需各自记录。当前限于概念功能。 见 06-runtime/automation/20261205-accessibility-review-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-05-claim-02",
+    "doc": "undated-fang-sensory-compensation-packaging",
+    "title": "触觉包装0.05元的核算范围",
+    "outcome": "deferred",
+    "quote": "单件成本增量低于0.05元",
+    "finding": "表2的列为纹理类型、加工方式、产品类别和示例，细密横纹还列了注塑与压花两种可选工艺。概念药盒另有磁吸闭合以及到位声音，并包含软硅胶和其他触觉要素。结语把0.05元限定在纯触觉特征。由此可定位成本口径与概念药盒整体验证之间的差别。",
+    "limit": "文章未给同规格的基线包装、工艺实际选项、批量或报价，表中方案无法重算单件增量，量产说法继续暂缓。",
+    "refs": [
+      {
+        "name": "表2的列名和工艺选项",
+        "url": "../../../02-sources/undated-fang-sensory-compensation-packaging/full.md#L103",
+        "segment": "L99–103"
+      },
+      {
+        "name": "概念药盒与结语成本范围",
+        "url": "../../../02-sources/undated-fang-sensory-compensation-packaging/full.md#L115",
+        "segment": "L115–119，药盒组成和纯触觉成本陈述"
+      }
+    ],
+    "anchor": "cost_scope_and_comparability",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-fang-sensory-compensation-packaging/full.md#L119",
+    "before_state": "deferred",
+    "before_reason": "原PDF印刷页43确认结语确实写了每件增量低于0.05元。正文表2列出压花、点胶、模具蚀刻等不同工艺，并列针对不同包装的纹理方案。当前文章提供的是工艺选项及结语中的数值，未给出带有单价、数量与假设的核算过程。 材料规格、模具摊销、批量、工时、良率和成本基线需从原始预算或生产报价核对。成本数字与量产推广的外部条件仍待核。 见 06-runtime/automation/20261205-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-07-claim-01",
+    "doc": "undated-liu-context-aware-vui-design",
+    "title": "任务导向语音引导的效率表述",
+    "outcome": "rejected",
+    "quote": "系统通过实时语音指引和关键点提醒",
+    "finding": "摘要明确把研究产出列为用户、时间、环境、任务四类设计策略。第4节的导航与阅读是任务情境举例，结语以“有望”表述效率收益。排除把这些例子写成论文已测得导航和阅读效率提升。",
+    "limit": "导航指引与分段朗读可各自作为设计建议引用。效果仍需沿两类任务分别记录耗时、成功率和错误。",
+    "refs": [
+      {
+        "name": "摘要所列研究产出",
+        "url": "../../../02-sources/undated-liu-context-aware-vui-design/full.md#L5",
+        "segment": "L5，四类情境策略"
+      },
+      {
+        "name": "任务情境与结语",
+        "url": "../../../02-sources/undated-liu-context-aware-vui-design/full.md#L100",
+        "segment": "L96–106，举例及对效果的预期"
+      }
+    ],
+    "anchor": "methods_and_reported_outcomes",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-liu-context-aware-vui-design/full.md#L100",
+    "before_state": "deferred",
+    "before_reason": "正文第4.4节分别用导航的实时语音指引及关键点提醒、阅读的分段朗读和关键词提取来说明任务导向设计。结语将效率提高表述为预期，并明确识别精度及环境噪声仍是挑战。 还需分别采集路线任务和阅读任务的完成时间、成功率及错误，并说明参照界面及使用者。现有文字可引用为设计策略。 见 06-runtime/automation/20261205-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-campus-live-01-defer-1",
+    "doc": "undated-su-accessible-campus-wayfinding",
+    "title": "南京特师参与项目的语音设施地点",
+    "outcome": "deferred",
+    "quote": "显著提升了视障、肢体障碍等残障学生的活动能力与学习效果",
+    "finding": "南京特师图书馆有直接项目记录，说明其参与支持的玄武湖无障碍花园配置了智能语音提示、盲文标识和触摸讲解，学校图书馆在该园提供盲文及大字图书。该记录能确认学校参与过具备语音提示的设施项目，并把它定位在玄武湖公共空间。",
+    "limit": "校内语音终端的点位、启用时间和设备配置仍需校园项目或现场记录。学生的活动能力与学习效果需要另外测量。",
+    "refs": [
+      {
+        "name": "论文的两校案例",
+        "url": "../../../02-sources/undated-su-accessible-campus-wayfinding/full.md#L25",
+        "segment": "L25–27，南京特师与东南大学各自的描述"
+      },
+      {
+        "name": "南京特师图书馆的项目记录",
+        "url": "https://library.njts.edu.cn/2023/0531/c1259a75847/page.htm",
+        "segment": "2023年玄武湖无障碍花园开园、语音设施及图书馆职责"
+      }
+    ],
+    "anchor": "institution_facility_and_site",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-su-accessible-campus-wayfinding/full.md#L25",
+    "before_state": "deferred",
+    "before_reason": "原PDF印刷页33至34将南京特殊教育师范学院的实地导向标识列为图1。图2的触摸屏上可读到“东南大学导览”，正文也将该触屏划给东南大学。由此可以定位两所学校各自的设施案例。 南京特师的语音终端仍需项目或现场记录。活动能力和学习效果也缺同一学校的用户样本、结果指标及比较记录。 见 06-runtime/automation/20261205-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-10-claim-01",
+    "doc": "undated-wang-color-recognition-interaction",
+    "title": "HaptiColor 的样本构成与正确率",
+    "outcome": "deferred",
+    "quote": "识别 12 种不同颜色",
+    "finding": "原实验3招募6人，其中5人为绿色盲、1人为红色盲。两种条件各设计216次颜色比较试次。按论文报告的一位小数正确率反推，97.2%与76.9%分别对应210次与166次正确。对汇总频数施加连续性校正，可重现论文约37.94的卡方值。这些是由汇总数据反推的试次结果。",
+    "limit": "同一人有多次试次，汇总卡方不提供逐人效应。样本配比、比较任务与取色条件均限制推断，无法据此核实各类用户自由识别12种颜色或长期稳定使用的结果。",
+    "refs": [
+      {
+        "name": "中文文献对手环的描述",
+        "url": "../../../02-sources/undated-wang-color-recognition-interaction/full.md#L99",
+        "segment": "L99，转述的12种颜色"
+      },
+      {
+        "name": "Carcedo等的HaptiColor原始研究",
+        "url": "https://synteraction.org/assets/files/Carcedo%20et%20al.%20-%202016%20-%20HaptiColor%20Interpolating%20Color%20Information%20as%20Hap.pdf#page=8",
+        "segment": "实验3，扫描页8–10，参与者、432次总试次及准确率"
+      }
+    ],
+    "anchor": "participant_scope_and_trial_recalculation",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-wang-color-recognition-interaction/full.md#L99",
+    "before_state": "deferred",
+    "before_reason": "Carcedo等人的第三项实验纳入6名参与者，用12个颜色刺激设置同色、邻近色和对向色的对照选择任务。作者报告使用装置时总体准确率为97.2%，无装置基线为76.9%。这些数字对应本实验的选项比较任务。 12是实验刺激数量。自由命名12种颜色、长期使用效果及跨人群普适性都需对应的实验证据。 见 06-runtime/automation/20261204-history-review-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-09-claim-01",
+    "doc": "undated-yang-materializing-morality-apps",
+    "title": "数字身份标注的效率和权益证据",
+    "outcome": "rejected",
+    "quote": "数字身份标注能够消除冗余信息、提高信息获取的效率",
+    "finding": "访谈提纲围绕既有应用的使用偏好、便利和障碍。身份标注在后文作为设计建议，举例处理广告与验证码。论文同一段把隐私权和匿名权明确列为实施中应保护的权益。排除将访谈与设计建议引用为标注系统已提效或已保障权益的实证结果。",
+    "limit": "保留标注适配与权益约束两个命题。实际效率、对敏感信息的控制和选择退出的能力仍需对应系统评估。",
+    "refs": [
+      {
+        "name": "方法与访谈主题",
+        "url": "../../../02-sources/undated-yang-materializing-morality-apps/full.md#L43",
+        "segment": "L39–45，参与式观察、样本和提纲"
+      },
+      {
+        "name": "标注应用建议与隐私条件",
+        "url": "../../../02-sources/undated-yang-materializing-morality-apps/full.md#L159",
+        "segment": "L157–159，建议机制和权益约束"
+      }
+    ],
+    "anchor": "qualitative_method_and_design_outcomes",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-yang-materializing-morality-apps/full.md#L159",
+    "before_state": "deferred",
+    "before_reason": "论文以14名滚雪球样本的访谈和参与式观察描述广告、验证码等障碍，再提出按身份触发适配的方案。原文还明确把隐私与匿名列作实施时需要保护的权益。W3C隐私原则可用于核对网页数据最小化及用户控制这两个独立维度。 未见该方案的实际部署、访问耗时变化及隐私控制评估。效率收益与权益保护分别需要产品级证据。 见 06-runtime/automation/20261205-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  }
+]

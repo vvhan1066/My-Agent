@@ -16,7 +16,7 @@
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "b7b00819ab64c5aa64ec526a4631a4c02aba17757f162bd7013e97f83b22f54f"
+      "sha256": "2d226f0fae9cec708d3cc7bf49bbdeb1a3d7b5fe92cb2b17ab84803ef1a60647"
     },
     {
       "file": "defects.md",
@@ -46,7 +46,7 @@
   "counts": {
     "semantic_units": 21,
     "candidates": 22,
-    "ku_applied": 8,
+    "ku_applied": 13,
     "claim_applied": 3,
     "relation_applied": 5,
     "evidence_applied": 7,
@@ -71,7 +71,7 @@
   "review_status": "routine_reviewed_with_evidence_limits",
   "review_work_package": "06-runtime/automation/20261122-history-version-review",
   "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "incremental_review": "06-runtime/automation/20261204-louis-leakey-intake",
   "backlog_resolution": {
     "new_ku": 2,
     "existing_collected_applied": 0,
@@ -81,5 +81,8 @@
   "current_evidence_counts": {
     "applied": 9
   },
-  "remaining_review_counts": {}
+  "remaining_review_counts": {},
+  "round4_candidate_counts": {
+    "deferred": 1
+  }
 }

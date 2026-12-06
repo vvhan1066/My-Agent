@@ -1,0 +1,216 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch08-industrial-revolution-defer-03",
+    "candidate_type": "claim",
+    "title": "彼得大帝的卒年与在位终点",
+    "origin_ref": "02-sources/design-history-ch08-industrial-revolution/full.md#L594",
+    "source_quote": "到了18世纪中期彼得大帝退位后",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "reason_before": "本轮回读后仍保留暂缓。与L609所载1725去世时间冲突，需核原文版本。",
+    "result": "英国国家肖像馆的1725年纪事记彼得大帝以沙皇身份去世，王室收藏机构的在位年表止于1725年，与本章L609所述卒年一致。“18世纪中期退位”排除。",
+    "pending_scope": "俄国冶金产量、欧洲比较及原书措辞另待核对。",
+    "references": [
+      {
+        "label": "英国国家肖像馆",
+        "url": "https://www.npg.org.uk/collections/search/portrait/mw02921/The-Court-of-Chancery-during-the-reign-of-George-I",
+        "scope": "1725年纪事，网页L107–121"
+      },
+      {
+        "label": "英国王室收藏机构",
+        "url": "https://www.rct.uk/collection/stories/russian-empires/peter-the-great-1682-1725",
+        "scope": "人物在位年代标题及介绍"
+      }
+    ],
+    "date": "2026-12-04",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch10-crafts-arts-movements-defer-01",
+    "candidate_type": "claim",
+    "title": "马克穆多与1862年展出",
+    "origin_ref": "02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+    "source_quote": "马克穆多作品第一次正式在英格兰露面是在1862年的",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "reason_before": "本轮回读后仍保留暂缓。与1851出生和1882世纪行会时间线不协调，需原版核对主语及年代。",
+    "result": "艺术研究数据库著录马克穆多生于1851年，洛杉矶郡艺术博物馆的具名织物约作于1882年。生年使1862年展出归因存疑，现有资料仍缺该次展览的具名目录或能排除其参与的版本证据。",
+    "pending_scope": "1862年展出者、首展年份及该段主语仍待展览目录和原版对勘。",
+    "references": [
+      {
+        "label": "格拉斯哥大学雕塑史资料库",
+        "url": "https://sculpture.gla.ac.uk/mapping/public/view/person.php?id=ann_1286912207",
+        "scope": "人物生卒著录，检索可见"
+      },
+      {
+        "label": "洛杉矶郡艺术博物馆",
+        "url": "https://collections.lacma.org/object/188862",
+        "scope": "Textile length，藏品188862，约1882年"
+      }
+    ],
+    "date": "2026-12-04",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch12-art-nouveau-ornament-defer-02",
+    "candidate_type": "claim",
+    "title": "维也纳学生团体与维也纳工坊的先后",
+    "origin_ref": "02-sources/design-history-ch12-art-nouveau-ornament/full.md#L397",
+    "source_quote": "做的摆设良好的家庭样板间很有可能应该归功于",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "reason_before": "本轮回读后仍保留暂缓。影响方向和时间不协调，需原版和团体记录。",
+    "result": "维也纳大学依据社团档案完成的研究摘要将Wiener Kunst im Hause成立年列为1901年，并把其早期取向追溯到两位教师的设计教学。维也纳应用艺术博物馆将Wiener Werkstätte正式成立年列为1903年。排除把早期学生组的实践直接归给后来成立的工坊。",
+    "pending_scope": "教师较早的构想及个别样板间在1903年后的相互影响仍待逐件核查。",
+    "references": [
+      {
+        "label": "维也纳大学社团档案研究",
+        "url": "https://utheses.univie.ac.at/detail/80404",
+        "scope": "论文资料页德文摘要L75–84，核到摘要"
+      },
+      {
+        "label": "维也纳应用艺术博物馆",
+        "url": "https://sammlung.mak.at/en/artist/wiener-werkstaette_602",
+        "scope": "组织成立著录L11–20"
+      }
+    ],
+    "date": "2026-12-04",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch12-art-nouveau-ornament-defer-03",
+    "candidate_type": "claim",
+    "title": "阿布拉姆采沃的名称及图注编号",
+    "origin_ref": "02-sources/design-history-ch12-art-nouveau-ornament/full.md#L489",
+    "source_quote": "“阿布拉姆采沃”（Czas. II 721）",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "reason_before": "本轮回读后仍保留暂缓。括号内容与前图馆藏号相同，疑图注污染，暂不据此建立别名。",
+    "result": "同章L483的版权行明确将Czas. II 721标为克拉科夫国家博物馆图书馆的馆藏编号。阿布拉姆采沃博物馆官网以Abramtsevo著录庄园。排除将该编号当成阿布拉姆采沃的英文名称。",
+    "pending_scope": "尚未比对原版版面，编号串入正文的环节与木工工作室正式名称仍待对勘。",
+    "references": [
+      {
+        "label": "阿布拉姆采沃博物馆",
+        "url": "https://abramtsevo.net/eng/",
+        "scope": "英文主页L8–25及L62–67，庄园和博物馆名称"
+      }
+    ],
+    "date": "2026-12-04",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch17-modern-design-europe-america-defer-01",
+    "candidate_type": "claim",
+    "title": "埃米尔·多普勒的生卒",
+    "origin_ref": "02-sources/design-history-ch17-modern-design-europe-america/full.md#L255",
+    "source_quote": "埃米尔·多普勒（Emil Doepler,1919—1945年）",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "reason_before": "本轮回读后仍保留暂缓。师生时间线矛盾，需核原文姓名和生卒。",
+    "result": "德国LWL艺术与文化博物馆将小埃米尔·多普勒著录为1855年10月29日生于慕尼黑、1922年12月21日卒于柏林。姓名及插画、商业美术和纹章学家身份与本段人物对应，排除1919—1945。",
+    "pending_scope": "哈丹克等人的逐项师承未查教学档案。",
+    "references": [
+      {
+        "label": "德国LWL艺术与文化博物馆",
+        "url": "https://sammlung-online.lwl-museum-kunst-kultur.de/en/kuenstler-details/doepler-emil-der-juengere",
+        "scope": "人物资料L29–38"
+      }
+    ],
+    "date": "2026-12-04",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch17-modern-design-europe-america-defer-02",
+    "candidate_type": "claim",
+    "title": "保罗·波烈的1911—1912年行程",
+    "origin_ref": "02-sources/design-history-ch17-modern-design-europe-america/full.md#L291",
+    "source_quote": "在柏林他见完这几位他感兴趣的大咖后从德国飞往澳大利亚",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "reason_before": "本轮回读后仍保留暂缓。行程与交通叙述疑误，未外核不作人物事件。",
+    "result": "巴黎装饰艺术博物馆的展览资料列出1911—1912年冬季巡展从法兰克福起，经柏林等地到维也纳，并说明使用汽车。教材所述飞往澳大利亚未获支持。该资料描述的是冬季巡展，尚不能确认教材所指是否为同一次行程。",
+    "pending_scope": "柏林会面是否属于同一次旅行及原书目的地措辞仍待对勘。",
+    "references": [
+      {
+        "label": "巴黎装饰艺术博物馆",
+        "url": "https://madparis.fr/IMG/pdf/dp-paul-poiret-fr-5.pdf#page=10",
+        "scope": "展览资料PDF第10页，L533–552"
+      }
+    ],
+    "date": "2026-12-04",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch17-modern-design-europe-america-defer-03",
+    "candidate_type": "claim",
+    "title": "Quisisana与费城自动餐馆的时序",
+    "origin_ref": "02-sources/design-history-ch17-modern-design-europe-america/full.md#L513",
+    "source_quote": "德国的基兹扎纳公司（Quisisana Company）在1990年引进并命名自动贩卖机",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "reason_before": "维也纳博物馆记Quisisana自动餐饮店于1897年已存在，并引1897年报刊及约1898年馆藏照片，表明1990叙述有严重时序疑误。但不能仅凭同名维也纳经营点确认本段德国公司的准确始创日或对Horn & Hardart的因果链；本轮继续暂缓，不直接改成1895。 外核范围及访问限制见06-runtime/automation/20261204-history-review-round3；不提升知识卡等级。",
+    "result": "史密森学会公司档案指南记Horn与Hardart于1886年已成为合伙人，1902年在费城开设自动餐馆。上轮找到的同名维也纳餐馆在1897年已有文献记录，大费城百科的历史研究另把费城餐馆与柏林Quisisana模式相连。排除1990年引入并启发1902年开业的原表述，同时区分合伙建立与餐馆开业。",
+    "pending_scope": "德国公司的准确始创年、设备引入年份及采购细节仍待原始档案。",
+    "references": [
+      {
+        "label": "史密森学会 Horn and Hardart 档案",
+        "url": "https://sova.si.edu/record/nmah.ac.0922",
+        "scope": "NMAH.AC.0922，历史说明L97–104"
+      },
+      {
+        "label": "维也纳博物馆",
+        "url": "https://magazin.wienmuseum.at/wiens-erste-verkaufsautomaten",
+        "scope": "第三轮已核的1897年报刊及馆藏说明"
+      },
+      {
+        "label": "大费城百科 Automats",
+        "url": "https://philadelphiaencyclopedia.org/essays/automats-2/",
+        "scope": "柏林模式与费城餐馆，L160–167"
+      }
+    ],
+    "date": "2026-12-04",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch36-japan-defer-05",
+    "candidate_type": "claim",
+    "title": "颜水龙的艺术史身份",
+    "origin_ref": "02-sources/design-history-ch36-japan/full.md#L427",
+    "source_quote": "日本画家、设计师颜水龙（1903—1997）",
+    "before_state": "deferred",
+    "after_state": "rejected",
+    "reason_before": "本轮回读后仍保留暂缓。原文国籍表述不可靠，需独立人物资料，不据此建身份。",
+    "result": "台北市立美术馆回顾展把颜水龙列入台湾美术史，记其生于台南、曾赴日本和法国深造，战后推动台湾工艺美术。排除教材以“日本画家”为其艺术史身份的写法。",
+    "pending_scope": "殖民时期法律身份与《台湾民俗》创办分工需分别查证。",
+    "references": [
+      {
+        "label": "台北市立美术馆",
+        "url": "https://www.tfam.museum/Exhibition/Exhibition_page.aspx?ddlLang=zh-tw&id=418",
+        "scope": "颜水龙回顾展展览说明L173–183"
+      }
+    ],
+    "date": "2026-12-04",
+    "effect": "none"
+  },
+  {
+    "candidate_id": "cand-20261117-007",
+    "candidate_type": "ku",
+    "title": "路易斯·利基的建卡来源",
+    "origin_ref": "02-sources/prehistory-ch01/full.md#L38",
+    "source_quote": "路易斯·利基（Louis Leakey）于20世纪30年代发现第一批这种类型的工具",
+    "before_state": "deferred",
+    "after_state": "deferred",
+    "reason_before": "A2未通过：L38只给考古学家身份及1930年代奥杜韦发现这一事件，无法形成三个独立的传记要点；把身份、地名、年份拆成三条会虚增内容。需原始传记或机构档案，保留deferred。",
+    "result": "利基基金会传记提供三个可分开追溯的要点：在肯尼亚出生并从事古人类学研究，1926年在剑桥完成相关学业，1931年首次赴奥杜韦峡谷开展考察。原章节支持其参与当地早期石器研究。补齐了机构传记线索，仍需为新卡完成来源登记及证据写回。",
+    "pending_scope": "传记网页尚未按摄入流程登记。石器发现的具体优先权及各次发现归属需考察记录。",
+    "references": [
+      {
+        "label": "利基基金会人物传记",
+        "url": "https://leakeyfoundation.org/about-us/the-leakey-family/",
+        "scope": "Louis Leakey一节L53–69"
+      }
+    ],
+    "date": "2026-12-04",
+    "effect": "none"
+  }
+]

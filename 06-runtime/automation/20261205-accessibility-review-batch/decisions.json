@@ -1,0 +1,327 @@
+[
+  {
+    "candidate_id": "cand-20261122-repair-ten-02-claim-01",
+    "doc": "2009-wang-accessible-information-platform",
+    "title": "动态模糊逻辑转换模块的开发阶段",
+    "outcome": "rejected",
+    "quote": "调用动态模糊逻辑[<sup>7</sup>]查询处理模块",
+    "finding": "方法部分把上下文规则与动态模糊逻辑列为四种转换设想中的第四种，另列字音、固定用法及用户规则。摘要明示动态模糊逻辑查询处理模块仍在探索阶段，相关正文还用模块成熟后这一条件讨论节约资源的可能。排除将该论文作为模块已能可靠消歧的证据。",
+    "limit": "可靠性仍需实现版本、带上下文的多音多义测试集、识别正确率及基线。原文可用于说明该模块的设计设想。",
+    "refs": [
+      {
+        "name": "论文摘要的开发阶段说明",
+        "url": "../../../02-sources/2009-wang-accessible-information-platform/full.md#L7",
+        "segment": "L7，模块处于探索阶段"
+      },
+      {
+        "name": "核心问题及四种转换设想",
+        "url": "../../../02-sources/2009-wang-accessible-information-platform/full.md#L75",
+        "segment": "L67–77，方法及成熟后条件"
+      }
+    ],
+    "anchor": "development_stage_and_performance",
+    "candidate_type": "claim",
+    "origin": "02-sources/2009-wang-accessible-information-platform/full.md#L75",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要实现、歧义测试集、准确率及基线；摘要已说明处于探索阶段。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-06-claim-01",
+    "doc": "2017-gu-accessible-living-room-furniture",
+    "title": "可调茶几的动作观察与产品效果",
+    "outcome": "deferred",
+    "quote": "使已坐在沙发上但不易行动的使用者方便置取茶几上的器物",
+    "finding": "研究用测量和录像描述轮椅、助行器使用者与既有家具的交互，报告茶几取物时的前倾与伸手范围。原PDF第89页的图6是升降与连接结构，图7是控制开关、台面升起、取物及复位的流程示意。可据此追踪设计如何回应既有取物障碍。",
+    "limit": "研究中的原家具测量无法估计改型后的疲劳或独立取物效果。尚缺目标用户使用改型的完成率、姿势变化、疲劳记录及安全性测试。",
+    "refs": [
+      {
+        "name": "尺寸和行为采集方法",
+        "url": "../../../02-sources/2017-gu-accessible-living-room-furniture/full.md#L57",
+        "segment": "L55–71、L84–86，原有家具互动测量"
+      },
+      {
+        "name": "可调茶几设计与取物流程",
+        "url": "../../../02-sources/2017-gu-accessible-living-room-furniture/full.md#L108",
+        "segment": "原PDF第5页、印刷页89图6、图7，Markdown L104–121"
+      }
+    ],
+    "anchor": "observational_measurement_and_design_testing",
+    "local_pdf": {
+      "name": "残障人客厅家具交互设计研究_辜俊丽.pdf",
+      "sha256": "e77a875f7baf8b873592e9ff249e6e428ca7970b12d999ef29a5eab9ef8b38a7",
+      "pdf_pages": [
+        5
+      ],
+      "printed_pages": [
+        89
+      ]
+    },
+    "candidate_type": "claim",
+    "origin": "02-sources/2017-gu-accessible-living-room-furniture/full.md#L108",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要目标用户比较、承载与夹伤防护测试及长期评价。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-04-claim-01",
+    "doc": "2025-zhang-humanized-interaction-design",
+    "title": "穿戴设备的导航与健康效果",
+    "outcome": "rejected",
+    "quote": "本设备鼓励视障人士参与运动，从而减少并发症的产生",
+    "finding": "原PDF印刷页57至59区分掌机用户反馈和VR穿戴方案。掌机部分记录了握持与震动反馈建议，穿戴部分配有导航、运动及App示意，并主张导航误差在0.3米内以及降低并发症风险。文中没有给出支撑这两项效果的穿戴导航试验或疾病随访。排除了将该刊的设计叙述当作设备效果已获证实的推论。",
+    "limit": "导航能力仍需该设备的路线任务、误差口径和目标人群记录。并发症风险属于独立健康结局，需要相应研究设计与随访。",
+    "refs": [
+      {
+        "name": "穿戴功能设计及其效果叙述",
+        "url": "../../../02-sources/2025-zhang-humanized-interaction-design/full.md#L119",
+        "segment": "原PDF第3至5页、印刷页57至59，图5至7及Markdown L119、L133"
+      }
+    ],
+    "anchor": "intervention_outcome_alignment",
+    "local_pdf": {
+      "name": "基于人性化设计理念的交互创新设计研究_张夏楠.pdf",
+      "sha256": "4a0b75f5ceb1cbd804294a64a02a3cecf14522212067f5e38f10f265cee5073f",
+      "pdf_pages": [
+        3,
+        4,
+        5
+      ],
+      "printed_pages": [
+        57,
+        58,
+        59
+      ]
+    },
+    "candidate_type": "claim",
+    "origin": "02-sources/2025-zhang-humanized-interaction-design/full.md#L119",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要设备性能、导航任务及长期健康结局数据；不由设计描述确认收益。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-04-claim-02",
+    "doc": "2025-zhang-humanized-interaction-design",
+    "title": "淡蓝色主色与配色适用范围",
+    "outcome": "deferred",
+    "quote": "淡蓝色对于视障者来说是最为舒适和友好的",
+    "finding": "原PDF图7显示App确实采用淡蓝主色，并示出对比度、字体大小的可调控制。正文写了此配色理由，附近未给足以识别具体配色实验的引注。W3C的文字可读性评估按前景与背景的对比度和文字尺寸判断，为核查该界面的数字可读性提供了可操作条件。",
+    "limit": "单一色相的舒适度还需按视力特征、光照和任务开展比较，图示也未提供可复算的最终界面色值。保留淡蓝作为本设计的实际选择。",
+    "refs": [
+      {
+        "name": "配色说明与App图7",
+        "url": "../../../02-sources/2025-zhang-humanized-interaction-design/full.md#L123",
+        "segment": "原PDF第4至5页、印刷页58至59，Markdown L121–136"
+      },
+      {
+        "name": "W3C文字最小对比度说明",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+        "segment": "WCAG 2.2第1.4.3条，对比度计算与文字尺寸"
+      }
+    ],
+    "anchor": "design_documentation_and_readability_criteria",
+    "local_pdf": {
+      "name": "基于人性化设计理念的交互创新设计研究_张夏楠.pdf",
+      "sha256": "4a0b75f5ceb1cbd804294a64a02a3cecf14522212067f5e38f10f265cee5073f",
+      "pdf_pages": [
+        3,
+        4,
+        5
+      ],
+      "printed_pages": [
+        57,
+        58,
+        59
+      ]
+    },
+    "candidate_type": "claim",
+    "origin": "02-sources/2025-zhang-humanized-interaction-design/full.md#L123",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要原始配色实验、视力分层和场景条件，不泛化为所有视障者偏好。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-05-claim-02",
+    "doc": "undated-fang-sensory-compensation-packaging",
+    "title": "触觉包装的单件成本和量产条件",
+    "outcome": "deferred",
+    "quote": "单件成本增量低于0.05元",
+    "finding": "原PDF印刷页43确认结语确实写了每件增量低于0.05元。正文表2列出压花、点胶、模具蚀刻等不同工艺，并列针对不同包装的纹理方案。当前文章提供的是工艺选项及结语中的数值，未给出带有单价、数量与假设的核算过程。",
+    "limit": "材料规格、模具摊销、批量、工时、良率和成本基线需从原始预算或生产报价核对。成本数字与量产推广的外部条件仍待核。",
+    "refs": [
+      {
+        "name": "表2加工工艺",
+        "url": "../../../02-sources/undated-fang-sensory-compensation-packaging/full.md#L103",
+        "segment": "L99–105，纹理、工艺及适用类别"
+      },
+      {
+        "name": "结语的单件成本数值",
+        "url": "../../../02-sources/undated-fang-sensory-compensation-packaging/full.md#L119",
+        "segment": "原PDF第6页、印刷页43，Markdown L117–119"
+      }
+    ],
+    "anchor": "manufacturing_cost_traceability",
+    "local_pdf": {
+      "name": "感官代偿视域下视障群体包装多模态交互设计研究_方棋.pdf",
+      "sha256": "909b3c1fb3c6d75ce4390d9c679ceb462315805e546f154ac7b98c72116298e9",
+      "pdf_pages": [
+        6
+      ],
+      "printed_pages": [
+        43
+      ]
+    },
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-fang-sensory-compensation-packaging/full.md#L119",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要工艺、批量、材料、报价和完整成本核算依据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-07-claim-01",
+    "doc": "undated-liu-context-aware-vui-design",
+    "title": "任务导向语音提示的效率证据",
+    "outcome": "deferred",
+    "quote": "在阅读任务中，系统支持分段朗读和关键词提取",
+    "finding": "正文第4.4节分别用导航的实时语音指引及关键点提醒、阅读的分段朗读和关键词提取来说明任务导向设计。结语将效率提高表述为预期，并明确识别精度及环境噪声仍是挑战。",
+    "limit": "还需分别采集路线任务和阅读任务的完成时间、成功率及错误，并说明参照界面及使用者。现有文字可引用为设计策略。",
+    "refs": [
+      {
+        "name": "任务情境设计建议及研究结语",
+        "url": "../../../02-sources/undated-liu-context-aware-vui-design/full.md#L100",
+        "segment": "L96–106，导航、阅读案例与作者的效益表述"
+      }
+    ],
+    "anchor": "task_design_and_outcome_measures",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-liu-context-aware-vui-design/full.md#L100",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要目标用户任务实验、基线、错误率与时长数据；当前为策略举例。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-campus-live-01-defer-1",
+    "doc": "undated-su-accessible-campus-wayfinding",
+    "title": "校园导视设施与学习效果的证据范围",
+    "outcome": "deferred",
+    "quote": "显著提升了视障、肢体障碍等残障学生的活动能力与学习效果",
+    "finding": "原PDF印刷页33至34将南京特殊教育师范学院的实地导向标识列为图1。图2的触摸屏上可读到“东南大学导览”，正文也将该触屏划给东南大学。由此可以定位两所学校各自的设施案例。",
+    "limit": "南京特师的语音终端仍需项目或现场记录。活动能力和学习效果也缺同一学校的用户样本、结果指标及比较记录。",
+    "refs": [
+      {
+        "name": "两所高校的案例正文",
+        "url": "../../../02-sources/undated-su-accessible-campus-wayfinding/full.md#L25",
+        "segment": "原PDF第2页、印刷页33，Markdown L25、L27"
+      },
+      {
+        "name": "图1导向标识与图2触摸屏",
+        "url": "../../../02-sources/undated-su-accessible-campus-wayfinding/full.md#L61",
+        "segment": "原PDF第3页、印刷页34，Markdown L51–65"
+      }
+    ],
+    "anchor": "case_photo_and_outcome_alignment",
+    "local_pdf": {
+      "name": "江苏高校智慧校园导视系统中的信息无障碍设计研究_苏力健(1).pdf",
+      "sha256": "deadd91c455af0f6f57b4ab05d66dd1dd8b13f7610076991dc8ec2a7d4e607a7",
+      "pdf_pages": [
+        2,
+        3
+      ],
+      "printed_pages": [
+        33,
+        34
+      ]
+    },
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-su-accessible-campus-wayfinding/full.md#L25",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。未给现场试验或评价数据，只保留案例转述。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-08-claim-01",
+    "doc": "undated-wang-digital-reading-networks",
+    "title": "数字阅读无障碍协作流程的适用范围",
+    "outcome": "rejected",
+    "quote": "逐步增强界面对视障者的数字包容度",
+    "finding": "方法章报告20场或次的观察和访谈，表1列出15名访谈对象。XM的访谈支持标注、用读屏测试、修补、再测试的具体协作。论文另记录未纳入改造的内部办公软件及无法独立上传文件的情形，表明所考察组织内部也存在覆盖差异。排除把这一流程外推为所有平台均持续改善的结论。",
+    "limit": "实际效果仍取决于测试对象、任务、迭代周期与项目覆盖边界，跨平台持续变化需同口径的多轮评价。",
+    "refs": [
+      {
+        "name": "研究方法和受访者表",
+        "url": "../../../02-sources/undated-wang-digital-reading-networks/full.md#L35",
+        "segment": "L33–39，观察和访谈次数及15名访谈对象"
+      },
+      {
+        "name": "协作流程及覆盖反例",
+        "url": "../../../02-sources/undated-wang-digital-reading-networks/full.md#L95",
+        "segment": "L93–109，XM访谈与办公软件案例"
+      }
+    ],
+    "anchor": "qualitative_sample_and_platform_coverage",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-wang-digital-reading-networks/full.md#L97",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要跨平台、跨场域比较及效果测量；当前是田野与访谈语境的机制解释。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-09-claim-01",
+    "doc": "undated-yang-materializing-morality-apps",
+    "title": "数字身份标注的访问效果与权益要求",
+    "outcome": "deferred",
+    "quote": "数字身份标注能够消除冗余信息、提高信息获取的效率",
+    "finding": "论文以14名滚雪球样本的访谈和参与式观察描述广告、验证码等障碍，再提出按身份触发适配的方案。原文还明确把隐私与匿名列作实施时需要保护的权益。W3C隐私原则可用于核对网页数据最小化及用户控制这两个独立维度。",
+    "limit": "未见该方案的实际部署、访问耗时变化及隐私控制评估。效率收益与权益保护分别需要产品级证据。",
+    "refs": [
+      {
+        "name": "十四人质性研究方法",
+        "url": "../../../02-sources/undated-yang-materializing-morality-apps/full.md#L43",
+        "segment": "L41–45，招募、访谈和观察"
+      },
+      {
+        "name": "身份标注提案及权益条件",
+        "url": "../../../02-sources/undated-yang-materializing-morality-apps/full.md#L159",
+        "segment": "L151–159，功能设想和隐私与匿名权"
+      },
+      {
+        "name": "W3C网页隐私原则",
+        "url": "https://www.w3.org/TR/privacy-principles/#data-minimization",
+        "segment": "第2.2节，数据最小化与可控制性"
+      }
+    ],
+    "anchor": "qualitative_sample_and_privacy_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-yang-materializing-morality-apps/full.md#L159",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要实现与比较评价、用户同意及隐私匿名保护机制；原文为建议。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-09-claim-02",
+    "doc": "undated-yang-materializing-morality-apps",
+    "title": "手机功能简化需求和统一手势假说",
+    "outcome": "rejected",
+    "quote": "视障群体对手机应用的主要诉求是功能简化",
+    "finding": "原文方法为14名受访者的半结构访谈及参与式观察。讨论中又列出可自行设置字号、对比度与读屏功能，随后把核心功能凸显和跨应用统一手势列作设计建议。该证据可以描述部分需求与研究者的提案，排除将其合并为全体视障者的主要偏好和已证实的认知负担下降。",
+    "limit": "仍需不同视力、经验与读屏使用者参与的需求比较，以及对统一手势与原有交互的认知负担测量。",
+    "refs": [
+      {
+        "name": "访谈样本和研究方法",
+        "url": "../../../02-sources/undated-yang-materializing-morality-apps/full.md#L43",
+        "segment": "L41–45，14人滚雪球招募"
+      },
+      {
+        "name": "可定制功能和统一手势建议",
+        "url": "../../../02-sources/undated-yang-materializing-morality-apps/full.md#L169",
+        "segment": "L167–169，设计讨论及示例"
+      }
+    ],
+    "anchor": "qualitative_sample_and_generalization",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-yang-materializing-morality-apps/full.md#L169",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要分层偏好研究和手势可用性比较；不以作者建议覆盖完整功能及用户自主选择。",
+    "evidence_scope": "candidate_only"
+  }
+]

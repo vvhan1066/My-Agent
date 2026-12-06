@@ -1,0 +1,272 @@
+[
+  {
+    "candidate_id": "cand-20261120-044",
+    "doc": "classical-byzantine-ch03",
+    "title": "希腊字母、伊特鲁里亚字母和早期拉丁字母",
+    "outcome": "rejected",
+    "quote": "并率先使用拉丁字母",
+    "finding": "大都会艺术博物馆根据铭文和字母表实物说明，伊特鲁里亚人吸收并调整了优卑亚希腊字母。Unicode Consortium 的古意大利文字说明将拉丁文字的直接原型定位于南部伊特鲁里亚文字。可据此区分希腊字母的上游影响与拉丁字母在意大利的发展，排除把改换书写方向的希腊人称为拉丁字母首用者的说法。",
+    "limit": "本次排除末句的谱系混淆。L79的采用年代、区域版本统一过程及由右向左到由左向右的各地时序另核。",
+    "refs": [
+      {
+        "name": "大都会艺术博物馆伊特鲁里亚铭文研究",
+        "url": "https://www.metmuseum.org/essays/etruscan-language-and-inscriptions",
+        "segment": "优卑亚希腊字母、早期铭文与馆藏24.97.21a,b，L90–92"
+      },
+      {
+        "name": "Unicode Consortium 古意大利文字说明",
+        "url": "https://www.unicode.org/reports/tr27/tr27-1.html",
+        "segment": "Old Italic，希腊来源及拉丁文字的直接原型，L240–248"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L79-L81",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。L81将希腊人和拉丁字母使用相连，需原PDF及独立文字史文献核对，暂不建立新文字系统卡。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch05-asia-africa-americas-defer-02",
+    "doc": "design-history-ch05-asia-africa-americas",
+    "title": "前工业手工技艺的书面记录",
+    "outcome": "rejected",
+    "quote": "但只有中国突破了语言的早期形式，把手工生产技术用文字记载下来。",
+    "finding": "与本章时段重合的欧洲拉丁文工艺手册《论各种技艺》在12世纪上半叶记下绘画、玻璃与金工做法。传统归于北非统治者伊本·巴迪斯的阿拉伯文书艺著作也留下墨料等制备记录。这些原文反例足以排除跨地区概括中的“只有中国”。",
+    "limit": "该段若特指此前列举的某些群体，仍需按原版语法及各地区文字遗存核对。两部手册不能说明不同地区的记录范围、数量或传播规模相当。",
+    "refs": [
+      {
+        "name": "哥伦比亚大学《论各种技艺》导言及拉丁文选段",
+        "url": "https://projects.mcah.columbia.edu/courses/medmil/pages/non-mma-pages/text_links/theophilusandartibus",
+        "segment": "手册年代、分卷及玻璃工艺章节链接 L1、L13–16"
+      },
+      {
+        "name": "纽约大学与普林斯顿大学阿拉伯语书籍数字档案",
+        "url": "https://sites.dlib.nyu.edu/viewer/books/princeton_aco005015/1",
+        "segment": "ʻUmdat al-kuttāb 的数字化版本"
+      },
+      {
+        "name": "Islamic Ink Atlas 的阿拉伯文记载及对照",
+        "url": "https://heritage.sci-database.com/recipes/18c5-8cb6",
+        "segment": "伊本·巴迪斯条目的作品归属、时代与墨料记录"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch05-asia-africa-americas/full.md#L13",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。跨文化排他论断缺比较范围与充分资料，不据单章认定。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch08-industrial-revolution-defer-02",
+    "doc": "design-history-ch08-industrial-revolution",
+    "title": "柱形图能否呈现时间数据",
+    "outcome": "rejected",
+    "quote": "柱形图是第一种图形量化方法，它不能用于查找时间和空间数据",
+    "finding": "普莱费尔的苏格兰贸易图用条形比较单一统计期间的各贸易伙伴，其版式不规定条形图的用途。美国人口普查统计图把1790至1890年的各次普查作为条形图的有序类别，直接给出离散时点的反例。排除“不能用于时间数据”的普遍判断。",
+    "limit": "图形量化方法的首创地位尚须明确比较对象。按地理类别比较、呈现空间位置与用地图编码是不同问题。",
+    "refs": [
+      {
+        "name": "剑桥大学知识库论文所收普莱费尔原图",
+        "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/a6ab0a01-230e-481d-a35c-fa0b84dce671/content#page=37",
+        "segment": "图12，苏格兰贸易伙伴与1780至1781年的图题"
+      },
+      {
+        "name": "美国国会图书馆人口普查统计图原版影像",
+        "url": "https://www.loc.gov/static/classroom-materials/immigration-challenges-for-new-americans/documents/total_population.pdf#page=1",
+        "segment": "第1页，按历次普查呈现总人口与人口组成"
+      }
+    ],
+    "anchor": "original_chart_comparison",
+    "origin": "02-sources/design-history-ch08-industrial-revolution/full.md#L484",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。混淆用途与历史优先权，需图表史原始资料，不作通用设计规则。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch12-art-nouveau-ornament-defer-01",
+    "doc": "design-history-ch12-art-nouveau-ornament",
+    "title": "格拉谢特字体的命名优先权",
+    "outcome": "rejected",
+    "quote": "这或许是第一个以设计师命名的字体",
+    "finding": "克林斯波尔博物馆样本册著录欧仁·格拉谢特为格拉谢特字体设计者，年份列为1898。Wellcome 馆藏1775年《巴斯克维尔字体样本》已在样本题名中用约翰·巴斯克维尔的姓氏指称其字体，早于格拉谢特，因此排除未限定范围的命名优先权。",
+    "limit": "若把范围收窄为法国铸字厂以受委托设计师姓名作为商业品名，仍需对照铸字厂样本和行业目录。",
+    "refs": [
+      {
+        "name": "克林斯波尔博物馆字体名录及样张",
+        "url": "https://www.klingspor-museum.de/KlingsporKuenstler/HR_Schriftbuch/HR_Kapitel_G.pdf#page=18",
+        "segment": "Grasset 条目及样张，1898"
+      },
+      {
+        "name": "Wellcome 馆藏1775年巴斯克维尔字体样本",
+        "url": "https://wellcomecollection.org/works/wpj5xptf",
+        "segment": "样本题名、作者、出版地点及年代"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch12-art-nouveau-ornament/full.md#L192",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。跨章已有更早命名字体，需明确首例范围和原文。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch17-modern-design-europe-america-defer-02",
+    "doc": "design-history-ch17-modern-design-europe-america",
+    "title": "波烈1911年的维也纳行程",
+    "outcome": "rejected",
+    "quote": "从德国飞往澳大利亚",
+    "finding": "维也纳工坊展览图录载有波烈1911年维也纳时装展的图5，并据档案记载他11月赴维也纳、在乌拉尼亚办展示并访问工坊。澳大利亚北领地档案与国家影音档案所载由英国飞抵澳大利亚的开创性航程在1919年。教材把这段可定位的工坊访问行程写成由德国飞往澳大利亚，与已核行程和航空年代均不合。",
+    "limit": "原段的德国出发地、具体交通方式，以及差错出在原版还是中译仍需对勘。",
+    "refs": [
+      {
+        "name": "《Wiener Werkstätte 1903–1932》展览图录",
+        "url": "https://prestelpublishing.penguinrandomhouse.de/leseprobe/Wiener-Werkstaette-1903-1932/leseprobe_9783791357164.pdf#page=40",
+        "segment": "图5和1911年11月维也纳访问，L516–526"
+      },
+      {
+        "name": "澳大利亚北领地档案馆航空史资料",
+        "url": "https://lant.nt.gov.au/explore-nt-history/great-air-race",
+        "segment": "1919年英澳首航"
+      },
+      {
+        "name": "澳大利亚国家影音档案馆1919年原始影片著录",
+        "url": "https://www.nfsa.gov.au/collection/item/ross-smith-flight-london-australia-london-take",
+        "segment": "起飞时间与路线档案，L99–101"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch17-modern-design-europe-america/full.md#L291",
+    "before_state": "deferred",
+    "before_reason": "巴黎装饰艺术博物馆的展览资料列出1911—1912年冬季巡展从法兰克福起，经柏林等地到维也纳，并说明使用汽车。教材所述飞往澳大利亚未获支持。该资料描述的是冬季巡展，尚不能确认教材所指是否为同一次行程。 柏林会面是否属于同一次旅行及原书目的地措辞仍待对勘。 详见 06-runtime/automation/20261204-history-review-round4。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-02",
+    "doc": "design-history-ch27-italy-germany-ussr-portugal",
+    "title": "阿比尼 Veliero 书架的结构与伸缩功能",
+    "outcome": "deferred",
+    "quote": "一款概念可伸缩书架",
+    "finding": "制造商 Cassina 根据1940年米兰住宅原型开发再版，产品技术说明标明由木立柱、拉索和悬挂玻璃搁板组成。资料可确认原型及悬挂式结构，也能解释为什么这一例以平衡和悬挂构造为主要设计特征。",
+    "limit": "再版资料未提供伸缩机构或伸缩参数。原型能否改变尺寸或展开，仍需核对原设计图纸及正本用词。",
+    "refs": [
+      {
+        "name": "Cassina Veliero 产品与1940年原型说明",
+        "url": "https://www.cassina.com/gb/en/products/veliero.html",
+        "segment": "原型年份及再版说明 L333"
+      },
+      {
+        "name": "Cassina Veliero 技术表",
+        "url": "https://www.cassina.com/content/dam/ld/cassina/products/v/e/l/838-veliero/09_scheda-prodotto/veliero_838.pdf.coredownload.pdf#page=1",
+        "segment": "原型背景、支架与悬挂搁板描述"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md#L190",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。本轮局部核对：制造商区分1940单件原型与2011生产版，并介绍双面书架、空间隔断及组件；这些范围可定位。 未解部分：网页仍未提供伸缩机构。Domus作者回顾文章提供张拉结构的措辞线索，但属1991文章的2011重刊，尚非原书英文或早期设计图；不能据此认定误译，候选继续deferred。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch29-cuba-mexico-brazil-defer-04",
+    "doc": "design-history-ch29-cuba-mexico-brazil",
+    "title": "墨西哥大众图形工作室的传单与单面印张",
+    "outcome": "deferred",
+    "quote": "最受欢迎的媒介是传单或茶盘",
+    "finding": "约翰斯·霍普金斯大学馆藏中，约1938—1961年由该工坊制作的印刷品包括海报、单面印张、传单和明信片。印刷品类型与教材上下文中的公共传播用途能够对应。",
+    "limit": "“茶盘”在手头的档案类型字段里没有对应项。需查原版具体媒介名才能裁定译误及推荐译法，馆藏目录也不足以比较媒介的受欢迎程度。",
+    "refs": [
+      {
+        "name": "约翰斯·霍普金斯大学 TGP 档案目录",
+        "url": "https://aspace.library.jhu.edu/agents/corporate_entities/1990",
+        "segment": "约1938—1961年原件集合的 Scope and Contents 与工坊身份"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch29-cuba-mexico-brazil/full.md#L396",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。本轮局部核对：馆藏对象是TGP出版的broadsheet，主题是发行宣传单页，材质为纸上印刷，支持原段版画和传单的媒介脉络。 未解部分：这件对象不足以断言茶盘二字的准确英文原词，也不能由单件纸张藏品排除工坊所有其他产品；具体误译继续待核。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch30-chile-argentina-defer-03",
+    "doc": "design-history-ch30-chile-argentina",
+    "title": "委内瑞拉1945年与1947年妇女选举权的适用层级",
+    "outcome": "deferred",
+    "quote": "其中包括赋予妇女投票权",
+    "finding": "1945年宪法第32条第14项b款规定，满足相关条件的委内瑞拉妇女在组建市政议会时享有选举权和被选举权。1947年宪法第81条则把符合年龄与资格条件的男女一并列为选民。1941—1945年任内有明确可核的市政层面改革，落实范围宜注明。",
+    "limit": "本次结论限于两版成文条款。各地首次投票时间、1946年制宪选举的规则与实施情况需另查选举法令和档案。",
+    "refs": [
+      {
+        "name": "委内瑞拉1945年宪法文本",
+        "url": "https://cidep.online/files/constituciones/1945.pdf#page=12",
+        "segment": "第32条第14项b款，L620–627"
+      },
+      {
+        "name": "委内瑞拉1947年宪法文本",
+        "url": "https://cidep.online/files/constituciones/1947.pdf#page=14",
+        "segment": "第79至81条，L729–740"
+      }
+    ],
+    "anchor": "primary_constitution_comparison",
+    "origin": "02-sources/design-history-ch30-chile-argentina/full.md#L371",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。本轮局部核对：法政学院史论引用1945年宪制条文，说明当时有年龄、识字条件且限市政选举，支持对本章表述加范围限制。 未解部分：未取得原始公报逐版核对，不在本轮裁定各文献不一致的具体通过日、实施日或全部主动被动选举权细节；不能称1945已普遍平等。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-08",
+    "doc": "design-history-ch37-second-world-war",
+    "title": "本·沙恩利迪思海报的委制与首次发表",
+    "outcome": "deferred",
+    "quote": "本·沙恩（Ben Shahn）的这两个作品最初发表在《星期六晚邮报》上",
+    "finding": "达特茅斯学院胡德博物馆所藏《这是纳粹的暴行》著录为1942年。Decker 的研究引用美国战时新闻局项目卷宗，指出沙恩在1942年9月着手该海报。诺曼·洛克威尔博物馆另有《四大自由》与《星期六晚邮报》的发表记录，相关作品和发表渠道应分开核对。",
+    "limit": "公开海报版本和委制时间已经定位。沙恩两件作品是否有期刊先刊、对应刊期及另一件法国题材作品的身份仍待查。",
+    "refs": [
+      {
+        "name": "达特茅斯学院胡德博物馆海报实物",
+        "url": "https://hoodmuseum.dartmouth.edu/objects/ps.987.6.762.2",
+        "segment": "PS.987.6.762.2，1942年"
+      },
+      {
+        "name": "Decker 战时海报研究及委托卷宗引文",
+        "url": "https://www.en.amerikanistik.uni-muenchen.de/personen/professoren/decker/decker_publications/files/decker_free_world.pdf#page=7",
+        "segment": "图1及战时新闻局工作文件 L87–92"
+      },
+      {
+        "name": "诺曼·洛克威尔博物馆《四大自由》展览",
+        "url": "https://rockwellfourfreedoms.org/about-the-exhibit/the-artistic-response/",
+        "segment": "洛克威尔绘画的期刊发表与出版背景"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch37-second-world-war/full.md#L816",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。跨段与洛克威尔四大自由错接，不能按最近人名直接归属。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-026",
+    "doc": "early-civilizations-ch02",
+    "title": "中国与欧洲早期铁器的年代比较",
+    "outcome": "rejected",
+    "quote": "中国出现铁器的时间大约比欧洲早2,000年。",
+    "finding": "中国考古材料研究区分陨铁制品与人工冶炼铁，列有西周晚期约公元前9世纪的人工冶炼铁样本，并讨论将人工铁使用上推到约公元前14世纪的可能。维也纳自然史博物馆所藏哈尔施塔特铁制器物的文化期段为公元前800—450年。即采用上述中国更早的新发现并取欧洲这件标本的较晚端点，差距仍小于两千年。",
+    "limit": "两地各自的最早记录可能随新发现调整。铁质材料、铁器、冶炼、铸造与普及需要分别比较。",
+    "refs": [
+      {
+        "name": "北京大学考古资料所载早期中国铁器检测研究",
+        "url": "https://archaeology.pku.edu.cn/2013The-manufacture-techniques-and-dates.pdf#page=4",
+        "segment": "西周样本与人工冶炼 L255–274，更新年代讨论 L579–581"
+      },
+      {
+        "name": "维也纳自然史博物馆哈尔施塔特铁器实物档案",
+        "url": "https://objects.nhm.at/NHMW-PRAE-024329",
+        "segment": "NHMW-PRAE-024329，年代字段及材质字段 L8、L24、L31"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L246",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。缺比较对象、测年与工艺阶段界定；只留待核查。",
+    "evidence_scope": "candidate_only"
+  }
+]

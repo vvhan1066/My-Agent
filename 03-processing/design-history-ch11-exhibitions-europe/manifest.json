@@ -23,13 +23,14 @@
     "candidates": 4,
     "ku_applied": 1,
     "evidence_collected": 12,
-    "evidence_applied": 12
+    "evidence_applied": 12,
+    "deferred": 0
   },
   "declared_status": "processed_pending_user_review",
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "f1b7d7935e7d14017be0470b4fa1cf11ccce40e82204efc25b4139567b05b8ae"
+      "sha256": "72cc96a03b19ba01ad88d5afbb998af2c169588c9c7b17270e269ffb2f0d9f00"
     },
     {
       "file": "defects.md",
@@ -73,9 +74,12 @@
     "human_review_pending": true
   },
   "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "incremental_review": "06-runtime/automation/20261204-history-review-batch",
   "remaining_review_counts": {
     "deferred": 2,
     "rejected": 1
+  },
+  "chronology_batch_counts": {
+    "rejected": 2
   }
 }

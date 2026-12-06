@@ -1,0 +1,271 @@
+[
+  {
+    "candidate_id": "cand-20261120-045",
+    "doc": "classical-byzantine-ch03",
+    "title": "图3.04所拍铭文及石材再用",
+    "outcome": "rejected",
+    "quote": "查士丁尼大帝门楣上雕刻的铭文，大理石，公元前 538 年。",
+    "finding": "本地照片第二行的ΠΡΟΣΦΙΛΕΣΕΣΤΙ和第五行的ΤΕΙΜΑΙΣ，对应希腊铭文库Miletos 483所录卡尔波斯神谕（I.Milet 205b）的行序。德国考古研究所目录T7至T8记载，该神谕与另一条神谕同刻在较早的萨拉皮斯神殿门柱上，石材后来横放，背面用于公元538年的查士丁尼建门铭文（I.Milet 206）。同一石材上的两个面及两次使用都可以定位。",
+    "limit": "撤销将照片中可见文字作为查士丁尼铭文建卡的建议。图3.04的字面是较早的神谕。公元538年仅用于背面建门铭文的断代。",
+    "refs": [
+      {
+        "name": "教材图注",
+        "url": "../../../02-sources/classical-byzantine-ch03/full.md#L87",
+        "segment": "L87–88，图注和摄影信用"
+      },
+      {
+        "name": "本地教材图3.04",
+        "url": "../../../02-sources/classical-byzantine-ch03/versions/20261125-local-folder/images/第3章%20古典时期和早期拜占庭/7d284365ba8a088afee9bda9848c0d21f996a71f69fc3c49991b0e17862044d9.jpg",
+        "segment": "照片可读字串及行序"
+      },
+      {
+        "name": "希腊铭文库 I.Milet 205b",
+        "url": "https://inscriptions.packhum.org/text/252573",
+        "segment": "Miletos 483，卡尔波斯神谕"
+      },
+      {
+        "name": "德国考古研究所铭文目录",
+        "url": "https://publications.dainst.org/books/dai/catalog/view/2102/2894/5480#page=147",
+        "segment": "印刷页134–135，T7及T8，同一石材和背面再用"
+      },
+      {
+        "name": "希腊铭文库 I.Milet 206",
+        "url": "https://epigraphy.packhum.org/text/252720",
+        "segment": "Miletos 627，公元538年建门铭文"
+      }
+    ],
+    "anchor": "photograph_transcription_and_reused_carrier",
+    "candidate_type": "ku",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L87-L88",
+    "before_state": "deferred",
+    "before_reason": "柏林国家博物馆交叉索引所载米利都市场门中门门楣 IvM 206，标明大理石、查士丁尼题铭、公元538年。馆藏号693558的文字说明还记录了石块先作门柱、后作门楣的两次使用。教材图注的“公元前”与对象的铭文纪年冲突，应删除。 本次核清图注纪年。该条是拟建知识卡，教材局部照片与具体馆藏的同物对应仍需可复现的图像对照，故保留暂缓建卡。 见 06-runtime/automation/20261205-history-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-051",
+    "doc": "classical-byzantine-ch03",
+    "title": "公元前1世纪的早期玻璃吹制证据",
+    "outcome": "applied",
+    "quote": "公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。",
+    "finding": "发掘报告记录耶路撒冷犹太区有早期玻璃加工废料。大都会艺术博物馆研究把当地玻璃吹胀试验置于公元前50年左右。康宁玻璃博物馆还列出恩盖迪出土的早期吹制玻璃瓶，说明公元前1世纪已有相关试验和制品的考古材料。",
+    "limit": "正式断言采用世纪级的使用证据。具体发明年、地点和发明者留待考古比较。后段的波特兰花瓶须按其馆藏日期单独引用。",
+    "refs": [
+      {
+        "name": "教材的工艺描述",
+        "url": "../../../02-sources/classical-byzantine-ch03/full.md#L103",
+        "segment": "L103，世纪级叙述"
+      },
+      {
+        "name": "大都会艺术博物馆研究",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Metropolitan_Museum_Journal_v_50_2015.pdf#page=105",
+        "segment": "第104页，耶路撒冷约公元前50年的试验"
+      },
+      {
+        "name": "康宁玻璃博物馆的实物研究",
+        "url": "https://renvenetian.cmog.org/chapter/later-first-century-bc-evidence",
+        "segment": "恩盖迪玻璃瓶与古代考古材料"
+      }
+    ],
+    "anchor": "archaeological_evidence_by_century",
+    "claim_id": "clm-20261206-003",
+    "subject": "ku-procedure-glassblowing",
+    "subject_path": "04-knowledge/units/procedures/glassblowing.md",
+    "statement": "考古材料表明，公元前1世纪已有玻璃吹制相关的试验和早期制品。",
+    "literal_evidence": [
+      [
+        "ev-20261206-004",
+        103,
+        "公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。",
+        "支持本章把玻璃吹制的出现放在公元前1世纪。本文引用到世纪级，确切发明年份、地点、归属和对生产的影响程度仍须另证。"
+      ]
+    ],
+    "candidate_type": "claim",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L103-L103",
+    "before_state": "deferred",
+    "before_reason": "发掘者纳赫曼·阿维加德记录了耶路撒冷犹太区的早期玻璃加工遗存。大都会博物馆的研究将当地早期吹胀试验置于公元前50年左右，将其所讨论的成品吹制器皿置于公元前1世纪最后几十年。两段时间都在公元前1世纪，分别对应试验和器物。 可引用世纪级年代和已知出土地点。发掘中的试验残件与成品需按材料类别注明，确切发明年与唯一首发地点仍待比较。 见 06-runtime/automation/20261206-markdown-verification-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-03-defer-1",
+    "doc": "2026-feng-inclusive-hearing-ride-hailing",
+    "title": "网约车界面的四维描述性比较",
+    "outcome": "applied",
+    "quote": "优化后的界面在上述四个维度的得分均高于现有界面",
+    "finding": "论文的评价段写明100名听障用户参与界面对比，四个维度采用五级李克特量表。正文和此前核查的图12均显示四项评分方向一致。可据此登记该研究报告的描述性结果。",
+    "limit": "论文没有公布逐人配对评分、缺失值处理或统计检验方案。正式表述限于研究样本及四项分数的比较。",
+    "refs": [
+      {
+        "name": "论文评价方法与结果",
+        "url": "../../../02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L244",
+        "segment": "L235、L242–244，图12及评价段"
+      },
+      {
+        "name": "此前汇总分数的复核记录",
+        "url": "../../../06-runtime/automation/20261205-markdown-verification-batch-2/复核报告.md",
+        "segment": "四维分数及配对检验条件"
+      }
+    ],
+    "anchor": "descriptive_scores_and_test_scope",
+    "claim_id": "clm-20261206-004",
+    "subject": "ku-publication-2026-feng-inclusive-hearing-ride-hailing",
+    "subject_path": "04-knowledge/units/publications/2026-feng-inclusive-hearing-ride-hailing.md",
+    "statement": "听障用户网约车界面研究报告，优化方案在功能、情感、易用和无障碍四项界面评分中均高于所比较的现有方案。",
+    "literal_evidence": [
+      [
+        "ev-20261206-005",
+        244,
+        "优化后的界面在上述四个维度的得分均高于现有界面",
+        "支持论文报告的四项描述性升分。原段不能推知逐人改善、总体人群效应或实际出行结果。"
+      ]
+    ],
+    "candidate_type": "claim",
+    "origin": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L244",
+    "before_state": "deferred",
+    "before_reason": "图12中功能、情感、易用、无障碍四项均值差分别为1.12、1.76、0.62、1.60分。若每项均来自同一批100名用户的完整配对，且每次评分介于1至5分，任一对评分 x、y 满足 (y−x)² ≤ 4(10−x−y)，可由均值约束配对差值方差。即使计入各均值0.005分的保守舍入误差，四项配对 t 的下界也分别超过4.56、7.39、2.23、5.83。这是指定条件下的代数边界。 论文未给各维度实际有效配对数、配对差值、评分顺序和检验方案。引用以四项描述性升分为限，条件重算留作补证记录。 见 06-runtime/automation/20261205-markdown-verification-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-01-defer-1",
+    "doc": "undated-hu-low-vision-interactive-guidance",
+    "title": "低视力导识的电子凭证任务",
+    "outcome": "applied",
+    "quote": "查验任务成功率从 38% 上升至 100%",
+    "finding": "论文正文与表3都给出电子凭证调取的两个比例，无交互导识辅助时38%，有辅助时100%。原任务以健康码页面作为原型示例，结果可按论文所报的任务与辅助条件登记。",
+    "limit": "该表缺有效试次及分母，先前的分母枚举只用于核对取整条件。正式断言只记录报告值，实际成功人数、单项功能作用和跨任务效果待验证。",
+    "refs": [
+      {
+        "name": "原型测试与使用任务",
+        "url": "../../../02-sources/undated-hu-low-vision-interactive-guidance/full.md#L137",
+        "segment": "L137、L139，健康码任务及正文叙述"
+      },
+      {
+        "name": "原论文表3",
+        "url": "../../../02-sources/undated-hu-low-vision-interactive-guidance/full.md#L145",
+        "segment": "L145–148，两种条件的表载比例和适用边界"
+      }
+    ],
+    "anchor": "reported_task_rate_and_denominator_scope",
+    "claim_id": "clm-20261206-005",
+    "subject": "ku-publication-undated-hu-low-vision-interactive-guidance",
+    "subject_path": "04-knowledge/units/publications/undated-hu-low-vision-interactive-guidance.md",
+    "statement": "低视力导识研究的表3报告，在以健康码页面为例的电子凭证调取任务中，无导识与有导识条件的成功率分别为38%和100%。",
+    "literal_evidence": [
+      [
+        "ev-20261206-006",
+        139,
+        "查验任务成功率从 38% 上升至 100%",
+        "支持论文报告的电子凭证任务比例。两条件各自的有效分母、成功人数和任何外推效果均无法由本句推出。"
+      ],
+      [
+        "ev-20261206-007",
+        145,
+        "<td>电子凭证调取(原型阶段以健康码页面为例)</td><td>38%</td><td>100%</td>",
+        "支持表3中的任务名称、原型示例及两个条件对应的比率。表中没有提供可核的逐人试次或成功频数。"
+      ]
+    ],
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-hu-low-vision-interactive-guidance/full.md#L139",
+    "before_state": "deferred",
+    "before_reason": "把每个条件视为每人一次的成败结果，按常规四舍五入穷举1至40个有效样本。若同一任务的前后条件共用分母，扫码支付45%和92%只与分母38相容，公交查询25%和84%只与分母32相容，电子凭证38%和100%与多个分母相容。六个比例无法由同一个分母同时重现。 38和32是指定假设下的可行分母，实际试次、排除人数、统计汇总方式及百分比取整规则仍需原始记录。电子凭证的两个比例可按表载值引用。 见 06-runtime/automation/20261205-markdown-verification-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-01-defer-2",
+    "doc": "undated-hu-low-vision-interactive-guidance",
+    "title": "反馈好评与焦虑变化的测量边界",
+    "outcome": "rejected",
+    "quote": "用户心理上的恐惧与焦虑就会显著降低",
+    "finding": "论文把语音与震动的好评和复杂任务尝试意愿列为回访结果。第153行中“最担心操作失败无人协助”是另一个问项，讨论的是担心的情形。随后“当……时”的焦虑句是作者据此提出的解释。排除把92%好评、意愿或担忧题项写成焦虑显著下降的量化结果。",
+    "limit": "好评可保留为论文报告值，问卷分母与取整规则仍缺原始表。焦虑改善需要相同构念的前后测量或其他可比较记录。",
+    "refs": [
+      {
+        "name": "回访题项和作者解释",
+        "url": "../../../02-sources/undated-hu-low-vision-interactive-guidance/full.md#L153",
+        "segment": "L151–155，比例及条件性推断"
+      }
+    ],
+    "anchor": "survey_construct_and_causal_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-hu-low-vision-interactive-guidance/full.md#L153",
+    "before_state": "deferred",
+    "before_reason": "对好评92%、进阶功能需求75%、担心失败时无人协助68%三个题项，各按每人一次、共用整数分母1至40枚举。若半数一律进位，三个比例无共同解。若半数取相邻偶数，唯一可行的共同分母是40，对应37、30和27人。若40人均回答尝试意愿，超过90%至少对应37人。 有效答题数和取整规则仍待问卷原表。文中好评、需求和尝试意愿各有问项含义，焦虑变化需独立记录。 见 06-runtime/automation/20261205-markdown-verification-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-campus-live-01-defer-1",
+    "doc": "undated-su-accessible-campus-wayfinding",
+    "title": "校园导视设施和学习效果的证据边界",
+    "outcome": "rejected",
+    "quote": "显著提升了视障、肢体障碍等残障学生的活动能力与学习效果",
+    "finding": "第25行及第27行分别介绍两校设施，结语归纳信息无障碍设计准则。南京特师图书馆的官方记录可定位其参与支持的玄武湖项目，记录了公共园区语音功能和图书馆提供的资源。原文和项目记录均未提供可比较的学生活动、学习结果数据，排除将两类描述当作显著成效的测量。",
+    "limit": "校内语音终端的点位需按校园项目查证。活动能力和学习效果是两个结果变量，各自需要受试对象、指标及参照条件。",
+    "refs": [
+      {
+        "name": "两校设施案例及论文结语",
+        "url": "../../../02-sources/undated-su-accessible-campus-wayfinding/full.md#L25",
+        "segment": "L25–27、L104–110"
+      },
+      {
+        "name": "南京特师图书馆项目记录",
+        "url": "https://library.njts.edu.cn/2023/0531/c1259a75847/page.htm",
+        "segment": "明确记载玄武湖项目及图书馆参与范围"
+      }
+    ],
+    "anchor": "facility_location_and_measured_outcomes",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-su-accessible-campus-wayfinding/full.md#L25",
+    "before_state": "deferred",
+    "before_reason": "南京特师图书馆有直接项目记录，说明其参与支持的玄武湖无障碍花园配置了智能语音提示、盲文标识和触摸讲解，学校图书馆在该园提供盲文及大字图书。该记录能确认学校参与过具备语音提示的设施项目，并把它定位在玄武湖公共空间。 校内语音终端的点位、启用时间和设备配置仍需校园项目或现场记录。学生的活动能力与学习效果需要另外测量。 见 06-runtime/automation/20261205-markdown-verification-batch-3。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-campus-live-02-defer-1",
+    "doc": "undated-zhang-accessible-live-streaming",
+    "title": "直播原型前四项任务的配对用时",
+    "outcome": "applied",
+    "quote": "核心样本：视障用户组（4 人），实验平台总任务耗时均值",
+    "finding": "用附录8-3逐项相加重算。4名低视力参与者在对照平台和原型上的平均前四项任务用时分别为338.25秒和174.50秒，逐人少用174、188、132和161秒，平均少用163.75秒。附录的第五项为定时自由探索，另有300秒。",
+    "limit": "测试均按先对照、后原型进行。正式断言为同一批参与者的描述性比较，练习与顺序影响、原型的独立效果和其他视障群体的表现仍待核验。",
+    "refs": [
+      {
+        "name": "低视力核心样本",
+        "url": "../../../02-sources/undated-zhang-accessible-live-streaming/full.md#L1185",
+        "segment": "L1185，视障组构成"
+      },
+      {
+        "name": "实验顺序",
+        "url": "../../../02-sources/undated-zhang-accessible-live-streaming/full.md#L1225",
+        "segment": "L1225，先对照再原型"
+      },
+      {
+        "name": "附录8-3用时表",
+        "url": "../../../02-sources/undated-zhang-accessible-live-streaming/full.md#L1647",
+        "segment": "L1647、L1653，前四项数据和定时自由探索"
+      }
+    ],
+    "anchor": "paired_sample_timing_and_order",
+    "claim_id": "clm-20261206-006",
+    "subject": "ku-publication-undated-zhang-accessible-live-streaming",
+    "subject_path": "04-knowledge/units/publications/undated-zhang-accessible-live-streaming.md",
+    "statement": "无障碍直播原型研究中，4名低视力参与者按先对照后原型的顺序完成任务，前四项任务总耗时的组内平均值分别为338.25秒和174.50秒。",
+    "literal_evidence": [
+      [
+        "ev-20261206-008",
+        1261,
+        "核心样本：视障用户组（4 人），实验平台总任务耗时均值",
+        "锚定论文所报告的四人核心组和任务总耗时比较。数值可由第1647、1653行的四项计时复算，研究结果不能排除固定顺序的影响。"
+      ],
+      [
+        "ev-20261206-009",
+        1225,
+        "所有被试依次完成主流直播对照平台与本研究自研无障碍直播原型的全套实验任务",
+        "支持固定的平台测试顺序。该安排本身未估计顺序效应，也没有给出反向测试结果。"
+      ]
+    ],
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-zhang-accessible-live-streaming/full.md#L1261",
+    "before_state": "deferred",
+    "before_reason": "按附录前四项计时求和，4名视障参与者在原型上分别少用174、188、132和161秒，平均163.75秒。6名模拟体验者也都用时更短。补做只比较快慢方向的双侧精确符号检验，视障组 p=0.125，模拟组 p=0.03125。论文的配对 t 检验使用逐人差值大小，两种检验回答的问题不同。 参与者依次完成对照平台和原型，缺少反向顺序供比较。报告可描述这4名视障参与者在该流程中的耗时差异。原型的独立效果和对其他视障群体的适用性仍待核验。 见 06-runtime/automation/20261205-markdown-verification-batch。",
+    "evidence_scope": "candidate_only"
+  }
+]

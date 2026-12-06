@@ -1,0 +1,247 @@
+[
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-02-defer-03",
+    "doc": "2024-li-hearing-media-representation",
+    "title": "《中国青年报》媒体矩阵的就业创业报道占比",
+    "outcome": "rejected",
+    "quote": "以“就业创业”为报道主题的报道占总样本的21%",
+    "finding": "同文摘要报告总样本417份。主题表列纸媒40/297、新媒体9/120，按表内频数相加为49/417，约11.75%。纸媒表中的21%对应61篇“典型人物”。正文的就业创业占比21%与表内数据不一致。",
+    "limit": "11.75%是按已发表表格重算的结果。原始编码与跨平台转载去重未核，具体差错来源待查。",
+    "refs": [
+      {
+        "name": "论文纸媒主题表",
+        "url": "../../../02-sources/2024-li-hearing-media-representation/full.md#L667",
+        "segment": "full.md L29、L655、L667"
+      },
+      {
+        "name": "论文新媒体主题表",
+        "url": "../../../02-sources/2024-li-hearing-media-representation/full.md#L792",
+        "segment": "full.md L792"
+      }
+    ],
+    "anchor": "source_table_recalculation",
+    "origin": "02-sources/2024-li-hearing-media-representation/full.md#L1342",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需核主题表和原始编码，正文比例与前表频次不符。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch16-asia-africa-preindustrial-defer-01",
+    "doc": "design-history-ch16-asia-africa-preindustrial",
+    "title": "斋浦尔公共事业部与玛德侯·辛格二世",
+    "outcome": "rejected",
+    "quote": "1860年，孙成立了公共事业部",
+    "finding": "同段前一句指名玛德侯·辛格二世。《印度金册》的斋浦尔条目记其1861年出生、1880年继位。印度人口普查斋浦尔区历史记述亦列1880年继位。因此排除把1860年设部归到他名下的解释。",
+    "limit": "原段“孙”的指代、部门成立日期及艺术学校的创办者需用清晰版本或斋浦尔行政档案核定。",
+    "refs": [
+      {
+        "name": "Roper Lethbridge《印度金册》1893年版",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/The_golden_book_of_India%3B_a_genealogical_and_biographical_dictionary_of_the_ruling_princes%2C_chiefs%2C_nobles%2C_and_other_personages%2C_titled_or_decorated%2C_of_the_Indian_empire_%28IA_bookofindi00lethgoldenrich%29.pdf#page=228",
+        "segment": "斋浦尔条目，扫描第228页"
+      },
+      {
+        "name": "印度人口普查斋浦尔区手册",
+        "url": "https://censusindia.gov.in/nada/index.php/catalog/29191/download/32372/20924_1951_JAI.pdf#page=7",
+        "segment": "斋浦尔国历史，L170起"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch16-asia-africa-preindustrial/full.md#L80",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。同段列1880—1922，统治起点与主语不清，需核原版。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch16-asia-africa-preindustrial-defer-03",
+    "doc": "design-history-ch16-asia-africa-preindustrial",
+    "title": "三宝垄殖民博览会海报设计者称谓",
+    "outcome": "deferred",
+    "quote": "海报由艾伯特·彼特·哈恩（Albert Pieter HahnSr.，1877—1918年）公爵设计。",
+    "finding": "荷兰国立博物馆1914年三宝垄殖民博览会相关图稿著录将设计者列为 Albert Hahn (I)，为设计归属提供了馆藏锚点。该记录没有列出公爵头衔。",
+    "limit": "公爵称谓仍需原译文与人物档案核对。馆藏图稿的著录只用于核对设计者。",
+    "refs": [
+      {
+        "name": "荷兰国立博物馆馆藏",
+        "url": "https://www.rijksmuseum.nl/nl/collectie/object/Koloniale-Tentoonstelling-Semarang-1914--0fff95d743a9140cf903d0b019a9aa7e",
+        "segment": "作品标题、日期与设计者字段 L65、L75"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch16-asia-africa-preindustrial/full.md#L219",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。称谓疑误，需核原文。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch06-renaissance-ottoman-defer-04",
+    "doc": "design-history-ch06-renaissance-ottoman",
+    "title": "穆特菲卡去世后的奥斯曼印刷活动",
+    "outcome": "rejected",
+    "quote": "在穆特菲卡逝世后，出版社也停止了运营，帝国在相当长一段时期里没有印刷事务。",
+    "finding": "耶路撒冷希伯来大学犹太艺术中心记录阿什肯纳齐父子印坊在1740年恢复经营，两子在其父1745年去世后继续印刷。所收录的拉迪诺语《Me’am Lo’ez》一卷著录为1753年印于伊斯坦布尔。该印本及印坊记录足以排除把穆特菲卡印坊的停顿推广到帝国所有出版活动。",
+    "limit": "穆特菲卡印坊本身的停印、接手及复刊时序需查该印坊的书目与档案。",
+    "refs": [
+      {
+        "name": "耶路撒冷希伯来大学犹太艺术中心印本与印坊著录",
+        "url": "https://cja.huji.ac.il/browser.php?id=37193&mode=set",
+        "segment": "馆藏记录37193，印坊描述 L40–41，年代字段 L69"
+      },
+      {
+        "name": "美国国会图书馆法律图书馆对穆特菲卡的专题资料",
+        "url": "https://blogs.loc.gov/law/2023/08/ibrahim-muteferrika-first-muslim-printer-of-the-ottoman-empire/",
+        "segment": "穆特菲卡印坊及奥斯曼其他社群出版的背景"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch06-renaissance-ottoman/full.md#L650",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需区分穆斯林官方出版与帝国内其他语言宗教的印刷，现有概括不足。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch32-near-middle-east-defer-01",
+    "doc": "design-history-ch32-near-middle-east",
+    "title": "土耳其与苏联的字母改革方向",
+    "outcome": "rejected",
+    "quote": "将俄语的斯拉夫字母废除，替换为阿拉伯字母",
+    "finding": "土耳其1928年第1353号法律第1条明确规定，以拉丁字母为基础的新字母替换原来书写土耳其语所用的阿拉伯字母。苏联中亚的哈萨克语改革研究另记录从拉丁方案转向西里尔字母的阶段。排除把土耳其改革写成俄语西里尔字母改为阿拉伯字母的说法。",
+    "limit": "两地政策的相互影响，以及本段国家指称错位的来源，需对照原版和外交、教育档案。",
+    "refs": [
+      {
+        "name": "土耳其第1353号法律",
+        "url": "https://okculario.meb.k12.tr/meb_iys_dosyalar/23/07/729362/dosyalar/2020_02/16155200_Turk_Harflerinin_Kabul_Kanunu.pdf#page=1",
+        "segment": "1928年11月1日，第1条 L21–22"
+      },
+      {
+        "name": "伊利诺伊大学出版社平台所载哈萨克语字母改革研究",
+        "url": "https://iopn.library.illinois.edu/pressbooks/knowledgecentralasia/chapter/chapter-10-kazakh-and-turkic-alphabet-reform-1900-1939-change-without-change/",
+        "segment": "第10章，西里尔字母改革 L193及上下文"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch32-near-middle-east/full.md#L49",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。同段替换方向及国家指称矛盾，需原版。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch24-western-southern-europe-defer-02",
+    "doc": "design-history-ch24-western-southern-europe",
+    "title": "1939年兰迪椅的堆叠与折叠",
+    "outcome": "rejected",
+    "quote": "这款椅子可以折叠堆放",
+    "finding": "原椅设计与制造史记录科雷把整体座壳固定在独立底架上，使椅子便于堆叠。史密森设计博物馆也确认可堆叠。教材所描述的1939年展览款可以保留堆叠这一功能，折叠的写法排除。",
+    "limit": "裁定范围限于本章所指的展览椅。其他时期的改型需按型号另查。",
+    "refs": [
+      {
+        "name": "Coray、Fischli与Blattmann 兰迪椅设计史",
+        "url": "https://www.coray-fischli-blattmann.ch/historie/",
+        "segment": "整体座壳、固定底架及堆叠结构 L126–127"
+      },
+      {
+        "name": "史密森 Cooper Hewitt 设计博物馆",
+        "url": "https://www.cooperhewitt.org/2013/12/11/a-chair-for-all-seasons/",
+        "segment": "展览渊源与馆藏结构描述 L7–9"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch24-western-southern-europe/full.md#L421",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。本轮局部核对：制造商正文说明U形轮廓、焊接横梁、单独座壳及最多六张堆叠，比前轮镜像检索更完整。 未解部分：文字与已有静态图仍未演示折叠机构；不把stackable自动等同foldable，也不在缺少明确原作结构排除说明时断言所有版本绝不可能折叠。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-051",
+    "doc": "classical-byzantine-ch03",
+    "title": "玻璃吹制出现的时段与地区",
+    "outcome": "deferred",
+    "quote": "公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。",
+    "finding": "大都会艺术博物馆的工艺史资料将玻璃吹制的早期发展定位于公元前1世纪的叙利亚—巴勒斯坦地区，支持世纪级的年代和宽区域锚点。",
+    "limit": "具体首发地点、确切年份与最早遗物仍需考古发掘报告。邻句波特兰花瓶的断代需按馆藏版本另核。",
+    "refs": [
+      {
+        "name": "大都会艺术博物馆玻璃工艺史",
+        "url": "https://www.metmuseum.org/essays/blown-glass-from-islamic-lands",
+        "segment": "玻璃吹制的年代和地区，L28附近"
+      },
+      {
+        "name": "大都会艺术博物馆 Ennion 馆藏研究图录",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Ennion_Master_of_Roman_Glass.pdf#page=21",
+        "segment": "卷首论文对吹制及模吹发展阶段的讨论"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L103-L103",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。本章只给二手综述，未见行内文献定位；独立发明时间与地点仍缺证据。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-028",
+    "doc": "early-civilizations-ch02",
+    "title": "古埃及大型工程的劳动力组织",
+    "outcome": "deferred",
+    "quote": "如果没有大量的奴隶完成繁重的建筑劳动，就无法建造出宏伟的建筑。",
+    "finding": "吉萨工人聚落的发掘团队记录了劳工、工匠、管理者与供应人员的分工，能确认吉萨一处大型工程相关聚落存在分层的施工与供给组织。",
+    "limit": "聚落的职业分工无法单独确定劳动者的法律身份、义务来源或构成比例。全古埃及的各类营造工程仍需分别取证。",
+    "refs": [
+      {
+        "name": "AERA 吉萨金字塔工人聚落发掘项目",
+        "url": "https://aeraweb.org/projects/lost-city/",
+        "segment": "聚落、人员分工、供给与工程关系，L30–35"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L132",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。笼统劳动组织判断需要具体工程证据，不写通用断言。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-10-claim-01",
+    "doc": "undated-wang-color-recognition-interaction",
+    "title": "HaptiColor 的12个刺激与受试任务",
+    "outcome": "deferred",
+    "quote": "手环会产生不同位置、不同时长的振动帮助色盲患者识别 12 种不同颜色。",
+    "finding": "Carcedo等人的第三项实验纳入6名参与者，用12个颜色刺激设置同色、邻近色和对向色的对照选择任务。作者报告使用装置时总体准确率为97.2%，无装置基线为76.9%。这些数字对应本实验的选项比较任务。",
+    "limit": "12是实验刺激数量。自由命名12种颜色、长期使用效果及跨人群普适性都需对应的实验证据。",
+    "refs": [
+      {
+        "name": "Carcedo 等，HaptiColor，CHI 2016 原论文",
+        "url": "https://synteraction.org/assets/files/Carcedo%20et%20al.%20-%202016%20-%20HaptiColor%20Interpolating%20Color%20Information%20as%20Hap.pdf#page=9",
+        "segment": "实验3任务、试次设计及总体结果，印刷页3580–3581"
+      }
+    ],
+    "anchor": "primary_experiment_design",
+    "origin": "02-sources/undated-wang-color-recognition-interaction/full.md#L99",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要回到被转述原始研究核对设备参数、样本、任务与识别结果。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch14-canada-australia-new-zealand-defer-02",
+    "doc": "design-history-ch14-canada-australia-new-zealand",
+    "title": "加拿大新闻画报的半色调照相制版先例",
+    "outcome": "deferred",
+    "quote": "当然，网版技术是加拿大人的发明",
+    "finding": "麦科德史都华博物馆按收藏记录列出1869年10月德巴拉茨与莱戈在《加拿大新闻画报》封面刊印诺特曼拍摄的亚瑟王子照片的半色调复制件。加拿大图书档案馆目录也确认该刊是早期成功刊印照片的杂志之一。",
+    "limit": "此次确认的是具体刊印实践。专利技术、网屏结构的先例及世界首创的适用口径仍需按各技术与专利案对勘。",
+    "refs": [
+      {
+        "name": "麦科德史都华博物馆诺特曼年表",
+        "url": "https://www.musee-mccord-stewart.ca/en/chronology/",
+        "segment": "1869年10月原照和封面复制件，L172"
+      },
+      {
+        "name": "加拿大图书档案馆期刊数字馆藏",
+        "url": "https://www.canada.ca/en/library-archives/collection/research-help/newspapers/canadian-illustrated-news.html",
+        "segment": "《加拿大新闻画报》的出版信息，L24"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "origin": "02-sources/design-history-ch14-canada-australia-new-zealand/full.md#L86",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需辨明照相制版、半色调和网屏等不同工序及先例，单章不足确认。",
+    "evidence_scope": "candidate_only"
+  }
+]

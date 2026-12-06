@@ -18,13 +18,16 @@
     "mentions": 2,
     "candidates": 5,
     "ku_applied": 1,
-    "evidence_collected": 6
+    "evidence_collected": 8,
+    "deferred": 0,
+    "claim_applied": 1,
+    "evidence_applied": 8
   },
   "declared_status": "processed_pending_user_review",
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "f86b9a2879f9c37a9e437519f65e7ee26e4cca08c199a564467a3eebdddbfff5"
+      "sha256": "413a6daccc5e40f9c3db9351876c43a056cacb66e7d9daca92b35612d23a3b75"
     },
     {
       "file": "defects.md",
@@ -54,8 +57,8 @@
   "review_status": "routine_reviewed_with_evidence_limits",
   "review_work_package": "06-runtime/automation/20261122-review-five",
   "topic_classification_work_package": "06-runtime/automation/20261122-publication-topics",
-  "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "updated": "2026-12-06",
+  "incremental_review": "06-runtime/automation/20261206-inscription-and-study-review",
   "backlog_resolution": {
     "new_ku": 0,
     "existing_collected_applied": 6,
@@ -67,5 +70,9 @@
   },
   "remaining_review_counts": {
     "deferred": 2
+  },
+  "chronology_batch_counts": {
+    "applied": 1,
+    "rejected": 1
   }
 }

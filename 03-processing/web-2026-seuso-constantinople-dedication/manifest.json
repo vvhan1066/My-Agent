@@ -1,0 +1,54 @@
+{
+  "doc_id": "web-2026-seuso-constantinople-dedication",
+  "source": {
+    "path": "02-sources/web-2026-seuso-constantinople-dedication/full.md",
+    "sha256": "3ba4e7ff4515bdea8046eb8a273b2eb953ac0fa974b9007a73e8688547645f4c",
+    "line_count": 2
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "博物馆项目《Foundation of Constantinople》网页L25–30，核对纪事与历史城市名称。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 2,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 2,
+    "evidence_applied": 2
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "98ece6d25bb7e677c27918711ada7158508b603151b7ade8759becbde925bebf"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "d06199c1fdd0a5e90371753526b05ae8b5303aa22ac86132e7ea32c92fd4dae0"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "22d728ac8b94d1744ca2b2423a1c7e0127a829e376a390a69862f046d702c460"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "d31fc68cfc5029ac2c0d7ab5a1ba3244cd85a4459a57059ec17e6f636d67a3ec"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "8d00b4dae49f3f2472900b8f9635d4535f6f093d430a109b110cbf8fc07ee282"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

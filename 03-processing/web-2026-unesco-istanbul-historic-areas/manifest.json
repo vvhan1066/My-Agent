@@ -1,0 +1,54 @@
+{
+  "doc_id": "web-2026-unesco-istanbul-historic-areas",
+  "source": {
+    "path": "02-sources/web-2026-unesco-istanbul-historic-areas/full.md",
+    "sha256": "e0a055be8dbe6058f5905e341736966a45b76fcf0ac0b1e238ce81031aefea31",
+    "line_count": 2
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "世界遗产条目356的英文短说明，核对地理位置和两处纪念性遗存，网页L2–6。原说明标注 CC BY-SA IGO 3.0。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 2,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 2,
+    "evidence_applied": 2
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "98ece6d25bb7e677c27918711ada7158508b603151b7ade8759becbde925bebf"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "e31cc9742f295025457e977f708b1a45a48caaa731e003529e0a13ed02797ca7"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "7176394e0557c458d6f5404b49a9c3967f8b4fff3a4b19fac3e9666179191329"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "857f26b3f0864b15577a6d7de8887bd8ef1d73352c5a4b1b6d216ea6cf66393b"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "5212a50f02e81a361fc7a50a94f2264432c2964a1d182118ee321b62e1768916"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

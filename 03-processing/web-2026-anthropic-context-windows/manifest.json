@@ -1,0 +1,54 @@
+{
+  "doc_id": "web-2026-anthropic-context-windows",
+  "source": {
+    "path": "02-sources/web-2026-anthropic-context-windows/full.md",
+    "sha256": "66839b726214f3fc8d94256304fdc56fd041b533b407ff52c48158f496458993",
+    "line_count": 2
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "官方文档关于对话历史与输出的L89–95及令牌计量的L113–118，按访问当日短引归档。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 2,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 2,
+    "evidence_applied": 2
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "98ece6d25bb7e677c27918711ada7158508b603151b7ade8759becbde925bebf"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "c4456cd1055c255b72fec0411e9049a03beb704938ea7e76f658951c1842f1dd"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "8a6311b577d3ef6548ceeb76543e05b264b0fa4d56febe657018018fd68dcba8"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "dc2af04d9f5b1689d34990d0065600b5c1decde5d2cb66ee31c7160ae879d1b5"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "5b7b2e0f561e395a18549239f91e032b1932248db762e67f9ed974f991d5897f"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

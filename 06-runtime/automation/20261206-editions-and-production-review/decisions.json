@@ -1,0 +1,182 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-02",
+    "doc": "design-history-ch27-italy-germany-ussr-portugal",
+    "title": "Veliero原型与1942年加高版本",
+    "outcome": "rejected",
+    "quote": "一款概念可伸缩书架",
+    "finding": "卡西纳Veliero研究册第40至43页中，詹皮耶罗·博索尼将米兰自宅原型描述为一件单独制成的家具，明确把1942年加高的书架称为另一设计，其立柱、各层玻璃板尺寸和底座配置有别。博索尼还依据欧文·佩恩的原型照片，把后续夹件、底部加固等变化解释为阿尔比尼为平衡和承重进行的调整。该研究可与《Domus》对双立柱张拉悬置结构的描述相互参照。",
+    "limit": "排除把原型及不同版本之间的尺寸差异登记为书架的伸缩功能。原型可描述为张拉支撑、悬置玻璃层板的实验性书架。教材用词的英文来源仍待对勘。",
+    "refs": [
+      {
+        "name": "中文教材图注及正文",
+        "url": "../../../02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md#L190",
+        "segment": "L186、L190，原型名称及可伸缩表述"
+      },
+      {
+        "name": "卡西纳研究册中博索尼的原型研究",
+        "url": "https://www.centrufficio.ru/assets/img/files/catalog/%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%BE%D0%B3%20%D0%BC%D0%B5%D0%B1%D0%B5%D0%BB%D0%B8%20-%20libretto_veliero.pdf#page=23",
+        "segment": "印刷页40–43，单件原型、1942年另一设计、照片与结构加固"
+      },
+      {
+        "name": "《Domus》重刊的原型结构研究",
+        "url": "https://www.domusweb.it/it/dall-archivio/2011/04/07/franco-albini-mobili-1938-1959.amp.amp.gallery.html",
+        "segment": "双立柱张拉结构与原型照片"
+      },
+      {
+        "name": "卡西纳再版技术资料",
+        "url": "https://www.cassina.com/content/dam/ld/cassina/products/v/e/l/838-veliero/09_scheda-prodotto/veliero_838.pdf",
+        "segment": "838 Veliero产品结构与规格"
+      }
+    ],
+    "anchor": "prototype_variant_and_mechanical_function",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md#L190",
+    "before_state": "deferred",
+    "before_reason": "维托里奥·普里纳于1991年在《Domus》第729期发表的家具结构研究，结合阿尔比尼自宅原型照片，以张拉结构描述Veliero：两根立柱通过张拉体系连接，体系悬挂用于托住玻璃板的构件。同篇对阿尔比尼的可拆卸与可折叠椅子另外标注相关功能。该文给出了再版说明以外可定位的原型结构分析。 具体结构可引为“张拉支撑、悬置玻璃隔板”。‘可伸缩’的原词、运动机构及伸缩的对象仍需教材原版或原型说明确认。 见 06-runtime/automation/20261206-catalog-and-archive-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-08",
+    "doc": "design-history-ch37-second-world-war",
+    "title": "沙恩两张海报的发行机构与期刊记录",
+    "outcome": "rejected",
+    "quote": "本·沙恩（Ben Shahn）的这两个作品最初发表在《星期六晚邮报》上",
+    "finding": "本轮把罗斯福总统图书馆所藏法国题材海报核到原件MO 2005.13.20.30.1。底边标注1942年美国政府印刷局、战时生产委员会和海报号A-25。利迪思题材原件则为战时新闻局海报第11号。两件海报有各自的发行机构和编号。《星期六晚邮报》注明1943年2月20日刊出的《言论自由》配套文字对应洛克威尔组画，档案馆关于杂志刊载后用于战争债券推广的记录同样指向《四大自由》。",
+    "limit": "排除教材把沙恩两件作品一并写成该刊先刊、再由战时新闻局印成募债海报的说法。判断依据包括法国题材原件直接标注了不同的发行机构。沙恩是否曾在该刊另有转载或其他出版记录，仍需具体刊期核对。",
+    "refs": [
+      {
+        "name": "教材关于沙恩与洛克威尔的同段叙述",
+        "url": "../../../02-sources/design-history-ch37-second-world-war/full.md#L816",
+        "segment": "L811、L816，两作和发行次序"
+      },
+      {
+        "name": "罗斯福总统图书馆法国题材海报",
+        "url": "https://fdr.artifacts.archives.gov/fr/objects/31562/we-french-workers-warn-you---",
+        "segment": "MO 2005.13.20.30.1，底边WPB及海报号A-25"
+      },
+      {
+        "name": "罗斯福总统图书馆利迪思题材海报",
+        "url": "https://fdr.artifacts.archives.gov/objects/14526/this-is-nazi-brutality",
+        "segment": "原件底边OWI、第11号及1942年标记"
+      },
+      {
+        "name": "《星期六晚邮报》原刊档案",
+        "url": "https://www.saturdayeveningpost.com/2017/12/booth-tarkingtons-freedom-speech/",
+        "segment": "《言论自由》配套文章的1943年2月20日原刊日"
+      },
+      {
+        "name": "美国国家档案馆宣传海报展",
+        "url": "https://www.archives.gov/exhibits/powers-of-persuasion",
+        "segment": "《四大自由》的期刊刊载及战争债券推广"
+      }
+    ],
+    "anchor": "printed_issue_mark_and_attribution_chain",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch37-second-world-war/full.md#L816",
+    "before_state": "deferred",
+    "before_reason": "《星期六晚邮报》自己的档案重刊了布思·塔金顿与洛克威尔《言论自由》配套的文章，标明原刊日期为1943年2月20日。沙恩的利迪思项目则可由迪克尔研究的注24定位到美国国家档案馆RG 208、NC-148、E-251、盒1154中的项目卷宗，编号243与256，标年1942。这些是分别指向洛克威尔刊物和沙恩委制的档案定位。 已知的期刊日期只用于洛克威尔的《言论自由》。沙恩两件作品仍缺同一图版的对应刊期和页码，该句继续待核。 见 06-runtime/automation/20261206-catalog-and-archive-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-01",
+    "doc": "design-history-ch34-india-burma-regions",
+    "title": "印度手工作坊四阶段的作者归属",
+    "outcome": "deferred",
+    "quote": "甘地认为城市手工作坊的发展共经历4个步骤",
+    "finding": "甘地自传《卡迪布的诞生》回忆了在萨巴尔马蒂引进手织机、向织工购布、从工厂取得纱线及推动自行纺纱的经历，其叙述对象是修行院的生产实践。道格拉斯·海恩斯对1880至1940年孟买管辖区的原始研究另区分外包商人与雇佣工资工人的工场业主，利用工坊资料和访谈分析了两者与织工的债务、庇护关系。两处内容为教材四阶段所用的组织概念提供不同语境。",
+    "limit": "本轮取得的甘地原文指向卡迪布实践，四阶段的确切出处仍未定位。海恩斯的区域性研究可用于具体工场与外包做法，作者归属和教材第四阶段缺文仍待同版原文。",
+    "refs": [
+      {
+        "name": "教材四阶段段落",
+        "url": "../../../02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+        "segment": "L31–35，署名、阶段顺序与第四阶段缺文"
+      },
+      {
+        "name": "甘地自传〈卡迪布的诞生〉",
+        "url": "https://www.mkgandhi.org/autobio/chap163.php",
+        "segment": "修行院手织、纱线供应与自行纺纱"
+      },
+      {
+        "name": "海恩斯对孟买手织业的研究",
+        "url": "https://www.cambridge.org/core/journals/modern-asian-studies/article/abs/labour-process-in-the-bombay-handloom-industry-18801940/4741CFDE0E4A0EE516C3E876978546E1",
+        "segment": "摘要与注1，外包、雇佣工坊及访谈范围"
+      }
+    ],
+    "anchor": "author_primary_text_and_regional_practice",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+    "before_state": "deferred",
+    "before_reason": "1924年牛津大学出版社的加德吉尔著作可确认为D. R. Gadgil著，其目录把讨论手工业衰落的章节定位在第36页起。另有基于档案的苏拉特城市研究，记录商人向手工工坊预支材料与资金并取得成品，与教材所述的一种组织方式相近。一条线索用于查找可能的出处，后一项证据只涉及苏拉特个案。 仍需逐句取得教材英文段落和相应注释才能裁断甘地与加德吉尔的归属问题。中文Markdown第四阶段句末缺字，暂不补写。 见 06-runtime/automation/20261206-markdown-verification-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-050",
+    "doc": "classical-byzantine-ch03",
+    "title": "奴工与机械创新的史学争论",
+    "outcome": "deferred",
+    "quote": "希腊古典时期的学者曾对大量奴工是否阻碍了省力机器发明的问题展开过讨论。",
+    "finding": "芬利1965年的论文从古代经济与社会制度解释技术创新和采用，讨论奴隶制、投资动机和劳动地位。凯文·格林2000年的回应对照各时期的技术证据，认为奴隶劳动并未给技术采用带来必然的负面后果。这是有明确作者和发表时间的现代史学争论。亚里士多德《政治学》卷一第四章能核到的方向，是假想工具自动工作对人力需求可能产生的影响。",
+    "limit": "原章所说的古典时期学者是否明确讨论由奴工供给阻碍发明，需要同方向的古代原文。实际因果还涉及发明、试用、采用和传播各阶段，现代史学观点须标注作者与范围。",
+    "refs": [
+      {
+        "name": "教材对古典时期讨论的概括",
+        "url": "../../../02-sources/classical-byzantine-ch03/full.md#L71",
+        "segment": "L71，古代讨论与技术推论"
+      },
+      {
+        "name": "亚里士多德《政治学》卷一第四章",
+        "url": "https://sourcebooks.fordham.edu/ancient/aristotle-politics.asp",
+        "segment": "自动工具设想的古代原文英译"
+      },
+      {
+        "name": "芬利1965年论文",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/j.1468-0289.1965.tb01659.x",
+        "segment": "论文出处，古代技术创新与经济进步"
+      },
+      {
+        "name": "芬利论文转录",
+        "url": "https://www.scribd.com/document/787995535/Finley-TechnicalInnovationEconomic-1965",
+        "segment": "技术采用、奴隶制与投资讨论"
+      },
+      {
+        "name": "格林2000年论文转录",
+        "url": "https://studyres.com/doc/14721215/technological-innovation-and-economic-progress-in-the-anc...",
+        "segment": "第七节，奴隶制引申和技术采用的回应"
+      }
+    ],
+    "anchor": "primary_passage_and_historiography",
+    "candidate_type": "claim",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L71-L71",
+    "before_state": "deferred",
+    "before_reason": "亚里士多德《政治学》卷一第四章1253b以梭子能自行织布作设想，推及工匠与主人在这一假设下对人力的需要。该段确有自动工具与奴工需求的联系，论证方向是由工具的假想能力推及人力需求。它给出一处可以定位的古希腊文本。 教材命题的另一方向是由奴工供给推及机器发明。该段没有比较发明活动、劳动力规模或技术采用。本次把有据的一手论述与待证的历史因果分别记录。 见 06-runtime/automation/20261206-markdown-verification-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-05-claim-02",
+    "doc": "undated-fang-sensory-compensation-packaging",
+    "title": "触觉包装的工艺差异与成本口径",
+    "outcome": "deferred",
+    "quote": "纯触觉特征（盲文、纹理、形态）的单件成本增量低于0.05元",
+    "finding": "西班牙盲文委员会技术资料B13第3节分别描述纸板压印所需的模具、把盲文做入塑料等制品的成型模具，以及沉积材料形成实心点时可能增加的印刷步骤。方棋正文表2也给出针对不同包装表面的替代工艺。两处资料使盲文成型、纹理和生产流程的口径能够进一步对照。",
+    "limit": "B13提供的是工艺条件，原文的0.05元仍缺具体产品、同规格基线、所选工艺、采购批量和报价。数值及量产推广继续暂缓。",
+    "refs": [
+      {
+        "name": "方棋论文成本陈述和工艺策略",
+        "url": "../../../02-sources/undated-fang-sensory-compensation-packaging/full.md#L119",
+        "segment": "L99–103、L115、L119，工艺备选、药盒概念方案和结语数字"
+      },
+      {
+        "name": "西班牙盲文委员会B13技术资料",
+        "url": "https://www.once.es/servicios-sociales/braille/comision-braille-espanola/documentos-tecnicos/technical-documents/b-13-braille-labelling-of-consumer-products-v3.pdf/@@download/file/B13BraillelabellingofconsumerproductsV3.pdf#page=7",
+        "segment": "第3节，压印、成型与实心点的工序差异"
+      }
+    ],
+    "anchor": "process_options_and_cost_comparability",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-fang-sensory-compensation-packaging/full.md#L119",
+    "before_state": "deferred",
+    "before_reason": "表2的列为纹理类型、加工方式、产品类别和示例，细密横纹还列了注塑与压花两种可选工艺。概念药盒另有磁吸闭合以及到位声音，并包含软硅胶和其他触觉要素。结语把0.05元限定在纯触觉特征。由此可定位成本口径与概念药盒整体验证之间的差别。 文章未给同规格的基线包装、工艺实际选项、批量或报价，表中方案无法重算单件增量，量产说法继续暂缓。 见 06-runtime/automation/20261205-markdown-verification-batch-3。",
+    "evidence_scope": "candidate_only"
+  }
+]

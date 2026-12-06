@@ -1,0 +1,54 @@
+{
+  "doc_id": "web-2026-va-constantinople-city-guide",
+  "source": {
+    "path": "02-sources/web-2026-va-constantinople-city-guide/full.md",
+    "sha256": "e7ad947f43de4e3e77cf4db5f0de65a36628651edc83bbe8965de8e94456eca0",
+    "line_count": 3
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "维多利亚与阿尔伯特博物馆展览导览的城市命名与导言，核对网页L28–35。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 3,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 3,
+    "evidence_applied": 3
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "76c0a57b416b9fe72cf45b4cd578fab3437b31101d71185debed553fa2b41632"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "1ca32d6704ac53eb951192c8b55fcf8858a90345d39c9ff30f5ff780f1f82838"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "b15c1f2f7dee29abfdf04d3690c4dfcc9d8b55d40ccb614d1ef614018efdeccb"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "12d8b492b00d841858757b72615302340ee7300288fca5f5357f9fdade453150"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "d5659e8fdcaa47aa8965cc4169b70cba6beaef64946022b39cc161916b1c6e0b"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

@@ -1,0 +1,260 @@
+[
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-02-defer-01",
+    "doc": "2024-li-hearing-media-representation",
+    "title": "媒介报道与实际就业结果",
+    "outcome": "rejected",
+    "quote": "听障群体的就业难题将逐渐得到解决",
+    "finding": "附录B第17问询问受访者是否认为报道有利于改变其就业问题，第18问询问对联合活动和宣传的认知与帮助感受。A3回忆求职经历，并对未来就业环境表达期待。这些材料可用于分析受访者所感知的职业支持。排除把这篇研究引用为实际就业改善已得到验证的依据。",
+    "limit": "正文的展望仍可按作者观点引用，求职结果及媒体报道的贡献需就业追踪或可比材料。",
+    "refs": [
+      {
+        "name": "访谈提纲第17至18问",
+        "url": "../../../02-sources/2024-li-hearing-media-representation/full.md#L2972",
+        "segment": "L2972–2974，题项与研究指标"
+      },
+      {
+        "name": "A3访谈与段落结论",
+        "url": "../../../02-sources/2024-li-hearing-media-representation/full.md#L1522",
+        "segment": "L1522–1524，个人经历和研究者判断"
+      }
+    ],
+    "anchor": "interview_instrument_and_claim_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/2024-li-hearing-media-representation/full.md#L1524",
+    "before_state": "deferred",
+    "before_reason": "方法章说明，研究主要从一个微信群招募20名听障人士进行半结构访谈。A3在访谈中回顾了自身求职困难，并表达了对未来就业环境改善的期待。该访谈可作为受访者如何理解报道和就业议题的质性记录。 求职成功率、招聘行为和就业持续性均需相应追踪或比较数据。报道效果也需同政策活动与其他变化区分。 见 06-runtime/automation/20261204-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-02-defer-02",
+    "doc": "2024-li-hearing-media-representation",
+    "title": "身份认同与社会环境的访谈指标",
+    "outcome": "rejected",
+    "quote": "媒体的报道为听障群体创造了一个更加包容、平等的社会环境",
+    "finding": "附录B第15问收集听障受访者对报道是否影响自我及群体认同的看法，第16问收集同一类受访者对公众认识是否会改变的判断。两个问题的回答者相同，调查对象始终是20名听障人士。排除把这些回答作为公众舆论或社会环境变化的直接测量。",
+    "limit": "访谈中的认可感与被接纳经验可按个案引用。公众态度、行为变化及其归因需要独立证据。",
+    "refs": [
+      {
+        "name": "附录B访谈对象及方式",
+        "url": "../../../02-sources/2024-li-hearing-media-representation/full.md#L2916",
+        "segment": "L2916、L2922–2928"
+      },
+      {
+        "name": "访谈提纲第15至16问",
+        "url": "../../../02-sources/2024-li-hearing-media-representation/full.md#L2968",
+        "segment": "L2968–2970，认同感与公众态度相关问法"
+      }
+    ],
+    "anchor": "interview_instrument_and_claim_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/2024-li-hearing-media-representation/full.md#L1592",
+    "before_state": "deferred",
+    "before_reason": "A1谈到从报道看见听障者取得成绩所产生的认可感，A16描述顾客因看过报道而表示接纳的个案，A20说能从报道人物中找到自己的影子。三段半结构访谈支持自我理解与被认可体验的质性分析。 该材料无法量化报道前后身份认同变化，也无法从个案估计社会环境总体改变。两种结果均需独立测量。 见 06-runtime/automation/20261204-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-01-defer-02",
+    "doc": "2025-wang-hearing-sensory-compensation",
+    "title": "感官代偿的案例归纳与效率证据",
+    "outcome": "rejected",
+    "quote": "可显著提升听障人群的信息获取效率与体验",
+    "finding": "论文的方法段明确按信息转化方向分析案例。闪光门铃提供到访提示，穿戴设备传递节拍，多模态案例又包含手语翻译和创作。这些功能对应各自的任务。论文没有使用共同的效率指标，也未提供可复核的比较结果，排除把它作为统计显著性或跨任务效果的实证来源。",
+    "limit": "可保留视觉、触觉与多模态的案例分类。特定渠道的实际效果可另查对应产品和任务的用户研究。",
+    "refs": [
+      {
+        "name": "文章的案例分析方法",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L62",
+        "segment": "L60–79，分类陈述、门铃与节拍例"
+      },
+      {
+        "name": "多模态案例与感官代偿原则",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L116",
+        "segment": "L105–128，任务差异及效率判断"
+      }
+    ],
+    "anchor": "case_method_and_efficiency_claim",
+    "candidate_type": "claim",
+    "origin": "02-sources/2025-wang-hearing-sensory-compensation/full.md#L128",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需本文用户实验或原始比较研究；案例列举不能证明效果。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-03-defer-2",
+    "doc": "2026-feng-inclusive-hearing-ride-hailing",
+    "title": "乘车沟通方案与行车效果",
+    "outcome": "rejected",
+    "quote": "也让驾驶场景下的信息传递更安全、更高效",
+    "finding": "方案描述了乘客开启翻译、司机语音转写、乘客文字播放三个交互环节。评价环节由听障用户为四个界面维度打分，既未列入驾驶员评价，也没有给出转写准确率、沟通耗时或驾驶观察记录。排除把界面打分当成驾驶安全和效率成效。",
+    "limit": "保留录音转写和文字播放作为设计方案。部署条件及实际沟通结果需单独检验。",
+    "refs": [
+      {
+        "name": "乘车阶段交互方案",
+        "url": "../../../02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L219",
+        "segment": "L219–221，入口及双向沟通方式"
+      },
+      {
+        "name": "论文的界面比较方法",
+        "url": "../../../02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L244",
+        "segment": "L242–244，参与者和四个量表维度"
+      }
+    ],
+    "anchor": "evaluation_measure_and_claim_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L221",
+    "before_state": "deferred",
+    "before_reason": "原PDF印刷页143的乘车阶段说明给出了具体流程。司机语音转为文字，乘客可播放文字回复。文末的评估比较了四类界面评分，评价指标里没有驾驶分心、沟通耗时或误传率。 驾驶安全与即时沟通效率仍需在驾驶或驾驶模拟条件下核对，并记录转写错误、视觉分心、消息确认和任务耗时。 见 06-runtime/automation/20261204-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-03-defer-1",
+    "doc": "2026-feng-inclusive-hearing-ride-hailing",
+    "title": "网约车界面评分的条件性重算",
+    "outcome": "deferred",
+    "quote": "优化后的界面在上述四个维度的得分均高于现有界面",
+    "finding": "图12中功能、情感、易用、无障碍四项均值差分别为1.12、1.76、0.62、1.60分。若每项均来自同一批100名用户的完整配对，且每次评分介于1至5分，任一对评分 x、y 满足 (y−x)² ≤ 4(10−x−y)，可由均值约束配对差值方差。即使计入各均值0.005分的保守舍入误差，四项配对 t 的下界也分别超过4.56、7.39、2.23、5.83。这是指定条件下的代数边界。",
+    "limit": "论文未给各维度实际有效配对数、配对差值、评分顺序和检验方案。引用以四项描述性升分为限，条件重算留作补证记录。",
+    "refs": [
+      {
+        "name": "评价段",
+        "url": "../../../02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L244",
+        "segment": "L235、L242–244，图12锚点、样本及评分尺度"
+      },
+      {
+        "name": "上一轮已转录的图12分数",
+        "url": "../../../06-runtime/automation/20261204-accessibility-review-batch/复核报告.md",
+        "segment": "图12的八个图示均值与原页定位"
+      }
+    ],
+    "anchor": "bounded_paired_score_recalculation",
+    "candidate_type": "claim",
+    "origin": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L244",
+    "before_state": "deferred",
+    "before_reason": "原PDF印刷页143的图12与正文一致。100名听障用户以五级量表作比较，图上从对照到优化界面的分数分别是：功能3.56→4.68，情感3.05→4.81，易用3.73→4.35，无障碍2.97→4.57。四组图示分数均提高。 图12没有离散度或区间，正文的可行性评估未给检验量、p值或个体评分。可引用上述样本的描述性比较，统计显著性及推广效果待核。 见 06-runtime/automation/20261204-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-01-defer-2",
+    "doc": "undated-hu-low-vision-interactive-guidance",
+    "title": "低视力导识回访的百分比与焦虑解释",
+    "outcome": "deferred",
+    "quote": "语音 + 震动反馈的好评率达 92%",
+    "finding": "对好评92%、进阶功能需求75%、担心失败时无人协助68%三个题项，各按每人一次、共用整数分母1至40枚举。若半数一律进位，三个比例无共同解。若半数取相邻偶数，唯一可行的共同分母是40，对应37、30和27人。若40人均回答尝试意愿，超过90%至少对应37人。",
+    "limit": "有效答题数和取整规则仍待问卷原表。文中好评、需求和尝试意愿各有问项含义，焦虑变化需独立记录。",
+    "refs": [
+      {
+        "name": "原型测试样本",
+        "url": "../../../02-sources/undated-hu-low-vision-interactive-guidance/full.md#L137",
+        "segment": "L137，40名受试者"
+      },
+      {
+        "name": "回访和问卷结果",
+        "url": "../../../02-sources/undated-hu-low-vision-interactive-guidance/full.md#L153",
+        "segment": "L151–155，百分比及其各自题项"
+      }
+    ],
+    "anchor": "survey_denominator_and_rounding",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-hu-low-vision-interactive-guidance/full.md#L153",
+    "before_state": "deferred",
+    "before_reason": "原PDF印刷页26的用户反馈段确实报告语音与震动反馈92%好评，以及超过90%受访者表示更愿意尝试复杂操作。这两项分别是反馈偏好和自陈的尝试意愿。 该段没有给出这些题项的有效应答分母，也没有焦虑量表的前后分数、对照或检验结果。焦虑显著下降仍待独立测量。 见 06-runtime/automation/20261204-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch06-renaissance-ottoman-defer-02",
+    "doc": "design-history-ch06-renaissance-ottoman",
+    "title": "1476年《历书》的标题页与装饰边框",
+    "outcome": "rejected",
+    "quote": "第一次加入了标题页",
+    "finding": "书目研究按独立印刷标题页口径，区分1463年的教宗诏书、1470年的科隆讲道印本与1476年《历书》。前两件用例较早，足以排除把1476年称作独立标题页通行概念下的首创。美国国会图书馆藏本列拉特多特及另两名合印者。庆应义塾大学的馆藏说明使用较窄的口径，将其称为欧洲最早使用印刷边框的标题页。",
+    "limit": "引用时可写成1476年由数位印工合作出版、具印刷饰框的早期印本。原段的霍尔贝因影响归属仍需明确人物、日期和对应版式。",
+    "refs": [
+      {
+        "name": "早期印本标题页书目研究",
+        "url": "https://livrepository.liverpool.ac.uk/3174083/1/526845.pdf#page=19",
+        "segment": "扫描第19页，1463年藏号16122、1470年藏号IA.3102及1476年藏号RB 21992"
+      },
+      {
+        "name": "美国国会图书馆1476年《历书》",
+        "url": "https://www.loc.gov/item/48040726/",
+        "segment": "藏本影像及合印者记录"
+      },
+      {
+        "name": "庆应义塾大学馆藏说明",
+        "url": "https://dcollections.lib.keio.ac.jp/en/incunabula/024?page=1",
+        "segment": "拉特多特的早期印本和印刷边框说明"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch06-renaissance-ottoman/full.md#L418",
+    "before_state": "deferred",
+    "before_reason": "维也纳大学的早期印本目录著录1476年《历书》。伦敦国家美术馆列小汉斯·霍尔拜因生于1497至1498年，排除了他影响该1476年印本的可能。提森-博内米萨博物馆则记老汉斯约生于1460至1465年，现有首次职业记载见于1493年。 教材没有写明指哪一位霍尔拜因，也没有把影响限于某一印本。老汉斯与拉特多特的具体接触、后期版式影响和标题页首创仍待找到同对象和同时期的材料。 见 06-runtime/automation/20261205-history-review-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch09-exhibitions-britain-defer-02",
+    "doc": "design-history-ch09-exhibitions-britain",
+    "title": "德雷瑟对家具构造与装饰的区分",
+    "outcome": "deferred",
+    "quote": "他也把装饰从产品的主体结构中剥离开来",
+    "finding": "德雷瑟《装饰设计原理》的家具章把设计和装饰作为需要分别考虑的问题，构造先满足使用要求，该章也引用雷德格雷夫将装饰纳入设计整体的定义。论及室内表面时，他又要求室内装饰与建筑特征协调。结合上一轮森佩尔关于建筑围护的材料，教材的“剥离”需要限定到各作者所说的具体对象和论述层次。",
+    "limit": "两人的区分可分别引证。教材把其推广为对所有产品的同一主张，并比较两人对装饰的价值判断，仍需同范围的一手文本。",
+    "refs": [
+      {
+        "name": "德雷瑟《装饰设计原理》",
+        "url": "https://www.gutenberg.org/files/39749/39749-h/39749-h.htm",
+        "segment": "第III章家具和第IV章室内表面装饰，L586–596、L750–753"
+      },
+      {
+        "name": "上一轮森佩尔原著核验",
+        "url": "../../../06-runtime/automation/20261205-history-review-batch/复核报告.md",
+        "segment": "1851年《建筑的四要素》及1860年《风格》第一卷"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch09-exhibitions-britain/full.md#L117",
+    "before_state": "deferred",
+    "before_reason": "苏黎世联邦理工学院数字化的1851年《建筑的四要素》和1860年《风格》第一卷可定位到森佩尔对围护、编织和建筑表层的讨论。《风格》第一卷即以纺织技艺及其与建筑的关系为题。建筑围护中的覆饰及构造区分有其建筑语境。 教材说法扩展到一般产品并与德雷瑟并列，仍需找出两位作者针对同类对象的原文，核对书中这一概括的适用范围。 见 06-runtime/automation/20261205-history-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch37-second-world-war-defer-08",
+    "doc": "design-history-ch37-second-world-war",
+    "title": "本·沙恩法国题材作品的印行渠道",
+    "outcome": "deferred",
+    "quote": "本·沙恩（Ben Shahn）的这两个作品最初发表在《星期六晚邮报》上",
+    "finding": "按教材法国题材的描述，美国国会图书馆藏本可定位到沙恩1942年的《法国工人警告你》，书目印行栏列美国战时生产委员会和政府印刷局，现代艺术博物馆也将该作品著录为1942年。另一件利迪思题材作品有战时新闻局的馆藏记录。可核的《星期六晚邮报》刊期对应同段提到的洛克威尔《四大自由》。",
+    "limit": "沙恩两作的政府印行记录已经定位。若要主张两作先在该刊发表，仍须找到早于政府版的期刊卷期和对应图版。",
+    "refs": [
+      {
+        "name": "美国国会图书馆法国题材海报",
+        "url": "https://www.loc.gov/item/90712764/",
+        "segment": "创作与出版栏，1942年及印行机构"
+      },
+      {
+        "name": "纽约现代艺术博物馆同题海报",
+        "url": "https://www.moma.org/collection/works/5099",
+        "segment": "作品、作者与年代"
+      },
+      {
+        "name": "罗斯福总统图书馆利迪思题材海报",
+        "url": "https://fdr.artifacts.archives.gov/objects/14690/this-is-nazi-brutality",
+        "segment": "馆藏及印行机构"
+      },
+      {
+        "name": "诺曼·洛克威尔博物馆刊期年表",
+        "url": "https://rockwellfourfreedoms.org/timeline/?timeline=27",
+        "segment": "1943年各期刊载时间"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch37-second-world-war/full.md#L816",
+    "before_state": "deferred",
+    "before_reason": "达特茅斯学院胡德博物馆所藏《这是纳粹的暴行》著录为1942年。Decker 的研究引用美国战时新闻局项目卷宗，指出沙恩在1942年9月着手该海报。诺曼·洛克威尔博物馆另有《四大自由》与《星期六晚邮报》的发表记录，相关作品和发表渠道应分开核对。 公开海报版本和委制时间已经定位。沙恩两件作品是否有期刊先刊、对应刊期及另一件法国题材作品的身份仍待查。 见 06-runtime/automation/20261204-history-review-batch-3。",
+    "evidence_scope": "candidate_only"
+  }
+]

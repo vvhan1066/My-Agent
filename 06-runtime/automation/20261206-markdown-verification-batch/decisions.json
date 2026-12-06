@@ -1,0 +1,285 @@
+[
+  {
+    "candidate_id": "cand-20261120-050",
+    "doc": "classical-byzantine-ch03",
+    "title": "《政治学》中的自动工具与奴工假设",
+    "outcome": "deferred",
+    "quote": "希腊古典时期的学者曾对大量奴工是否阻碍了省力机器发明的问题展开过讨论。",
+    "finding": "亚里士多德《政治学》卷一第四章1253b以梭子能自行织布作设想，推及工匠与主人在这一假设下对人力的需要。该段确有自动工具与奴工需求的联系，论证方向是由工具的假想能力推及人力需求。它给出一处可以定位的古希腊文本。",
+    "limit": "教材命题的另一方向是由奴工供给推及机器发明。该段没有比较发明活动、劳动力规模或技术采用。本次把有据的一手论述与待证的历史因果分别记录。",
+    "refs": [
+      {
+        "name": "教材原段",
+        "url": "../../../02-sources/classical-byzantine-ch03/full.md#L71",
+        "segment": "L71，古希腊学者讨论及劳动节约的概括"
+      },
+      {
+        "name": "亚里士多德《政治学》普林斯顿版",
+        "url": "https://assets.press.princeton.edu/chapters/s10866.pdf#page=6",
+        "segment": "卷一第四章，1253b与1254a之间"
+      },
+      {
+        "name": "福特汉姆大学古代史文本集",
+        "url": "https://sourcebooks.fordham.edu/ancient/aristotle-politics.asp",
+        "segment": "卷一，梭子自行织布的反事实设想"
+      }
+    ],
+    "anchor": "primary_text_and_causal_direction",
+    "candidate_type": "claim",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L71-L71",
+    "before_state": "deferred",
+    "before_reason": "巴尔贝加尔水磨的实地与材料研究将16座水磨所在的设施定为公元2世纪，说明罗马时代曾有成规模的水力加工。研究还指出，较早的发掘解释把该设施放到更晚的时代，从而将它与奴隶制变化相联系，此解释随年代改判而被放弃。 该遗址能核查装置年代和规模。希腊古典时期相关讨论的具体作者与文本，以及劳动力制度对发明、采用和扩散的因果作用，还需独立证据。 见 06-runtime/automation/20261205-history-review-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-051",
+    "doc": "classical-byzantine-ch03",
+    "title": "耶路撒冷出土玻璃的阶段区分",
+    "outcome": "deferred",
+    "quote": "公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。",
+    "finding": "发掘者纳赫曼·阿维加德记录了耶路撒冷犹太区的早期玻璃加工遗存。大都会博物馆的研究将当地早期吹胀试验置于公元前50年左右，将其所讨论的成品吹制器皿置于公元前1世纪最后几十年。两段时间都在公元前1世纪，分别对应试验和器物。",
+    "limit": "可引用世纪级年代和已知出土地点。发掘中的试验残件与成品需按材料类别注明，确切发明年与唯一首发地点仍待比较。",
+    "refs": [
+      {
+        "name": "阿维加德发掘记录",
+        "url": "https://cojs.org/nahman-avigad-jerusalem-flourishing-a-craft-center-for-stone-pottery-and-glass-biblical-archaeology-review-9-6-1983/",
+        "segment": "犹太区出土玻璃加工遗存"
+      },
+      {
+        "name": "大都会艺术博物馆研究论文",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Lightfoot_Metropolitan_Museum_Journal_v_50_2015.pdf#page=12",
+        "segment": "耶路撒冷的公元前50年前后及成品年代界线"
+      }
+    ],
+    "anchor": "archaeological_context_and_technology_stage",
+    "candidate_type": "claim",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L103-L103",
+    "before_state": "deferred",
+    "before_reason": "大英博物馆的馆藏说明把吹制工艺的出现定在公元前50年左右，把同段所举波特兰花瓶著录为公元1至25年。工艺出现与器物制成年代可据此分开。正文同段把花瓶写成公元前1世纪，与该馆馆藏日期不一致。 世纪级工艺年代有两家博物馆资料支持，确切年份、首发地点和最早发掘个案仍待考古报告。花瓶日期以该馆对象编号1945,0927.1定位。 见 06-runtime/automation/20261205-markdown-verification-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-01-defer-02",
+    "doc": "design-history-ch04-medieval-europe-islam",
+    "title": "巴努·穆萨的锥形阀是否首见",
+    "outcome": "rejected",
+    "quote": "人类历史上首次有记载的锥形阀",
+    "finding": "希尔在《阿拉伯科学史百科全书》的精密技术章节指出，斐洛与希罗的相关文本没有锥形阀，但在巴努·穆萨之前已有一个已知用例。他强调三兄弟的特点是将这种阀用于流体装置。由此排除把该书的锥形阀写成人类历史上首个已知用例。",
+    "limit": "可保留三兄弟使用锥形阀的事实。更早用例的出土编号、完整沿革与自动控制的优先权需要分别核对。",
+    "refs": [
+      {
+        "name": "Donald R. Hill技术史章节",
+        "url": "https://islamic-study.org/wp-content/uploads/2023/11/Roshdi-Rashed-ed.-Encyclopedia-of-the-History-of-Arabic-Science-Vol.-3-Routledge-1996_text.pdf#page=46",
+        "segment": "第22章精密技术，图22.18相邻正文，L853–855"
+      },
+      {
+        "name": "教材所引希尔及首见表述",
+        "url": "../../../02-sources/design-history-ch04-medieval-europe-islam/full.md#L181",
+        "segment": "L181，锥形阀的使用与优先权判断"
+      }
+    ],
+    "anchor": "documented_technical_precedence",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch04-medieval-europe-islam/full.md#L181",
+    "before_state": "deferred",
+    "before_reason": "马克斯·普朗克科学史研究所的科学手稿索引定位到巴努·穆萨的《精巧装置之书》及其手稿见证。控制工程研究按书中装置和图解分析，在若干方案中明确辨认了自动动作的锥形阀。可以把锥形阀作为书中装置的一个机械特征讨论。 “人类历史首次有记载”仍需对照较早阀件、工程文本和技术定义。已有证据支持该书中的使用实例。 见 06-runtime/automation/20261205-history-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch10-crafts-arts-movements-defer-01",
+    "doc": "design-history-ch10-crafts-arts-movements",
+    "title": "1862年展品与马克穆多的个人履历",
+    "outcome": "deferred",
+    "quote": "马克穆多作品第一次正式在英格兰露面是在1862年",
+    "finding": "格拉斯哥大学惠斯勒书信项目的人物档案将马克穆多的生年列为1851年，并记录了其后在查特菲尔德·克拉克和詹姆斯·布鲁克斯处的学习经历。1862年他约十岁。同期的阿礼国目录题明展品来自日本。这些记录把展场的日本工艺输入和设计师个人的职业时序分别锚定。",
+    "limit": "年龄与早期履历为复核线索。马克穆多个人1862年参展须有可定位展品和名录，最初在英格兰展出及教材原版主语仍未确认。",
+    "refs": [
+      {
+        "name": "格拉斯哥大学惠斯勒书信项目人物档案",
+        "url": "https://www.whistler.arts.gla.ac.uk/correspondence/people/biog/?bid=Mack_AH&initial=",
+        "segment": "生卒年及学习经历"
+      },
+      {
+        "name": "史密森学会阿礼国展品目录著录",
+        "url": "https://www.si.edu/object/siris_sil_472063",
+        "segment": "1862年伦敦国际博览会、日本展品目录的题名和责任者"
+      }
+    ],
+    "anchor": "exhibition_object_and_designer_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+    "before_state": "deferred",
+    "before_reason": "史密森学会目录有阿礼国编的1862年日本工业与艺术展品目录。日本国立国会图书馆说明，阿礼国在伦敦展会上展出其收集的日本工艺品，日本使团系开幕来宾。威廉·莫里斯画廊则另将马克穆多《雷恩的伦敦教堂》著录为1883年作品。两组记录分别定位到1862年展品与马克穆多的后期作品。 所见展览和藏品资料尚未定位马克穆多在1862年的具体展品。教材句中展出主体及其所谓首次，仍需完整展商名册或原文句法对照。 见 06-runtime/automation/20261205-history-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch16-asia-africa-preindustrial-defer-03",
+    "doc": "design-history-ch16-asia-africa-preindustrial",
+    "title": "艾伯特·彼特·哈恩的身份与公爵称谓",
+    "outcome": "rejected",
+    "quote": "艾伯特·彼特·哈恩（Albert Pieter HahnSr.，1877—1918年）公爵",
+    "finding": "荷兰国立博物馆的三宝垄博览会作品著录列作者为Albert Hahn (I)，伦巴第文化遗产目录另有完整姓名与生卒地点。荷兰贵族委员会公布的1814年以来北荷兰贵族家族完整名单在H姓段未列Hahn。结合两份作品作者记录，排除将“公爵”作为这位设计师已经证实的荷兰头衔。",
+    "limit": "引用海报可沿用馆藏中的作者身份。若还需解释称谓如何进入译文，应回查教材英文原句，外籍头衔如有主张也需相应授予档案。",
+    "refs": [
+      {
+        "name": "荷兰贵族委员会名单及范围说明",
+        "url": "https://www.hogeraadvanadel.nl/adel/nederlandse-adellijke-families",
+        "segment": "1814年以来家族名单的划分及范围"
+      },
+      {
+        "name": "北荷兰贵族家族名单",
+        "url": "https://www.hogeraadvanadel.nl/adel/nederlandse-adellijke-families/noord-nederlandse-adellijke-families",
+        "segment": "H姓段架构与Hahn检索"
+      },
+      {
+        "name": "荷兰国立博物馆藏三宝垄博览会图稿",
+        "url": "https://www.rijksmuseum.nl/nl/collectie/object/Koloniale-Tentoonstelling-Semarang-1914--0fff95d743a9140cf903d0b019a9aa7e",
+        "segment": "1914年相关作品与设计者"
+      },
+      {
+        "name": "伦巴第文化遗产作品目录",
+        "url": "https://www.lombardiabeniculturali.it/stampe/schede-complete/SWFM1-00277/",
+        "segment": "作者全名与传记范围"
+      }
+    ],
+    "anchor": "creator_identity_and_nobility_register",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch16-asia-africa-preindustrial/full.md#L219",
+    "before_state": "deferred",
+    "before_reason": "荷兰国立博物馆仍将1914年三宝垄殖民博览会海报设计者列为 Albert Hahn (I)。国际社会史研究所按其绘画档案撰文，记他在格罗宁根的工人家庭长大，少年时随父亲学习装饰涂绘，后来以政治漫画与设计活动闻名。馆藏和人物档案均以艺术家身份描述他。 现有资料可确认作者身份。公爵称谓的来源仍需对勘原版用词及相应身份记录。 见 06-runtime/automation/20261205-history-review-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch26-scandinavia-defer-03",
+    "doc": "design-history-ch26-scandinavia",
+    "title": "《神秘女人》海报的正文与图注署名",
+    "outcome": "deferred",
+    "quote": "司福尔·比特森，《神秘女人》，海报，1929 年。",
+    "finding": "正文以斯温·博拉西所作嘉宝肖像明确指向图26.19，图注却署司福尔·比特森。丹麦海报博物馆的博拉西作者页可核对其姓名及电影海报创作背景。再版机构将同名、同年、同演员、同影院的海报署给博拉西，且注明原尺寸62×86厘米，为向馆方定位版本补充了一个可核字段。",
+    "limit": "图注的比特森署名继续暂缓。再版目录当前可作作品辨认线索，最终署名需对应原作藏号或可辨签名。",
+    "refs": [
+      {
+        "name": "章节正文与图注",
+        "url": "../../../02-sources/design-history-ch26-scandinavia/full.md#L303",
+        "segment": "L303、L308，正文交叉指号及图注差异"
+      },
+      {
+        "name": "丹麦海报博物馆的博拉西作者页",
+        "url": "https://www.dengamleby.dk/mere-om/dansk-plakatmuseum/plakatkunstnere/danske-plakatkunstnere/sven-brasch/",
+        "segment": "设计师姓名及馆方介绍"
+      },
+      {
+        "name": "同题海报再版目录",
+        "url": "https://www.danskplakatkunst.dk/plakater/film-teater/den-mystiske-kvinde",
+        "segment": "作品署名、1929年影院和原尺寸"
+      }
+    ],
+    "anchor": "poster_identity_and_creator_authority",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch26-scandinavia/full.md#L308",
+    "before_state": "deferred",
+    "before_reason": "重看图26.19，可辨出丹麦语片名 Den Mystiske Kvinde、主演 Greta Garbo 与 World Cinema 字样。书内L303把嘉宝的这一图号举为斯温·博拉西的例子，L308图注却署司福尔·比特森。丹麦再版机构对同题海报也署博拉西，可作为继续查馆藏的线索。 图版题名和影院标识已经定位。该局部未辨认出可独立用于比对的作者签名，仍需丹麦设计博物馆原作记录或原印签名。 见 06-runtime/automation/20261205-history-review-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-01",
+    "doc": "design-history-ch34-india-burma-regions",
+    "title": "印度城市手工生产四阶段的出处",
+    "outcome": "deferred",
+    "quote": "甘地认为城市手工作坊的发展共经历4个步骤",
+    "finding": "1924年牛津大学出版社的加德吉尔著作可确认为D. R. Gadgil著，其目录把讨论手工业衰落的章节定位在第36页起。另有基于档案的苏拉特城市研究，记录商人向手工工坊预支材料与资金并取得成品，与教材所述的一种组织方式相近。一条线索用于查找可能的出处，后一项证据只涉及苏拉特个案。",
+    "limit": "仍需逐句取得教材英文段落和相应注释才能裁断甘地与加德吉尔的归属问题。中文Markdown第四阶段句末缺字，暂不补写。",
+    "refs": [
+      {
+        "name": "四阶段的残缺段落",
+        "url": "../../../02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+        "segment": "L31–35，署名及第四阶段文本边界"
+      },
+      {
+        "name": "加德吉尔1924年著作书目页",
+        "url": "https://books.google.com/books?id=TMxHAAAAIAAJ",
+        "segment": "责任者、出版信息、手工业衰落章节起页"
+      },
+      {
+        "name": "加州大学出版社苏拉特档案研究",
+        "url": "https://publishing.cdlib.org/ucpressebooks/public/book/rhetoric-and-ritual-in-colonial-india-the-shaping-of-a-public-culture-in-surat-city-1852-1928.html",
+        "segment": "Local Industry，商人与工坊原料及成品关系"
+      }
+    ],
+    "anchor": "attribution_and_source_passage",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。可能与Gadgil混名，且末阶段缺尾，需原版。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-02",
+    "doc": "design-history-ch34-india-burma-regions",
+    "title": "殖民时期印度机械条件的比较口径",
+    "outcome": "deferred",
+    "quote": "设备与零部件的维修，都与国外同样便利",
+    "finding": "1916至1918年印度工业委员会正式报告的目录把铁路工场、机械进口、制成材料短缺分列。教材同段先谈工业基础与人才缺口，后句直接推广到机器、电力和维修便利。报告有助于按行业、地点和保障来源继续查证，也提示不能把个别铁路工场的能力直接推广到各行业和各地区。",
+    "limit": "报告目录目前用于定位档案，未提供与指定外国对照的维修时间或覆盖率。原文是否漏掉否定词，须等原版句子对勘。",
+    "refs": [
+      {
+        "name": "教材工业化段落",
+        "url": "../../../02-sources/design-history-ch34-india-burma-regions/full.md#L137",
+        "segment": "L133–143，基础设施、维修措辞及工业例"
+      },
+      {
+        "name": "1918年印度工业委员会政府报告",
+        "url": "https://books.google.com/books?id=H2SuAAAAIAAJ",
+        "segment": "目录第36、50、52页，铁路工场、机械进口及材料短缺"
+      },
+      {
+        "name": "北孟加拉大学报告档案",
+        "url": "https://ir.nbu.ac.in/items/21ce6e19-7be6-4d18-805f-ee3d73dfb86a",
+        "segment": "报告出版信息和馆藏标识"
+      }
+    ],
+    "anchor": "industrial_evidence_and_comparison_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch34-india-burma-regions/full.md#L137",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。与同段缺基础设施矛盾，可能否定丢失。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-campus-live-02-defer-2",
+    "doc": "undated-zhang-accessible-live-streaming",
+    "title": "读屏状态查询与手势兼容验证",
+    "outcome": "rejected",
+    "quote": "通过 isAccessibilityEnabled()检测无障碍状态",
+    "finding": "论文的实现段分别写明Android原生触摸事件和iOS手势识别器。Android文档把系统无障碍状态、触摸探索状态列为两个查询，Apple用独立接口报告VoiceOver是否运行。方法章虽列一台iPhone和一台Android手机，指标为平台整体任务表现。排除把状态查询或两种设备均参与实验引用为逐手势兼容验证。",
+    "limit": "读屏手势优先可作为设计意图引用。按系统、屏幕阅读器版本、手势和操作入口记录实际响应，才能确定冲突及替代操作是否可用。",
+    "refs": [
+      {
+        "name": "两种客户端的实现与兼容机制",
+        "url": "../../../02-sources/undated-zhang-accessible-live-streaming/full.md#L1091",
+        "segment": "L1089–1123，平台入口和查询叙述"
+      },
+      {
+        "name": "测试设备及指标",
+        "url": "../../../02-sources/undated-zhang-accessible-live-streaming/full.md#L1189",
+        "segment": "L1189–1205，两个平台的整体验证指标"
+      },
+      {
+        "name": "Android AccessibilityManager API",
+        "url": "https://developer.android.com/reference/android/view/accessibility/AccessibilityManager",
+        "segment": "isEnabled及isTouchExplorationEnabled"
+      },
+      {
+        "name": "Apple VoiceOver状态接口",
+        "url": "https://developer.apple.com/documentation/uikit/uiaccessibility/isvoiceoverrunning",
+        "segment": "UIAccessibility.isVoiceOverRunning"
+      }
+    ],
+    "anchor": "platform_api_and_verification_scope",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-zhang-accessible-live-streaming/full.md#L1123",
+    "before_state": "deferred",
+    "before_reason": "论文表列双指滑动用于静音、三指滑动用于播报，并提出让系统手势优先。Google 官方指南列出 TalkBack 的双指滚动和三指上下滑动阅读控制，说明两套手势在部分动作上重叠。Android 的无障碍状态查询与苹果的 VoiceOver 状态查询各有独立接口，状态检查本身不能证明具体事件被谁接收。 需在对应设备、系统和读屏版本复现同一手势，同时观察应用动作、读屏动作和备用操作入口。现有材料支持兼容性设计意图。 见 06-runtime/automation/20261204-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  }
+]

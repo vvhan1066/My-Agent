@@ -1,0 +1,54 @@
+{
+  "doc_id": "2024-liu-lost-in-the-middle-abstract",
+  "source": {
+    "path": "02-sources/2024-liu-lost-in-the-middle-abstract/full.md",
+    "sha256": "a37c06eaa71b032a5f46f77dfb53a465b2012b004597f553c09f8cf820d02873",
+    "line_count": 2
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "ACL Anthology 书目和原论文摘要L57–60。发表于 TACL 12（2024），157–173页，DOI 10.1162/tacl_a_00638。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 2,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 2,
+    "evidence_applied": 2
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "98ece6d25bb7e677c27918711ada7158508b603151b7ade8759becbde925bebf"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "6207585ab1c52ea5c4391a3e06f990c2f298373c204a41696e0fce192b9d9c93"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "a1631d90eaa423336204cc6867c330879a9ebf38c29b61de2385f107166f92b8"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "d46229126299786d7ba95d37d4bb8aa50193493ac1a7419dec08be7346f0c7e8"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "ba056d585a1fca1756a6b3f5a606a22887e4d665c25d6b7b9532fbbf0ed6d3f3"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

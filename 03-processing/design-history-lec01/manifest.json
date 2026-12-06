@@ -27,7 +27,7 @@
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "c235fccb3a8394cd3c0b8ade80b48b87b68184e5e68ca97586cfc407386d1bf9"
+      "sha256": "486d531c2be966e00cb7381b7b35ac7043db9f4f38e457e91b9dbe99becb1ecb"
     },
     {
       "file": "defects.md",
@@ -57,11 +57,11 @@
   "counts": {
     "semantic_units": 17,
     "candidates": 20,
-    "ku_applied": 7,
+    "ku_applied": 13,
     "claim_applied": 0,
     "relation_applied": 3,
     "evidence_applied": 10,
-    "deferred": 5,
+    "deferred": 0,
     "rejected": 3,
     "mentions": 68,
     "structure_nodes_created": 0
@@ -99,7 +99,7 @@
   "review_status": "routine_reviewed_with_evidence_limits",
   "review_work_package": "06-runtime/automation/20261122-history-version-review",
   "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "incremental_review": "06-runtime/automation/20261204-context-window-intake",
   "backlog_resolution": {
     "new_ku": 3,
     "existing_collected_applied": 0,
@@ -107,7 +107,11 @@
     "verification_level": "source_backed_only"
   },
   "current_evidence_counts": {
-    "applied": 13
+    "applied": 14
   },
-  "remaining_review_counts": {}
+  "remaining_review_counts": {},
+  "context_window_review": {
+    "ku_applied": 1,
+    "lecture_evidence_applied": 1
+  }
 }

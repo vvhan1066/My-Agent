@@ -1,0 +1,54 @@
+{
+  "doc_id": "1964-leakey-tobias-napier-olduvai-homo-citation",
+  "source": {
+    "path": "02-sources/1964-leakey-tobias-napier-olduvai-homo-citation/full.md",
+    "sha256": "54ff707519d4e239f42acddf586daf1d68ceedb125503eba19f794136f5f9e1b",
+    "line_count": 2
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "Paleo Core 书目条目19的题名、作者、卷期页和出版年，著录显示 DOI 10.1038/202007a0。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 2,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 2,
+    "evidence_applied": 2
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "98ece6d25bb7e677c27918711ada7158508b603151b7ade8759becbde925bebf"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "8238b10d4202c1e5d43a0893d45a8d3fdb7f1b09f937641cafd565741fd4c946"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "0600641ce950ac8b0689c25f7e22b63723eaa8a518f32e7a1b0e445825b0fd5f"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "36cb57db050c4ba9e382c660500541bde5bfb045cce0c09cb28524bece292e6c"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "0a8e588bdb936e5d125bca13a8b583118e8f30d84642ed50013bfc16b67573dd"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

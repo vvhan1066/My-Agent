@@ -1,0 +1,233 @@
+[
+  {
+    "candidate_id": "cand-20261122-campus-live-02-defer-1",
+    "doc": "undated-zhang-accessible-live-streaming",
+    "title": "直播原型的配对耗时与小样本检验",
+    "outcome": "deferred",
+    "quote": "核心样本：视障用户组（4 人），实验平台总任务耗时均值",
+    "finding": "按附录前四项计时求和，4名视障参与者在原型上分别少用174、188、132和161秒，平均163.75秒。6名模拟体验者也都用时更短。补做只比较快慢方向的双侧精确符号检验，视障组 p=0.125，模拟组 p=0.03125。论文的配对 t 检验使用逐人差值大小，两种检验回答的问题不同。",
+    "limit": "参与者依次完成对照平台和原型，缺少反向顺序供比较。报告可描述这4名视障参与者在该流程中的耗时差异。原型的独立效果和对其他视障群体的适用性仍待核验。",
+    "refs": [
+      {
+        "name": "附录分项用时",
+        "url": "../../../02-sources/undated-zhang-accessible-live-streaming/full.md#L1647",
+        "segment": "L1647、L1653，逐人配对及总耗时"
+      },
+      {
+        "name": "实验流程",
+        "url": "../../../02-sources/undated-zhang-accessible-live-streaming/full.md#L1225",
+        "segment": "L1225，固定平台顺序"
+      }
+    ],
+    "anchor": "source_table_recalculation",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-zhang-accessible-live-streaming/full.md#L1261",
+    "before_state": "deferred",
+    "before_reason": "附录8-3末列总耗时可重现两组均值与配对t：核心组t=-13.72248194，模拟组t=-49.23578310；核心实验组样本SD=30.3150，常规四舍五入应为30.32，正文30.31为小数处理差异。计算问题已局部核清，但表头重复、固定顺序、4名低视力样本及外推限制未解决；不认定普遍效率改善，继续deferred。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-01-defer-1",
+    "doc": "undated-hu-low-vision-interactive-guidance",
+    "title": "低视力导识表3的完成率分母",
+    "outcome": "deferred",
+    "quote": "查验任务成功率从 38% 上升至 100%",
+    "finding": "把每个条件视为每人一次的成败结果，按常规四舍五入穷举1至40个有效样本。若同一任务的前后条件共用分母，扫码支付45%和92%只与分母38相容，公交查询25%和84%只与分母32相容，电子凭证38%和100%与多个分母相容。六个比例无法由同一个分母同时重现。",
+    "limit": "38和32是指定假设下的可行分母，实际试次、排除人数、统计汇总方式及百分比取整规则仍需原始记录。电子凭证的两个比例可按表载值引用。",
+    "refs": [
+      {
+        "name": "论文表3",
+        "url": "../../../02-sources/undated-hu-low-vision-interactive-guidance/full.md#L145",
+        "segment": "L137、L139、L145及L148，样本量、完成率与表注"
+      }
+    ],
+    "anchor": "source_table_recalculation",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-hu-low-vision-interactive-guidance/full.md#L139",
+    "before_state": "deferred",
+    "before_reason": "原PDF印刷页26的表3确实列电子凭证调取38%→100%、平均完成时间缩短61%，表注明确限于本次任务和样本。正文给出40名受试者和同一用户前后对照。对于公交路线查询，有导识一栏84%无法从恰好40次、每人一次的二元结果按常规整数百分比取整得到，说明逐条件分母或汇总方式需要核对。 保留电子凭证的两个表载比例。每项任务试次、排除或缺失、完成率分母、耗时统计范围和任务顺序控制仍待原始记录。 见 06-runtime/automation/20261204-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch06-renaissance-ottoman-defer-01",
+    "doc": "design-history-ch06-renaissance-ottoman",
+    "title": "奥斯曼与毛瑟的历史纪年",
+    "outcome": "rejected",
+    "quote": "奥斯曼帝国军队在16世纪开始使用毛瑟枪",
+    "finding": "德语人物档案将毛瑟这一名称对应的设计记于19世纪。依据奥斯曼档案的研究记有1887年奥斯曼方面与毛瑟公司的签约日期，足以排除本段把毛瑟名称放进16至17世纪的纪年。",
+    "limit": "原版用词与早期奥斯曼装备段落指向的对象还需版本对照，1887年的记录仅用于核验此处名称与年代。",
+    "refs": [
+      {
+        "name": "德语人物档案 Wilhelm Mauser",
+        "url": "https://www.deutsche-biographie.de/sfz59297.html",
+        "segment": "人物纪年，1867、1871年"
+      },
+      {
+        "name": "土耳其历史学会《Belleten》档案研究",
+        "url": "https://www.belleten.tr/eng/full-text/234/eng",
+        "segment": "1887年签约记录"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch06-renaissance-ottoman/full.md#L608",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。术语和纪年不协调，需要译文原版及武器史资料。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch06-renaissance-ottoman-defer-03",
+    "doc": "design-history-ch06-renaissance-ottoman",
+    "title": "《阿拉伯语字母表》同题印本",
+    "outcome": "deferred",
+    "quote": "《阿拉伯语字母表》（Alphabetum Arabicum，图6.19）",
+    "finding": "巴塞尔大学及贝鲁特美国大学展览所引藏本均将图中对应印本著录为1592年、罗马、梅蒂奇印刷所。另有一部同题印本据印刷史研究于1663年由罗马传信部印坊印出。以后检索同题书须同时比对年份与印坊。",
+    "limit": "证据可用于引用1592年梅蒂奇印本，并解释图注1591年与所示书名页的冲突。实际发行日及是否存在另一个1591年印本待核。",
+    "refs": [
+      {
+        "name": "巴塞尔大学图书馆印本",
+        "url": "https://www.e-rara.ch/bau_1/content/titleinfo/23161509",
+        "segment": "书目及原件数字影像"
+      },
+      {
+        "name": "贝鲁特美国大学图书馆展览",
+        "url": "https://online-exhibit.aub.edu.lb/items/show/3075",
+        "segment": "马德里馆藏索书号 BH FLL 27409 及版本字段"
+      },
+      {
+        "name": "阿拉伯语印刷史研究",
+        "url": "https://www.degruyterbrill.com/document/doi/10.1515/9783110786996-001/pdf?licenseType=open-access#page=32",
+        "segment": "扫描第32页，1663年传信部同题印本"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch06-renaissance-ottoman/full.md#L667",
+    "before_state": "deferred",
+    "before_reason": "直接查看本地图6.19，书名页下方可读到“ROMAE”“Typographia Medicea”和“M. D. XC II”（1592）。巴塞尔大学图书馆所存同题书也著录罗马、梅蒂奇印刷所、1592年。所见图版印记对应1592年，教材图注的1591年与印记不符。 本次核实书名页印记与馆藏版本。实际发行时间以及其他年份、印本的书目关系需另查。 见 06-runtime/automation/20261204-history-review-batch。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch30-chile-argentina-defer-03",
+    "doc": "design-history-ch30-chile-argentina",
+    "title": "委内瑞拉妇女投票权的三段时序",
+    "outcome": "deferred",
+    "quote": "其中包括赋予妇女投票权",
+    "finding": "1945年宪法第32条第14项b款所涉选举为市政议会。1946年制宪代表选举章程面向符合年龄条件的男女选民，制宪代表实际于同年10月27日选出。1947年宪法第81条随后在选民资格条款中列入男女。引述本段时宜标明选举层级，并把1946年的制宪选举单列。",
+    "limit": "1946年记录补齐了制宪选举规则及实施日期。各地妇女首次参加市政投票的年代与覆盖范围仍待选举档案。",
+    "refs": [
+      {
+        "name": "委内瑞拉1945年宪法",
+        "url": "https://cidep.online/files/constituciones/1945.pdf#page=12",
+        "segment": "第32条第14项b款"
+      },
+      {
+        "name": "委内瑞拉史料辞典：制宪大会",
+        "url": "https://bibliofep.fundacionempresaspolar.org/dhv/entradas/a/asamblea-nacional-constituyente/",
+        "segment": "1946年选举章程及10月27日选举"
+      },
+      {
+        "name": "1946年选举章程公报定位",
+        "url": "https://pueblos.org.ve/publicacion/preludio-sufragio-y-participacion-politica-de-las-mujeres-en-venezuela/",
+        "segment": "1946年3月15日第169号特别公报、第216号法令"
+      },
+      {
+        "name": "委内瑞拉1947年宪法",
+        "url": "https://cidep.online/files/constituciones/1947.pdf#page=14",
+        "segment": "第81条选民资格"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch30-chile-argentina/full.md#L371",
+    "before_state": "deferred",
+    "before_reason": "1945年宪法第32条第14项b款规定，满足相关条件的委内瑞拉妇女在组建市政议会时享有选举权和被选举权。1947年宪法第81条则把符合年龄与资格条件的男女一并列为选民。1941—1945年任内有明确可核的市政层面改革，落实范围宜注明。 本次结论限于两版成文条款。各地首次投票时间、1946年制宪选举的规则与实施情况需另查选举法令和档案。 见 06-runtime/automation/20261204-history-review-batch-3。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch27-italy-germany-ussr-portugal-defer-02",
+    "doc": "design-history-ch27-italy-germany-ussr-portugal",
+    "title": "Veliero书架的原型与伸缩说法",
+    "outcome": "deferred",
+    "quote": "一款概念可伸缩书架",
+    "finding": "米兰理工机构库的研究收录1941年7月《Domus》第163期的封面与住宅报道跨页，可把该书架与阿尔比尼住宅中的早期原型对应起来。阿尔比尼基金会的书目也给出该期报道定位。制造商后来按1940年原型开发再版，这两类记录对应不同版本。",
+    "limit": "早期照片能锚定原型的陈设和外观。照片和再版说明都没有展示伸缩动作，功能词仍需原设计图说明或教材原版。",
+    "refs": [
+      {
+        "name": "米兰理工机构库所收《Domus》影印",
+        "url": "https://re.public.polimi.it/retrieve/d68a50d3-805a-4189-96de-bedcbd2fba4b/Libro%20Arq%20y%20vida%20cotidiana%20en%20contextos%20internacionales_LECCE.pdf#page=8",
+        "segment": "1941年7月第163期封面及住宅报道"
+      },
+      {
+        "name": "阿尔比尼基金会书目",
+        "url": "https://www.fondazionefrancoalbini.com/la-fondazione/bibliografia-franco-albini/",
+        "segment": "《Domus》第163期"
+      },
+      {
+        "name": "Cassina再版记录",
+        "url": "https://www.cassina.com/gb/en/products/veliero.html",
+        "segment": "1940年原型与再版说明"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch27-italy-germany-ussr-portugal/full.md#L190",
+    "before_state": "deferred",
+    "before_reason": "制造商 Cassina 根据1940年米兰住宅原型开发再版，产品技术说明标明由木立柱、拉索和悬挂玻璃搁板组成。资料可确认原型及悬挂式结构，也能解释为什么这一例以平衡和悬挂构造为主要设计特征。 再版资料未提供伸缩机构或伸缩参数。原型能否改变尺寸或展开，仍需核对原设计图纸及正本用词。 见 06-runtime/automation/20261204-history-review-batch-3。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch29-cuba-mexico-brazil-defer-04",
+    "doc": "design-history-ch29-cuba-mexico-brazil",
+    "title": "墨西哥大众图形工作室的传单实物",
+    "outcome": "deferred",
+    "quote": "最受欢迎的媒介是传单或茶盘",
+    "finding": "莱奥波多·门迪兹作品目录著录1949年为工坊合集宣传而制的三折传单，提供可定位的具体样本。工坊1949年合集的档案研究亦把 Volantes 列在当时的印刷品类型中，补充了工坊对传单传播的同期记录。",
+    "limit": "这两处可用来举证传单。教材中“茶盘”对应的原词、所指物品和媒介流行程度仍待核。",
+    "refs": [
+      {
+        "name": "门迪兹编年作品目录",
+        "url": "https://www.leopoldomendez.com/catalogue-cat%C3%A1logo/folder-with-print-entries/que-es-el-tgp",
+        "segment": "1949年出版宣传传单著录"
+      },
+      {
+        "name": "索菲亚王后国家艺术中心博物馆档案研究",
+        "url": "https://recursos.museoreinasofia.es/posada-isotype-esp.pdf#page=250",
+        "segment": "第250页所引工坊合集及 Volantes"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch29-cuba-mexico-brazil/full.md#L396",
+    "before_state": "deferred",
+    "before_reason": "约翰斯·霍普金斯大学馆藏中，约1938—1961年由该工坊制作的印刷品包括海报、单面印张、传单和明信片。印刷品类型与教材上下文中的公共传播用途能够对应。 “茶盘”在手头的档案类型字段里没有对应项。需查原版具体媒介名才能裁定译误及推荐译法，馆藏目录也不足以比较媒介的受欢迎程度。 见 06-runtime/automation/20261204-history-review-batch-3。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-051",
+    "doc": "classical-byzantine-ch03",
+    "title": "玻璃吹制与波特兰花瓶的两个年代",
+    "outcome": "deferred",
+    "quote": "公元前1世纪期间，玻璃吹制技术的发明彻底改变了这一过程。",
+    "finding": "大英博物馆的馆藏说明把吹制工艺的出现定在公元前50年左右，把同段所举波特兰花瓶著录为公元1至25年。工艺出现与器物制成年代可据此分开。正文同段把花瓶写成公元前1世纪，与该馆馆藏日期不一致。",
+    "limit": "世纪级工艺年代有两家博物馆资料支持，确切年份、首发地点和最早发掘个案仍待考古报告。花瓶日期以该馆对象编号1945,0927.1定位。",
+    "refs": [
+      {
+        "name": "大英博物馆的波特兰花瓶馆藏说明",
+        "url": "https://artsandculture.google.com/asset/the-portland-vase/6AGrmtGvhf0I2A?hl=en",
+        "segment": "馆方说明 L56 及馆藏年代、编号 L62、L67"
+      },
+      {
+        "name": "大都会艺术博物馆工艺史",
+        "url": "https://www.metmuseum.org/essays/blown-glass-from-islamic-lands",
+        "segment": "公元前1世纪及早期发展区域"
+      }
+    ],
+    "anchor": "named_person_object_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L103-L103",
+    "before_state": "deferred",
+    "before_reason": "大都会艺术博物馆的工艺史资料将玻璃吹制的早期发展定位于公元前1世纪的叙利亚—巴勒斯坦地区，支持世纪级的年代和宽区域锚点。 具体首发地点、确切年份与最早遗物仍需考古发掘报告。邻句波特兰花瓶的断代需按馆藏版本另核。 见 06-runtime/automation/20261204-history-review-batch-2。",
+    "evidence_scope": "candidate_only"
+  }
+]

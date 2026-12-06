@@ -1,0 +1,167 @@
+[
+  {
+    "candidate_id": "cand-20261120-028",
+    "doc": "early-civilizations-ch02",
+    "title": "大型工程必需奴隶劳动的概括",
+    "outcome": "rejected",
+    "quote": "如果没有大量的奴隶完成繁重的建筑劳动，就无法建造出宏伟的建筑",
+    "finding": "《梅雷尔日志》B卷第I至II节记载了梅雷尔小队搬运石料的日程，以及管理人员从赫利奥波利斯为工程人员取得给养的记录。参加吉萨发掘的马克·莱纳依据古王国建筑内部工队墨书辨认出工队及分组，提出轮换服役和劳役税的解释，并说明具体强制程度仍有疑问。哈佛数字吉萨项目结合聚落和墓地材料，对吉萨工队也提出区别于传统奴隶建造说的解释。",
+    "limit": "排除将大量奴隶劳动列作古埃及大型工程必要条件的断言。可分别引用吉萨的工队组织、物资给养以及劳役征调的研究解释。给养记录本身无法确定每名参与者的法律身份，其他时代和遗址须按各自材料核查。",
+    "refs": [
+      {
+        "name": "教材大型建筑段落",
+        "url": "../../../02-sources/early-civilizations-ch02/full.md#L132",
+        "segment": "L132，关于必要用工条件的概括"
+      },
+      {
+        "name": "塔莱整理的《梅雷尔日志》英译附录",
+        "url": "https://www.orient-mediterranee.com/wp-content/uploads/2022/04/1705_tallet.pdf#page=6",
+        "segment": "印刷页150，Papyrus B第I和II节，运石任务及食物调拨"
+      },
+      {
+        "name": "吉萨发掘者马克·莱纳访谈",
+        "url": "https://www.pbs.org/wgbh/nova/pyramid/explore/builders.html",
+        "segment": "工队墨书、轮换、劳役税及强制程度"
+      },
+      {
+        "name": "哈佛数字吉萨项目",
+        "url": "https://giza.fas.harvard.edu/faq/",
+        "segment": "Who built the pyramids? 聚落、墓地及工队组成"
+      }
+    ],
+    "anchor": "primary_labor_records_and_universal_claim",
+    "candidate_type": "claim",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L132",
+    "before_state": "deferred",
+    "before_reason": "吉萨发掘队2011至2012年度报告显示，III.3长廊柱廊足迹磨耗较轻，发掘者提出王室卫队偶尔使用的可能。长廊后部住宅则有持续烹煮活动的痕迹，使用者仍待定。这是对特定建筑空间的解释。瓦迪杰尔夫纸草另能把梅雷尔所辖队伍和向吉萨运送石料的任务对应起来。 聚落空间用途和石料运输任务均不足以确定人员法律身份或推算奴隶劳动比例。教材关于全部大型工程的必要条件仍待证。 见 06-runtime/automation/20261206-design-history-followup。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-023",
+    "doc": "early-civilizations-ch02",
+    "title": "早期吕底亚铸币与后世印章纹样的关联",
+    "outcome": "deferred",
+    "quote": "它秉承于苏美尔印章的外形",
+    "finding": "希罗多德《历史》卷一第94节称，吕底亚人是他所知最早铸造并使用金银钱币的人。德尼兹·卡普坦比较了达斯基勒永印痕与安纳托利亚钱币，讨论刻凹模、形成凸印时的工艺近似，并举出公元前5世纪末至前4世纪初一些币样与印痕共享图像的案例。她还讨论钱币图像可能出现在个人印章上的情形。",
+    "limit": "后期实物对照支持印章与钱币之间的图样和技术联系。它不足以定位公元前7世纪吕底亚铸币与更早苏美尔印章的单向传承，起源因果继续待证。",
+    "refs": [
+      {
+        "name": "教材的硬币起源提法",
+        "url": "../../../02-sources/early-civilizations-ch02/full.md#L61",
+        "segment": "L61，印章、币制和外形继承"
+      },
+      {
+        "name": "希罗多德《历史》卷一第94节",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Herodotus/1B%2A.html#94",
+        "segment": "带有观察范围限定的吕底亚用币记载"
+      },
+      {
+        "name": "卡普坦印章与钱币研究第213页",
+        "url": "https://www.persee.fr/doc/anatv_1013-9559_2000_act_12_1_959",
+        "segment": "刻模、压印及研究对象"
+      },
+      {
+        "name": "同研究第221页",
+        "url": "https://www.persee.fr/doc/anatv_1013-9559_2000_act_12_1_959?pageId=T2_221",
+        "segment": "印痕与币样的图案比较及特定年代"
+      }
+    ],
+    "anchor": "comparative_artifacts_and_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/early-civilizations-ch02/full.md#L61",
+    "before_state": "deferred",
+    "before_reason": "大都会艺术博物馆藏泥版66.245.16a记录一笔白银借贷的清偿，约为公元前20至19世纪，可能出自安纳托利亚屈尔泰佩。馆方指出见证人的印记在泥版封套66.245.16b上。另有苏美尔大麦配给泥版上的滚筒印记。实物把印记承担的记录或见证功能，与后来萨第斯钱币上所见的打戳区分开来。 屈尔泰佩个案能证明近东的交易文书和印章技术进入安纳托利亚商贸活动。要论证它与后来的吕底亚币制有直接传承，仍需连续的器物、制作或制度证据。 见 06-runtime/automation/20261206-design-history-followup。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch10-crafts-arts-movements-defer-01",
+    "doc": "design-history-ch10-crafts-arts-movements",
+    "title": "马克穆多名下的具名展品记录",
+    "outcome": "deferred",
+    "quote": "马克穆多作品第一次正式在英格兰露面是在1862年",
+    "finding": "英爱家具制造者数据库转录工艺美术展览协会1888年首届展览目录。第125号黄铜灯在世纪行会名下展出，条目明确将设计署给马克穆多，并分别列出黄铜加工与剪影制作者。格拉斯哥大学的世纪行会记录还把该行会参展追溯至1884年伦敦卫生博览会。两处材料分别锚定了个人具名展品和组织参展时间。",
+    "limit": "1888年是该协会第一届展览的年份。1884年是本次核到的世纪行会集体参展记录。马克穆多个人于1862年首展仍须该届博览会中具名展项或同版原句确认。",
+    "refs": [
+      {
+        "name": "教材首次展出表述",
+        "url": "../../../02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+        "segment": "L136，马克穆多与1862年博览会的叙述"
+      },
+      {
+        "name": "家具史学会转录的马克穆多展览目录",
+        "url": "https://bifmo.furniturehistorysociety.org/research/aces/a-h-mackmurdo",
+        "segment": "1888年西展厅第125号黄铜灯，设计与制作署名"
+      },
+      {
+        "name": "格拉斯哥大学世纪行会档案",
+        "url": "https://www.sculpture.gla.ac.uk/mapping/public/view/organization.php?id=msib2_1209429129",
+        "segment": "1884年伦敦卫生博览会及后续参展记录"
+      }
+    ],
+    "anchor": "exhibit_number_and_collective_attribution",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+    "before_state": "deferred",
+    "before_reason": "史密森学会所藏1884年道德斯韦尔画廊目录将作者与展出对象均列为惠斯勒。格拉斯哥大学惠斯勒书信项目记载马克穆多协助该展的布置，并保存了他对于白框、白墙和白色席垫的回忆。这项记录可以定位其参与展陈的时间与角色。1862年的阿礼国目录则明确著录日本展品。 协助1884年布展与本人作品首展是两项不同记录。教材的1862年首次展出仍须马克穆多名下的展品条目或同版原句。 见 06-runtime/automation/20261206-design-history-followup。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch35-china-siam-defer-03",
+    "doc": "design-history-ch35-china-siam",
+    "title": "《贵妃出浴图》、药房委托与风格传承",
+    "outcome": "deferred",
+    "quote": "这正是杭穉英从周慕桥早年所绘贵妃出浴图中学到的技巧",
+    "finding": "舍曼·科克伦在〈Marketing Medicine and Advertising Dreams in China, 1900–1950〉第73至76页将黄楚九为1915年分发的《贵妃出浴图》月份牌归于郑曼陀，并记载黄楚九后来开始向杭穉英约稿。其叙述还将杭穉英早期的部分仕女画技法与郑曼陀联系起来。教材L158也提及同一委托方，L153所指彩图75具体描绘的是船中女郎。",
+    "limit": "1915年郑曼陀版本、黄楚九先后约稿以及两位画家的技法关系可按所见出处引用。周慕桥是否有同题版本、教材彩图75的署名，以及两幅具体图像之间的影响关系仍缺图版和传承记录。",
+    "refs": [
+      {
+        "name": "教材月份牌及约稿记录",
+        "url": "../../../02-sources/design-history-ch35-china-siam/full.md#L153",
+        "segment": "L153、L158，彩图75、作者与委托方"
+      },
+      {
+        "name": "科克伦原文，收于《Becoming Chinese》",
+        "url": "https://publishing.cdlib.org/ucpressebooks/public/book/becoming-chinese-passages-to-modernity-and-beyond.html",
+        "segment": "第二章第73–76页，1915年月份牌、委托次序及技法"
+      }
+    ],
+    "anchor": "commission_history_and_object_identity",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch35-china-siam/full.md#L153",
+    "before_state": "deferred",
+    "before_reason": "陈瑞林的月份牌研究将1915年的《贵妃出浴图》归于郑曼陀，并另举金梅生绘制的同题作品。中国近现代新闻出版博物馆馆刊还记载，郑曼陀的仕女画曾由中法大药房用于商品广告。已有材料将同题作品和药房委托分别定位，教材所说的周慕桥版本仍缺实物锚点。 需要核对周慕桥版本、彩图75的署名与委托信息，以及杭穉英学习该作品的传承材料。题名相同无法建立影响关系。 见 06-runtime/automation/20261205-history-review-batch-2。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-01-defer-01",
+    "doc": "2025-wang-hearing-sensory-compensation",
+    "title": "78%听障者社交回避所引文献的定位",
+    "outcome": "deferred",
+    "quote": "78%听障者因沟通障碍而回避社交",
+    "finding": "Markdown第162行列出郭亚军、卢星宇、张瀚文的文章及第43卷第8期第57至63、69页。新找到的参考文献表按三名作者及相同页码著录同一篇文章，并给出DOI 10.16353/j.cnki.1000-7490.2020.08.009。已将标识符补至追溯记录。",
+    "limit": "DOI用于定位所引论文。该论文的正文以及78%对应的原始调查仍未取得，尚须查到统计出处、调查对象、抽样范围、问项和有效样本。",
+    "refs": [
+      {
+        "name": "文章的比例陈述",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+        "segment": "L39的上标引文[2]"
+      },
+      {
+        "name": "文章的文末书目",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L162",
+        "segment": "L162，责任者、题名、卷期及页码"
+      },
+      {
+        "name": "已发表论文的书目记录",
+        "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1838138/pdf#page=18",
+        "segment": "References，郭、卢、张一条的作者、页码和DOI"
+      }
+    ],
+    "anchor": "reference_identifier_and_unverified_survey",
+    "candidate_type": "claim",
+    "origin": "02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+    "before_state": "deferred",
+    "before_reason": "正文把78%标为参考文献[2]，同一编号也用于冲绳宪章相关叙述。文末[2]列的是郭亚军、卢星宇、张瀚文的《人工智能赋能信息无障碍：模式、问题与展望》。本轮按题名、作者、期刊卷期以及统计原句检索，仍未定位能逐项核对该数值的原始调查。 保留该比例待核。需要引文所指的具体页码、原调查问项、有效样本和抽样范围，才能决定适用群体。 见 06-runtime/automation/20261204-accessibility-review-batch。",
+    "evidence_scope": "candidate_only"
+  }
+]

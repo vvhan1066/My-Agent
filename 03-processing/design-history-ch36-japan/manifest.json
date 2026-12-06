@@ -34,7 +34,7 @@
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "c667c55b0e35975f080fa3e552dd05b0f082c0fd98c49a39edfc5f8b36a7dfc8"
+      "sha256": "fe252f1f02904f8332a6e63642a6ad3498d66282750bdfd24d7ef284eb62773c"
     },
     {
       "file": "candidate-review-20261126.json",
@@ -94,8 +94,11 @@
     "whole_card_status_changed": false
   },
   "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "incremental_review": "06-runtime/automation/20261204-history-review-round4",
   "remaining_review_counts": {
     "deferred": 1
+  },
+  "round4_candidate_counts": {
+    "rejected": 1
   }
 }

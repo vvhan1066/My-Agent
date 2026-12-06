@@ -1,0 +1,54 @@
+{
+  "doc_id": "web-2026-ashmolean-linear-b-an1910-213",
+  "source": {
+    "path": "02-sources/web-2026-ashmolean-linear-b-an1910-213/full.md",
+    "sha256": "881f66f3c0c47ae5f7dfd4dcff54924bf43b99b9540218b1a5927aa4a5835b54",
+    "line_count": 4
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "阿什莫林博物馆藏品条目L2–9，仅归档馆藏编号、断代、材料和内容描述。",
+    "blocks_total": 1,
+    "blocks_read": 1
+  },
+  "coverage": {
+    "source_lines": 4,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 1,
+    "mentions": 0,
+    "candidates": 4,
+    "evidence_applied": 4
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "005f584cbebd5f008e83672fe7a836a81e25d5b0716a15e3e67156f71266fbc1"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "488b0420e116092449b98cc15171a925cbbc871f693c0da9e4adb8e2b8b1bbe4"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "74481132124aa5500fe86319743c3cac113d043c8ad28ed217f1a3183dae9a15"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "8b9c5b60a01d3df6c7fe91764872f87d17ea62ee246163d1fb257648cf065ef6"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "56a4ace5ca2cd55a6d0ad752f8889775db4805c79808849c50b51e172a7f16fd"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

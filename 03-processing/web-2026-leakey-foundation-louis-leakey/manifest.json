@@ -1,0 +1,54 @@
+{
+  "doc_id": "web-2026-leakey-foundation-louis-leakey",
+  "source": {
+    "path": "02-sources/web-2026-leakey-foundation-louis-leakey/full.md",
+    "sha256": "753964da8aaa9aad921ee4a65406d45df7012561d6daee08d42df88fce79d9f7",
+    "line_count": 4
+  },
+  "scope": {
+    "read_status": "full",
+    "archived_scope": "Louis Leakey 小节的身份、教育和奥杜韦考察段落，网页提取视图L53–64。归档对象为四条短引文。",
+    "blocks_total": 3,
+    "blocks_read": 3
+  },
+  "coverage": {
+    "source_lines": 4,
+    "orphan_lines": 0,
+    "overlapping_lines": 0
+  },
+  "mapping_granularity": "line-block",
+  "counts": {
+    "semantic_units": 3,
+    "mentions": 0,
+    "candidates": 4,
+    "evidence_applied": 4
+  },
+  "outputs": [
+    {
+      "file": "source-map.jsonl",
+      "sha256": "6948e36d4703c590a212fdfc1958fefa97bd353d3e489fb458a91124c3cc0f8b"
+    },
+    {
+      "file": "semantic-units.jsonl",
+      "sha256": "3308eb70545054a71e272bb1554298febabdabc84116d0c0f2c36d70c4a5c00f"
+    },
+    {
+      "file": "mentions.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "candidate-ledger.jsonl",
+      "sha256": "6a1e6906a912728f1abbf74fb6982fc91d2eb9a78a8d9e4663a433a1f20ff189"
+    },
+    {
+      "file": "defects.md",
+      "sha256": "9b3a131518b59a869eb14ad5aa34fb25606d1d64017344ce056efc31a9145364"
+    },
+    {
+      "file": "summary.md",
+      "sha256": "63bff1a3e31f80dd6fc1842a22f311ea76451941bf1c714d773111665b42efea"
+    }
+  ],
+  "declared_status": "processed_pending_user_review",
+  "created": "2026-12-04"
+}

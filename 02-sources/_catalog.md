@@ -13,6 +13,24 @@
 | `early-civilizations-ch02` | 《第2章 早期文明》（用户提供MinerU Markdown；未附PDF） | `02-sources/early-civilizations-ch02/` | 二次综述（教材章节） | `g1-设计史-综述教材` | 用户提供Markdown，逐字节留存 | 0/11，远程链接未获取 | zh | processed_pending_user_review | 2026-11-20 |
 
 
+| `web-2026-leakey-foundation-louis-leakey` | 利基基金会《The Leakey Family》之 Louis Leakey 传记摘录 | `02-sources/web-2026-leakey-foundation-louis-leakey/` | institutional_biography_excerpt | `g-web-2026-leakey-foundation-louis-leakey` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+| `1964-leakey-tobias-napier-olduvai-homo-citation` | Leakey、Tobias 和 Napier 的1964年奥杜韦论文书目 | `02-sources/1964-leakey-tobias-napier-olduvai-homo-citation/` | article_bibliographic_record | `g-1964-leakey-tobias-napier-olduvai-homo-citation` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+
+| `web-2026-apollo-salgarella-linear-a` | Salgarella《Linear A》书目与摘要摘录 | `02-sources/web-2026-apollo-salgarella-linear-a/` | academic_abstract_excerpt | `g-web-2026-apollo-salgarella-linear-a` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+| `web-2026-ashmolean-linear-a-an1938-872` | 阿什莫林博物馆线形文字A石碗残片 AN1938.872 | `02-sources/web-2026-ashmolean-linear-a-an1938-872/` | museum_catalogue_excerpt | `g-web-2026-ashmolean-linear-a-an1938-872` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+| `web-2026-cambridge-linear-b-decipherment` | 剑桥大学《The Decipherment of Linear B》摘录 | `02-sources/web-2026-cambridge-linear-b-decipherment/` | research_project_excerpt | `g-web-2026-cambridge-linear-b-decipherment` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+| `web-2026-ashmolean-linear-b-an1910-213` | 阿什莫林博物馆线形文字B泥板 AN1910.213 | `02-sources/web-2026-ashmolean-linear-b-an1910-213/` | museum_catalogue_excerpt | `g-web-2026-ashmolean-linear-b-an1910-213` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+
+| `web-2026-va-constantinople-city-guide` | V&A《从君士坦丁堡到伊斯坦布尔》展览导览短引 | `02-sources/web-2026-va-constantinople-city-guide/` | museum_exhibition_excerpt | `g-web-2026-va-constantinople-city-guide` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+| `web-2026-seuso-constantinople-dedication` | 匈牙利国家博物馆 Seuso 项目：君士坦丁堡启用纪事摘录 | `02-sources/web-2026-seuso-constantinople-dedication/` | museum_chronology_excerpt | `g-web-2026-seuso-constantinople-dedication` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+| `web-2026-unesco-istanbul-historic-areas` | 联合国教科文组织伊斯坦布尔历史区说明摘录 | `02-sources/web-2026-unesco-istanbul-historic-areas/` | world_heritage_record_excerpt | `g-web-2026-unesco-istanbul-historic-areas` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+
+| `web-2026-anthropic-context-windows` | Anthropic《Context windows》技术说明摘录 | `02-sources/web-2026-anthropic-context-windows/` | platform_documentation_excerpt | `g-web-2026-anthropic-context-windows` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+| `2024-liu-lost-in-the-middle-abstract` | Liu 等《Lost in the Middle》论文摘要摘录 | `02-sources/2024-liu-lost-in-the-middle-abstract/` | research_abstract_excerpt | `g-2024-liu-lost-in-the-middle-abstract` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+
+| `1965-fagg-taruga-excavation-abstract` | Bernard Fagg《尼日利亚北部诺克文化的放射性碳定年》摘要摘录 | `02-sources/1965-fagg-taruga-excavation-abstract/` | excavation_abstract_excerpt | `g-taruga-excavation-and-reanalysis` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+| `2017-fagg-rackham-taruga-reanalysis-abstract` | Fagg Rackham 等《早期西非冶铁：塔鲁加与诺克新研究》摘要摘录 | `02-sources/2017-fagg-rackham-taruga-reanalysis-abstract/` | archaeology_reanalysis_abstract_excerpt | `g-taruga-excavation-and-reanalysis` | 网页定向阅读与短引归档 | 无图 | en | processed_pending_user_review | 2026-12-04 |
+
 ## 明细
 
 ### prehistory-ch01
@@ -315,3 +333,55 @@
 | `design-history-supplement-prefaces` | 《世界设计史》主编序与作者序（摘录） | `02-sources/design-history-supplement-prefaces/` | processed_pending_user_review |
 | `design-history-supplement-general-introduction` | 《世界设计史》总论（摘录） | `02-sources/design-history-supplement-general-introduction/` | processed_pending_user_review |
 | `design-history-supplement-personal-note` | 《世界设计史》个人附记及卷一叙述范围（合并摘录） | `02-sources/design-history-supplement-personal-note/` | processed_pending_user_review |
+
+### web-2026-leakey-foundation-louis-leakey
+
+Louis Leakey 小节的身份、教育和奥杜韦考察段落，网页提取视图L53–64。归档对象为四条短引文。 [查看来源](https://leakeyfoundation.org/about-us/the-leakey-family/)
+
+### 1964-leakey-tobias-napier-olduvai-homo-citation
+
+Paleo Core 书目条目19的题名、作者、卷期页和出版年，著录显示 DOI 10.1038/202007a0。 [查看来源](https://paleocore.org/references/19/)
+
+### web-2026-apollo-salgarella-linear-a
+
+剑桥 Apollo 的 Ester Salgarella 条目，核作者、版本以及摘要L41–45。出版物 DOI 10.1093/acrefore/9780199381135.013.8927。 [查看来源](https://www.repository.cam.ac.uk/items/f50c0df4-f355-4bc0-be2a-8e960b2bb5da)
+
+### web-2026-ashmolean-linear-a-an1938-872
+
+阿什莫林博物馆藏品条目L2–9，仅归档目录编号及对象说明。 [查看来源](https://minoanroom.ashmolean.org/catalogue/1938_872/)
+
+### web-2026-cambridge-linear-b-decipherment
+
+剑桥大学古典学系项目介绍，核对L11及L17–18两处。 [查看来源](https://www.classics.cam.ac.uk/research/projects/mycep/decipherment)
+
+### web-2026-ashmolean-linear-b-an1910-213
+
+阿什莫林博物馆藏品条目L2–9，仅归档馆藏编号、断代、材料和内容描述。 [查看来源](https://minoanroom.ashmolean.org/catalogue/1910_213/)
+
+### web-2026-va-constantinople-city-guide
+
+维多利亚与阿尔伯特博物馆展览导览的城市命名与导言，核对网页L28–35。 [来源](https://www.vam.ac.uk/info/constantinople-to-istanbul-one-city-two-empires-large-print-guide)
+
+### web-2026-seuso-constantinople-dedication
+
+博物馆项目《Foundation of Constantinople》网页L25–30，核对纪事与历史城市名称。 [来源](https://seuso.mnm.hu/en/the-seuso-treasuer/chronology/foundation-constantinople)
+
+### web-2026-unesco-istanbul-historic-areas
+
+世界遗产条目356的英文短说明，核对地理位置和两处纪念性遗存，网页L2–6。原说明标注 CC BY-SA IGO 3.0。 [来源](https://whc.unesco.org/en/list/356/)
+
+### web-2026-anthropic-context-windows
+
+官方文档关于对话历史与输出的L89–95及令牌计量的L113–118，按访问当日短引归档。 [来源](https://platform.claude.com/docs/en/build-with-claude/context-windows)
+
+### 2024-liu-lost-in-the-middle-abstract
+
+ACL Anthology 书目和原论文摘要L57–60。发表于 TACL 12（2024），157–173页，DOI 10.1162/tacl_a_00638。 [来源](https://aclanthology.org/2024.tacl-1.9/)
+
+### 1965-fagg-taruga-excavation-abstract
+
+Nature 原发掘作者论文摘要L30–32。书目信息为 Nature 205（1965），212页，DOI 10.1038/205212a0。 [来源](https://www.nature.com/articles/205212a0)
+
+### 2017-fagg-rackham-taruga-reanalysis-abstract
+
+官方出版页摘要L39–43。African Archaeological Review 34（2017），321–343页，DOI 10.1007/s10437-017-9262-2。 [来源](https://link.springer.com/article/10.1007/s10437-017-9262-2)

@@ -1,0 +1,278 @@
+[
+  {
+    "candidate_id": "cand-20261122-new-03-defer-1",
+    "doc": "2026-feng-inclusive-hearing-ride-hailing",
+    "title": "听障用户网约车界面评价与统计显著性",
+    "outcome": "deferred",
+    "quote": "优化后的界面在上述四个维度的得分均高于现有界面",
+    "finding": "原PDF印刷页143的图12与正文一致。100名听障用户以五级量表作比较，图上从对照到优化界面的分数分别是：功能3.56→4.68，情感3.05→4.81，易用3.73→4.35，无障碍2.97→4.57。四组图示分数均提高。",
+    "limit": "图12没有离散度或区间，正文的可行性评估未给检验量、p值或个体评分。可引用上述样本的描述性比较，统计显著性及推广效果待核。",
+    "refs": [
+      {
+        "name": "论文可行性评估与图12题注",
+        "url": "../../../02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L244",
+        "segment": "原PDF第6页、印刷页143图12，Markdown L235、L242–244；Kano问卷统计 L68"
+      }
+    ],
+    "anchor": "printed_chart_and_study_design",
+    "local_pdf": {
+      "name": "包容性设计视角下听障用户网约车APP界面设计研究_冯淑华(1).pdf",
+      "sha256": "43450f85cae6287a31a7907cec1dd6c2498dc0945cfd34355eb499fb3f7a7e7f",
+      "pdf_page": 6,
+      "printed_page": 143
+    },
+    "origin": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L244",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要图12数值、原始评分、比较设计及推断统计。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-03-defer-2",
+    "doc": "2026-feng-inclusive-hearing-ride-hailing",
+    "title": "司乘双向沟通的设计与驾驶安全效果",
+    "outcome": "deferred",
+    "quote": "也让驾驶场景下的信息传递更安全、更高效",
+    "finding": "原PDF印刷页143的乘车阶段说明给出了具体流程。司机语音转为文字，乘客可播放文字回复。文末的评估比较了四类界面评分，评价指标里没有驾驶分心、沟通耗时或误传率。",
+    "limit": "驾驶安全与即时沟通效率仍需在驾驶或驾驶模拟条件下核对，并记录转写错误、视觉分心、消息确认和任务耗时。",
+    "refs": [
+      {
+        "name": "乘车阶段与界面评估",
+        "url": "../../../02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L221",
+        "segment": "原PDF第6页、印刷页143，Markdown L219–221、L242–244"
+      }
+    ],
+    "anchor": "intervention_outcome_alignment",
+    "local_pdf": {
+      "name": "包容性设计视角下听障用户网约车APP界面设计研究_冯淑华(1).pdf",
+      "sha256": "43450f85cae6287a31a7907cec1dd6c2498dc0945cfd34355eb499fb3f7a7e7f",
+      "pdf_page": 6,
+      "printed_page": 143
+    },
+    "origin": "02-sources/2026-feng-inclusive-hearing-ride-hailing/full.md#L221",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。缺少驾驶分心与沟通效率实测。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-01-defer-1",
+    "doc": "undated-hu-low-vision-interactive-guidance",
+    "title": "低视力导识原型的电子凭证完成率",
+    "outcome": "deferred",
+    "quote": "查验任务成功率从 38% 上升至 100%",
+    "finding": "原PDF印刷页26的表3确实列电子凭证调取38%→100%、平均完成时间缩短61%，表注明确限于本次任务和样本。正文给出40名受试者和同一用户前后对照。对于公交路线查询，有导识一栏84%无法从恰好40次、每人一次的二元结果按常规整数百分比取整得到，说明逐条件分母或汇总方式需要核对。",
+    "limit": "保留电子凭证的两个表载比例。每项任务试次、排除或缺失、完成率分母、耗时统计范围和任务顺序控制仍待原始记录。",
+    "refs": [
+      {
+        "name": "原型测试表3及附注",
+        "url": "../../../02-sources/undated-hu-low-vision-interactive-guidance/full.md#L145",
+        "segment": "原PDF第5页、印刷页26；Markdown L137–148"
+      }
+    ],
+    "anchor": "printed_table_and_denominator_check",
+    "local_pdf": {
+      "name": "低视力人群交互导识设计需求与策略研究_胡珊(1).pdf",
+      "sha256": "b37fbf550fc561e01cda7664ce9656579aeea8ab7bd6f7ed2857af371c3d93d2",
+      "pdf_page": 5,
+      "printed_page": 26
+    },
+    "origin": "02-sources/undated-hu-low-vision-interactive-guidance/full.md#L139",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要任务次数分母、原始记录及前后顺序控制。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-new-01-defer-2",
+    "doc": "undated-hu-low-vision-interactive-guidance",
+    "title": "低视力导识的反馈好评与焦虑改善",
+    "outcome": "deferred",
+    "quote": "语音 + 震动反馈的好评率达 92%",
+    "finding": "原PDF印刷页26的用户反馈段确实报告语音与震动反馈92%好评，以及超过90%受访者表示更愿意尝试复杂操作。这两项分别是反馈偏好和自陈的尝试意愿。",
+    "limit": "该段没有给出这些题项的有效应答分母，也没有焦虑量表的前后分数、对照或检验结果。焦虑显著下降仍待独立测量。",
+    "refs": [
+      {
+        "name": "用户反馈与设计启示",
+        "url": "../../../02-sources/undated-hu-low-vision-interactive-guidance/full.md#L153",
+        "segment": "原PDF第5页、印刷页26，Markdown L151–155"
+      }
+    ],
+    "anchor": "questionnaire_outcome_alignment",
+    "local_pdf": {
+      "name": "低视力人群交互导识设计需求与策略研究_胡珊(1).pdf",
+      "sha256": "b37fbf550fc561e01cda7664ce9656579aeea8ab7bd6f7ed2857af371c3d93d2",
+      "pdf_page": 5,
+      "printed_page": 26
+    },
+    "origin": "02-sources/undated-hu-low-vision-interactive-guidance/full.md#L153",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要完整问卷、样本与统计过程，不以自陈推断因果。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-01-defer-01",
+    "doc": "2025-wang-hearing-sensory-compensation",
+    "title": "78%听障者回避社交的调查出处",
+    "outcome": "deferred",
+    "quote": "78%听障者因沟通障碍而回避社交",
+    "finding": "正文把78%标为参考文献[2]，同一编号也用于冲绳宪章相关叙述。文末[2]列的是郭亚军、卢星宇、张瀚文的《人工智能赋能信息无障碍：模式、问题与展望》。本轮按题名、作者、期刊卷期以及统计原句检索，仍未定位能逐项核对该数值的原始调查。",
+    "limit": "保留该比例待核。需要引文所指的具体页码、原调查问项、有效样本和抽样范围，才能决定适用群体。",
+    "refs": [
+      {
+        "name": "正文78%及引文标记",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+        "segment": "L22、L39，正文[2]两处用途"
+      },
+      {
+        "name": "参考文献[2]",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L162",
+        "segment": "L162，书目信息"
+      }
+    ],
+    "anchor": "citation_chain_and_denominator",
+    "origin": "02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需回到原始调查核对样本、题项及适用群体。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-02-defer-01",
+    "doc": "2024-li-hearing-media-representation",
+    "title": "听障就业报道的访谈发现与就业结果",
+    "outcome": "deferred",
+    "quote": "听障群体的就业难题将逐渐得到解决",
+    "finding": "方法章说明，研究主要从一个微信群招募20名听障人士进行半结构访谈。A3在访谈中回顾了自身求职困难，并表达了对未来就业环境改善的期待。该访谈可作为受访者如何理解报道和就业议题的质性记录。",
+    "limit": "求职成功率、招聘行为和就业持续性均需相应追踪或比较数据。报道效果也需同政策活动与其他变化区分。",
+    "refs": [
+      {
+        "name": "访谈方法与招募",
+        "url": "../../../02-sources/2024-li-hearing-media-representation/full.md#L417",
+        "segment": "L415–419，20人及招募渠道"
+      },
+      {
+        "name": "A3访谈及作者结论",
+        "url": "../../../02-sources/2024-li-hearing-media-representation/full.md#L1522",
+        "segment": "L1522–1524，受访者表述和作者展望"
+      }
+    ],
+    "anchor": "qualitative_sample_and_causal_scope",
+    "origin": "02-sources/2024-li-hearing-media-representation/full.md#L1524",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要受众或就业纵向数据、比较组和因果识别；目前仅访谈解释。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-02-defer-02",
+    "doc": "2024-li-hearing-media-representation",
+    "title": "媒体报道与听障者身份认同",
+    "outcome": "deferred",
+    "quote": "媒体的报道为听障群体创造了一个更加包容、平等的社会环境",
+    "finding": "A1谈到从报道看见听障者取得成绩所产生的认可感，A16描述顾客因看过报道而表示接纳的个案，A20说能从报道人物中找到自己的影子。三段半结构访谈支持自我理解与被认可体验的质性分析。",
+    "limit": "该材料无法量化报道前后身份认同变化，也无法从个案估计社会环境总体改变。两种结果均需独立测量。",
+    "refs": [
+      {
+        "name": "受访者构成与访谈方式",
+        "url": "../../../02-sources/2024-li-hearing-media-representation/full.md#L419",
+        "segment": "L417–419，样本与交流方式"
+      },
+      {
+        "name": "受访者个案与作者结论",
+        "url": "../../../02-sources/2024-li-hearing-media-representation/full.md#L1578",
+        "segment": "L1574–1582、L1592"
+      }
+    ],
+    "anchor": "qualitative_sample_and_causal_scope",
+    "origin": "02-sources/2024-li-hearing-media-representation/full.md#L1592",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要独立认同测量与前后比较，不能由选择性访谈推断普遍因果。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-03-claim-01",
+    "doc": "2011-li-eye-controlled-painting",
+    "title": "眼动绘画可用性评估的样本边界",
+    "outcome": "rejected",
+    "quote": "普通用户模拟肢障者",
+    "finding": "原PDF印刷页166明确写有3名普通用户模拟肢障者，补足了Markdown该行遗漏的人数。表1中总体评价为4.3/5、舒适性4.0/5、无疲劳项3.0/5。该组数据记录了普通用户模拟操作的体验，排除以它直接证明严重肢体残障用户可用性和舒适性的候选解释。",
+    "limit": "面向目标用户的可用性、疲劳及长期舒适度仍需相应样本与任务记录。原文模拟测试结果可按实际样本引用。",
+    "refs": [
+      {
+        "name": "眼动绘画可用性评估和表1",
+        "url": "../../../02-sources/2011-li-eye-controlled-painting/full.md#L170",
+        "segment": "原PDF第4页、印刷页166，第4.4节；Markdown L168–176"
+      }
+    ],
+    "anchor": "printed_table_and_target_population",
+    "local_pdf": {
+      "name": "面向残障人士的基于眼动交互的绘画系统_李姗.pdf",
+      "sha256": "da58e230fd4d167cb5f331cf3fdeb24490711ea80ba2e57e868c387652bcc1cf",
+      "pdf_page": 4,
+      "printed_page": 166
+    },
+    "origin": "02-sources/2011-li-eye-controlled-painting/full.md#L170",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要真实目标用户样本、完整人数、问卷和长期疲劳测量；模拟者不替代目标群体。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-campus-live-02-defer-2",
+    "doc": "undated-zhang-accessible-live-streaming",
+    "title": "无障碍直播平台的应用手势与系统读屏",
+    "outcome": "deferred",
+    "quote": "并自动将自定义手势的响应优先级置于系统手势之后，避免冲突",
+    "finding": "论文表列双指滑动用于静音、三指滑动用于播报，并提出让系统手势优先。Google 官方指南列出 TalkBack 的双指滚动和三指上下滑动阅读控制，说明两套手势在部分动作上重叠。Android 的无障碍状态查询与苹果的 VoiceOver 状态查询各有独立接口，状态检查本身不能证明具体事件被谁接收。",
+    "limit": "需在对应设备、系统和读屏版本复现同一手势，同时观察应用动作、读屏动作和备用操作入口。现有材料支持兼容性设计意图。",
+    "refs": [
+      {
+        "name": "论文的手势表与协作机制",
+        "url": "../../../02-sources/undated-zhang-accessible-live-streaming/full.md#L1123",
+        "segment": "L1121–1125，手势定义及优先级设计"
+      },
+      {
+        "name": "Google TalkBack 手势指南",
+        "url": "https://support.google.com/accessibility/android/answer/6151827?hl=en",
+        "segment": "三指阅读控制及双指滚动，L37–38、L75–82"
+      },
+      {
+        "name": "Android 无障碍管理接口",
+        "url": "https://developer.android.com/reference/android/view/accessibility/AccessibilityManager#isEnabled()",
+        "segment": "isEnabled 状态查询"
+      },
+      {
+        "name": "Apple VoiceOver 状态接口",
+        "url": "https://developer.apple.com/documentation/uikit/uiaccessibility/isvoiceoverrunning",
+        "segment": "UIAccessibility.isVoiceOverRunning"
+      }
+    ],
+    "anchor": "official_platform_behavior",
+    "origin": "02-sources/undated-zhang-accessible-live-streaming/full.md#L1123",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要实际源码、设备和辅助服务测试，不仅凭架构叙述。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-05-claim-01",
+    "doc": "undated-fang-sensory-compensation-packaging",
+    "title": "概念药盒的识别设计与用药安全",
+    "outcome": "rejected",
+    "quote": "该案例综合体现了前述“触觉优先、多模态协同”的设计策略",
+    "finding": "原PDF印刷页42的第4.2.5节明确为概念药盒包装展示，图6为效果图，正文为设计配置说明。该材料可说明盲文、形态和开启反馈如何组合。排除将这份概念展示写成已经保证辨识和取用安全的候选解释。",
+    "limit": "产品级安全验证需有目标用户、实际制作样品、识别与取用错误记录及耐用性试验。",
+    "refs": [
+      {
+        "name": "概念药盒展示与图6",
+        "url": "../../../02-sources/undated-fang-sensory-compensation-packaging/full.md#L115",
+        "segment": "原PDF第5页、印刷页42，第4.2.5节与效果图；Markdown L113–115"
+      }
+    ],
+    "anchor": "printed_prototype_and_safety_evidence",
+    "local_pdf": {
+      "name": "感官代偿视域下视障群体包装多模态交互设计研究_方棋.pdf",
+      "sha256": "909b3c1fb3c6d75ce4390d9c679ceb462315805e546f154ac7b98c72116298e9",
+      "pdf_page": 5,
+      "printed_page": 42
+    },
+    "origin": "02-sources/undated-fang-sensory-compensation-packaging/full.md#L115",
+    "before_state": "deferred",
+    "before_reason": "本轮回读后仍保留暂缓。需要制造实物、编码理解、取药错误及材料可靠性测试；参数本身不能证明安全。",
+    "evidence_scope": "candidate_only"
+  }
+]

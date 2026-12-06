@@ -1,7 +1,7 @@
 {
   "schema": "current-health/v1",
   "generator": "scripts/write_health.py",
-  "generated_at": "2026-12-04T07:42:36+00:00",
+  "generated_at": "2026-12-06T07:07:58+00:00",
   "rule": {
     "counted_as_registered": [
       "_catalog.md 有该 doc-id 的登记行",
@@ -12,8 +12,24 @@
     "note": "来源数不等于独立证据数，同组多章节不构成独立佐证。"
   },
   "sources": {
-    "count": 67,
+    "count": 80,
     "registered": [
+      {
+        "doc_id": "1964-leakey-tobias-napier-olduvai-homo-citation",
+        "path": "02-sources/1964-leakey-tobias-napier-olduvai-homo-citation",
+        "body": "full.md",
+        "body_sha256": "54ff707519d4e239f42acddf586daf1d68ceedb125503eba19f794136f5f9e1b",
+        "independence_group": "g-1964-leakey-tobias-napier-olduvai-homo-citation",
+        "registered": true
+      },
+      {
+        "doc_id": "1965-fagg-taruga-excavation-abstract",
+        "path": "02-sources/1965-fagg-taruga-excavation-abstract",
+        "body": "full.md",
+        "body_sha256": "aaada96323b701dfe2e6231f07be932ab355f06311da172446131c8d6241c8e5",
+        "independence_group": "g-taruga-excavation-and-reanalysis",
+        "registered": true
+      },
       {
         "doc_id": "2009-wang-accessible-information-platform",
         "path": "02-sources/2009-wang-accessible-information-platform",
@@ -28,6 +44,14 @@
         "body": "full.md",
         "body_sha256": "fbce3954aeb6ad7805623d97a1e4b03d860f2ac52eb5d00a640dbd939782ad73",
         "independence_group": "g-2011-li-eye-controlled-painting",
+        "registered": true
+      },
+      {
+        "doc_id": "2017-fagg-rackham-taruga-reanalysis-abstract",
+        "path": "02-sources/2017-fagg-rackham-taruga-reanalysis-abstract",
+        "body": "full.md",
+        "body_sha256": "fa1d9976457ddaf7dc51a26b3951ff5e9a74ba6b7ba7f250e42e42e5418430f8",
+        "independence_group": "g-taruga-excavation-and-reanalysis",
         "registered": true
       },
       {
@@ -52,6 +76,14 @@
         "body": "full.md",
         "body_sha256": "613f03de1db6e2c1a3893a3ce04e9549e4198c73c769d63c228014a342da9c45",
         "independence_group": "g-2024-li-hearing-media-representation",
+        "registered": true
+      },
+      {
+        "doc_id": "2024-liu-lost-in-the-middle-abstract",
+        "path": "02-sources/2024-liu-lost-in-the-middle-abstract",
+        "body": "full.md",
+        "body_sha256": "a37c06eaa71b032a5f46f77dfb53a465b2012b004597f553c09f8cf820d02873",
+        "independence_group": "g-2024-liu-lost-in-the-middle-abstract",
         "registered": true
       },
       {
@@ -549,15 +581,93 @@
         "body_sha256": "fc86f455d432661479aa74acf7c54ce419f2fcee284429b8d71e9d02f149c900",
         "independence_group": "g-undated-zhang-accessible-live-streaming",
         "registered": true
+      },
+      {
+        "doc_id": "web-2026-anthropic-context-windows",
+        "path": "02-sources/web-2026-anthropic-context-windows",
+        "body": "full.md",
+        "body_sha256": "66839b726214f3fc8d94256304fdc56fd041b533b407ff52c48158f496458993",
+        "independence_group": "g-web-2026-anthropic-context-windows",
+        "registered": true
+      },
+      {
+        "doc_id": "web-2026-apollo-salgarella-linear-a",
+        "path": "02-sources/web-2026-apollo-salgarella-linear-a",
+        "body": "full.md",
+        "body_sha256": "8ffb10233145c3b91ca96fee7951381b7baeb8e5877e0e914726daa92914f8bc",
+        "independence_group": "g-web-2026-apollo-salgarella-linear-a",
+        "registered": true
+      },
+      {
+        "doc_id": "web-2026-ashmolean-linear-a-an1938-872",
+        "path": "02-sources/web-2026-ashmolean-linear-a-an1938-872",
+        "body": "full.md",
+        "body_sha256": "24da6098d8306784c1d18d617928b9b0c0d1463b72f4cf90043eb9b183bfced5",
+        "independence_group": "g-web-2026-ashmolean-linear-a-an1938-872",
+        "registered": true
+      },
+      {
+        "doc_id": "web-2026-ashmolean-linear-b-an1910-213",
+        "path": "02-sources/web-2026-ashmolean-linear-b-an1910-213",
+        "body": "full.md",
+        "body_sha256": "881f66f3c0c47ae5f7dfd4dcff54924bf43b99b9540218b1a5927aa4a5835b54",
+        "independence_group": "g-web-2026-ashmolean-linear-b-an1910-213",
+        "registered": true
+      },
+      {
+        "doc_id": "web-2026-cambridge-linear-b-decipherment",
+        "path": "02-sources/web-2026-cambridge-linear-b-decipherment",
+        "body": "full.md",
+        "body_sha256": "09fd094b2d764f8d7713b25d8e97565fdb0cdfd8c84f0b3569266a48109991de",
+        "independence_group": "g-web-2026-cambridge-linear-b-decipherment",
+        "registered": true
+      },
+      {
+        "doc_id": "web-2026-leakey-foundation-louis-leakey",
+        "path": "02-sources/web-2026-leakey-foundation-louis-leakey",
+        "body": "full.md",
+        "body_sha256": "753964da8aaa9aad921ee4a65406d45df7012561d6daee08d42df88fce79d9f7",
+        "independence_group": "g-web-2026-leakey-foundation-louis-leakey",
+        "registered": true
+      },
+      {
+        "doc_id": "web-2026-seuso-constantinople-dedication",
+        "path": "02-sources/web-2026-seuso-constantinople-dedication",
+        "body": "full.md",
+        "body_sha256": "3ba4e7ff4515bdea8046eb8a273b2eb953ac0fa974b9007a73e8688547645f4c",
+        "independence_group": "g-web-2026-seuso-constantinople-dedication",
+        "registered": true
+      },
+      {
+        "doc_id": "web-2026-unesco-istanbul-historic-areas",
+        "path": "02-sources/web-2026-unesco-istanbul-historic-areas",
+        "body": "full.md",
+        "body_sha256": "e0a055be8dbe6058f5905e341736966a45b76fcf0ac0b1e238ce81031aefea31",
+        "independence_group": "g-web-2026-unesco-istanbul-historic-areas",
+        "registered": true
+      },
+      {
+        "doc_id": "web-2026-va-constantinople-city-guide",
+        "path": "02-sources/web-2026-va-constantinople-city-guide",
+        "body": "full.md",
+        "body_sha256": "e7ad947f43de4e3e77cf4db5f0de65a36628651edc83bbe8965de8e94456eca0",
+        "independence_group": "g-web-2026-va-constantinople-city-guide",
+        "registered": true
       }
     ],
     "unregistered_dirs": [],
     "unregistered_count": 0,
-    "total_dirs": 67
+    "total_dirs": 80
   },
   "independent_groups": {
-    "count": 24,
+    "count": 36,
     "groups": [
+      {
+        "id": "g-1964-leakey-tobias-napier-olduvai-homo-citation",
+        "doc_ids": [
+          "1964-leakey-tobias-napier-olduvai-homo-citation"
+        ]
+      },
       {
         "id": "g-2009-wang-accessible-information-platform",
         "doc_ids": [
@@ -589,6 +699,12 @@
         ]
       },
       {
+        "id": "g-2024-liu-lost-in-the-middle-abstract",
+        "doc_ids": [
+          "2024-liu-lost-in-the-middle-abstract"
+        ]
+      },
+      {
         "id": "g-2025-wang-hearing-sensory-compensation",
         "doc_ids": [
           "2025-wang-hearing-sensory-compensation"
@@ -610,6 +726,13 @@
         "id": "g-2026-wang-accessible-visual-communication",
         "doc_ids": [
           "2026-wang-accessible-visual-communication"
+        ]
+      },
+      {
+        "id": "g-taruga-excavation-and-reanalysis",
+        "doc_ids": [
+          "1965-fagg-taruga-excavation-abstract",
+          "2017-fagg-rackham-taruga-reanalysis-abstract"
         ]
       },
       {
@@ -691,6 +814,60 @@
         ]
       },
       {
+        "id": "g-web-2026-anthropic-context-windows",
+        "doc_ids": [
+          "web-2026-anthropic-context-windows"
+        ]
+      },
+      {
+        "id": "g-web-2026-apollo-salgarella-linear-a",
+        "doc_ids": [
+          "web-2026-apollo-salgarella-linear-a"
+        ]
+      },
+      {
+        "id": "g-web-2026-ashmolean-linear-a-an1938-872",
+        "doc_ids": [
+          "web-2026-ashmolean-linear-a-an1938-872"
+        ]
+      },
+      {
+        "id": "g-web-2026-ashmolean-linear-b-an1910-213",
+        "doc_ids": [
+          "web-2026-ashmolean-linear-b-an1910-213"
+        ]
+      },
+      {
+        "id": "g-web-2026-cambridge-linear-b-decipherment",
+        "doc_ids": [
+          "web-2026-cambridge-linear-b-decipherment"
+        ]
+      },
+      {
+        "id": "g-web-2026-leakey-foundation-louis-leakey",
+        "doc_ids": [
+          "web-2026-leakey-foundation-louis-leakey"
+        ]
+      },
+      {
+        "id": "g-web-2026-seuso-constantinople-dedication",
+        "doc_ids": [
+          "web-2026-seuso-constantinople-dedication"
+        ]
+      },
+      {
+        "id": "g-web-2026-unesco-istanbul-historic-areas",
+        "doc_ids": [
+          "web-2026-unesco-istanbul-historic-areas"
+        ]
+      },
+      {
+        "id": "g-web-2026-va-constantinople-city-guide",
+        "doc_ids": [
+          "web-2026-va-constantinople-city-guide"
+        ]
+      },
+      {
         "id": "g1-设计史-综述教材",
         "doc_ids": [
           "classical-byzantine-ch03",
@@ -750,9 +927,9 @@
   },
   "knowledge": {
     "note": "文件级计数，不代表已验证知识，不参与真伪判定。",
-    "units": 120,
-    "claims": 3,
+    "units": 126,
+    "claims": 9,
     "relations": 8,
-    "evidence": 1324
+    "evidence": 1368
   }
 }

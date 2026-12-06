@@ -23,13 +23,14 @@
     "candidates": 3,
     "ku_applied": 1,
     "evidence_collected": 11,
-    "evidence_applied": 11
+    "evidence_applied": 11,
+    "deferred": 1
   },
   "declared_status": "processed_pending_user_review",
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "dd9913887bffa168a4567dfc7371d75b92c07998f07d07443a92b8053d57fb44"
+      "sha256": "3a45c01f2ec8b157b810f5049bb5981736a0209f94d22480e3b9bbf411e73ee4"
     },
     {
       "file": "defects.md",
@@ -72,12 +73,18 @@
     "external_pending": true,
     "human_review_pending": true
   },
-  "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-history-review-round3",
+  "updated": "2026-12-06",
+  "incremental_review": "06-runtime/automation/20261206-catalog-context-review",
   "remaining_review_counts": {
     "deferred": 2
   },
   "round3_candidate_counts": {
     "rejected": 1
+  },
+  "round4_candidate_counts": {
+    "deferred": 1
+  },
+  "chronology_batch_counts": {
+    "deferred": 1
   }
 }

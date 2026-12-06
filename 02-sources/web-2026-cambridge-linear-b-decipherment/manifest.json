@@ -1,0 +1,17 @@
+{
+  "doc_id": "web-2026-cambridge-linear-b-decipherment",
+  "title": "剑桥大学《The Decipherment of Linear B》摘录",
+  "document_type": "research_project_excerpt",
+  "language": "en",
+  "source_url": "https://www.classics.cam.ac.uk/research/projects/mycep/decipherment",
+  "original_file": "original.md",
+  "original_sha256": "09fd094b2d764f8d7713b25d8e97565fdb0cdfd8c84f0b3569266a48109991de",
+  "canonical_body": "full.md",
+  "body_sha256": "09fd094b2d764f8d7713b25d8e97565fdb0cdfd8c84f0b3569266a48109991de",
+  "line_count": 2,
+  "acquired": "2026-12-04",
+  "independence_group": "g-web-2026-cambridge-linear-b-decipherment",
+  "assets": [],
+  "archived_scope": "剑桥大学古典学系项目介绍，核对L11及L17–18两处。",
+  "status": "processed_pending_user_review"
+}

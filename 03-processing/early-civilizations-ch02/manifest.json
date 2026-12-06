@@ -22,7 +22,7 @@
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "36ffa89c5d9b705516847f09f394bf16f5e37b371cef7bebde4481f338f3e931"
+      "sha256": "3f4b526cb7f5807c08a894da6ba29a4e4f463c3b8d2a33f17fbb1573b0e2870e"
     },
     {
       "file": "defects.md",
@@ -55,13 +55,13 @@
   ],
   "counts": {
     "semantic_units": 35,
-    "candidates": 31,
-    "ku_applied": 19,
+    "candidates": 33,
+    "ku_applied": 23,
     "claim_applied": 0,
     "relation_applied": 0,
     "evidence_collected": 36,
     "evidence_applied": 0,
-    "deferred": 11,
+    "deferred": 0,
     "mentions": 71,
     "structure_nodes_created": 0
   },
@@ -76,8 +76,8 @@
   "review_status": "routine_reviewed_with_evidence_limits",
   "review_work_package": "06-runtime/automation/20261122-history-version-review",
   "topic_classification_work_package": "06-runtime/automation/20261122-publication-topics",
-  "updated": "2026-12-04",
-  "incremental_review": "06-runtime/automation/20261204-remaining-review",
+  "updated": "2026-12-06",
+  "incremental_review": "06-runtime/automation/20261206-catalog-context-review",
   "backlog_resolution": {
     "new_ku": 0,
     "existing_collected_applied": 36,
@@ -90,5 +90,13 @@
   "remaining_review_counts": {
     "deferred": 5,
     "rejected": 3
+  },
+  "linear_scripts_review": {
+    "composite_rejected": 1,
+    "new_ku": 2,
+    "source_ref": "02-sources/early-civilizations-ch02/full.md#L177"
+  },
+  "chronology_batch_counts": {
+    "rejected": 2
   }
 }
