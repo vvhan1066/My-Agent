@@ -1,0 +1,91 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch10-crafts-arts-movements-defer-01",
+    "doc": "design-history-ch10-crafts-arts-movements",
+    "title": "1862年日本展品与马克穆多作品的展出记录",
+    "outcome": "rejected",
+    "quote": "暗含着日本美学的马克穆多作品第一次正式在英格兰露面是在1862年的",
+    "finding": "史密森尼图书档案馆将1862年日本展品目录著录在阿礼国名下，日本国立国会图书馆说明展出的是阿礼国收集的日本工艺品。马克穆多生于1851年。沃塞回忆马克穆多的家具初展于发明博览会，洛杉矶郡艺术博物馆一件约1883年设计的马克穆多椅子也有1885年伦敦发明博览会的展出记录。",
+    "limit": "排除把1862年写成马克穆多作品首展的候选表述。1885年记录适用于馆藏椅子及沃塞所谈的家具范围，不能外推为马克穆多全部作品的首展。教材英文对应句及主体错置的原因仍待核。",
+    "refs": [
+      {
+        "name": "教材艺术运动段落",
+        "url": "../../../02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+        "segment": "第136行，1862年展出对象"
+      },
+      {
+        "name": "史密森尼图书档案馆的阿礼国展品目录",
+        "url": "https://www.si.edu/object/siris_sil_472063",
+        "segment": "1862年展品目录的题名、编者与年份"
+      },
+      {
+        "name": "日本国立国会图书馆的博览会说明",
+        "url": "https://www.ndl.go.jp/exposition/e/s1/1862-1.html",
+        "segment": "阿礼国自藏的日本工艺品"
+      },
+      {
+        "name": "格拉斯哥大学惠斯勒书信项目",
+        "url": "https://www.whistler.arts.gla.ac.uk/correspondence/people/biog/?bid=Mack_AH&initial=",
+        "segment": "马克穆多生年与训练"
+      },
+      {
+        "name": "托尼·皮尔特引沃塞回忆",
+        "url": "https://insight.cumbria.ac.uk/id/eprint/2414/1/Peart%20-%20The%20Furniture%20Designs%20of%20CFA%20Voysey%20Part%201.pdf#page=4",
+        "segment": "第4页，家具的发明博览会首展回忆"
+      },
+      {
+        "name": "洛杉矶郡艺术博物馆的马克穆多椅",
+        "url": "https://collections.lacma.org/object/147450",
+        "segment": "约1883年设计和1885年博览会展出"
+      }
+    ],
+    "anchor": "exhibition_subject_and_chronology",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch10-crafts-arts-movements/full.md#L136",
+    "before_state": "deferred",
+    "before_reason": "找到1862年博览会《工业部官方目录》第三版的目录索引，日本区起自第307页，可据此复查展品名单。西垣惠理子的展品研究以阿礼国的收藏和日本工艺为出发点，另以克里斯托弗·德雷瑟的作品分析这一收藏的后续影响。芝加哥艺术博物馆的马克穆多藏品研究把他的伦敦建筑事务所学徒经历置于1870年代。 这批资料可以定位日本区的目录位置及马克穆多其后的职业活动。目录索引尚不能证明他在1862年参展，仍需该届博览会的具体具名条目或教材对应原句。 见 06-runtime/automation/20261206-catalog-context-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-01",
+    "doc": "design-history-ch34-india-burma-regions",
+    "title": "印度城市手工作坊四阶段的作者与章节",
+    "outcome": "deferred",
+    "quote": "甘地认为城市手工作坊的发展共经历4个步骤",
+    "finding": "加德吉尔《近代印度工业演变》的1924年数字本目录将手工业衰退章指向第36页，1942年第四版指向第31页，1971年第五版指向第33页。日本大学图书馆联合目录的第四版记录按版权页列出初版1924年、第二版1929年、第三版1933年和第四版1942年。",
+    "limit": "这些页码定位到不同版本的章节首页。尚无可逐字核对的四阶段同段原文，仍需查明甘地或加德吉尔的署名及教材末句内容。",
+    "refs": [
+      {
+        "name": "教材城市手工作坊段",
+        "url": "../../../02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+        "segment": "第33行，四阶段署名与截断末句"
+      },
+      {
+        "name": "加德吉尔1924年本数字目录",
+        "url": "https://books.google.com/books?id=TMxHAAAAIAAJ",
+        "segment": "加州大学藏本目录，手工业衰退章第36页"
+      },
+      {
+        "name": "加德吉尔1942年本数字目录",
+        "url": "https://books.google.com/books?id=MrlLeN6o_LEC",
+        "segment": "密歇根大学藏本目录，第三章第31页"
+      },
+      {
+        "name": "加德吉尔1971年本数字目录",
+        "url": "https://books.google.com/books?id=guSwAAAAIAAJ",
+        "segment": "手工业衰退章第33页"
+      },
+      {
+        "name": "CiNii Books第四版馆藏记录",
+        "url": "https://ci.nii.ac.jp/ncid/BD13248616",
+        "segment": "版权页所载版本沿革"
+      }
+    ],
+    "anchor": "edition_and_chapter_locator",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+    "before_state": "deferred",
+    "before_reason": "克什米尔大学阿拉玛·伊克巴尔图书馆的数字化图书清单第114页列出同名《近代印度工业演变》两条可申请核对的条目，馆藏号145680和96738，另有近似题名条目97577。《经济学杂志》1926年书评目录则有D. R. Gadgil同名作品的著录。目录和书评将加德吉尔线索定位到图书馆藏及早期发表记录。 尚未取得这两个馆藏号对应的版本和手工业章节页影。馆藏条目只用于找书，甘地或加德吉尔的四阶段归属及教材缺失的末句仍待原文确认。 见 06-runtime/automation/20261206-archive-location-review。",
+    "evidence_scope": "candidate_only"
+  }
+]

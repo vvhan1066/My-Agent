@@ -35,7 +35,7 @@
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "de3428729e0f30af7154c6a28bb2ded91b5517056ac42913fe51ebfef74e7e5a"
+      "sha256": "0dd8940e25c307141507e470867b5033cd2a6bfa738a0900b3d9ead2866b8cd6"
     },
     {
       "file": "candidate-review-20261126.json",
@@ -94,8 +94,8 @@
     "scope": "source_attributed_points_only",
     "whole_card_status_changed": false
   },
-  "updated": "2026-12-06",
-  "incremental_review": "06-runtime/automation/20261206-archive-location-review",
+  "updated": "2026-12-07",
+  "incremental_review": "06-runtime/automation/20261207-exhibition-and-edition-review",
   "remaining_review_counts": {
     "deferred": 2
   },

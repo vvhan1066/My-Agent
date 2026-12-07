@@ -24,13 +24,13 @@
     "ku_applied": 1,
     "evidence_collected": 11,
     "evidence_applied": 11,
-    "deferred": 1
+    "deferred": 0
   },
   "declared_status": "processed_pending_user_review",
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "3a45c01f2ec8b157b810f5049bb5981736a0209f94d22480e3b9bbf411e73ee4"
+      "sha256": "fdd09e81a52c1818b0f9fe18c8efe9524f54f27f165d54824b8a6a9c81451227"
     },
     {
       "file": "defects.md",
@@ -73,8 +73,8 @@
     "external_pending": true,
     "human_review_pending": true
   },
-  "updated": "2026-12-06",
-  "incremental_review": "06-runtime/automation/20261206-catalog-context-review",
+  "updated": "2026-12-07",
+  "incremental_review": "06-runtime/automation/20261207-exhibition-and-edition-review",
   "remaining_review_counts": {
     "deferred": 2
   },
@@ -85,6 +85,6 @@
     "deferred": 1
   },
   "chronology_batch_counts": {
-    "deferred": 1
+    "rejected": 1
   }
 }
