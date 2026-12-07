@@ -29,7 +29,7 @@
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "5883b200c668e889784bb45c5c2bcf1e39577fbfe9d7c45d6219db6f3f32a186"
+      "sha256": "79fa36f40d8310c51fb04f7be4cb5c1b84b58a983fc363ebbc2edbd351afb394"
     },
     {
       "file": "defects.md",
@@ -61,8 +61,8 @@
     }
   ],
   "topic_classification_work_package": "06-runtime/automation/20261122-new3-topics",
-  "updated": "2026-12-06",
-  "incremental_review": "06-runtime/automation/20261206-catalog-context-review",
+  "updated": "2026-12-07",
+  "incremental_review": "06-runtime/automation/20261207-remaining-candidates-review",
   "backlog_resolution": {
     "new_ku": 0,
     "existing_collected_applied": 7,

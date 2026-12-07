@@ -1,0 +1,96 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history-folder-design-history-ch19-first-world-war-defer-01",
+    "doc": "design-history-ch19-first-world-war",
+    "title": "一战巴黎事件的名称与档案著录",
+    "outcome": "rejected",
+    "quote": "“长马克斯”使德国人能够",
+    "finding": "澳大利亚战争纪念馆的A03671和H03694分属两份照片记录。A03671以Paris Gun著录1918年巴黎相关对象，H03694则用Lange Max著录比利时的Pommern阵地对象。法国陆军博物馆以Pariser Kanonen著录巴黎事件，《军队历史评论》也记录Lange Max曾作巴黎炮别称。巴黎市档案馆确认1918年巴黎遭炮击，另以9Fi 9保存圣热尔韦教堂受损的历史照片。",
+    "limit": "排除用长马克斯一个别名指认对象并连带引用原句的候选表达。这个别名在不同史料中指称不同对象。引用事件时可写1918年巴黎遭炮击，注明史料所用名称。复核范围为历史事件与档案名称。",
+    "refs": [
+      {
+        "name": "教材原段",
+        "url": "../../../02-sources/design-history-ch19-first-world-war/full.md#L17",
+        "segment": "第17行，名称及历史事件"
+      },
+      {
+        "name": "澳大利亚战争纪念馆A03671",
+        "url": "https://www.awm.gov.au/collection/A03671",
+        "segment": "Paris Gun的照片题名"
+      },
+      {
+        "name": "澳大利亚战争纪念馆H03694",
+        "url": "https://www.awm.gov.au/collection/C2090457",
+        "segment": "单独著录的Pommern对象及其别名"
+      },
+      {
+        "name": "法国陆军博物馆的巴黎事件馆藏",
+        "url": "https://collections.musee-armee.fr/1914-1918-paris-bombardee-par-lartillerie-33/",
+        "segment": "1918年事件及Pariser Kanonen名称"
+      },
+      {
+        "name": "《军队历史评论》的名称说明",
+        "url": "https://journals.openedition.org/rha/4682",
+        "segment": "文献记载的正式名称及别称用法"
+      },
+      {
+        "name": "巴黎市档案馆的一战末期档案导读",
+        "url": "https://archives.paris.fr/offre-pedagogique/ressources-pedagogiques/paris-et-les-parisiens-pendant-la-grande-guerre/la-fin-de-la-guerre-1918-1919",
+        "segment": "1918年巴黎事件与城市影响"
+      }
+    ],
+    "anchor": "ambiguous_historical_name_and_archival_distinction",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch19-first-world-war/full.md#L17",
+    "before_state": "deferred",
+    "before_reason": "法国陆军博物馆把1918年巴黎相关馆藏归于巴黎炮（Pariser Kanonen），澳大利亚战争纪念馆的同期照片著录也使用巴黎炮（Paris Gun）。法国《军队历史评论》的一项研究同时记录了巴黎炮与“Lange Max”的名称用法。这些记录说明需要先区分馆藏名称、历史别称与教材所指对象。 本轮仅核对名称与事件归属。既有资料不足以仅凭一个别称裁定教材整句，候选继续暂缓。 见 06-runtime/automation/20261206-archive-location-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch35-china-siam-defer-03",
+    "doc": "design-history-ch35-china-siam",
+    "title": "《贵妃出浴》同题版本与穉英画室归属",
+    "outcome": "deferred",
+    "quote": "这正是杭穉英从周慕桥早年所绘贵妃出浴图中学到的技巧",
+    "finding": "陈瑞林的月份牌研究分别记载郑曼陀1915年《贵妃出浴图》和金梅生所作同题月份牌。科克伦则将郑曼陀这幅作品定位到黄楚九企业为1915年分发的月份牌。Laing的专著分别在第五、六、九章讨论周慕桥、郑曼陀与穉英画室。公开论文所载中法大药房船中女郎图版的画室著录可追溯到Laing第216页。",
+    "limit": "同题图像有多个版本，核作者需匹配委托方、年份和图版。第153行有关周慕桥同题作品及其对杭穉英的具体影响仍缺匹配图版和传承证据。Laing第216页目前从公开转引定位，教材彩图75仍待原图对照。",
+    "refs": [
+      {
+        "name": "教材对郑曼陀同题作的记载",
+        "url": "../../../02-sources/design-history-ch35-china-siam/full.md#L131",
+        "segment": "第131行，另一年份和委托方"
+      },
+      {
+        "name": "教材对彩图75的影响判断",
+        "url": "../../../02-sources/design-history-ch35-china-siam/full.md#L153",
+        "segment": "第153行，待核作者及影响关系"
+      },
+      {
+        "name": "科克伦研究中的1915年月份牌记载",
+        "url": "https://publishing.cdlib.org/ucpressebooks/public/book/becoming-chinese-passages-to-modernity-and-beyond.html",
+        "segment": "第73至76页，黄楚九公司分发的郑曼陀版本"
+      },
+      {
+        "name": "陈瑞林的月份牌原始研究",
+        "url": "https://wsc.snnu.edu.cn/info/1018/1218.htm",
+        "segment": "郑曼陀与金梅生同题作品的区分"
+      },
+      {
+        "name": "Laing专著的周慕桥、郑曼陀、穉英画室各章目录",
+        "url": "https://www.jstor.org/stable/j.ctvvn6h8",
+        "segment": "第五、第六及第九章"
+      },
+      {
+        "name": "柏林自由大学论文图8",
+        "url": "https://refubium.fu-berlin.de/bitstream/handle/fub188/42405/Dissertation_Lotti.pdf?isAllowed=y&sequence=3#page=74",
+        "segment": "船中女郎的画室著录及Laing第216页"
+      }
+    ],
+    "anchor": "same_title_artworks_and_documented_attribution",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch35-china-siam/full.md#L153",
+    "before_state": "deferred",
+    "before_reason": "柏林自由大学公开的论文第74页图8刊出中法大药房船中女郎图版，题注标为穉英画室、20世纪30年代，并指向Ellen Johnston Laing《Selling Happiness》第216页。瓦伦西亚理工大学公开的论文图253也刊出带相同药房英文题头和船中持伞女郎的图版，作者栏著录为杭穉英。D. J. Huppatz《Modern Asian Design》的彩图目录另将该药房一张30年代月份牌归于穉英画室。 前两条图版可与教材第153行描述相互定位。当前未取得教材彩图75原图、图中文字署款的完整释读，以及周慕桥同题画的可追溯图版或传承记录。画室著录与个人执笔应区别，现有图像不能说明谁影响了谁。 见 06-runtime/automation/20261207-figure-and-method-review。",
+    "evidence_scope": "candidate_only"
+  }
+]

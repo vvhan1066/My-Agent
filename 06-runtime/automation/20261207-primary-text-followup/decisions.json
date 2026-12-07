@@ -1,0 +1,81 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-01",
+    "doc": "design-history-ch34-india-burma-regions",
+    "title": "印度城市手工业四阶段的原文归属",
+    "outcome": "deferred",
+    "quote": "甘地认为城市手工作坊的发展共经历4个步骤",
+    "finding": "教材第271及320行都列出D. R. 加德吉尔的著作，第320行明确使用1971年版。已读1924年数字本第36页书影，第三章开头由加德吉尔讨论19世纪初面向贵族的都市手工业。另已回读甘地《印度自治》第19章，相关段落谈机器织造、家庭手织和抵制机制品。",
+    "limit": "加德吉尔书影已核到章首，四阶段对应段落仍待取得。甘地第19章中可定位家庭织机和收购布匹的提议，尚无教材所述四阶段的逐项对应。现有证据支持继续追查加德吉尔1971年版，四阶段作者与截断的末句暂缓。",
+    "refs": [
+      {
+        "name": "教材的四阶段陈述",
+        "url": "../../../02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+        "segment": "第33行，待核署名与截句"
+      },
+      {
+        "name": "教材所列加德吉尔版本",
+        "url": "../../../02-sources/design-history-ch34-india-burma-regions/full.md#L320",
+        "segment": "第320行，孟买1971年版"
+      },
+      {
+        "name": "加德吉尔1924年版第36页书影",
+        "url": "https://books.google.com/books?id=TMxHAAAAIAAJ&pg=PA36#v=onepage&q&f=false",
+        "segment": "从书影核到第三章章首与城市手工业描述"
+      },
+      {
+        "name": "加德吉尔1971年版数字目录",
+        "url": "https://books.google.com/books?id=guSwAAAAIAAJ",
+        "segment": "相应主题章从第33页起"
+      },
+      {
+        "name": "甘地《印度自治》第19章",
+        "url": "https://mail.gandhiashramsevagram.org/hind-swaraj/chapter-19-machinery.php",
+        "segment": "机器织造、家庭手织及抵制机制品的提议"
+      }
+    ],
+    "anchor": "chapter_scan_and_author_disambiguation",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+    "before_state": "deferred",
+    "before_reason": "加德吉尔《近代印度工业演变》的1924年数字本目录将手工业衰退章指向第36页，1942年第四版指向第31页，1971年第五版指向第33页。日本大学图书馆联合目录的第四版记录按版权页列出初版1924年、第二版1929年、第三版1933年和第四版1942年。 这些页码定位到不同版本的章节首页。尚无可逐字核对的四阶段同段原文，仍需查明甘地或加德吉尔的署名及教材末句内容。 见 06-runtime/automation/20261207-exhibition-and-edition-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-01-defer-01",
+    "doc": "2025-wang-hearing-sensory-compensation",
+    "title": "听障者回避社交比例的文献方法与正文访问",
+    "outcome": "deferred",
+    "quote": "78%听障者因沟通障碍而回避社交",
+    "finding": "已从国家哲学社会科学文献中心2020年第8期进入郭亚军、卢星宇、张瀚文论文详情，条目编号7102699204。原始摘要明示研究使用文献调查法与案例分析法，从人群、情境、服务三个角度分析应用模式。摘要未列出回避社交的比例、受访人群或分母。阅读全文按钮提示需登录。",
+    "limit": "摘要能说明论文设计，正文仍可能引述其他调查。需要在正文及参考文献中找到原调查、原问项、纳入对象和分母后再裁定78%。数字相同的其他调查应按各自指标引用。",
+    "refs": [
+      {
+        "name": "现有Markdown的统计表述",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+        "segment": "第39行，把78%指向参考文献[2]"
+      },
+      {
+        "name": "现有Markdown参考文献[2]",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L162",
+        "segment": "第162行，郭亚军等2020年论文"
+      },
+      {
+        "name": "国家哲学社会科学文献中心2020年第8期目录",
+        "url": "https://ncpssd.cn/journal/details?gch=95770X&langType=1&nav=1&num=8&synUpdateType=&years=2020",
+        "segment": "进入《人工智能赋能信息无障碍》文章7102699204查看摘要与阅读条件"
+      },
+      {
+        "name": "所引文章DOI线索",
+        "url": "https://doi.org/10.16353/j.cnki.1000-7490.2020.08.009",
+        "segment": "此前从数据库所载论文参考文献定位的DOI"
+      }
+    ],
+    "anchor": "original_abstract_and_survey_denominator",
+    "candidate_type": "claim",
+    "origin": "02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+    "before_state": "deferred",
+    "before_reason": "现有Markdown第39行将78%直接标为引文[2]，第162行对应郭亚军、卢星宇、张瀚文的论文。2020年第8期目录与郭亚军后来合写的综述均支持期号和页码57–63、69。信息无障碍研究院索引给出知网条目入口，另一篇论文的参考文献提供DOI线索10.16353/j.cnki.1000-7490.2020.08.009。 本轮查到的是书目及引文入口，暂未读到所引论文正文中的问项、样本、分母和表格。此前两项同为78%的调查各有不同指标，不能移用于回避社交。 见 06-runtime/automation/20261207-figure-and-method-review。",
+    "evidence_scope": "candidate_only"
+  }
+]

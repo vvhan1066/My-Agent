@@ -1,6 +1,6 @@
 {
   "schema": "verified-force-graph/v1",
-  "generated_at": "2026-12-07T15:35:09.774874+08:00",
+  "generated_at": "2026-12-07T21:00:34.135594+08:00",
   "nodes": [
     {
       "id": "ku-model-deepseek-r1",
@@ -20919,13 +20919,13 @@
     "04-knowledge/units/works/portland-vase.md": "c93cd6d6dc38c50a22c2ddd519a5b2e53946514250e759f22c1fe38e7f034838",
     "04-knowledge/quality/relations.yml": "7ad61dfa1823e390cfd2724c758556ddfe90ceb776d786a84b419b464f3c1e22",
     "01-domain/rules/predicates.yml": "1d4e06fc4a5955ba595880e0890fbfdc980ec9e3b6eb9b65256293c7b9b54bc2",
-    "06-runtime/automation/20261207-exhibition-and-edition-review/继续暂缓清单.csv": "cc620dec0ade3deb65f36ff048e8e1d4b8d0b3e57c6291fe9df2c6ddc6211019",
-    "06-runtime/automation/20261207-exhibition-and-edition-review/复核报告.md": "2b3834d1b8108232cc3e3141cd979e31d656962fc52cd109edde115a8dc9fd3b",
+    "06-runtime/automation/20261207-remaining-candidates-review/继续暂缓清单.csv": "a288e5ce08e00f6b5f33c59dc1d533bb4561d457f4824d811817736f94b10bb4",
+    "06-runtime/automation/20261207-remaining-candidates-review/复核报告.md": "0d92da825b2d613bb0c7aacda64582daf0cfb195545c300dad96c47a10bed2d0",
     "04-knowledge/quality/claim-registry.yml": "de7b2839b4c7afb854fe8936f568179523f2e2804b05c34169b86840a83718f4"
   },
   "review_summary": {
-    "deferred": 10,
+    "deferred": 8,
     "research_hypotheses": 4,
-    "report": "06-runtime/automation/20261207-exhibition-and-edition-review/复核报告.md"
+    "report": "06-runtime/automation/20261207-remaining-candidates-review/复核报告.md"
   }
 }

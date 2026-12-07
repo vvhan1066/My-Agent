@@ -1,0 +1,81 @@
+[
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch34-india-burma-regions-defer-01",
+    "doc": "design-history-ch34-india-burma-regions",
+    "title": "印度城市手工业的四阶段与作者归属",
+    "outcome": "rejected",
+    "quote": "甘地认为城市手工作坊的发展共经历4个步骤",
+    "finding": "D. R. 加德吉尔《近代印度工业演进》第十三章第179页列出四个阶段。第一，原料商向工匠供应原料，不经手成品。第二，原料商进一步收购并销售成品。第三，原料商发放原料并按件向工匠支付加工报酬。第四，由资本家将工人集中到同一处作坊或小工厂。加德吉尔指出，这些组织形式有时在同一个行业并存。",
+    "limit": "四步顺序和细节与教材已见段落吻合，排除该候选对甘地的归属。本次按扫描件版次页著录为1933年第三版、1938年重印，馆藏条目所标版次与书内不一致。教材书目列1971年版，该版本未逐字对校。第四阶段据加德吉尔原著释义，教材的中译缺尾仍无逐字原文。",
+    "refs": [
+      {
+        "name": "教材第33行",
+        "url": "../../../02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+        "segment": "待核表述与截断段落"
+      },
+      {
+        "name": "教材书目第320行",
+        "url": "../../../02-sources/design-history-ch34-india-burma-regions/full.md#L320",
+        "segment": "D. R. Gadgil及1971年版"
+      },
+      {
+        "name": "加德吉尔原著第179页",
+        "url": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/26514/GIPE-012432.pdf?sequence=3&isAllowed=y#page=188",
+        "segment": "第十三章四个阶段及并存范围"
+      },
+      {
+        "name": "同一原著的版次页",
+        "url": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/26514/GIPE-012432.pdf?sequence=3&isAllowed=y#page=3",
+        "segment": "1933年第三版、1938年重印"
+      },
+      {
+        "name": "同一原著的扉页",
+        "url": "https://dspace.gipe.ac.in/xmlui/bitstream/handle/10973/26514/GIPE-012432.pdf?sequence=3&isAllowed=y#page=2",
+        "segment": "D. R. Gadgil署名、英文书名和出版社"
+      }
+    ],
+    "anchor": "author_imprint_and_exact_four_stage_passage",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch34-india-burma-regions/full.md#L33",
+    "before_state": "deferred",
+    "before_reason": "教材第271及320行都列出D. R. 加德吉尔的著作，第320行明确使用1971年版。已读1924年数字本第36页书影，第三章开头由加德吉尔讨论19世纪初面向贵族的都市手工业。另已回读甘地《印度自治》第19章，相关段落谈机器织造、家庭手织和抵制机制品。 加德吉尔书影已核到章首，四阶段对应段落仍待取得。甘地第19章中可定位家庭织机和收购布匹的提议，尚无教材所述四阶段的逐项对应。现有证据支持继续追查加德吉尔1971年版，四阶段作者与截断的末句暂缓。 见 06-runtime/automation/20261207-primary-text-followup。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-050",
+    "doc": "classical-byzantine-ch03",
+    "title": "古典作者对奴工与省力器具的讨论",
+    "outcome": "deferred",
+    "quote": "希腊古典时期的学者曾对大量奴工是否阻碍了省力机器发明的问题展开过讨论",
+    "finding": "亚里士多德《政治学》卷一第四章用织梭自行织布等假设说明器具若能自行工作，主人便无需奴隶。喜剧诗人克拉特斯《野兽》的残篇则想象没有奴工时器具自行服务。贝克曼在发明史的水磨一节确实用奴隶众多且维持成本低来解释罗马水磨较少使用、改进较慢。",
+    "limit": "古典节选支持古人曾设想器具代替奴工。贝克曼的解释是后世对罗马水磨采用和改进的判断。教材声称古典希腊学者曾讨论奴工供给阻碍机器发明，目前仍缺同方向、同时期的直接证据。",
+    "refs": [
+      {
+        "name": "教材第71行",
+        "url": "../../../02-sources/classical-byzantine-ch03/full.md#L71",
+        "segment": "待核原句"
+      },
+      {
+        "name": "亚里士多德《政治学》",
+        "url": "https://aristotle.johnhboyer.com/Pol/book/1/?trans=compare",
+        "segment": "卷一第4章，1253b33至1254a1，器具自行工作"
+      },
+      {
+        "name": "雅典奈乌斯《智者之宴》",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Athenaeus/6E%2A.html",
+        "segment": "卷六267e至268a，克拉特斯《野兽》残篇"
+      },
+      {
+        "name": "贝克曼《发明、发现及起源史》",
+        "url": "https://www.gutenberg.org/cache/epub/48151/pg48151-images.html#:~:text=but%20chiefly%20on%20account%20of%20the%20great%20number%20of%20slaves",
+        "segment": "卷一水磨节，罗马水磨的采用与改进"
+      }
+    ],
+    "anchor": "ancient_text_genre_and_causal_direction",
+    "candidate_type": "claim",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L71-L71",
+    "before_state": "deferred",
+    "before_reason": "《希腊诗选》9.418以磨坊女工所减轻的劳作描述水磨的益处，斯特拉波《地理志》12.3.30在卡拜拉条中记有水磨。Martin Devecka于2013年讨论古典雅典文本如何想象自动器具替代被束缚的劳动力，并将奴工供给使省力技术缺少经济动力的解释放在布洛赫、韦尔南和芬利等现代研究脉络中。 诗与地理志可以支持对水磨的古代记述及其省力想象。教材所称古典时期学者是否明确提出由奴工供给阻碍发明，仍需同方向的古代原文。设备的省力用途也不能单独解释发明或采用的原因。 见 06-runtime/automation/20261207-figure-and-method-review。",
+    "evidence_scope": "candidate_only"
+  }
+]

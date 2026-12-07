@@ -22,7 +22,7 @@
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "fe0d649973eb4b1925708913ee321065351f49f1cfd304005e49e7e31822f047"
+      "sha256": "c8f27bcbb2bda9de317f57daa42ee22e70dc83456f3291e26cc5f735ae8a86be"
     },
     {
       "file": "defects.md",
@@ -70,8 +70,8 @@
   "created": "2026-11-20",
   "review_status": "routine_reviewed_with_evidence_limits",
   "review_work_package": "06-runtime/automation/20261122-history-version-review",
-  "updated": "2026-12-06",
-  "incremental_review": "06-runtime/automation/20261206-editions-and-production-review",
+  "updated": "2026-12-07",
+  "incremental_review": "06-runtime/automation/20261207-remaining-candidates-review",
   "backlog_resolution": {
     "new_ku": 3,
     "existing_collected_applied": 17,

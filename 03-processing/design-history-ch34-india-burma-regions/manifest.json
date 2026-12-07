@@ -29,13 +29,13 @@
     "candidates_no_delta_after_review": 0,
     "evidence_total": 39,
     "evidence_applied": 39,
-    "deferred": 1
+    "deferred": 0
   },
   "declared_status": "processed_pending_user_review",
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "0dd8940e25c307141507e470867b5033cd2a6bfa738a0900b3d9ead2866b8cd6"
+      "sha256": "5a21ae63c8540a6cf60aa215339776eb4e7b4e66157424d6005614a5d4838920"
     },
     {
       "file": "candidate-review-20261126.json",
@@ -95,11 +95,11 @@
     "whole_card_status_changed": false
   },
   "updated": "2026-12-07",
-  "incremental_review": "06-runtime/automation/20261207-exhibition-and-edition-review",
+  "incremental_review": "06-runtime/automation/20261207-gadgil-and-classical-texts-review",
   "remaining_review_counts": {
     "deferred": 2
   },
   "chronology_batch_counts": {
-    "deferred": 1
+    "rejected": 1
   }
 }

@@ -1,0 +1,165 @@
+[
+  {
+    "candidate_id": "cand-20261122-hearing-media-visual-01-defer-01",
+    "doc": "2025-wang-hearing-sensory-compensation",
+    "title": "听障者回避社交比例的原始引注",
+    "outcome": "deferred",
+    "quote": "78%听障者因沟通障碍而回避社交",
+    "finding": "现有Markdown第39行将78%直接标为引文[2]，第162行对应郭亚军、卢星宇、张瀚文的论文。2020年第8期目录与郭亚军后来合写的综述均支持期号和页码57–63、69。信息无障碍研究院索引给出知网条目入口，另一篇论文的参考文献提供DOI线索10.16353/j.cnki.1000-7490.2020.08.009。",
+    "limit": "本轮查到的是书目及引文入口，暂未读到所引论文正文中的问项、样本、分母和表格。此前两项同为78%的调查各有不同指标，不能移用于回避社交。",
+    "refs": [
+      {
+        "name": "现有Markdown的统计陈述",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+        "segment": "第39行，指标与引文号"
+      },
+      {
+        "name": "现有Markdown参考文献[2]",
+        "url": "../../../02-sources/2025-wang-hearing-sensory-compensation/full.md#L162",
+        "segment": "第162行，作者、论文名和页码"
+      },
+      {
+        "name": "期刊2020年第8期目录",
+        "url": "https://caod.oriprobe.com/issues/1988600/toc.htm",
+        "segment": "期号和页码57–63、69"
+      },
+      {
+        "name": "郭亚军等后续综述的参考文献",
+        "url": "https://dik.whu.edu.cn/jwk3/tsqbzs/CN/article/downloadArticleFile.do?attachType=PDF&id=6091#page=9",
+        "segment": "参考文献[24]的书目信息"
+      },
+      {
+        "name": "信息无障碍研究院论文索引",
+        "url": "https://www.capa.run/knowledge?id=6",
+        "segment": "该文题名及知网条目入口"
+      },
+      {
+        "name": "引文中的DOI线索",
+        "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1838138/full",
+        "segment": "参考文献郭亚军等2020条目所列DOI"
+      }
+    ],
+    "anchor": "citation_and_survey_denominator",
+    "candidate_type": "claim",
+    "origin": "02-sources/2025-wang-hearing-sensory-compensation/full.md#L39",
+    "before_state": "deferred",
+    "before_reason": "2024年GN发布的七国调查报告恰好也使用78%。调查发布方说，总计访问了约1.4万人，78%对应其中听力受损人士改变社交方式，例如选择较安静的场所或调整座位。另有一项2021年实施的加拿大线上问卷在656份完整答卷中报告78%，对应的是自我认定为重听者的样本构成。两个相同比例的统计对象和指标都可从发布原文查明。 GN结果中的改变社交方式不能替代回避社交。口罩沟通研究的样本构成也无法替代该指标。两项调查均晚于原文所引2020年文章，不能为其引注提供直接出处。所引论文正文、原问项和分母仍待核。 见 06-runtime/automation/20261206-catalog-context-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261122-repair-ten-05-claim-02",
+    "doc": "undated-fang-sensory-compensation-packaging",
+    "title": "触觉包装单件成本与量产的核算边界",
+    "outcome": "deferred",
+    "quote": "纯触觉特征（盲文、纹理、形态）的单件成本增量低于0.05元",
+    "finding": "现有Markdown的表2列的是纹理、加工方式及适用产品，第115行给出概念药盒，第119行给出0.05元。欧洲纸盒制造商协会的药品二级包装指南第2.4.2与2.4.3节分别列出盲文首件和过程检验，以及压印模具追溯与变更管理，可以定位成本核算中需单列的工序。",
+    "limit": "指南覆盖纸盒二级包装，文章示例则为软硅胶药盒。需取得同规格有无触觉特征两种方案的报价或生产记录，注明批量、模具摊销、检验和废品口径。现有材料不足以核定0.05元，也无法据此判断规模化。",
+    "refs": [
+      {
+        "name": "文章结语的成本数值",
+        "url": "../../../02-sources/undated-fang-sensory-compensation-packaging/full.md#L119",
+        "segment": "第119行，成本和推广结论"
+      },
+      {
+        "name": "表2的纹理及加工方式",
+        "url": "../../../02-sources/undated-fang-sensory-compensation-packaging/full.md#L103",
+        "segment": "第103行，工艺选项"
+      },
+      {
+        "name": "概念药盒的材料和构造",
+        "url": "../../../02-sources/undated-fang-sensory-compensation-packaging/full.md#L115",
+        "segment": "第115行，软硅胶概念实例"
+      },
+      {
+        "name": "欧洲纸盒制造商协会二级包装指南",
+        "url": "https://www.faller-packaging.com/fileadmin/user_upload/user_upload/Dokumente/Zertifikate/ECMA_Pharma_Best_Practice-final.pdf#page=24",
+        "segment": "第2.4.2与2.4.3节，压印的检验和模具管理"
+      }
+    ],
+    "anchor": "comparable_unit_cost_basis",
+    "candidate_type": "claim",
+    "origin": "02-sources/undated-fang-sensory-compensation-packaging/full.md#L119",
+    "before_state": "deferred",
+    "before_reason": "西班牙盲文委员会技术资料B13第3节分别描述纸板压印所需的模具、把盲文做入塑料等制品的成型模具，以及沉积材料形成实心点时可能增加的印刷步骤。方棋正文表2也给出针对不同包装表面的替代工艺。两处资料使盲文成型、纹理和生产流程的口径能够进一步对照。 B13提供的是工艺条件，原文的0.05元仍缺具体产品、同规格基线、所选工艺、采购批量和报价。数值及量产推广继续暂缓。 见 06-runtime/automation/20261206-editions-and-production-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261125-design-history2-folder-design-history-ch35-china-siam-defer-03",
+    "doc": "design-history-ch35-china-siam",
+    "title": "中法大药房船中女郎的图版与影响关系",
+    "outcome": "deferred",
+    "quote": "这正是杭穉英从周慕桥早年所绘贵妃出浴图中学到的技巧",
+    "finding": "柏林自由大学公开的论文第74页图8刊出中法大药房船中女郎图版，题注标为穉英画室、20世纪30年代，并指向Ellen Johnston Laing《Selling Happiness》第216页。瓦伦西亚理工大学公开的论文图253也刊出带相同药房英文题头和船中持伞女郎的图版，作者栏著录为杭穉英。D. J. Huppatz《Modern Asian Design》的彩图目录另将该药房一张30年代月份牌归于穉英画室。",
+    "limit": "前两条图版可与教材第153行描述相互定位。当前未取得教材彩图75原图、图中文字署款的完整释读，以及周慕桥同题画的可追溯图版或传承记录。画室著录与个人执笔应区别，现有图像不能说明谁影响了谁。",
+    "refs": [
+      {
+        "name": "教材的彩图75说明和影响判断",
+        "url": "../../../02-sources/design-history-ch35-china-siam/full.md#L153",
+        "segment": "第153行，委托方、画面主题和影响关系"
+      },
+      {
+        "name": "柏林自由大学论文第74页图8",
+        "url": "https://refubium.fu-berlin.de/bitstream/handle/fub188/42405/Dissertation_Lotti.pdf?isAllowed=y&sequence=3#page=74",
+        "segment": "船中女郎图版、画室署名及Laing第216页出处"
+      },
+      {
+        "name": "瓦伦西亚理工大学论文图253",
+        "url": "https://gdocu.upv.es/alfresco/service/api/node/content/workspace/SpacesStore/670f4aab-219d-4d9e-9124-5710050816ab/5690_5691.pdf?guest=true#page=295",
+        "segment": "另一处图版及杭穉英题注"
+      },
+      {
+        "name": "Laing研究的第九章目录",
+        "url": "https://www.jstor.org/stable/j.ctvvn6h8",
+        "segment": "第九章第199至222页，定位第216页"
+      },
+      {
+        "name": "《Modern Asian Design》彩图4目录",
+        "url": "https://api.pageplace.de/preview/DT0400.9781474296847_A32307478/preview-9781474296847_A32307478.pdf#page=10",
+        "segment": "同一委托方、年代和画室的图录条目"
+      }
+    ],
+    "anchor": "reproduced_plate_and_attribution",
+    "candidate_type": "claim",
+    "origin": "02-sources/design-history-ch35-china-siam/full.md#L153",
+    "before_state": "deferred",
+    "before_reason": "舍曼·科克伦在〈Marketing Medicine and Advertising Dreams in China, 1900–1950〉第73至76页将黄楚九为1915年分发的《贵妃出浴图》月份牌归于郑曼陀，并记载黄楚九后来开始向杭穉英约稿。其叙述还将杭穉英早期的部分仕女画技法与郑曼陀联系起来。教材L158也提及同一委托方，L153所指彩图75具体描绘的是船中女郎。 1915年郑曼陀版本、黄楚九先后约稿以及两位画家的技法关系可按所见出处引用。周慕桥是否有同题版本、教材彩图75的署名，以及两幅具体图像之间的影响关系仍缺图版和传承记录。 见 06-runtime/automation/20261206-attribution-and-source-review。",
+    "evidence_scope": "candidate_only"
+  },
+  {
+    "candidate_id": "cand-20261120-050",
+    "doc": "classical-byzantine-ch03",
+    "title": "古代省力记述与奴工供给的因果判断",
+    "outcome": "deferred",
+    "quote": "希腊古典时期的学者曾对大量奴工是否阻碍了省力机器发明的问题展开过讨论",
+    "finding": "《希腊诗选》9.418以磨坊女工所减轻的劳作描述水磨的益处，斯特拉波《地理志》12.3.30在卡拜拉条中记有水磨。Martin Devecka于2013年讨论古典雅典文本如何想象自动器具替代被束缚的劳动力，并将奴工供给使省力技术缺少经济动力的解释放在布洛赫、韦尔南和芬利等现代研究脉络中。",
+    "limit": "诗与地理志可以支持对水磨的古代记述及其省力想象。教材所称古典时期学者是否明确提出由奴工供给阻碍发明，仍需同方向的古代原文。设备的省力用途也不能单独解释发明或采用的原因。",
+    "refs": [
+      {
+        "name": "教材的古典学者与省力机器陈述",
+        "url": "../../../02-sources/classical-byzantine-ch03/full.md#L71",
+        "segment": "第71行，历史时期与因果方向"
+      },
+      {
+        "name": "《希腊诗选》9.418",
+        "url": "https://preprod.anthologiagraeca.org/passages/urn:cts:greekLit:tlg7000.tlg001.ag:9.418/",
+        "segment": "古希腊诗及Paton译文，研磨劳动"
+      },
+      {
+        "name": "斯特拉波《地理志》12.3.30",
+        "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/12C%2A.html#30",
+        "segment": "卡拜拉的水磨记述"
+      },
+      {
+        "name": "Martin Devecka的古代自动器具研究",
+        "url": "https://doi.org/10.1017/S1750270513000079",
+        "segment": "古典文本的替代设想与现代史学因果解释"
+      }
+    ],
+    "anchor": "ancient_testimony_and_historiographical_causality",
+    "candidate_type": "claim",
+    "origin": "02-sources/classical-byzantine-ch03/full.md#L71-L71",
+    "before_state": "deferred",
+    "before_reason": "芬利1965年的论文从古代经济与社会制度解释技术创新和采用，讨论奴隶制、投资动机和劳动地位。凯文·格林2000年的回应对照各时期的技术证据，认为奴隶劳动并未给技术采用带来必然的负面后果。这是有明确作者和发表时间的现代史学争论。亚里士多德《政治学》卷一第四章能核到的方向，是假想工具自动工作对人力需求可能产生的影响。 原章所说的古典时期学者是否明确讨论由奴工供给阻碍发明，需要同方向的古代原文。实际因果还涉及发明、试用、采用和传播各阶段，现代史学观点须标注作者与范围。 见 06-runtime/automation/20261206-editions-and-production-review。",
+    "evidence_scope": "candidate_only"
+  }
+]

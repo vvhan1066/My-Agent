@@ -35,7 +35,7 @@
   "outputs": [
     {
       "file": "candidate-ledger.jsonl",
-      "sha256": "a05be6bf5f7adcb1e7717cea77a1a980fe34020d26a5ac7469d6c9d115c9f110"
+      "sha256": "51c9cc8cfc8c98f2ab226fbc9f58dfce2fc339a423861533ba6ba3f760a7be74"
     },
     {
       "file": "candidate-review-20261126.json",
@@ -90,8 +90,8 @@
     "scope": "source_attributed_points_only",
     "whole_card_status_changed": false
   },
-  "updated": "2026-12-06",
-  "incremental_review": "06-runtime/automation/20261206-attribution-and-source-review",
+  "updated": "2026-12-07",
+  "incremental_review": "06-runtime/automation/20261207-remaining-candidates-review",
   "remaining_review_counts": {
     "deferred": 2
   },
