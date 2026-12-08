@@ -1,7 +1,7 @@
 {
   "schema": "current-health/v1",
   "generator": "scripts/write_health.py",
-  "generated_at": "2026-12-06T07:07:58+00:00",
+  "generated_at": "2026-12-08T09:11:55+00:00",
   "rule": {
     "counted_as_registered": [
       "_catalog.md 有该 doc-id 的登记行",
@@ -927,7 +927,7 @@
   },
   "knowledge": {
     "note": "文件级计数，不代表已验证知识，不参与真伪判定。",
-    "units": 126,
+    "units": 542,
     "claims": 9,
     "relations": 8,
     "evidence": 1368
